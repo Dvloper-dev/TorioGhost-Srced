@@ -57,7 +57,7 @@ internal static class Class560
 		if (!@bool)
 		{
 			@bool = true;
-			Class559.smethod_2503().method_2370();
+			BehindYou.smethod_2503().method_2370();
 			smethod_2511();
 		}
 	}
@@ -67,7 +67,7 @@ internal static class Class560
 		if (@bool)
 		{
 			@bool = false;
-			Class559.smethod_2503().method_2371();
+			BehindYou.smethod_2503().method_2371();
 			smethod_2512();
 			if (bool_0)
 			{

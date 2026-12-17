@@ -122,7 +122,7 @@ internal static class ModuleCatalog
 			Aliases = new string[1] { StringDecryptor.Decode_2182() },
 			Apply = delegate
 			{
-				Class825.smethod_3869();
+				ThirdPersonNametag.smethod_3869();
 			}
 		},
 		new ModuleInfo(StringDecryptor.Decode_1968(), StringDecryptor.Decode_1304())
@@ -790,7 +790,7 @@ internal static class ModuleCatalog
 			Aliases = new string[1] { StringDecryptor.Decode_2297() },
 			Apply = delegate
 			{
-				Class477.smethod_2219();
+				NoUseDelay.smethod_2219();
 			}
 		},
 		new ModuleInfo(StringDecryptor.Decode_222(), StringDecryptor.Decode_2298())
@@ -947,7 +947,7 @@ internal static class ModuleCatalog
 			Description = StringDecryptor.Decode_2320(),
 			Apply = delegate
 			{
-				Class371.smethod_1829();
+				NoSlowdown.smethod_1829();
 			},
 			ApplyInBackground = true
 		},

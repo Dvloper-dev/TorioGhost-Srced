@@ -331,7 +331,7 @@ internal static class Class799
 				{
 					return;
 				}
-				bool flag = !bool_0 && Class825.smethod_3867();
+				bool flag = !bool_0 && ThirdPersonNametag.smethod_3867();
 				foreach (var item7 in list)
 				{
 					Vector3 vector2 = Class103.smethod_208(item7.Item4, item7.Item1, item7.Item2, item7.Item3);

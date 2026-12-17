@@ -11,28 +11,28 @@ internal static class Class541
 	[SpecialName]
 	public static int smethod_2420()
 	{
-		return Class540.smethod_2419().method_1428();
+		return Ambience.smethod_2419().method_1428();
 	}
 
 	[SpecialName]
 	public static float smethod_2421()
 	{
-		return Class540.smethod_2419().method_1429();
+		return Ambience.smethod_2419().method_1429();
 	}
 
 	public static bool smethod_2422(bool P_0)
 	{
-		return Class540.smethod_2419().method_1430(P_0);
+		return Ambience.smethod_2419().method_1430(P_0);
 	}
 
 	public static bool smethod_2423(float P_0)
 	{
-		return Class540.smethod_2419().method_1433(P_0);
+		return Ambience.smethod_2419().method_1433(P_0);
 	}
 
 	public static bool smethod_2424(int P_0)
 	{
-		return Class540.smethod_2419().method_1434(P_0);
+		return Ambience.smethod_2419().method_1434(P_0);
 	}
 
 	internal static void smethod_2425()

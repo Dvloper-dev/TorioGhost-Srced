@@ -1,0 +1,2 @@
+C:\Users\lenovo loq\Downloads\TorioGhost Client Source code\src\TorioClient\obj\Debug\net9.0-windows\TorioClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo loq\Downloads\TorioGhost Client Source code\src\TorioClient\obj\Debug\net9.0-windows\TorioClient.csproj.CoreCompileInputs.cache

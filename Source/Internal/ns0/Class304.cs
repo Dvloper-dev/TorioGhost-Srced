@@ -10,18 +10,18 @@ internal static class Class304
 {
 	public static bool smethod_1583(bool P_0, float P_1, bool P_2 = false, float P_3 = 1f, float P_4 = 1f, int P_5 = 500)
 	{
-		return Class303.smethod_1582().method_1077(P_0, P_1, P_2, P_3, P_4, P_5);
+		return AirAccel.smethod_1582().method_1077(P_0, P_1, P_2, P_3, P_4, P_5);
 	}
 
 	[SpecialName]
 	public static bool smethod_1584()
 	{
-		return Class303.smethod_1582().method_1080();
+		return AirAccel.smethod_1582().method_1080();
 	}
 
 	public static float smethod_1585()
 	{
-		return Class303.smethod_1582().method_1081();
+		return AirAccel.smethod_1582().method_1081();
 	}
 
 	internal static void smethod_1586()

@@ -259,7 +259,7 @@ internal static class Class359
 			{
 				flag2 = false;
 			}
-			if (!flag2 || Class953.sproperty_16.method_2350() == IntPtr.Zero || !Class900.sproperty_12.method_2244() || Class896.sproperty_11.method_2210() || Class103.smethod_226() || Class306.smethod_1588().method_2364() || (int_0 < 100 && Random.Shared.Next(0, 100) >= int_0))
+			if (!flag2 || Class953.sproperty_16.method_2350() == IntPtr.Zero || !Class900.sproperty_12.method_2244() || Class896.sproperty_11.method_2210() || Class103.smethod_226() || AirJump.smethod_1588().method_2364() || (int_0 < 100 && Random.Shared.Next(0, 100) >= int_0))
 			{
 				return;
 			}

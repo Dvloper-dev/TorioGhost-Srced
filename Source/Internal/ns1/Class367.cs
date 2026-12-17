@@ -9,12 +9,12 @@ internal static class Class367
 {
 	public static bool smethod_1814(bool P_0)
 	{
-		return Class366.smethod_1811().method_1176(P_0);
+		return NoJumpDelay.smethod_1811().method_1176(P_0);
 	}
 
 	internal static void smethod_1815()
 	{
-		Class366.smethod_1813(Class370.smethod_1827().property_109);
+		NoJumpDelay.smethod_1813(Class370.smethod_1827().property_109);
 		smethod_1814(Class975.smethod_4609(StringDecryptor.Decode_1137()));
 	}
 }

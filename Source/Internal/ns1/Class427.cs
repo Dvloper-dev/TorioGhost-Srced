@@ -419,7 +419,7 @@ internal static class Class427
 
 	private static double smethod_2042()
 	{
-		if (!Class486.smethod_2244().method_2364())
+		if (!Reach.smethod_2244().method_2364())
 		{
 			return 3.0;
 		}

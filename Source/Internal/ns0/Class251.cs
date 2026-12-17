@@ -97,11 +97,11 @@ internal static class Class251
 	{
 		if (P_0)
 		{
-			Class249.smethod_1382().method_990(true);
+			FakeLag.smethod_1382().method_990(true);
 		}
 		else
 		{
-			Class249.smethod_1382().method_991();
+			FakeLag.smethod_1382().method_991();
 		}
 	}
 
@@ -117,7 +117,7 @@ internal static class Class251
 
 	public static void smethod_1390(bool P_0)
 	{
-		Class249.smethod_1382().method_989(P_0);
+		FakeLag.smethod_1382().method_989(P_0);
 	}
 
 	internal static void smethod_1391()
