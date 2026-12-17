@@ -1,0 +1,224 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>TorioClient</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWPF>True</UseWPF>
+    <TargetFramework>netcoreapp9.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="resources\images\star_outline.png" />
+    <None Remove="resources\images\capes\torio.png" />
+    <None Remove="resources\images\download.png" />
+    <None Remove="gui\clickgui\dropdownclickgui.baml" />
+    <None Remove="resources\images\capes\camo_desert.png" />
+    <None Remove="resources\images\skip_next.png" />
+    <None Remove="resources\images\capes\gr3nja_backrooms.png" />
+    <None Remove="resources\fonts\minecraftregular.otf" />
+    <None Remove="resources\images\capes\torio_sakura_day.jpg" />
+    <None Remove="gui\pages\versionswitchpage.baml" />
+    <None Remove="resources\images\capes\gr3nja_pool.png" />
+    <None Remove="resources\images\back_to_tab.png" />
+    <None Remove="resources\images\capes\torio_sakura_night.jpg" />
+    <None Remove="resources\images\capes\citron.png" />
+    <None Remove="gui\clickgui\categorypanelcontrol.baml" />
+    <None Remove="resources\images\play_arrow.png" />
+    <None Remove="resources\images\view_comfy.png" />
+    <None Remove="resources\sounds\smooth_on.wav" />
+    <None Remove="resources\images\capes\camo_forest.png" />
+    <None Remove="resources\images\capes\owner_gold.gif" />
+    <None Remove="resources\images\github.png" />
+    <None Remove="gui\pages\unsupportedversionpage.baml" />
+    <None Remove="resources\images\icon.png" />
+    <None Remove="resources\images\settings.png" />
+    <None Remove="resources\images\folder.png" />
+    <None Remove="resources\fonts\minecraftten.ttf" />
+    <None Remove="resources\images\skip_previous.png" />
+    <None Remove="resources\sounds\celestial_on.wav" />
+    <None Remove="resources\fonts\lexenddeca-medium.ttf" />
+    <None Remove="resources\images\capes\neon_city.jpg" />
+    <None Remove="resources\sounds\matcha_on.wav" />
+    <None Remove="resources\images\capes\galaxy.jpg" />
+    <None Remove="gui\itemfilterdropdown.baml" />
+    <None Remove="resources\images\capes\camo_snow.png" />
+    <None Remove="resources\images\movement.png" />
+    <None Remove="resources\images\person_add.png" />
+    <None Remove="resources\images\pause.png" />
+    <None Remove="resources\sounds\torio_on.wav" />
+    <None Remove="resources\images\capes\matrix.gif" />
+    <None Remove="resources\images\capes\koi_pond.jpg" />
+    <None Remove="resources\sounds\nursultan_off.wav" />
+    <None Remove="resources\sounds\meow.wav" />
+    <None Remove="resources\images\combat.png" />
+    <None Remove="resources\images\boop-beak.gif" />
+    <None Remove="resources\images\search.png" />
+    <None Remove="resources\sounds\eastereggsound.wav" />
+    <None Remove="resources\sounds\celestial_off.wav" />
+    <None Remove="resources\images\autorenew.png" />
+    <None Remove="resources\images\visual.png" />
+    <None Remove="mainwindow.baml" />
+    <None Remove="resources\images\capes\gr3nja_cat.gif" />
+    <None Remove="resources\images\star_filled.png" />
+    <None Remove="modules\visual\mediaoverlay\mediaislandview.baml" />
+    <None Remove="resources\fonts\poetsenone-regular.ttf" />
+    <None Remove="resources\images\hud_edit.png" />
+    <None Remove="resources\images\arrow_back.png" />
+    <None Remove="resources\fonts\mochiypopone-regular.ttf" />
+    <None Remove="resources\sounds\torio_off.wav" />
+    <None Remove="resources\images\power_settings.png" />
+    <None Remove="resources\images\discord.png" />
+    <None Remove="resources\images\capes\yes_sir_daddy.png" />
+    <None Remove="resources\images\capes\aurora.jpg" />
+    <None Remove="resources\sounds\matcha_off.wav" />
+    <None Remove="resources\sounds\nursultan_on.wav" />
+    <None Remove="gui\pages\loadingpage.baml" />
+    <None Remove="resources\images\cosmetics.png" />
+    <None Remove="app.baml" />
+    <None Remove="icon.ico" />
+    <None Remove="resources\images\misc.png" />
+    <None Remove="resources\sounds\smooth_off.wav" />
+    <None Remove="resources\images\warning.png" />
+    <None Remove="gamelaunchhelper.dll" />
+    <None Remove="default_config.dat" />
+    <None Remove="lang.de.json" />
+    <None Remove="lang.es.json" />
+    <None Remove="lang.fr.json" />
+    <None Remove="lang.ja.json" />
+    <None Remove="lang.ko.json" />
+    <None Remove="lang.pt-BR.json" />
+    <None Remove="lang.ru.json" />
+    <None Remove="lang.uk.json" />
+    <None Remove="lang.zh-CN.json" />
+    <EmbeddedResource Include="resources\images\star_outline.png" LogicalName="resources/images/star_outline.png" />
+    <EmbeddedResource Include="resources\images\capes\torio.png" LogicalName="resources/images/capes/torio.png" />
+    <EmbeddedResource Include="resources\images\download.png" LogicalName="resources/images/download.png" />
+    <EmbeddedResource Include="gui\clickgui\dropdownclickgui.baml" LogicalName="gui/clickgui/dropdownclickgui.baml" />
+    <EmbeddedResource Include="resources\images\capes\camo_desert.png" LogicalName="resources/images/capes/camo_desert.png" />
+    <EmbeddedResource Include="resources\images\skip_next.png" LogicalName="resources/images/skip_next.png" />
+    <EmbeddedResource Include="resources\images\capes\gr3nja_backrooms.png" LogicalName="resources/images/capes/gr3nja_backrooms.png" />
+    <EmbeddedResource Include="resources\fonts\minecraftregular.otf" LogicalName="resources/fonts/minecraftregular.otf" />
+    <EmbeddedResource Include="resources\images\capes\torio_sakura_day.jpg" LogicalName="resources/images/capes/torio_sakura_day.jpg" />
+    <EmbeddedResource Include="gui\pages\versionswitchpage.baml" LogicalName="gui/pages/versionswitchpage.baml" />
+    <EmbeddedResource Include="resources\images\capes\gr3nja_pool.png" LogicalName="resources/images/capes/gr3nja_pool.png" />
+    <EmbeddedResource Include="resources\images\back_to_tab.png" LogicalName="resources/images/back_to_tab.png" />
+    <EmbeddedResource Include="resources\images\capes\torio_sakura_night.jpg" LogicalName="resources/images/capes/torio_sakura_night.jpg" />
+    <EmbeddedResource Include="resources\images\capes\citron.png" LogicalName="resources/images/capes/citron.png" />
+    <EmbeddedResource Include="gui\clickgui\categorypanelcontrol.baml" LogicalName="gui/clickgui/categorypanelcontrol.baml" />
+    <EmbeddedResource Include="resources\images\play_arrow.png" LogicalName="resources/images/play_arrow.png" />
+    <EmbeddedResource Include="resources\images\view_comfy.png" LogicalName="resources/images/view_comfy.png" />
+    <EmbeddedResource Include="resources\sounds\smooth_on.wav" LogicalName="resources/sounds/smooth_on.wav" />
+    <EmbeddedResource Include="resources\images\capes\camo_forest.png" LogicalName="resources/images/capes/camo_forest.png" />
+    <EmbeddedResource Include="resources\images\capes\owner_gold.gif" LogicalName="resources/images/capes/owner_gold.gif" />
+    <EmbeddedResource Include="resources\images\github.png" LogicalName="resources/images/github.png" />
+    <EmbeddedResource Include="gui\pages\unsupportedversionpage.baml" LogicalName="gui/pages/unsupportedversionpage.baml" />
+    <EmbeddedResource Include="resources\images\icon.png" LogicalName="resources/images/icon.png" />
+    <EmbeddedResource Include="resources\images\settings.png" LogicalName="resources/images/settings.png" />
+    <EmbeddedResource Include="resources\images\folder.png" LogicalName="resources/images/folder.png" />
+    <EmbeddedResource Include="resources\fonts\minecraftten.ttf" LogicalName="resources/fonts/minecraftten.ttf" />
+    <EmbeddedResource Include="resources\images\skip_previous.png" LogicalName="resources/images/skip_previous.png" />
+    <EmbeddedResource Include="resources\sounds\celestial_on.wav" LogicalName="resources/sounds/celestial_on.wav" />
+    <EmbeddedResource Include="resources\fonts\lexenddeca-medium.ttf" LogicalName="resources/fonts/lexenddeca-medium.ttf" />
+    <EmbeddedResource Include="resources\images\capes\neon_city.jpg" LogicalName="resources/images/capes/neon_city.jpg" />
+    <EmbeddedResource Include="resources\sounds\matcha_on.wav" LogicalName="resources/sounds/matcha_on.wav" />
+    <EmbeddedResource Include="resources\images\capes\galaxy.jpg" LogicalName="resources/images/capes/galaxy.jpg" />
+    <EmbeddedResource Include="gui\itemfilterdropdown.baml" LogicalName="gui/itemfilterdropdown.baml" />
+    <EmbeddedResource Include="resources\images\capes\camo_snow.png" LogicalName="resources/images/capes/camo_snow.png" />
+    <EmbeddedResource Include="resources\images\movement.png" LogicalName="resources/images/movement.png" />
+    <EmbeddedResource Include="resources\images\person_add.png" LogicalName="resources/images/person_add.png" />
+    <EmbeddedResource Include="resources\images\pause.png" LogicalName="resources/images/pause.png" />
+    <EmbeddedResource Include="resources\sounds\torio_on.wav" LogicalName="resources/sounds/torio_on.wav" />
+    <EmbeddedResource Include="resources\images\capes\matrix.gif" LogicalName="resources/images/capes/matrix.gif" />
+    <EmbeddedResource Include="resources\images\capes\koi_pond.jpg" LogicalName="resources/images/capes/koi_pond.jpg" />
+    <EmbeddedResource Include="resources\sounds\nursultan_off.wav" LogicalName="resources/sounds/nursultan_off.wav" />
+    <EmbeddedResource Include="resources\sounds\meow.wav" LogicalName="resources/sounds/meow.wav" />
+    <EmbeddedResource Include="resources\images\combat.png" LogicalName="resources/images/combat.png" />
+    <EmbeddedResource Include="resources\images\boop-beak.gif" LogicalName="resources/images/boop-beak.gif" />
+    <EmbeddedResource Include="resources\images\search.png" LogicalName="resources/images/search.png" />
+    <EmbeddedResource Include="resources\sounds\eastereggsound.wav" LogicalName="resources/sounds/eastereggsound.wav" />
+    <EmbeddedResource Include="resources\sounds\celestial_off.wav" LogicalName="resources/sounds/celestial_off.wav" />
+    <EmbeddedResource Include="resources\images\autorenew.png" LogicalName="resources/images/autorenew.png" />
+    <EmbeddedResource Include="resources\images\visual.png" LogicalName="resources/images/visual.png" />
+    <EmbeddedResource Include="mainwindow.baml" LogicalName="mainwindow.baml" />
+    <EmbeddedResource Include="resources\images\capes\gr3nja_cat.gif" LogicalName="resources/images/capes/gr3nja_cat.gif" />
+    <EmbeddedResource Include="resources\images\star_filled.png" LogicalName="resources/images/star_filled.png" />
+    <EmbeddedResource Include="modules\visual\mediaoverlay\mediaislandview.baml" LogicalName="modules/visual/mediaoverlay/mediaislandview.baml" />
+    <EmbeddedResource Include="resources\fonts\poetsenone-regular.ttf" LogicalName="resources/fonts/poetsenone-regular.ttf" />
+    <EmbeddedResource Include="resources\images\hud_edit.png" LogicalName="resources/images/hud_edit.png" />
+    <EmbeddedResource Include="resources\images\arrow_back.png" LogicalName="resources/images/arrow_back.png" />
+    <EmbeddedResource Include="resources\fonts\mochiypopone-regular.ttf" LogicalName="resources/fonts/mochiypopone-regular.ttf" />
+    <EmbeddedResource Include="resources\sounds\torio_off.wav" LogicalName="resources/sounds/torio_off.wav" />
+    <EmbeddedResource Include="resources\images\power_settings.png" LogicalName="resources/images/power_settings.png" />
+    <EmbeddedResource Include="resources\images\discord.png" LogicalName="resources/images/discord.png" />
+    <EmbeddedResource Include="resources\images\capes\yes_sir_daddy.png" LogicalName="resources/images/capes/yes_sir_daddy.png" />
+    <EmbeddedResource Include="resources\images\capes\aurora.jpg" LogicalName="resources/images/capes/aurora.jpg" />
+    <EmbeddedResource Include="resources\sounds\matcha_off.wav" LogicalName="resources/sounds/matcha_off.wav" />
+    <EmbeddedResource Include="resources\sounds\nursultan_on.wav" LogicalName="resources/sounds/nursultan_on.wav" />
+    <EmbeddedResource Include="gui\pages\loadingpage.baml" LogicalName="gui/pages/loadingpage.baml" />
+    <EmbeddedResource Include="resources\images\cosmetics.png" LogicalName="resources/images/cosmetics.png" />
+    <EmbeddedResource Include="app.baml" LogicalName="app.baml" />
+    <EmbeddedResource Include="icon.ico" LogicalName="icon.ico" />
+    <EmbeddedResource Include="resources\images\misc.png" LogicalName="resources/images/misc.png" />
+    <EmbeddedResource Include="resources\sounds\smooth_off.wav" LogicalName="resources/sounds/smooth_off.wav" />
+    <EmbeddedResource Include="resources\images\warning.png" LogicalName="resources/images/warning.png" />
+    <EmbeddedResource Include="gamelaunchhelper.dll" LogicalName="gamelaunchhelper.dll" />
+    <EmbeddedResource Include="default_config.dat" LogicalName="default_config.dat" />
+    <EmbeddedResource Include="lang.de.json" LogicalName="lang.de.json" />
+    <EmbeddedResource Include="lang.es.json" LogicalName="lang.es.json" />
+    <EmbeddedResource Include="lang.fr.json" LogicalName="lang.fr.json" />
+    <EmbeddedResource Include="lang.ja.json" LogicalName="lang.ja.json" />
+    <EmbeddedResource Include="lang.ko.json" LogicalName="lang.ko.json" />
+    <EmbeddedResource Include="lang.pt-BR.json" LogicalName="lang.pt-BR.json" />
+    <EmbeddedResource Include="lang.ru.json" LogicalName="lang.ru.json" />
+    <EmbeddedResource Include="lang.uk.json" LogicalName="lang.uk.json" />
+    <EmbeddedResource Include="lang.zh-CN.json" LogicalName="lang.zh-CN.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Windows.SDK.NET">
+      <HintPath>../../extracted/Microsoft.Windows.SDK.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.Wpf.Toolkit">
+      <HintPath>../../extracted/Xceed.Wpf.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="MahApps.Metro">
+      <HintPath>../../extracted/MahApps.Metro.dll</HintPath>
+    </Reference>
+    <Reference Include="Iced">
+      <HintPath>../../extracted/Iced.dll</HintPath>
+    </Reference>
+    <Reference Include="DiscordRPC">
+      <HintPath>../../extracted/DiscordRPC.dll</HintPath>
+    </Reference>
+    <Reference Include="Vortice.Mathematics">
+      <HintPath>../../extracted/Vortice.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Vortice.Direct2D1">
+      <HintPath>../../extracted/Vortice.Direct2D1.dll</HintPath>
+    </Reference>
+    <Reference Include="Vortice.Direct3D11">
+      <HintPath>../../extracted/Vortice.Direct3D11.dll</HintPath>
+    </Reference>
+    <Reference Include="Vortice.DXGI">
+      <HintPath>../../extracted/Vortice.DXGI.dll</HintPath>
+    </Reference>
+    <Reference Include="Vortice.DirectComposition">
+      <HintPath>../../extracted/Vortice.DirectComposition.dll</HintPath>
+    </Reference>
+    <Reference Include="Vortice.DirectX">
+      <HintPath>../../extracted/Vortice.DirectX.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpGen.Runtime">
+      <HintPath>../../extracted/SharpGen.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="SharpGen.Runtime.COM">
+      <HintPath>../../extracted/SharpGen.Runtime.COM.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
