@@ -1,0 +1,48 @@
+using System.Runtime.CompilerServices;
+using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D9880_002D7E360B97F747_007D;
+using ns0;
+using ns17;
+using ns4;
+
+namespace ns19;
+
+internal sealed class Class371 : Class959
+{
+	[CompilerGenerated]
+	private static readonly Class371 class371 = new Class371();
+
+	[SpecialName]
+	[CompilerGenerated]
+	public static Class371 smethod_1828()
+	{
+		return class371;
+	}
+
+	public Class371()
+		: base(StringDecryptor.Decode_2319())
+	{
+	}
+
+	protected override void method_939()
+	{
+		method_1177(true);
+	}
+
+	protected override void method_940()
+	{
+		method_1177(false);
+	}
+
+	public bool method_1177(bool P_0)
+	{
+		return Class103.smethod_766(P_0);
+	}
+
+	internal static void smethod_1829()
+	{
+		if (Class975.smethod_4605() != null)
+		{
+			smethod_1828().method_2373(Class975.smethod_4609(StringDecryptor.Decode_2318()));
+		}
+	}
+}
