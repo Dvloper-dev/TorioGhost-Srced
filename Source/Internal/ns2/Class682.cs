@@ -18,7 +18,7 @@ namespace ns2;
 
 internal static class Class682
 {
-	private sealed class Class683
+	internal sealed class Class683
 	{
 		public WriteableBitmap? writeableBitmap;
 
@@ -31,13 +31,13 @@ internal static class Class682
 		public int int_0;
 	}
 
-	private readonly struct Struct314
+	internal struct Struct314
 	{
-		public readonly int @int;
+		public int @int;
 
-		public readonly int int_0;
+		public int int_0;
 
-		public readonly System.Windows.Rect rect;
+		public System.Windows.Rect rect;
 
 		public Struct314(int P_0, int P_1, System.Windows.Rect P_2)
 		{
@@ -48,7 +48,7 @@ internal static class Class682
 	}
 
 	[CompilerGenerated]
-	private sealed class Class684
+	internal sealed class Class684
 	{
 		public int @int;
 
@@ -99,29 +99,29 @@ internal static class Class682
 		}
 	}
 
-	private const int @int = 2;
+	internal const int @int = 2;
 
-	private const int int_0 = 160000;
+	internal const int int_0 = 160000;
 
-	private const int int_1 = 4096;
+	internal const int int_1 = 4096;
 
-	private static uint[] array = Array.Empty<uint>();
+	internal static uint[] array = Array.Empty<uint>();
 
-	private static float[] array_0 = Array.Empty<float>();
+	internal static float[] array_0 = Array.Empty<float>();
 
-	private static byte[] array_1 = Array.Empty<byte>();
+	internal static byte[] array_1 = Array.Empty<byte>();
 
-	private static readonly List<int> list_1 = new List<int>(1024);
+	internal static readonly List<int> list_1 = new List<int>(1024);
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<List<Struct294>, Class683> dictionary_2 = new Dictionary<List<Struct294>, Class683>();
+	internal static readonly Dictionary<List<Struct294>, Class683> dictionary_2 = new Dictionary<List<Struct294>, Class683>();
 
-	private const int int_2 = 8;
+	internal const int int_2 = 8;
 
-	private static readonly List<int> list_1_0 = new List<int>(2048);
+	internal static readonly List<int> list_1_0 = new List<int>(2048);
 
-	private static Class683 smethod_3237(List<Struct294> P_0)
+	internal static Class683 smethod_3237(List<Struct294> P_0)
 	{
 		if (!dictionary_2.TryGetValue(P_0, out Class683 value))
 		{
@@ -216,7 +216,7 @@ internal static class Class682
 		}
 	}
 
-	private static bool smethod_3242(List<Struct294> P_0, double P_1, out Struct314 P_2, int P_3 = 0, int P_4 = 0)
+	internal static bool smethod_3242(List<Struct294> P_0, double P_1, out Struct314 P_2, int P_3 = 0, int P_4 = 0)
 	{
 		P_2 = default(Struct314);
 		bool flag = P_3 > 0 && P_4 > 0;
@@ -251,7 +251,7 @@ internal static class Class682
 		}
 		else
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			float y = (float)(tuple?.Item3 ?? 3840) / num2;
 			float y2 = (float)(tuple?.Item4 ?? 2160) / num2;
 			x = MathF.Floor(MathF.Max(x, -64f)) - 1f;
@@ -341,7 +341,7 @@ internal static class Class682
 		return true;
 	}
 
-	private static void smethod_3243(int P_0, int P_1, int P_2, int P_3)
+	internal static void smethod_3243(int P_0, int P_1, int P_2, int P_3)
 	{
 		for (int i = P_2; i < P_3; i++)
 		{
@@ -373,18 +373,18 @@ internal static class Class682
 		}
 	}
 
-	private static void smethod_3244(int P_0, int P_1, int P_2)
+	internal static void smethod_3244(int P_0, int P_1, int P_2)
 	{
 		int num = (P_2 - P_1) * P_0;
 		Buffer.BlockCopy(array, P_1 * P_0 * 4, array_1, P_1 * P_0 * 4, num * 4);
 	}
 
-	private static int smethod_3245(int P_0, int P_1)
+	internal static int smethod_3245(int P_0, int P_1)
 	{
 		return Math.Max(P_1, (P_0 + P_1 - 1) / P_1 * P_1);
 	}
 
-	private static void smethod_3246(in Struct294 p, float P_1, float P_2, float P_3, int P_4, int P_5, int P_6, bool P_7)
+	internal static void smethod_3246(in Struct294 p, float P_1, float P_2, float P_3, int P_4, int P_5, int P_6, bool P_7)
 	{
 		float num = (p.vector2.X - P_1) * P_3;
 		float num2 = (p.vector2.Y - P_2) * P_3;
@@ -529,7 +529,7 @@ internal static class Class682
 		}
 	}
 
-	private static bool smethod_3247(float P_0, float P_1, float P_2, ref float P_3, ref float P_4)
+	internal static bool smethod_3247(float P_0, float P_1, float P_2, ref float P_3, ref float P_4)
 	{
 		if (P_0 > 1E-12f)
 		{
@@ -546,12 +546,12 @@ internal static class Class682
 		return P_3 <= P_4;
 	}
 
-	private static uint smethod_3248(float P_0, float P_1, float P_2, float P_3)
+	internal static uint smethod_3248(float P_0, float P_1, float P_2, float P_3)
 	{
 		return (uint)(Math.Clamp(P_2, 0f, 1f) * 255f + 0.5f) | ((uint)(Math.Clamp(P_1, 0f, 1f) * 255f + 0.5f) << 8) | ((uint)(Math.Clamp(P_0, 0f, 1f) * 255f + 0.5f) << 16) | ((uint)(Math.Clamp(P_3, 0f, 1f) * 255f + 0.5f) << 24);
 	}
 
-	private static uint smethod_3249(uint P_0, uint P_1, uint P_2)
+	internal static uint smethod_3249(uint P_0, uint P_1, uint P_2)
 	{
 		uint val = (P_0 & 0xFF) + ((P_2 & 0xFF) * P_1 >> 8);
 		uint val2 = ((P_0 >> 8) & 0xFF) + (((P_2 >> 8) & 0xFF) * P_1 >> 8);

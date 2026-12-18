@@ -4,25 +4,25 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("jumpreset")]
-internal sealed class Class362 : Class1029
+[SettingCategoryAttribute("jumpreset")]
+internal sealed class Class362 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class362 class362 = new Class362();
+	internal static readonly Class362 class362 = new Class362();
 
 	[CompilerGenerated]
-	private int @int = 100;
+	internal int @int = 100;
 
 	[CompilerGenerated]
-	private double @double = 90.0;
+	internal double @double = 90.0;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1039("chance", "Chance", 0.0, 100.0, 311, Unit = "%")]
+	[SettingRange("chance", "Chance", 0.0, 100.0, 311, Unit = "%")]
 	public int property_105
 	{
 		[CompilerGenerated]
@@ -33,11 +33,11 @@ internal sealed class Class362 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("fov", "FOV", 30.0, 180.0, 314, Unit = "°")]
+	[SettingRange("fov", "FOV", 30.0, 180.0, 314, Unit = "°")]
 	public double property_106
 	{
 		[CompilerGenerated]
@@ -48,11 +48,11 @@ internal sealed class Class362 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("only_looking_at_player", "Looking At Player", 317)]
+	[SettingEnum("only_looking_at_player", "Looking At Player", 317)]
 	public bool property_107
 	{
 		[CompilerGenerated]
@@ -63,11 +63,11 @@ internal sealed class Class362 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("water_check", "Water Check", 320)]
+	[SettingEnum("water_check", "Water Check", 320)]
 	public bool property_108
 	{
 		[CompilerGenerated]
@@ -78,7 +78,7 @@ internal sealed class Class362 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

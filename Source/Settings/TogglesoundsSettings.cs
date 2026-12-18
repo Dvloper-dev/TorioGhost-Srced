@@ -5,16 +5,16 @@ using ns4;
 
 namespace ns16;
 
-[Class1036("togglesounds")]
-internal sealed class Class950 : Class1029
+[SettingCategoryAttribute("togglesounds")]
+internal sealed class Class950 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class950 class950 = new Class950();
+	internal static readonly Class950 class950 = new Class950();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3115();
+	internal string @string = StringDecryptor.Decode_3115();
 
-	[Class1041("sound", "Sound Set", new string[] { }, 254, Source = "sound_sets")]
+	[SettingChoice("sound", "Sound Set", new string[] { }, 254, Source = "sound_sets")]
 	public string property_441
 	{
 		[CompilerGenerated]
@@ -25,7 +25,7 @@ internal sealed class Class950 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 

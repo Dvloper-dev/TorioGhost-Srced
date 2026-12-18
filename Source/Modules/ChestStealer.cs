@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class ChestStealer : Class959
+internal sealed class ChestStealer : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ChestStealer class232 = new ChestStealer();
+	internal static readonly ChestStealer class232 = new ChestStealer();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class StorageESP : Class959
+internal sealed class StorageESP : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly StorageESP class563 = new StorageESP();
+	internal static readonly StorageESP class563 = new StorageESP();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -9,7 +9,7 @@ internal static class Class951
 		if (P_0 != IntPtr.Zero)
 		{
 			int num = (P_1 ? 1 : 0);
-			Class937.smethod_4319(P_0, 13u, ref num, 4u);
+			ProcessManager.smethod_4319(P_0, 13u, ref num, 4u);
 		}
 	}
 }

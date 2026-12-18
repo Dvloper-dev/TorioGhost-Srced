@@ -22,7 +22,7 @@ public sealed class Class841
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class842
+	internal sealed class Class842
 	{
 		public static readonly Class842 class842 = new Class842();
 
@@ -46,24 +46,24 @@ public sealed class Class841
 		}
 	}
 
-	private static readonly Lazy<Class841> lazy_1 = new Lazy<Class841>(() => new Class841());
+	internal static readonly Lazy<Class841> lazy_1 = new Lazy<Class841>(() => new Class841());
 
-	private readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+	internal HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly HashSet<string> hashSet_1_0 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+	internal HashSet<string> hashSet_1_0 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly object @object = new object();
-
-	[CompilerGenerated]
-	private bool @bool = true;
+	internal object @object = new object();
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
-
-	private string @string = StringDecryptor.Decode_967();
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private Action? action;
+	internal bool bool_0 = true;
+
+	internal string @string = StringDecryptor.Decode_967();
+
+	[CompilerGenerated]
+	internal Action? action;
 
 	[SpecialName]
 	public static Class841 smethod_3928()
@@ -142,7 +142,7 @@ public sealed class Class841
 		while ((object)action != action2);
 	}
 
-	private Class841()
+	internal Class841()
 	{
 	}
 
@@ -183,14 +183,14 @@ public sealed class Class841
 
 	public void method_2068()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_2811());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_2811());
 		if (string.IsNullOrWhiteSpace(@string) || @string.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
 			return;
 		}
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_2811(), @string, delegate
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_2811(), @string, delegate
 		{
-			if (method_2059() && Class900.sproperty_12 != null && Class900.sproperty_12.method_2244() && (Class896.sproperty_11 == null || !Class896.sproperty_11.method_2210()) && !GuiOverlayManager.Instance.OverlayShown)
+			if (method_2059() && WindowManager.sproperty_12 != null && WindowManager.sproperty_12.method_2244() && (ThreadWorker.sproperty_11 == null || !ThreadWorker.sproperty_11.method_2210()) && !GuiOverlayManager.Instance.OverlayShown)
 			{
 				method_2080();
 			}
@@ -386,12 +386,12 @@ public sealed class Class841
 	public static Enum40 smethod_3930(out string? P_0, float P_1 = 16f)
 	{
 		P_0 = null;
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return Enum40.enum40_0;
 		}
-		(float, float, float)? tuple2 = Class103.smethod_696();
+		(float, float, float)? tuple2 = ClientCore.smethod_696();
 		if (!tuple2.HasValue)
 		{
 			return Enum40.enum40_1;
@@ -409,7 +409,7 @@ public sealed class Class841
 			num3 /= num5;
 			num4 /= num5;
 		}
-		List<(float, float, float, nint, string)> item3 = Class103.smethod_836(tuple.Value.Item4).Entities;
+		List<(float, float, float, nint, string)> item3 = ClientCore.smethod_836(tuple.Value.Item4).Entities;
 		if (item3 == null || item3.Count == 0)
 		{
 			return Enum40.enum40_2;
@@ -441,7 +441,7 @@ public sealed class Class841
 				if (num16 < num6)
 				{
 					num6 = num16;
-					P_0 = text;
+					P_0 = default!;
 				}
 			}
 		}
@@ -452,17 +452,17 @@ public sealed class Class841
 		return Enum40.enum40;
 	}
 
-	private void method_2080()
+	internal void method_2080()
 	{
 		try
 		{
-			(float, float, float, nint)? tuple = Class103.smethod_690();
+			(float, float, float, nint)? tuple = ClientCore.smethod_690();
 			if (!tuple.HasValue)
 			{
 				NotificationManager.ShowNotification(StringDecryptor.Decode_2814(), 2.0);
 				return;
 			}
-			(float, float, float)? tuple2 = Class103.smethod_696();
+			(float, float, float)? tuple2 = ClientCore.smethod_696();
 			if (!tuple2.HasValue)
 			{
 				NotificationManager.ShowNotification(StringDecryptor.Decode_2815(), 2.0);
@@ -481,7 +481,7 @@ public sealed class Class841
 				num3 /= num5;
 				num4 /= num5;
 			}
-			List<(float, float, float, nint, string)> item3 = Class103.smethod_836(tuple.Value.Item4).Entities;
+			List<(float, float, float, nint, string)> item3 = ClientCore.smethod_836(tuple.Value.Item4).Entities;
 			if (item3 == null || item3.Count == 0)
 			{
 				NotificationManager.ShowNotification(StringDecryptor.Decode_2816(), 2.0);
@@ -558,12 +558,12 @@ public sealed class Class841
 		}
 		try
 		{
-			(float, float, float, nint)? tuple = Class103.smethod_690();
+			(float, float, float, nint)? tuple = ClientCore.smethod_690();
 			if (!tuple.HasValue)
 			{
 				return false;
 			}
-			(float, float, float)? tuple2 = Class103.smethod_696();
+			(float, float, float)? tuple2 = ClientCore.smethod_696();
 			if (!tuple2.HasValue)
 			{
 				return false;
@@ -581,7 +581,7 @@ public sealed class Class841
 				num3 /= num5;
 				num4 /= num5;
 			}
-			List<(float, float, float, nint, string)> item3 = Class103.smethod_836(tuple.Value.Item4).Entities;
+			List<(float, float, float, nint, string)> item3 = ClientCore.smethod_836(tuple.Value.Item4).Entities;
 			if (item3 == null || item3.Count == 0)
 			{
 				return false;
@@ -630,9 +630,9 @@ public sealed class Class841
 	}
 
 	[CompilerGenerated]
-	private void method_2082()
+	internal void method_2082()
 	{
-		if (method_2059() && Class900.sproperty_12 != null && Class900.sproperty_12.method_2244() && (Class896.sproperty_11 == null || !Class896.sproperty_11.method_2210()) && !GuiOverlayManager.Instance.OverlayShown)
+		if (method_2059() && WindowManager.sproperty_12 != null && WindowManager.sproperty_12.method_2244() && (ThreadWorker.sproperty_11 == null || !ThreadWorker.sproperty_11.method_2210()) && !GuiOverlayManager.Instance.OverlayShown)
 		{
 			method_2080();
 		}

@@ -6,7 +6,7 @@ namespace ns4;
 
 internal static class Class979
 {
-	private static readonly ConcurrentDictionary<(int X, int Y, int Z), long> concurrentDictionary_2 = new ConcurrentDictionary<(int, int, int), long>();
+	internal static readonly ConcurrentDictionary<(int X, int Y, int Z), long> concurrentDictionary_2 = new ConcurrentDictionary<(int, int, int), long>();
 
 	public static IEnumerable<((int X, int Y, int Z) Pos, long Until)> sproperty_18
 	{

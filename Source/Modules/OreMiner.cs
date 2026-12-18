@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class OreMiner : Class959
+internal sealed class OreMiner : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly OreMiner class268 = new OreMiner();
+	internal static readonly OreMiner class268 = new OreMiner();
 
 	[SpecialName]
 	[CompilerGenerated]

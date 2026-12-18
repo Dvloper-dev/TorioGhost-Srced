@@ -10,7 +10,7 @@ namespace ns0;
 
 internal static class Class95
 {
-	private struct Struct25
+	internal struct Struct25
 	{
 		public Vector3 vector3;
 
@@ -24,14 +24,14 @@ internal static class Class95
 	}
 
 	[CompilerGenerated]
-	private static class Class96
+	internal static class Class96
 	{
 		public static ThreadStart threadStart;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class97
+	internal sealed class Class97
 	{
 		public static readonly Class97 class97 = new Class97();
 
@@ -43,53 +43,53 @@ internal static class Class95
 		}
 	}
 
-	private const float @float = 1f;
+	internal const float @float = 1f;
 
-	private const long @long = 5000L;
+	internal const long @long = 5000L;
 
-	private const long long_0 = 5000L;
+	internal const long long_0 = 5000L;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<long, Struct25> dictionary_2 = new Dictionary<long, Struct25>();
+	internal static readonly Dictionary<long, Struct25> dictionary_2 = new Dictionary<long, Struct25>();
 
-	private static readonly Dictionary<nint, long> dictionary_2_0 = new Dictionary<nint, long>();
+	internal static readonly Dictionary<nint, long> dictionary_2_0 = new Dictionary<nint, long>();
 
-	private static readonly Dictionary<long, nint> dictionary_2_1 = new Dictionary<long, nint>();
+	internal static readonly Dictionary<long, nint> dictionary_2_1 = new Dictionary<long, nint>();
 
-	private static readonly Stopwatch stopwatch = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch = Stopwatch.StartNew();
 
-	private static Thread? thread;
+	internal static Thread? thread;
 
-	private static int @int;
+	internal static int @int;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static long long_1;
+	internal static long long_1;
 
-	private static long long_2;
+	internal static long long_2;
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static int int_1;
+	internal static int int_1;
 
-	private static int int_2;
+	internal static int int_2;
 
-	private static int int_3;
+	internal static int int_3;
 
-	private static float float_0 = float.MaxValue;
+	internal static float float_0 = float.MaxValue;
 
-	private static int[]? array;
+	internal static int[]? array;
 
 	[SpecialName]
 	public static bool smethod_122()
 	{
-		return Class103.smethod_716();
+		return ClientCore.smethod_716();
 	}
 
 	public static void smethod_123()
 	{
-		if (!Class103.smethod_716())
+		if (!ClientCore.smethod_716())
 		{
 			return;
 		}
@@ -107,11 +107,11 @@ internal static class Class95
 		}
 	}
 
-	private static void smethod_124()
+	internal static void smethod_124()
 	{
 		try
 		{
-			while (Class103.smethod_716())
+			while (ClientCore.smethod_716())
 			{
 				try
 				{
@@ -150,28 +150,28 @@ internal static class Class95
 		}
 	}
 
-	private static void smethod_125()
+	internal static void smethod_125()
 	{
-		nint num = Class103.smethod_718();
+		nint num = ClientCore.smethod_718();
 		if (num == IntPtr.Zero)
 		{
 			return;
 		}
 		if (num != nint)
 		{
-			nint = num;
+			nint = default!;
 			@int = 0;
 		}
 		long elapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 		for (int i = 0; i < 1024; i++)
 		{
 			nint num2 = num + (@int & 0x3FF) * 32;
-			byte[] array = Class103.smethod_160(num2, 32);
+			byte[] array = ClientCore.smethod_160(num2, 32);
 			if (array == null || BitConverter.ToInt32(array, 0) != 1)
 			{
 				break;
 			}
-			Class103.smethod_164(num2, new byte[4]);
+			ClientCore.smethod_164(num2, new byte[4]);
 			@int++;
 			Vector3 vector = new Vector3(BitConverter.ToSingle(array, 16), BitConverter.ToSingle(array, 20), BitConverter.ToSingle(array, 24));
 			if (!float.IsFinite(vector.X) || !float.IsFinite(vector.Y) || !float.IsFinite(vector.Z))
@@ -247,14 +247,14 @@ internal static class Class95
 		if (elapsedMilliseconds - long_2 >= 10000)
 		{
 			long_2 = elapsedMilliseconds;
-			Class103.smethod_739();
+			ClientCore.smethod_739();
 			smethod_126();
 			lock (@object)
 			{
 				if (dictionary_2.Count > 0)
 				{
-					Class103.smethod_736();
-					Class103.smethod_729();
+					ClientCore.smethod_736();
+					ClientCore.smethod_729();
 					int_0 = (int_1 = (int_2 = (int_3 = 0)));
 					float_0 = float.MaxValue;
 				}
@@ -281,9 +281,9 @@ internal static class Class95
 		}
 	}
 
-	private static void smethod_126()
+	internal static void smethod_126()
 	{
-		int[] array = Class103.smethod_727();
+		int[] array = ClientCore.smethod_727();
 		if (array == null)
 		{
 			return;
@@ -356,7 +356,7 @@ internal static class Class95
 			{
 				dictionary_2_1.Remove(value3);
 			}
-			dictionary_2_0[P_0] = num;
+			dictionary_2_0[P_0] = value;
 			dictionary_2_1[num] = P_0;
 			Struct25 @struct = dictionary_2[num];
 			P_2 = @struct.vector3;

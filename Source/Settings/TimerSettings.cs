@@ -5,22 +5,22 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("timer")]
-internal sealed class Class384 : Class1029
+[SettingCategoryAttribute("timer")]
+internal sealed class Class384 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class384 class384 = new Class384();
+	internal static readonly Class384 class384 = new Class384();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private double @double = 1.1;
+	internal double @double = 1.1;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(1.0, 1.25);
+	internal Struct444 struct444 = new Struct444(1.0, 1.25);
 
-	[Class1038("randomizer_enabled", "Randomizer", 145)]
+	[SettingEnum("randomizer_enabled", "Randomizer", 145)]
 	public bool property_111
 	{
 		[CompilerGenerated]
@@ -31,12 +31,12 @@ internal sealed class Class384 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("multiplier", "Multiplier", 1.0, 2.0, 148, Step = 0.01, Format = "F2", Unit = "x")]
-	[Class1050("randomizer_enabled", new object[] { false })]
+	[SettingRange("multiplier", "Multiplier", 1.0, 2.0, 148, Step = 0.01, Format = "F2", Unit = "x")]
+	[SettingValues("randomizer_enabled", new object[] { false })]
 	public double property_112
 	{
 		[CompilerGenerated]
@@ -47,12 +47,12 @@ internal sealed class Class384 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1045("min", "max", "Multiplier", 1.0, 2.0, 151, Step = 0.01, Format = "F2", Unit = "x")]
-	[Class1050("randomizer_enabled", new object[] { true })]
+	[SettingRange3("min", "max", "Multiplier", 1.0, 2.0, 151, Step = 0.01, Format = "F2", Unit = "x")]
+	[SettingValues("randomizer_enabled", new object[] { true })]
 	public Struct444 property_113
 	{
 		[CompilerGenerated]
@@ -63,7 +63,7 @@ internal sealed class Class384 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 

@@ -16,9 +16,9 @@ namespace TorioClient.GUI.Overlay.Direct2D;
 
 internal sealed class DirectRenderContext : IDisposable
 {
-	private sealed class LayoutEntry
+	internal sealed class LayoutEntry
 	{
-		public required IDWriteTextLayout Layout;
+		public IDWriteTextLayout Layout;
 
 		public float Width;
 
@@ -27,55 +27,55 @@ internal sealed class DirectRenderContext : IDisposable
 		public int LastFrame;
 	}
 
-	private readonly ID2D1DeviceContext _context;
+	internal ID2D1DeviceContext _context;
 
-	private readonly IDWriteFactory _dwriteFactory;
+	internal IDWriteFactory _dwriteFactory;
 
-	private readonly ID2D1SolidColorBrush _solidBrush;
+	internal ID2D1SolidColorBrush _solidBrush;
 
-	private readonly ID2D1StrokeStyle _defaultStrokeStyle;
+	internal ID2D1StrokeStyle _defaultStrokeStyle;
 
-	private readonly ID2D1StrokeStyle _roundStrokeStyle;
+	internal ID2D1StrokeStyle _roundStrokeStyle;
 
-	private IDWriteTextFormat? _defaultTextFormat;
+	internal IDWriteTextFormat? _defaultTextFormat;
 
-	private float _currentFontSize = 13f;
+	internal float _currentFontSize = 13f;
 
-	private string _fontFamily = StringDecryptor.Decode_1369();
+	internal string _fontFamily = StringDecryptor.Decode_1369();
 
-	private FontWeight _fontWeight = FontWeight.Normal;
+	internal FontWeight _fontWeight = FontWeight.Normal;
 
-	private readonly Dictionary<(string Family, int SizeQ, FontWeight Weight), IDWriteTextFormat> _formats = new Dictionary<(string, int, FontWeight), IDWriteTextFormat>();
+	internal Dictionary<(string Family, int SizeQ, FontWeight Weight), IDWriteTextFormat> _formats = new Dictionary<(string, int, FontWeight), IDWriteTextFormat>();
 
-	private readonly Dictionary<(string Text, IDWriteTextFormat Format), LayoutEntry> _layouts = new Dictionary<(string, IDWriteTextFormat), LayoutEntry>();
+	internal Dictionary<(string Text, IDWriteTextFormat Format), LayoutEntry> _layouts = new Dictionary<(string, IDWriteTextFormat), LayoutEntry>();
 
-	private const int LayoutTtlFrames = 90;
+	internal const int LayoutTtlFrames = 90;
 
-	private const int MaxLayouts = 4096;
+	internal const int MaxLayouts = 4096;
 
-	private const int MaxFormats = 128;
+	internal const int MaxFormats = 128;
 
-	private int _frame;
+	internal int _frame;
 
-	private ID2D1GradientStopCollection? _glintStops;
+	internal ID2D1GradientStopCollection? _glintStops;
 
-	private ID2D1LinearGradientBrush? _glintBrush;
+	internal ID2D1LinearGradientBrush? _glintBrush;
 
-	private const float GlintPeriodMs = 2600f;
+	internal const float GlintPeriodMs = 2600f;
 
-	private ID2D1Bitmap1? _glowTarget;
+	internal ID2D1Bitmap1? _glowTarget;
 
-	private SizeI _glowSize;
+	internal SizeI _glowSize;
 
-	private ID2D1Effect? _glowBlur;
+	internal ID2D1Effect? _glowBlur;
 
-	private ID2D1Image? _glowPrevTarget;
+	internal ID2D1Image? _glowPrevTarget;
 
-	private float _glowBlurSet = -1f;
+	internal float _glowBlurSet = -1f;
 
-	private long _glowFrame;
+	internal long _glowFrame;
 
-	private const int GlowIdleFrames = 1440;
+	internal const int GlowIdleFrames = 1440;
 
 	public ID2D1DeviceContext DeviceContext => _context;
 
@@ -138,12 +138,12 @@ internal sealed class DirectRenderContext : IDisposable
 		}
 	}
 
-	private static int QuantizeSize(float size)
+	internal static int QuantizeSize(float size)
 	{
 		return (int)MathF.Round(size * 10f);
 	}
 
-	private void UpdateTextFormat()
+	internal void UpdateTextFormat()
 	{
 		(string, int, FontWeight) key = (_fontFamily, QuantizeSize(_currentFontSize), _fontWeight);
 		if (!_formats.TryGetValue(key, out IDWriteTextFormat value))
@@ -158,7 +158,7 @@ internal sealed class DirectRenderContext : IDisposable
 		_defaultTextFormat = value;
 	}
 
-	private void ClearTextCaches()
+	internal void ClearTextCaches()
 	{
 		foreach (LayoutEntry value in _layouts.Values)
 		{
@@ -173,7 +173,7 @@ internal sealed class DirectRenderContext : IDisposable
 		_defaultTextFormat = null;
 	}
 
-	private LayoutEntry GetLayout(string text)
+	internal LayoutEntry GetLayout(string text)
 	{
 		(string, IDWriteTextFormat) key = (text, _defaultTextFormat);
 		if (!_layouts.TryGetValue(key, out LayoutEntry value))
@@ -555,7 +555,7 @@ internal sealed class DirectRenderContext : IDisposable
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2521(), 446, StringDecryptor.Decode_2522());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2521(), 446, StringDecryptor.Decode_2522());
 		}
 	}
 
@@ -565,7 +565,7 @@ internal sealed class DirectRenderContext : IDisposable
 		EndGlow(5f * num, Math.Clamp((int)MathF.Round(2f * num), 1, 4));
 	}
 
-	private void RestoreGlowTarget()
+	internal void RestoreGlowTarget()
 	{
 		if (!(_glowPrevTarget == null))
 		{

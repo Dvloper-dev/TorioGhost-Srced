@@ -19,7 +19,7 @@ public sealed class Class982
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class983
+	internal sealed class Class983
 	{
 		public static readonly Class983 class983 = new Class983();
 
@@ -37,7 +37,7 @@ public sealed class Class982
 	}
 
 	[CompilerGenerated]
-	private sealed class Class984
+	internal sealed class Class984
 	{
 		public MemoryStream memoryStream;
 
@@ -53,37 +53,37 @@ public sealed class Class982
 		}
 	}
 
-	private static readonly Lazy<Class982> lazy_1 = new Lazy<Class982>(() => new Class982());
+	internal static readonly Lazy<Class982> lazy_1 = new Lazy<Class982>(() => new Class982());
 
-	private GlobalSystemMediaTransportControlsSessionManager? globalSystemMediaTranspo;
+	internal GlobalSystemMediaTransportControlsSessionManager? globalSystemMediaTranspo;
 
-	private GlobalSystemMediaTransportControlsSession? globalSystemMediaTranspo_0;
+	internal GlobalSystemMediaTransportControlsSession? globalSystemMediaTranspo_0;
 
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private bool @bool;
+	internal bool @bool;
 
-	private DispatcherTimer? dispatcherTimer;
+	internal DispatcherTimer? dispatcherTimer;
 
-	private DateTime dateTime = DateTime.UtcNow;
+	internal DateTime dateTime = DateTime.UtcNow;
 
-	private TimeSpan timeSpan = TimeSpan.Zero;
+	internal TimeSpan timeSpan = TimeSpan.Zero;
 
-	private bool bool_0;
+	internal bool bool_0;
 
-	private int @int;
-
-	[CompilerGenerated]
-	private Class981 class981 = new Class981();
+	internal int @int;
 
 	[CompilerGenerated]
-	private Action<Class981>? action_1;
+	internal Class981 class981 = new Class981();
 
 	[CompilerGenerated]
-	private Action<Class981>? action_1_0;
+	internal Action<Class981>? action_1;
 
 	[CompilerGenerated]
-	private Action<Class981>? action_1_1;
+	internal Action<Class981>? action_1_0;
+
+	[CompilerGenerated]
+	internal Action<Class981>? action_1_1;
 
 	[SpecialName]
 	public static Class982 smethod_4622()
@@ -100,7 +100,7 @@ public sealed class Class982
 
 	[SpecialName]
 	[CompilerGenerated]
-	private void method_2423(Class981 P_0)
+	internal void method_2423(Class981 P_0)
 	{
 		class981 = P_0;
 	}
@@ -195,11 +195,11 @@ public sealed class Class982
 		while ((object)action != action2);
 	}
 
-	private Class982()
+	internal Class982()
 	{
 	}
 
-	private static bool smethod_4623(string? P_0)
+	internal static bool smethod_4623(string? P_0)
 	{
 		if (string.IsNullOrWhiteSpace(P_0))
 		{
@@ -264,7 +264,7 @@ public sealed class Class982
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3229(), 120, StringDecryptor.Decode_2061());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3229(), 120, StringDecryptor.Decode_2061());
 		}
 		try
 		{
@@ -277,7 +277,7 @@ public sealed class Class982
 		}
 		catch (Exception ex2)
 		{
-			Class918.smethod_4230(ex2, StringDecryptor.Decode_3229(), 131, StringDecryptor.Decode_2061());
+			MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3229(), 131, StringDecryptor.Decode_2061());
 		}
 		try
 		{
@@ -291,16 +291,16 @@ public sealed class Class982
 		}
 		catch (Exception ex3)
 		{
-			Class918.smethod_4230(ex3, StringDecryptor.Decode_3229(), 143, StringDecryptor.Decode_2061());
+			MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3229(), 143, StringDecryptor.Decode_2061());
 		}
 	}
 
-	private async void method_2432(GlobalSystemMediaTransportControlsSessionManager P_0, CurrentSessionChangedEventArgs P_1)
+	internal async void method_2432(GlobalSystemMediaTransportControlsSessionManager P_0, CurrentSessionChangedEventArgs P_1)
 	{
 		await method_2434();
 	}
 
-	private async void method_2433(GlobalSystemMediaTransportControlsSessionManager P_0, SessionsChangedEventArgs P_1)
+	internal async void method_2433(GlobalSystemMediaTransportControlsSessionManager P_0, SessionsChangedEventArgs P_1)
 	{
 		await method_2434();
 	}
@@ -330,7 +330,7 @@ public sealed class Class982
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3229(), 179, StringDecryptor.Decode_3848());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3229(), 179, StringDecryptor.Decode_3848());
 				}
 			}
 			if (globalSystemMediaTransportControlsSession == null && globalSystemMediaTranspo_0 != null && list.Contains(globalSystemMediaTranspo_0))
@@ -349,7 +349,7 @@ public sealed class Class982
 				}
 				catch (Exception ex2)
 				{
-					Class918.smethod_4230(ex2, StringDecryptor.Decode_3229(), 197, StringDecryptor.Decode_3848());
+					MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3229(), 197, StringDecryptor.Decode_3848());
 				}
 			}
 			if (globalSystemMediaTransportControlsSession == null && list.Count > 0)
@@ -369,7 +369,7 @@ public sealed class Class982
 		}
 	}
 
-	private void method_2435()
+	internal void method_2435()
 	{
 		if (!(globalSystemMediaTranspo_0 == null))
 		{
@@ -379,7 +379,7 @@ public sealed class Class982
 		}
 	}
 
-	private void method_2436()
+	internal void method_2436()
 	{
 		if (!(globalSystemMediaTranspo_0 == null))
 		{
@@ -389,12 +389,12 @@ public sealed class Class982
 		}
 	}
 
-	private async void method_2437(GlobalSystemMediaTransportControlsSession P_0, MediaPropertiesChangedEventArgs P_1)
+	internal async void method_2437(GlobalSystemMediaTransportControlsSession P_0, MediaPropertiesChangedEventArgs P_1)
 	{
 		await method_2440();
 	}
 
-	private async void method_2438(GlobalSystemMediaTransportControlsSession P_0, PlaybackInfoChangedEventArgs P_1)
+	internal async void method_2438(GlobalSystemMediaTransportControlsSession P_0, PlaybackInfoChangedEventArgs P_1)
 	{
 		GlobalSystemMediaTransportControlsSessionPlaybackInfo playbackInfo = P_0.GetPlaybackInfo();
 		if ((object)playbackInfo == null || playbackInfo.PlaybackStatus != GlobalSystemMediaTransportControlsSessionPlaybackStatus.Playing)
@@ -407,7 +407,7 @@ public sealed class Class982
 		}
 	}
 
-	private void method_2439(GlobalSystemMediaTransportControlsSession P_0, TimelinePropertiesChangedEventArgs P_1)
+	internal void method_2439(GlobalSystemMediaTransportControlsSession P_0, TimelinePropertiesChangedEventArgs P_1)
 	{
 		try
 		{
@@ -423,7 +423,7 @@ public sealed class Class982
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3229(), 268, StringDecryptor.Decode_3230());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3229(), 268, StringDecryptor.Decode_3230());
 		}
 	}
 
@@ -474,7 +474,7 @@ public sealed class Class982
 		}
 	}
 
-	private string method_2441(string P_0, string? title)
+	internal string method_2441(string P_0, string? title)
 	{
 		string text = (P_0 ?? string.Empty).ToLowerInvariant();
 		string text2 = (title ?? string.Empty).ToLowerInvariant();
@@ -517,7 +517,7 @@ public sealed class Class982
 		return StringDecryptor.Decode_3260();
 	}
 
-	private async Task<BitmapSource?> method_2442(IRandomAccessStreamReference P_0)
+	internal async Task<BitmapSource?> method_2442(IRandomAccessStreamReference P_0)
 	{
 		_ = 2;
 		try
@@ -554,7 +554,7 @@ public sealed class Class982
 		}
 	}
 
-	private async void method_2443(object? sender, EventArgs P_1)
+	internal async void method_2443(object? sender, EventArgs P_1)
 	{
 		if (bool_0 && method_2422().method_2420() && method_2422().method_2418().TotalSeconds > 0.0)
 		{
@@ -577,7 +577,7 @@ public sealed class Class982
 		}
 	}
 
-	private void method_2444()
+	internal void method_2444()
 	{
 		Application.Current?.Dispatcher.BeginInvoke((Action)delegate
 		{
@@ -667,7 +667,7 @@ public sealed class Class982
 	}
 
 	[CompilerGenerated]
-	private void method_2449()
+	internal void method_2449()
 	{
 		dispatcherTimer = new DispatcherTimer(DispatcherPriority.Normal)
 		{
@@ -678,7 +678,7 @@ public sealed class Class982
 	}
 
 	[CompilerGenerated]
-	private void method_2450()
+	internal void method_2450()
 	{
 		action_1?.Invoke(method_2422());
 		action_1_0?.Invoke(method_2422());

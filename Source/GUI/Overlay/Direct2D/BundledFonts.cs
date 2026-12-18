@@ -19,17 +19,17 @@ internal static class BundledFonts
 		(StringDecryptor.Decode_1322(), StringDecryptor.Decode_1322(), StringDecryptor.Decode_1344())
 	};
 
-	private const string PackFolder = "pack://application:,,,/TorioClient;component/Resources/Fonts/";
+	internal const string PackFolder = "pack://application:,,,/TorioClient;component/Resources/Fonts/";
 
-	private static readonly object _lock = new object();
+	internal static readonly object _lock = new object();
 
-	private static nint _collectionFactory;
+	internal static nint _collectionFactory;
 
-	private static IDWriteFontCollection? _collection;
+	internal static IDWriteFontCollection? _collection;
 
-	private static volatile bool _collectionFailed;
+	internal static volatile bool _collectionFailed;
 
-	private static IDWriteInMemoryFontFileLoader? _loader;
+	internal static IDWriteInMemoryFontFileLoader? _loader;
 
 	public static string[] DisplayNames => Array.ConvertAll(All, ((string Display, string Family, string File) f) => f.Display);
 
@@ -87,7 +87,7 @@ internal static class BundledFonts
 		}
 	}
 
-	private unsafe static IDWriteFontCollection? BuildCollection(IDWriteFactory factory)
+	internal unsafe static IDWriteFontCollection? BuildCollection(IDWriteFactory factory)
 	{
 		try
 		{
@@ -131,7 +131,7 @@ internal static class BundledFonts
 		}
 	}
 
-	private static byte[]? ReadResource(string fileName)
+	internal static byte[]? ReadResource(string fileName)
 	{
 		StreamResourceInfo resourceStream = Application.GetResourceStream(new Uri(StringDecryptor.Decode_380() + fileName));
 		if (resourceStream == null)

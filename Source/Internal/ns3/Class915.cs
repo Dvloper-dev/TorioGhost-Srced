@@ -11,26 +11,28 @@ namespace ns3;
 
 public static class Class915
 {
-	private sealed class Class916 : TextWriter
+	internal sealed class Class916 : TextWriter
 	{
-		private const string @string = "[Scanner]";
+		internal const string @string = "[Scanner]";
 
-		private const string string_0 = "\u001b[38;2;255;105;180m[Scanner]\u001b[0m";
+		internal const string CardId = "\u001b[38;2;255;105;180m[Scanner]\u001b[0m";
 
-		private readonly TextWriter textWriter;
+		internal TextWriter textWriter;
 
 		public Class916(TextWriter P_0)
 		{
 			textWriter = P_0;
 		}
 
-		[SpecialName]
-		public Encoding get_Encoding()
+		public override Encoding Encoding
 		{
-			return textWriter.Encoding;
+			get
+			{
+				return textWriter.Encoding;
+			}
 		}
 
-		private static string? smethod_4229(string? P_0)
+		internal static string? smethod_4229(string? P_0)
 		{
 			if (P_0 == null || !P_0.Contains(StringDecryptor.Decode_3838(), StringComparison.Ordinal))
 			{
@@ -66,7 +68,7 @@ public static class Class915
 	}
 
 	[CompilerGenerated]
-	private sealed class Class917
+	internal sealed class Class917
 	{
 		public Application application;
 
@@ -83,15 +85,15 @@ public static class Class915
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static Class937.Delegate7? delegate7;
+	internal static ProcessManager.Delegate7? delegate7;
 
-	private const uint @uint = 1073741824u;
+	internal const uint @uint = 1073741824u;
 
-	private const uint uint_0 = 2u;
+	internal const uint uint_0 = 2u;
 
-	private const uint uint_1 = 3u;
+	internal const uint uint_1 = 3u;
 
 	public static readonly bool bool_0;
 
@@ -101,28 +103,28 @@ public static class Class915
 		{
 			return;
 		}
-		Class937.smethod_4355();
-		if (!Class937.smethod_4352())
+		ProcessManager.smethod_4355();
+		if (!ProcessManager.smethod_4352())
 		{
 			return;
 		}
 		@bool = true;
-		Class937.smethod_4356(App.IsDisguised ? StringDecryptor.Decode_3064() : StringDecryptor.Decode_3063());
+		ProcessManager.smethod_4356(App.IsDisguised ? StringDecryptor.Decode_3064() : StringDecryptor.Decode_3063());
 		smethod_4226();
 		if (App.IsDisguised)
 		{
 			try
 			{
-				nint num = Class937.smethod_4353();
+				nint num = ProcessManager.smethod_4353();
 				if (num != IntPtr.Zero)
 				{
 					nint num2 = smethod_4227();
 					if (num2 != IntPtr.Zero)
 					{
-						Class937.smethod_4397(num, 128u, 0, num2);
-						Class937.smethod_4397(num, 128u, 1, num2);
-						Class937.smethod_4396(num, -14, num2);
-						Class937.smethod_4396(num, -34, num2);
+						ProcessManager.smethod_4397(num, 128u, 0, num2);
+						ProcessManager.smethod_4397(num, 128u, 1, num2);
+						ProcessManager.smethod_4396(num, -14, num2);
+						ProcessManager.smethod_4396(num, -34, num2);
 					}
 				}
 			}
@@ -130,14 +132,14 @@ public static class Class915
 			{
 			}
 		}
-		nint num3 = Class937.smethod_4361(StringDecryptor.Decode_3065(), 1073741824u, 2u, IntPtr.Zero, 3u, 0u, IntPtr.Zero);
+		nint num3 = ProcessManager.smethod_4361(StringDecryptor.Decode_3065(), 1073741824u, 2u, IntPtr.Zero, 3u, 0u, IntPtr.Zero);
 		FileStream stream = new FileStream(new SafeFileHandle(num3, ownsHandle: true), FileAccess.Write);
-		nint num4 = Class937.smethod_4361(StringDecryptor.Decode_3065(), 3221225472u, 3u, IntPtr.Zero, 3u, 0u, IntPtr.Zero);
+		nint num4 = ProcessManager.smethod_4361(StringDecryptor.Decode_3065(), 3221225472u, 3u, IntPtr.Zero, 3u, 0u, IntPtr.Zero);
 		uint num6;
-		bool num5 = num4 != IntPtr.Zero && num4 != new IntPtr(-1) && Class937.smethod_4359(num4, out num6) && Class937.smethod_4360(num4, num6 | 4);
+		bool num5 = num4 != IntPtr.Zero && num4 != new IntPtr(-1) && ProcessManager.smethod_4359(num4, out num6) && ProcessManager.smethod_4360(num4, num6 | 4);
 		if (num4 != IntPtr.Zero && num4 != new IntPtr(-1))
 		{
-			Class937.smethod_4365(num4);
+			ProcessManager.smethod_4365(num4);
 		}
 		TextWriter textWriter = new StreamWriter(stream)
 		{
@@ -151,55 +153,55 @@ public static class Class915
 		Console.SetError(textWriter);
 		try
 		{
-			nint num7 = Class937.smethod_4357(-11);
+			nint num7 = ProcessManager.smethod_4357(-11);
 			if (num7 == IntPtr.Zero || num7 == new IntPtr(-1))
 			{
 				num7 = num3;
 			}
 			if (num7 != IntPtr.Zero && num7 != new IntPtr(-1))
 			{
-				Class937.Struct414 @struct = new Class937.Struct414
+				ProcessManager.Struct414 @struct = new ProcessManager.Struct414
 				{
 					@short = 120,
 					short_0 = 5000
 				};
-				Class937.smethod_4358(num7, @struct);
+				ProcessManager.smethod_4358(num7, @struct);
 			}
 		}
 		catch
 		{
 		}
-		nint num8 = Class937.smethod_4357(-10);
-		if (num8 != IntPtr.Zero && Class937.smethod_4359(num8, out var num9))
+		nint num8 = ProcessManager.smethod_4357(-10);
+		if (num8 != IntPtr.Zero && ProcessManager.smethod_4359(num8, out var num9))
 		{
 			num9 &= 0xFFFFFFEFu;
 			num9 &= 0xFFFFFFF7u;
 			num9 &= 0xFFFFFDFFu;
 			num9 &= 0xFFFFFFBFu;
 			num9 |= 0x80;
-			Class937.smethod_4360(num8, num9);
+			ProcessManager.smethod_4360(num8, num9);
 		}
 		delegate7 = smethod_4228;
-		Class937.smethod_4354(delegate7, true);
+		ProcessManager.smethod_4354(delegate7, true);
 	}
 
-	private static void smethod_4226()
+	internal static void smethod_4226()
 	{
 		try
 		{
-			nint num = Class937.smethod_4353();
+			nint num = ProcessManager.smethod_4353();
 			if (num != IntPtr.Zero)
 			{
-				nint num2 = Class937.smethod_4280(num, false);
+				nint num2 = ProcessManager.smethod_4280(num, false);
 				if (num2 != IntPtr.Zero)
 				{
-					Class937.smethod_4281(num2, 61536u, 0u);
+					ProcessManager.smethod_4281(num2, 61536u, 0u);
 				}
 			}
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3066(), 128, StringDecryptor.Decode_3067());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3066(), 128, StringDecryptor.Decode_3067());
 		}
 	}
 
@@ -211,7 +213,7 @@ public static class Class915
 			string text = Path.Combine(folderPath, StringDecryptor.Decode_3068());
 			if (File.Exists(text))
 			{
-				nint num = Class937.smethod_4398(IntPtr.Zero, text, 0u);
+				nint num = ProcessManager.smethod_4398(IntPtr.Zero, text, 0u);
 				if (num != IntPtr.Zero && num != new IntPtr(1))
 				{
 					return num;
@@ -220,7 +222,7 @@ public static class Class915
 			string text2 = Path.Combine(folderPath, StringDecryptor.Decode_3069());
 			if (File.Exists(text2))
 			{
-				nint num2 = Class937.smethod_4398(IntPtr.Zero, text2, 316u);
+				nint num2 = ProcessManager.smethod_4398(IntPtr.Zero, text2, 316u);
 				if (num2 != IntPtr.Zero && num2 != new IntPtr(1))
 				{
 					return num2;
@@ -233,7 +235,7 @@ public static class Class915
 		return IntPtr.Zero;
 	}
 
-	private static bool smethod_4228(uint P_0)
+	internal static bool smethod_4228(uint P_0)
 	{
 		if (P_0 == 0 || P_0 == 2)
 		{

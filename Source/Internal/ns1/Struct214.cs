@@ -6,10 +6,10 @@ using ns3;
 
 namespace ns1;
 
-internal readonly struct Struct214
+internal struct Struct214
 {
 	[CompilerGenerated]
-	private sealed class Class531
+	internal sealed class Class531
 	{
 		public float @float;
 
@@ -21,31 +21,31 @@ internal readonly struct Struct214
 		}
 	}
 
-	public readonly double @double;
+	public double @double;
 
-	public readonly double double_0;
+	public double double_0;
 
-	public readonly double double_1;
+	public double double_1;
 
-	public readonly double double_2;
+	public double double_2;
 
-	public readonly double double_3;
+	public double double_3;
 
-	public readonly int @int;
+	public int @int;
 
-	public readonly float @float;
+	public float @float;
 
-	public readonly float float_0;
+	public float float_0;
 
-	public readonly double double_4;
+	public double double_4;
 
-	public readonly double double_5;
+	public double double_5;
 
-	public readonly double double_6;
+	public double double_6;
 
-	public readonly double double_7;
+	public double double_7;
 
-	private Struct214(double P_0, double P_1, double P_2, float P_3, float P_4, double P_5, double P_6, double P_7, double P_8, int P_9)
+	internal Struct214(double P_0, double P_1, double P_2, float P_3, float P_4, double P_5, double P_6, double P_7, double P_8, int P_9)
 	{
 		@double = P_0;
 		double_0 = P_1;
@@ -63,26 +63,26 @@ internal readonly struct Struct214
 
 	public static Struct214? smethod_2375()
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			return null;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = (double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0);
 		double num2 = (double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0);
-		(float, float, float, nint)? tuple3 = Class103.smethod_690();
-		(float, float)? tuple4 = Class103.smethod_691();
+		(float, float, float, nint)? tuple3 = ClientCore.smethod_690();
+		(float, float)? tuple4 = ClientCore.smethod_691();
 		if (!tuple3.HasValue || !tuple4.HasValue)
 		{
 			return null;
 		}
-		float num3 = Class936.smethod_4269(tuple4.Value.Item1);
+		float num3 = AimCalculator.smethod_4269(tuple4.Value.Item1);
 		float num4 = Math.Clamp(tuple4.Value.Item2, -89.5f, 89.5f);
-		float num5 = Class103.smethod_507() ?? 110f;
+		float num5 = ClientCore.smethod_507() ?? 110f;
 		double num6 = 1.62;
 		double num7 = (double)tuple3.Value.Item2 - num6 + 1.62;
-		int num8 = Class103.smethod_823();
+		int num8 = ClientCore.smethod_823();
 		(double X, double Y, double Z, float Yaw, float Pitch) tuple5 = Class940.smethod_4489(tuple3.Value.Item1, num7, tuple3.Value.Item3, num3, num4, num8);
 		double item = tuple5.X;
 		double item2 = tuple5.Y;
@@ -90,7 +90,7 @@ internal readonly struct Struct214
 		float item4 = tuple5.Yaw;
 		float item5 = tuple5.Pitch;
 		double num9 = num2 * 0.5 / Math.Tan((double)num5 * (Math.PI / 360.0));
-		return new Struct214(item, item2, item3, item4, item5, num9, num9 * Class103.smethod_492(), num, num2, num8);
+		return new Struct214(item, item2, item3, item4, item5, num9, num9 * ClientCore.smethod_492(), num, num2, num8);
 	}
 
 	public OverlayGpu.Camera method_1382()

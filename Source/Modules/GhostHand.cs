@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class GhostHand : Class959
+internal sealed class GhostHand : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly GhostHand class472 = new GhostHand();
+	internal static readonly GhostHand class472 = new GhostHand();
 
 	[SpecialName]
 	[CompilerGenerated]

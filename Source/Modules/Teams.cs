@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class Teams : Class959
+internal sealed class Teams : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Teams class512 = new Teams();
+	internal static readonly Teams class512 = new Teams();
 
 	[SpecialName]
 	[CompilerGenerated]

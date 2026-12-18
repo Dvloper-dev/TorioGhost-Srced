@@ -16,7 +16,7 @@ namespace ns3;
 
 internal static class Class758
 {
-	private struct Struct340
+	internal struct Struct340
 	{
 		public double @double;
 
@@ -27,10 +27,10 @@ internal static class Class758
 		public long @long;
 	}
 
-	private delegate void Delegate1(Point P_0, Point P_1, System.Windows.Media.Color P_2, double P_3);
+	internal delegate void Delegate1(Point P_0, Point P_1, System.Windows.Media.Color P_2, double P_3);
 
 	[CompilerGenerated]
-	private sealed class Class759
+	internal sealed class Class759
 	{
 		public long @long;
 
@@ -43,7 +43,7 @@ internal static class Class758
 	}
 
 	[CompilerGenerated]
-	private sealed class Class760
+	internal sealed class Class760
 	{
 		public DirectRenderContext directRenderContext;
 
@@ -54,27 +54,27 @@ internal static class Class758
 		}
 	}
 
-	private const int @int = 48;
+	internal const int @int = 48;
 
-	private const long @long = 1000L;
+	internal const long @long = 1000L;
 
-	private const double @double = 0.05;
+	internal const double @double = 0.05;
 
-	private static readonly List<Struct340> list_1 = new List<Struct340>();
+	internal static readonly List<Struct340> list_1 = new List<Struct340>();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static double double_0 = 1.2;
+	internal static double double_0 = 1.2;
 
-	private static double double_1 = 1.0;
+	internal static double double_1 = 1.0;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static uint[] array = new uint[1] { 32u };
+	internal static uint[] array = new uint[1] { 32u };
 
-	private static long long_0;
+	internal static long long_0;
 
 	[SpecialName]
 	public static bool smethod_3617()
@@ -108,7 +108,7 @@ internal static class Class758
 			@bool = true;
 			bool_1 = true;
 			long_0 = 0L;
-			Class532.smethod_2389(StringDecryptor.Decode_1297(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1297(), true);
 		}
 	}
 
@@ -119,7 +119,7 @@ internal static class Class758
 		{
 			list_1.Clear();
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_1297(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1297(), false);
 	}
 
 	internal static void smethod_3621()
@@ -134,13 +134,13 @@ internal static class Class758
 		{
 			list_1.RemoveAll((Struct340 P_0) => @long - P_0.@long > long_0);
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (tuple.HasValue)
 		{
 			double num = (double)tuple.Value.Item2 - 1.62;
 			bool flag = smethod_3622(@long);
 			bool num2 = flag && !bool_1;
-			bool_1 = flag;
+			bool_1 = default!;
 			if (num2)
 			{
 				smethod_3623(tuple.Value.Item1, num, tuple.Value.Item3, @long);
@@ -148,7 +148,7 @@ internal static class Class758
 		}
 	}
 
-	private static bool smethod_3622(long P_0)
+	internal static bool smethod_3622(long P_0)
 	{
 		if (P_0 >= long_0)
 		{
@@ -170,7 +170,7 @@ internal static class Class758
 		return false;
 	}
 
-	private static void smethod_3623(double P_0, double P_1, double P_2, long P_3)
+	internal static void smethod_3623(double P_0, double P_1, double P_2, long P_3)
 	{
 		lock (list_1)
 		{
@@ -193,9 +193,9 @@ internal static class Class758
 		});
 	}
 
-	private static void smethod_3625(Delegate1 P_0)
+	internal static void smethod_3625(Delegate1 P_0)
 	{
-		if (!@bool || !Class900.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || Class896.sproperty_11.method_2210())
+		if (!@bool || !WindowManager.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
@@ -249,6 +249,6 @@ internal static class Class758
 	internal static void smethod_3626()
 	{
 		Class761 @class = Class761.smethod_3627();
-		smethod_3618(Class975.smethod_4609(StringDecryptor.Decode_1897()), @class.property_344, @class.property_345, @class.property_346);
+		smethod_3618(NotificationState.smethod_4609(StringDecryptor.Decode_1897()), @class.property_344, @class.property_345, @class.property_346);
 	}
 }

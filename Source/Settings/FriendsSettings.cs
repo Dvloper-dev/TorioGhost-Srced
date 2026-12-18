@@ -3,16 +3,16 @@ using ns4;
 
 namespace ns17;
 
-[Class1036("friends")]
-internal sealed class Class970 : Class1029
+[SettingCategoryAttribute("friends")]
+internal sealed class Class970 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class970 class970 = new Class970();
+	internal static readonly Class970 class970 = new Class970();
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1038("notify_nearby", "Nearby Alert", 78)]
+	[SettingEnum("notify_nearby", "Nearby Alert", 78)]
 	public bool property_443
 	{
 		[CompilerGenerated]
@@ -23,7 +23,7 @@ internal sealed class Class970 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

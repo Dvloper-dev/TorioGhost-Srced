@@ -11,7 +11,7 @@ using ns4;
 
 namespace ns3;
 
-internal static class Class937
+internal static class ProcessManager
 {
 	public struct Struct392
 	{
@@ -105,7 +105,7 @@ internal static class Class937
 
 		public string? @string;
 
-		public string string_0;
+		public string CardId;
 	}
 
 	public struct Struct398
@@ -173,7 +173,7 @@ internal static class Class937
 		public short short_7;
 
 		[MarshalAs(UnmanagedType.ByValTStr, SizeConst = 32)]
-		public string string_0;
+		public string CardId;
 
 		public ushort @ushort;
 
@@ -227,7 +227,7 @@ internal static class Class937
 		public int int_4;
 
 		[MarshalAs(UnmanagedType.ByValTStr, SizeConst = 256)]
-		public string string_0;
+		public string CardId;
 
 		public int int_5;
 
@@ -443,7 +443,7 @@ internal static class Class937
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class939
+	internal sealed class Class939
 	{
 		public static readonly Class939 class939 = new Class939();
 
@@ -604,13 +604,12 @@ internal static class Class937
 
 	public const uint uint_37 = 4u;
 
-	private static Interface15? interface15;
+	internal static Interface15? interface15;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
 	public const int int_27 = 4;
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static nint smethod_4280(nint P_0, [MarshalAs(UnmanagedType.Bool)] bool P_1)
@@ -619,7 +618,6 @@ internal static class Class937
 		return smethod_4408(P_0, num);
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -628,10 +626,9 @@ internal static class Class937
 		return smethod_4409(P_0, P_1, P_2) != 0;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "GetWindowLongPtrW", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
-	private static nint smethod_4282(nint P_0, int P_1)
+	internal static nint smethod_4282(nint P_0, int P_1)
 	{
 		Marshal.SetLastSystemError(0);
 		nint result = smethod_4410(P_0, P_1);
@@ -639,10 +636,9 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "GetWindowLongW", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
-	private static int smethod_4283(nint P_0, int P_1)
+	internal static int smethod_4283(nint P_0, int P_1)
 	{
 		Marshal.SetLastSystemError(0);
 		int result = smethod_4411(P_0, P_1);
@@ -650,10 +646,9 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "SetWindowLongPtrW", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
-	private static nint smethod_4284(nint P_0, int P_1, nint P_2)
+	internal static nint smethod_4284(nint P_0, int P_1, nint P_2)
 	{
 		Marshal.SetLastSystemError(0);
 		nint result = smethod_4412(P_0, P_1, P_2);
@@ -661,10 +656,9 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "SetWindowLongW", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
-	private static int smethod_4285(nint P_0, int P_1, int P_2)
+	internal static int smethod_4285(nint P_0, int P_1, int P_2)
 	{
 		Marshal.SetLastSystemError(0);
 		int result = smethod_4413(P_0, P_1, P_2);
@@ -690,7 +684,6 @@ internal static class Class937
 		return smethod_4284(P_0, P_1, P_2);
 	}
 
-	[LibraryImport("user32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -704,7 +697,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -718,7 +710,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -727,7 +718,6 @@ internal static class Class937
 		return smethod_4416(P_0, P_1) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -736,7 +726,6 @@ internal static class Class937
 		return smethod_4417(P_0) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -750,7 +739,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -764,7 +752,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static nint smethod_4294(nint P_0, uint P_1)
@@ -775,7 +762,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -785,10 +771,8 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "GetAncestor", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4296(nint P_0, uint P_1);
 
-	[LibraryImport("user32.dll", EntryPoint = "GetWindowRect")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -804,14 +788,11 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "GetForegroundWindow", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4298();
 
 	[DllImport("user32.dll", EntryPoint = "WindowFromPoint", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4299(Struct392 P_0);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static uint smethod_4300(nint P_0, out uint P_1)
@@ -826,10 +807,8 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "GetWindowThreadProcessId", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern uint smethod_4301(nint P_0, nint P_1);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -839,7 +818,6 @@ internal static class Class937
 		return smethod_4424(P_0, P_1, num) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -848,7 +826,6 @@ internal static class Class937
 		return smethod_4425(P_0) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -857,7 +834,6 @@ internal static class Class937
 		return smethod_4426(P_0) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -866,7 +842,6 @@ internal static class Class937
 		return smethod_4427(P_0) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -881,7 +856,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -895,7 +869,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "SendMessageTimeoutW")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nint smethod_4308(nint P_0, uint P_1, nint P_2, nint P_3, uint P_4, uint P_5, out nuint P_6)
@@ -910,10 +883,8 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "MonitorFromWindow", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4309(nint P_0, uint P_1);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -922,7 +893,6 @@ internal static class Class937
 		return smethod_4431(P_0) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -936,7 +906,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -952,10 +921,8 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "GetSystemMetrics", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern int smethod_4313(int P_0);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -964,7 +931,6 @@ internal static class Class937
 		return smethod_4434(P_0, P_1) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -973,7 +939,6 @@ internal static class Class937
 		return smethod_4435(P_0) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -984,7 +949,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static int smethod_4317(nint P_0, ref Struct399 P_1)
@@ -997,7 +961,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1006,7 +969,6 @@ internal static class Class937
 		return smethod_4438(P_0, P_1, P_2, P_3) != 0;
 	}
 
-	[LibraryImport("dwmapi.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static int smethod_4319(nint P_0, uint P_1, ref int P_2, uint P_3)
@@ -1022,7 +984,6 @@ internal static class Class937
 	[DllImport("user32.dll", CharSet = CharSet.Unicode, EntryPoint = "RegisterClassW", SetLastError = true)]
 	public static extern ushort smethod_4320(ref Struct397 P_0);
 
-	[LibraryImport("user32.dll", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nint smethod_4321(uint P_0, string P_1, string? lpWindowName, uint P_3, int P_4, int P_5, int P_6, int P_7, nint P_8, nint P_9, nint P_10, nint P_11)
@@ -1045,14 +1006,11 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "DefWindowProcW", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4322(nint P_0, uint P_1, nint P_2, nint P_3);
 
 	[DllImport("user32.dll", EntryPoint = "mouse_event", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern void smethod_4323(uint P_0, int P_1, int P_2, uint P_3, nuint P_4);
 
-	[LibraryImport("user32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static uint smethod_4324(uint P_0, [In] Struct412[] P_1, int P_2)
@@ -1071,10 +1029,8 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "GetAsyncKeyState", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern short smethod_4325(int P_0);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1089,7 +1045,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "SetWindowsHookExW", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static nint smethod_4327(int P_0, Delegate3 P_1, nint P_2, uint P_3)
@@ -1103,7 +1058,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "SetWindowsHookExW", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static nint smethod_4328(int P_0, Delegate4 P_1, nint P_2, uint P_3)
@@ -1117,7 +1071,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "SetWindowsHookExW", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static nint smethod_4329(int P_0, Delegate5 P_1, nint P_2, uint P_3)
@@ -1131,7 +1084,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1141,18 +1093,14 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "CallNextHookEx", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4331(nint P_0, int P_1, nint P_2, nint P_3);
 
 	[DllImport("user32.dll", EntryPoint = "CallNextHookEx", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4332(nint P_0, int P_1, nuint P_2, nint P_3);
 
 	[DllImport("user32.dll", EntryPoint = "MapVirtualKeyW", ExactSpelling = true)]
-	[LibraryImport("user32.dll", EntryPoint = "MapVirtualKeyW")]
 	public static extern uint smethod_4333(uint P_0, uint P_1);
 
-	[LibraryImport("user32.dll", EntryPoint = "GetMessageW")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static int smethod_4334(out Struct396 P_0, nint P_1, uint P_2, uint P_3)
@@ -1166,7 +1114,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1180,7 +1127,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "DispatchMessageW")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nint smethod_4336(ref Struct396 P_0)
@@ -1193,7 +1139,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "PeekMessageW")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1208,7 +1153,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "PostMessageW")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1217,7 +1161,6 @@ internal static class Class937
 		return smethod_4451(P_0, P_1, P_2, P_3) != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1226,7 +1169,6 @@ internal static class Class937
 		return smethod_4452(P_0, P_1) != 0;
 	}
 
-	[LibraryImport("user32.dll", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1246,7 +1188,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("user32.dll", EntryPoint = "PostThreadMessageW")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1259,10 +1200,8 @@ internal static class Class937
 	public static extern bool smethod_4342(string? P_0, int P_1, ref Struct400 P_2);
 
 	[DllImport("user32.dll", EntryPoint = "LoadIconW", ExactSpelling = true)]
-	[LibraryImport("user32.dll", EntryPoint = "LoadIconW")]
 	public static extern nint smethod_4343(nint P_0, nint P_1);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1272,10 +1211,8 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "CreatePopupMenu", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4345();
 
-	[LibraryImport("user32.dll", EntryPoint = "AppendMenuW", StringMarshalling = StringMarshalling.Utf16)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1290,7 +1227,6 @@ internal static class Class937
 		return num != 0;
 	}
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1300,17 +1236,14 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "TrackPopupMenu", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern int smethod_4348(nint P_0, uint P_1, int P_2, int P_3, int P_4, nint P_5, nint P_6);
 
 	[DllImport("user32.dll", EntryPoint = "CreateIconIndirect")]
 	public static extern nint smethod_4349(ref Struct402 P_0);
 
 	[DllImport("kernel32.dll", EntryPoint = "GetCurrentThreadId", ExactSpelling = true)]
-	[LibraryImport("kernel32.dll")]
 	public static extern uint smethod_4350();
 
-	[LibraryImport("kernel32.dll", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nint smethod_4351(string? P_0)
@@ -1328,7 +1261,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1343,10 +1275,8 @@ internal static class Class937
 	}
 
 	[DllImport("kernel32.dll", EntryPoint = "GetConsoleWindow", ExactSpelling = true)]
-	[LibraryImport("kernel32.dll")]
 	public static extern nint smethod_4353();
 
-	[LibraryImport("kernel32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1358,7 +1288,6 @@ internal static class Class937
 		return num2 != 0;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1372,7 +1301,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", EntryPoint = "SetConsoleTitleW", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1392,7 +1320,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static nint smethod_4357(int P_0)
@@ -1403,7 +1330,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1417,7 +1343,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1437,7 +1362,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1451,7 +1375,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", EntryPoint = "CreateFileW", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nint smethod_4361(string P_0, uint P_1, uint P_2, nint P_3, uint P_4, uint P_5, nint P_6)
@@ -1469,7 +1392,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", EntryPoint = "SetDllDirectoryW", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1489,7 +1411,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", EntryPoint = "MoveFileExW", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1513,7 +1434,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static nint smethod_4364(uint P_0, [MarshalAs(UnmanagedType.Bool)] bool P_1, int P_2)
@@ -1525,7 +1445,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1554,7 +1473,6 @@ internal static class Class937
 		return Class1021.smethod_4731(P_0, P_1, P_2, P_3, P_4);
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nint smethod_4369(nint P_0, nint P_1, nuint P_2, nint P_3, nint P_4, uint P_5, out uint P_6)
@@ -1572,7 +1490,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static uint smethod_4370(nint P_0, uint P_1)
@@ -1583,7 +1500,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1597,7 +1513,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1616,7 +1531,6 @@ internal static class Class937
 		return Class1021.smethod_4732(P_0, P_1, P_2, P_3, out P_4);
 	}
 
-	[LibraryImport("kernel32.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nuint smethod_4374(nint P_0, nint P_1, out Struct406 P_2, nuint P_3)
@@ -1634,7 +1548,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("kernel32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1643,7 +1556,6 @@ internal static class Class937
 		return smethod_4477(P_0, P_1, P_2) != 0;
 	}
 
-	[LibraryImport("psapi.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1667,7 +1579,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("psapi.dll", EntryPoint = "GetModuleFileNameExW", StringMarshalling = StringMarshalling.Utf16, SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static uint smethod_4377(nint P_0, nint P_1, [Out] char[] P_2, uint P_3)
@@ -1685,7 +1596,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("shell32.dll", EntryPoint = "SetCurrentProcessExplicitAppUserModelID", StringMarshalling = StringMarshalling.Utf16)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static int smethod_4378(string P_0)
@@ -1699,7 +1609,6 @@ internal static class Class937
 		return result;
 	}
 
-	[LibraryImport("psapi.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1722,7 +1631,6 @@ internal static class Class937
 	[DllImport("shell32.dll", CharSet = CharSet.Unicode, EntryPoint = "Shell_NotifyIcon")]
 	public static extern bool smethod_4380(int P_0, ref Struct401 P_1);
 
-	[LibraryImport("gdi32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static nint smethod_4381(nint P_0, ref Struct405 P_1, uint P_2, out nint P_3, nint P_4, uint P_5)
@@ -1740,10 +1648,8 @@ internal static class Class937
 	}
 
 	[DllImport("gdi32.dll", EntryPoint = "CreateBitmap", ExactSpelling = true)]
-	[LibraryImport("gdi32.dll")]
 	public static extern nint smethod_4382(int P_0, int P_1, uint P_2, uint P_3, nint P_4);
 
-	[LibraryImport("gdi32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1753,18 +1659,14 @@ internal static class Class937
 	}
 
 	[DllImport("gdi32.dll", EntryPoint = "CreateCompatibleDC", ExactSpelling = true)]
-	[LibraryImport("gdi32.dll")]
 	public static extern nint smethod_4384(nint P_0);
 
 	[DllImport("gdi32.dll", EntryPoint = "CreateCompatibleBitmap", ExactSpelling = true)]
-	[LibraryImport("gdi32.dll")]
 	public static extern nint smethod_4385(nint P_0, int P_1, int P_2);
 
 	[DllImport("gdi32.dll", EntryPoint = "SelectObject", ExactSpelling = true)]
-	[LibraryImport("gdi32.dll")]
 	public static extern nint smethod_4386(nint P_0, nint P_1);
 
-	[LibraryImport("gdi32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1774,14 +1676,11 @@ internal static class Class937
 	}
 
 	[DllImport("user32.dll", EntryPoint = "GetDC", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern nint smethod_4388(nint P_0);
 
 	[DllImport("user32.dll", EntryPoint = "ReleaseDC", ExactSpelling = true)]
-	[LibraryImport("user32.dll")]
 	public static extern int smethod_4389(nint P_0, nint P_1);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]
@@ -1790,7 +1689,6 @@ internal static class Class937
 		return smethod_4485(P_0, P_1, P_2) != 0;
 	}
 
-	[LibraryImport("shcore.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public unsafe static int smethod_4391(nint P_0, int P_1, out uint P_2, out uint P_3)
@@ -1809,11 +1707,9 @@ internal static class Class937
 	}
 
 	[DllImport("winmm.dll", EntryPoint = "timeBeginPeriod", ExactSpelling = true)]
-	[LibraryImport("winmm.dll")]
 	public static extern uint smethod_4392(uint P_0);
 
 	[DllImport("winmm.dll", EntryPoint = "timeEndPeriod", ExactSpelling = true)]
-	[LibraryImport("winmm.dll")]
 	public static extern uint smethod_4393(uint P_0);
 
 	[DllImport("user32.dll", EntryPoint = "SetClassLongPtrW")]
@@ -1887,14 +1783,11 @@ internal static class Class937
 	}
 
 	[DllImport("gdi32.dll", EntryPoint = "CreateRoundRectRgn", ExactSpelling = true)]
-	[LibraryImport("gdi32.dll")]
 	public static extern nint smethod_4402(int P_0, int P_1, int P_2, int P_3, int P_4, int P_5);
 
 	[DllImport("gdi32.dll", EntryPoint = "GetStockObject", ExactSpelling = true)]
-	[LibraryImport("gdi32.dll")]
 	public static extern nint smethod_4403(int P_0);
 
-	[LibraryImport("user32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	public static int smethod_4404(nint P_0, nint P_1, [MarshalAs(UnmanagedType.Bool)] bool P_2)
@@ -1904,10 +1797,8 @@ internal static class Class937
 	}
 
 	[DllImport("kernel32.dll", EntryPoint = "GetCurrentProcess", ExactSpelling = true)]
-	[LibraryImport("kernel32.dll")]
 	public static extern nint smethod_4405();
 
-	[LibraryImport("psapi.dll", SetLastError = true)]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
 	[return: MarshalAs(UnmanagedType.Bool)]

@@ -12,7 +12,7 @@ internal static class Class712
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class713
+	internal sealed class Class713
 	{
 		public static readonly Class713 class713 = new Class713();
 
@@ -292,7 +292,7 @@ internal static class Class712
 	}
 
 	[CompilerGenerated]
-	private sealed class Class714
+	internal sealed class Class714
 	{
 		public (Enum29 Bone, bool IsPos)[] array;
 
@@ -339,7 +339,7 @@ internal static class Class712
 	}
 
 	[CompilerGenerated]
-	private sealed class Class715
+	internal sealed class Class715
 	{
 		public Struct325[] array;
 
@@ -354,7 +354,7 @@ internal static class Class712
 	}
 
 	[CompilerGenerated]
-	private sealed class Class716
+	internal sealed class Class716
 	{
 		public (Enum29 Bone, bool IsPos) valueTuple_2;
 
@@ -369,7 +369,7 @@ internal static class Class712
 	}
 
 	[CompilerGenerated]
-	private sealed class Class717
+	internal sealed class Class717
 	{
 		public Enum30 enum30;
 
@@ -387,9 +387,9 @@ internal static class Class712
 
 	public static readonly Class710[][] array_1;
 
-	private const float @float = -1f;
+	internal const float @float = -1f;
 
-	private const float float_0 = 11f;
+	internal const float float_0 = 11f;
 
 	public static string smethod_3409(this Enum29 P_0)
 	{
@@ -452,37 +452,37 @@ internal static class Class712
 		}
 	}
 
-	private static Class710 smethod_3411(string P_0, float P_1, Func<float, Struct325[]> P_2, Enum31 P_3 = Enum31.enum31, Enum32 P_4 = Enum32.enum32)
+	internal static Class710 smethod_3411(string P_0, float P_1, Func<float, Struct325[]> P_2, Enum31 P_3 = Enum31.enum31, Enum32 P_4 = Enum32.enum32)
 	{
 		return new Class710(P_0, P_1, P_2, P_3, P_4);
 	}
 
-	private static Struct325 smethod_3412(Enum29 P_0, Vector3 P_1)
+	internal static Struct325 smethod_3412(Enum29 P_0, Vector3 P_1)
 	{
 		return new Struct325(P_0, false, P_1);
 	}
 
-	private static Struct325 smethod_3413(Enum29 P_0, Vector3 P_1)
+	internal static Struct325 smethod_3413(Enum29 P_0, Vector3 P_1)
 	{
 		return new Struct325(P_0, true, P_1);
 	}
 
-	private static Struct325[] smethod_3414(params Struct325[] bones)
+	internal static Struct325[] smethod_3414(params Struct325[] bones)
 	{
 		return bones;
 	}
 
-	private static float smethod_3415(float P_0, int P_1)
+	internal static float smethod_3415(float P_0, int P_1)
 	{
 		return (float)P_1 * 60f / P_0;
 	}
 
-	private static Func<float, Struct325[]> smethod_3416(float P_0, bool P_1, params Struct325[][] frames)
+	internal static Func<float, Struct325[]> smethod_3416(float P_0, bool P_1, params Struct325[][] frames)
 	{
 		return smethod_3417(P_0, P_1, true, frames);
 	}
 
-	private static Func<float, Struct325[]> smethod_3417(float P_0, bool P_1, bool P_2, params Struct325[][] frames)
+	internal static Func<float, Struct325[]> smethod_3417(float P_0, bool P_1, bool P_2, params Struct325[][] frames)
 	{
 		(Enum29 Bone, bool IsPos)[] array = frames.SelectMany((Struct325[] source) => source.Select((Struct325 @struct) => (Bone: @struct.method_1823(), IsPos: @struct.method_1825()))).Distinct().ToArray();
 		Vector3[][] array_0 = frames.Select(delegate(Struct325[] array2)
@@ -517,43 +517,43 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_2, 2)]
-	private static Class710 smethod_3418()
+	internal static Class710 smethod_3418()
 	{
 		return smethod_3411(StringDecryptor.Decode_1736(), 0f, smethod_3416(110f, false, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-160f, 0f, 35f)), smethod_3412(Enum29.enum29_2, new Vector3(-10f, 0f, -10f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 0f, 8f)), smethod_3412(Enum29.enum29, new Vector3(-10f, 15f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-20f, 0f, -25f)), smethod_3412(Enum29.enum29_2, new Vector3(-10f, 0f, -10f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 0f, -8f)), smethod_3412(Enum29.enum29, new Vector3(15f, -10f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_2, new Vector3(-160f, 0f, -35f)), smethod_3412(Enum29.enum29_1, new Vector3(-10f, 0f, 10f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 0f, -8f)), smethod_3412(Enum29.enum29, new Vector3(-10f, -15f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_2, new Vector3(-20f, 0f, 25f)), smethod_3412(Enum29.enum29_1, new Vector3(-10f, 0f, 10f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 0f, 8f)), smethod_3412(Enum29.enum29, new Vector3(15f, 10f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_2, 4)]
-	private static Class710 smethod_3419()
+	internal static Class710 smethod_3419()
 	{
 		return smethod_3411(StringDecryptor.Decode_1737(), 0f, smethod_3416(150f, false, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-170f, 0f, 20f)), smethod_3412(Enum29.enum29_2, new Vector3(-170f, 0f, -20f)), smethod_3412(Enum29.enum29, new Vector3(-20f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-140f, 0f, 35f)), smethod_3412(Enum29.enum29_2, new Vector3(-140f, 0f, -35f)), smethod_3412(Enum29.enum29, new Vector3(10f, 0f, 0f)), smethod_3413(Enum29.enum29_0, new Vector3(0f, -1.5f, 0f)), smethod_3413(Enum29.enum29_3, new Vector3(0f, -1.5f, 0f)), smethod_3413(Enum29.enum29_4, new Vector3(0f, -1.5f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_2, 0)]
-	private static Class710 smethod_3420()
+	internal static Class710 smethod_3420()
 	{
 		return smethod_3411(StringDecryptor.Decode_1738(), 0f, smethod_3416(120f, true, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-90f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-90f, 0f, 0f)), smethod_3412(Enum29.enum29_2, new Vector3(-90f, 0f, 0f)), smethod_3412(Enum29.enum29, new Vector3(0f, -30f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(0f, 0f, 90f)), smethod_3412(Enum29.enum29_2, new Vector3(-90f, 0f, 0f)), smethod_3412(Enum29.enum29, new Vector3(0f, 30f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(0f, 0f, 90f)), smethod_3412(Enum29.enum29_2, new Vector3(0f, 0f, -90f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 20f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-180f, 0f, 0f)), smethod_3412(Enum29.enum29_2, new Vector3(0f, 0f, -90f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, -20f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_2, new Vector3(-180f, 0f, 0f)), smethod_3412(Enum29.enum29, new Vector3(10f, 0f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_2, 1)]
-	private static Class710 smethod_3421()
+	internal static Class710 smethod_3421()
 	{
 		return smethod_3411(StringDecryptor.Decode_1739(), 0f, smethod_3416(140f, false, smethod_3414(smethod_3412(Enum29.enum29_3, new Vector3(-45f, 0f, 0f)), smethod_3412(Enum29.enum29_4, new Vector3(20f, 0f, 0f)), smethod_3412(Enum29.enum29_1, new Vector3(35f, 0f, 0f)), smethod_3412(Enum29.enum29_2, new Vector3(-35f, 0f, 0f)), smethod_3412(Enum29.enum29, new Vector3(8f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_3, new Vector3(20f, 0f, 0f)), smethod_3412(Enum29.enum29_4, new Vector3(-45f, 0f, 0f)), smethod_3412(Enum29.enum29_1, new Vector3(-35f, 0f, 0f)), smethod_3412(Enum29.enum29_2, new Vector3(35f, 0f, 0f)), smethod_3412(Enum29.enum29, new Vector3(8f, 0f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_2, 5)]
-	private static Class710 smethod_3422()
+	internal static Class710 smethod_3422()
 	{
 		return smethod_3411(StringDecryptor.Decode_463(), smethod_3415(100f, 4), smethod_3417(100f, false, false, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-170f, 0f, 10f)), smethod_3412(Enum29.enum29, new Vector3(-15f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-170f, 0f, 10f)), smethod_3412(Enum29.enum29_2, new Vector3(-30f, 0f, -30f)), smethod_3412(Enum29.enum29_0, new Vector3(-10f, 0f, 0f)), smethod_3412(Enum29.enum29, new Vector3(-20f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-90f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-90f, 0f, 0f)))), Enum31.enum31_4);
 	}
 
 	[Class711(Enum30.enum30_2, 3)]
-	private static Class710 smethod_3423()
+	internal static Class710 smethod_3423()
 	{
 		return smethod_3411(StringDecryptor.Decode_1740(), 0f, smethod_3416(160f, false, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(0f, 0f, 110f)), smethod_3412(Enum29.enum29_2, new Vector3(0f, 0f, -70f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(0f, 0f, 90f)), smethod_3412(Enum29.enum29_2, new Vector3(0f, 0f, -90f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 0f, 5f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(0f, 0f, 70f)), smethod_3412(Enum29.enum29_2, new Vector3(0f, 0f, -110f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(0f, 0f, 90f)), smethod_3412(Enum29.enum29_2, new Vector3(0f, 0f, -90f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 0f, -5f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_1, 0)]
-	private static Class710 smethod_3424()
+	internal static Class710 smethod_3424()
 	{
 		return smethod_3411(StringDecryptor.Decode_1734(), 0f, delegate(float P_0)
 		{
@@ -572,7 +572,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_1, 5)]
-	private static Class710 smethod_3425()
+	internal static Class710 smethod_3425()
 	{
 		return smethod_3411(StringDecryptor.Decode_1741(), 0f, (float P_0) => new Struct325[2]
 		{
@@ -582,7 +582,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_1, 1)]
-	private static Class710 smethod_3426()
+	internal static Class710 smethod_3426()
 	{
 		return smethod_3411(StringDecryptor.Decode_1742(), 0f, delegate(float P_0)
 		{
@@ -597,7 +597,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_1, 3)]
-	private static Class710 smethod_3427()
+	internal static Class710 smethod_3427()
 	{
 		return smethod_3411(StringDecryptor.Decode_1743(), 0f, (float P_0) => new Struct325[3]
 		{
@@ -608,7 +608,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_1, 4)]
-	private static Class710 smethod_3428()
+	internal static Class710 smethod_3428()
 	{
 		return smethod_3411(StringDecryptor.Decode_1744(), 0f, (float P_0) => new Struct325[3]
 		{
@@ -619,7 +619,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_1, 2)]
-	private static Class710 smethod_3429()
+	internal static Class710 smethod_3429()
 	{
 		return smethod_3411(StringDecryptor.Decode_1745(), 0f, (float P_0) => new Struct325[2]
 		{
@@ -629,7 +629,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30, 2)]
-	private static Class710 smethod_3430()
+	internal static Class710 smethod_3430()
 	{
 		return smethod_3411(StringDecryptor.Decode_904(), 1.6f, delegate(float P_0)
 		{
@@ -648,7 +648,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30, 3)]
-	private static Class710 smethod_3431()
+	internal static Class710 smethod_3431()
 	{
 		return smethod_3411(StringDecryptor.Decode_1746(), 0f, delegate(float P_0)
 		{
@@ -663,7 +663,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30, 4)]
-	private static Class710 smethod_3432()
+	internal static Class710 smethod_3432()
 	{
 		return smethod_3411(StringDecryptor.Decode_1747(), 0f, delegate(float P_0)
 		{
@@ -677,61 +677,61 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30, 5)]
-	private static Class710 smethod_3433()
+	internal static Class710 smethod_3433()
 	{
 		return smethod_3411(StringDecryptor.Decode_1748(), 0f, (float P_0) => new Struct325[1] { smethod_3412(Enum29.enum29_1, new Vector3(-90f, 0f, 0f)) });
 	}
 
 	[Class711(Enum30.enum30, 1)]
-	private static Class710 smethod_3434()
+	internal static Class710 smethod_3434()
 	{
 		return smethod_3411(StringDecryptor.Decode_1749(), 0f, (float P_0) => new Struct325[1] { smethod_3412(Enum29.enum29_1, new Vector3(-130f, 0f, -40f)) });
 	}
 
 	[Class711(Enum30.enum30, 0)]
-	private static Class710 smethod_3435()
+	internal static Class710 smethod_3435()
 	{
 		return smethod_3411(StringDecryptor.Decode_1750(), 0f, (float P_0) => new Struct325[1] { smethod_3412(Enum29.enum29_1, new Vector3(-160f, 0f, 20f + 20f * MathF.Sin(P_0 * 9f))) }, Enum31.enum31_0);
 	}
 
 	[Class711(Enum30.enum30_3, 4)]
-	private static Class710 smethod_3436()
+	internal static Class710 smethod_3436()
 	{
 		return smethod_3411(StringDecryptor.Decode_1751(), 0f, smethod_3416(120f, false, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(15f, 0f, 10f)), smethod_3412(Enum29.enum29_2, new Vector3(-15f, 0f, -10f)), smethod_3412(Enum29.enum29, new Vector3(-5f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-15f, 0f, 10f)), smethod_3412(Enum29.enum29_2, new Vector3(15f, 0f, -10f)), smethod_3412(Enum29.enum29, new Vector3(12f, 0f, 0f)), smethod_3413(Enum29.enum29_0, new Vector3(0f, -1.5f, 0f)), smethod_3413(Enum29.enum29_3, new Vector3(0f, -1.5f, 0f)), smethod_3413(Enum29.enum29_4, new Vector3(0f, -1.5f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_3, 5)]
-	private static Class710 smethod_3437()
+	internal static Class710 smethod_3437()
 	{
 		return smethod_3411(StringDecryptor.Decode_1752(), smethod_3415(90f, 6), smethod_3417(90f, false, false, smethod_3414(), smethod_3414(smethod_3412(Enum29.enum29_0, new Vector3(10f, 0f, 0f)), smethod_3412(Enum29.enum29_3, new Vector3(-50f, 0f, 0f)), smethod_3412(Enum29.enum29_4, new Vector3(-20f, 0f, 0f)), smethod_3413(Enum29.enum29_0, new Vector3(0f, -4f, 0f)), smethod_3413(Enum29.enum29_3, new Vector3(0f, -4f, 0f)), smethod_3413(Enum29.enum29_4, new Vector3(0f, -4f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_0, new Vector3(10f, 0f, 0f)), smethod_3412(Enum29.enum29_3, new Vector3(-50f, 0f, 0f)), smethod_3412(Enum29.enum29_4, new Vector3(-20f, 0f, 0f)), smethod_3412(Enum29.enum29_1, new Vector3(-30f, 0f, 10f)), smethod_3412(Enum29.enum29, new Vector3(30f, 0f, 0f)), smethod_3413(Enum29.enum29_0, new Vector3(0f, -4f, 0f)), smethod_3413(Enum29.enum29_3, new Vector3(0f, -4f, 0f)), smethod_3413(Enum29.enum29_4, new Vector3(0f, -4f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-170f, 0f, 30f)), smethod_3412(Enum29.enum29_2, new Vector3(-170f, 0f, -30f)), smethod_3412(Enum29.enum29, new Vector3(-15f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-60f, 0f, -40f)), smethod_3412(Enum29.enum29_2, new Vector3(-60f, 0f, 40f)), smethod_3412(Enum29.enum29, new Vector3(-10f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-60f, 0f, -40f)), smethod_3412(Enum29.enum29_2, new Vector3(-60f, 0f, 40f)), smethod_3412(Enum29.enum29, new Vector3(-10f, 0f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_3, 3)]
-	private static Class710 smethod_3438()
+	internal static Class710 smethod_3438()
 	{
 		return smethod_3411(StringDecryptor.Decode_1753(), 0f, smethod_3416(160f, false, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(20f, 0f, 45f)), smethod_3412(Enum29.enum29_2, new Vector3(20f, 0f, -45f)), smethod_3412(Enum29.enum29, new Vector3(-10f, 0f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(20f, 0f, 10f)), smethod_3412(Enum29.enum29_2, new Vector3(20f, 0f, -10f)), smethod_3412(Enum29.enum29, new Vector3(15f, 0f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_3, 1)]
-	private static Class710 smethod_3439()
+	internal static Class710 smethod_3439()
 	{
 		return smethod_3411(StringDecryptor.Decode_1754(), 0f, smethod_3416(150f, false, smethod_3414(smethod_3412(Enum29.enum29_3, new Vector3(-30f, 0f, 0f)), smethod_3412(Enum29.enum29_1, new Vector3(20f, 0f, 10f)), smethod_3412(Enum29.enum29_2, new Vector3(-20f, 0f, -10f))), smethod_3414(smethod_3412(Enum29.enum29_3, new Vector3(0f, 0f, 15f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 10f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_4, new Vector3(-30f, 0f, 0f)), smethod_3412(Enum29.enum29_1, new Vector3(-20f, 0f, 10f)), smethod_3412(Enum29.enum29_2, new Vector3(20f, 0f, -10f))), smethod_3414(smethod_3412(Enum29.enum29_4, new Vector3(0f, 0f, -15f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, -10f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_3, 0)]
-	private static Class710 smethod_3440()
+	internal static Class710 smethod_3440()
 	{
 		return smethod_3411(StringDecryptor.Decode_1755(), 0f, smethod_3416(120f, false, smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-70f, 0f, -25f)), smethod_3412(Enum29.enum29_2, new Vector3(-70f, 0f, 25f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-180f, 0f, 40f)), smethod_3412(Enum29.enum29_2, new Vector3(0f, 0f, -20f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(0f, 0f, 90f)), smethod_3412(Enum29.enum29_2, new Vector3(-150f, 0f, -30f)), smethod_3412(Enum29.enum29, new Vector3(0f, 20f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_1, new Vector3(-20f, 0f, 15f)), smethod_3412(Enum29.enum29_2, new Vector3(-20f, 0f, -15f)), smethod_3412(Enum29.enum29_0, new Vector3(0f, 25f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_3, 2)]
-	private static Class710 smethod_3441()
+	internal static Class710 smethod_3441()
 	{
 		return smethod_3411(StringDecryptor.Decode_1756(), 0f, smethod_3416(130f, false, smethod_3414(smethod_3412(Enum29.enum29_0, new Vector3(0f, 30f, 0f)), smethod_3412(Enum29.enum29_1, new Vector3(-40f, 0f, 25f)), smethod_3412(Enum29.enum29_2, new Vector3(-40f, 0f, -25f)), smethod_3412(Enum29.enum29_3, new Vector3(0f, 20f, 0f)), smethod_3412(Enum29.enum29_4, new Vector3(0f, 20f, 0f)), smethod_3412(Enum29.enum29, new Vector3(0f, -20f, 0f))), smethod_3414(smethod_3412(Enum29.enum29_0, new Vector3(0f, -30f, 0f)), smethod_3412(Enum29.enum29_1, new Vector3(-40f, 0f, 25f)), smethod_3412(Enum29.enum29_2, new Vector3(-40f, 0f, -25f)), smethod_3412(Enum29.enum29_3, new Vector3(0f, -20f, 0f)), smethod_3412(Enum29.enum29_4, new Vector3(0f, -20f, 0f)), smethod_3412(Enum29.enum29, new Vector3(0f, 20f, 0f)))), Enum31.enum31_3);
 	}
 
 	[Class711(Enum30.enum30_0, 3)]
-	private static Class710 smethod_3442()
+	internal static Class710 smethod_3442()
 	{
 		return smethod_3411(StringDecryptor.Decode_1757(), 0f, (float P_0) => new Struct325[2]
 		{
@@ -741,7 +741,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_0, 1)]
-	private static Class710 smethod_3443()
+	internal static Class710 smethod_3443()
 	{
 		return smethod_3411(StringDecryptor.Decode_1758(), 0f, (float P_0) => new Struct325[3]
 		{
@@ -752,7 +752,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_0, 2)]
-	private static Class710 smethod_3444()
+	internal static Class710 smethod_3444()
 	{
 		return smethod_3411(StringDecryptor.Decode_1759(), 0f, delegate(float P_0)
 		{
@@ -767,7 +767,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_0, 5)]
-	private static Class710 smethod_3445()
+	internal static Class710 smethod_3445()
 	{
 		return smethod_3411(StringDecryptor.Decode_1760(), 0f, (float P_0) => new Struct325[7]
 		{
@@ -782,7 +782,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_0, 4)]
-	private static Class710 smethod_3446()
+	internal static Class710 smethod_3446()
 	{
 		return smethod_3411(StringDecryptor.Decode_1761(), 0f, (float P_0) => new Struct325[3]
 		{
@@ -793,7 +793,7 @@ internal static class Class712
 	}
 
 	[Class711(Enum30.enum30_0, 0)]
-	private static Class710 smethod_3447()
+	internal static Class710 smethod_3447()
 	{
 		return smethod_3411(StringDecryptor.Decode_1762(), 0f, (float P_0) => new Struct325[2]
 		{

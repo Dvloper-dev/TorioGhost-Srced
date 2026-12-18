@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class BehindYou : Class959
+internal sealed class BehindYou : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly BehindYou class559 = new BehindYou();
+	internal static readonly BehindYou class559 = new BehindYou();
 
 	[SpecialName]
 	[CompilerGenerated]

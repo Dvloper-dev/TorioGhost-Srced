@@ -15,7 +15,7 @@ internal static class Class579
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class580
+	internal sealed class Class580
 	{
 		public static readonly Class580 class580 = new Class580();
 
@@ -56,7 +56,7 @@ internal static class Class579
 	}
 
 	[CompilerGenerated]
-	private sealed class Class581
+	internal sealed class Class581
 	{
 		public float @float;
 
@@ -75,15 +75,15 @@ internal static class Class579
 				vector3 = new Vector4(vector3.X + (1f - vector3.X) * 0.42f, vector3.Y + (1f - vector3.Y) * 0.42f, vector3.Z + (1f - vector3.Z) * 0.42f, 0.53f);
 				Vector4 vector4 = Class578.smethod_2663(vector2, -12f) * 0.86f;
 				vector4.W = 0.75f;
-				Class627.smethod_2968(P_0, vector + new Vector3(0f, 0.1f, 0f), 0.65f * float_0, 0.3f, vector3, vector4, 40, 9);
+				MathHelper.smethod_2968(P_0, vector + new Vector3(0f, 0.1f, 0f), 0.65f * float_0, 0.3f, vector3, vector4, 40, 9);
 			}
 			else
 			{
 				list_1_0.Clear();
-				Class627.smethod_2924((P_2 - vector) / float_0);
-				if (Class627.smethod_2948(enum27, list_1_0, P_1, @float, float_0))
+				MathHelper.smethod_2924((P_2 - vector) / float_0);
+				if (MathHelper.smethod_2948(enum27, list_1_0, P_1, @float, float_0))
 				{
-					Class627.smethod_2941(list_1_0, 0, list_1_0.Count, Matrix4x4.CreateScale(float_0) * Matrix4x4.CreateTranslation(vector));
+					MathHelper.smethod_2941(list_1_0, 0, list_1_0.Count, Matrix4x4.CreateScale(float_0) * Matrix4x4.CreateTranslation(vector));
 					P_0.AddRange(list_1_0);
 				}
 			}
@@ -91,7 +91,7 @@ internal static class Class579
 	}
 
 	[CompilerGenerated]
-	private sealed class Class582
+	internal sealed class Class582
 	{
 		public Enum22 enum22;
 
@@ -102,7 +102,7 @@ internal static class Class579
 	}
 
 	[CompilerGenerated]
-	private sealed class Class583
+	internal sealed class Class583
 	{
 		public Enum20 enum20;
 
@@ -125,7 +125,7 @@ internal static class Class579
 	}
 
 	[CompilerGenerated]
-	private sealed class Class584
+	internal sealed class Class584
 	{
 		public Enum21 enum21;
 
@@ -136,7 +136,7 @@ internal static class Class579
 	}
 
 	[CompilerGenerated]
-	private sealed class Class585
+	internal sealed class Class585
 	{
 		public Enum28 enum28;
 
@@ -147,7 +147,7 @@ internal static class Class579
 	}
 
 	[CompilerGenerated]
-	private sealed class Class586
+	internal sealed class Class586
 	{
 		public Enum26 enum26;
 
@@ -155,12 +155,12 @@ internal static class Class579
 		{
 			int count = P_0.Count;
 			Class640.smethod_3035(P_0, enum26, P_1, P_2 - vector3);
-			Class627.smethod_2941(P_0, count, P_0.Count, Matrix4x4.CreateTranslation(vector3));
+			MathHelper.smethod_2941(P_0, count, P_0.Count, Matrix4x4.CreateTranslation(vector3));
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class587
+	internal sealed class Class587
 	{
 		public Enum23 enum23;
 
@@ -177,7 +177,7 @@ internal static class Class579
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct223
+	internal struct Struct223
 	{
 		public Vector3 vector3;
 
@@ -188,32 +188,32 @@ internal static class Class579
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct224
+	internal struct Struct224
 	{
 		public List<Struct316> list_1;
 	}
 
-	private static readonly Vector4 vector4 = new Vector4(0.36f, 0.38f, 0.46f, 1f);
+	internal static readonly Vector4 vector4 = new Vector4(0.36f, 0.38f, 0.46f, 1f);
 
-	private static readonly Vector4 vector4_0 = new Vector4(0.3f, 0.32f, 0.4f, 1f);
+	internal static readonly Vector4 vector4_0 = new Vector4(0.3f, 0.32f, 0.4f, 1f);
 
-	private static readonly Vector4 vector4_1 = new Vector4(0.33f, 0.35f, 0.43f, 1f);
+	internal static readonly Vector4 vector4_1 = new Vector4(0.33f, 0.35f, 0.43f, 1f);
 
-	private static readonly Vector4 vector4_2 = new Vector4(0.25f, 0.27f, 0.34f, 1f);
+	internal static readonly Vector4 vector4_2 = new Vector4(0.25f, 0.27f, 0.34f, 1f);
 
-	private static readonly Vector4 vector4_3 = new Vector4(0.95f, 0.45f, 0.65f, 0.55f);
+	internal static readonly Vector4 vector4_3 = new Vector4(0.95f, 0.45f, 0.65f, 0.55f);
 
 	public static readonly Vector3 vector3 = new Vector3(0f, 1.40625f, 0f);
 
-	private static readonly List<Struct228> list_1 = new List<Struct228>();
+	internal static readonly List<Struct228> list_1 = new List<Struct228>();
 
-	private const float @float = 0.35f;
+	internal const float @float = 0.35f;
 
-	private static readonly List<Struct316> list_1_0 = new List<Struct316>(8192);
+	internal static readonly List<Struct316> list_1_0 = new List<Struct316>(8192);
 
-	private static readonly Vector4 vector4_4 = new Vector4(0.95f, 0.35f, 0.62f, 1f);
+	internal static readonly Vector4 vector4_4 = new Vector4(0.95f, 0.35f, 0.62f, 1f);
 
-	private static readonly Vector4 vector4_5 = new Vector4(0.35f, 0.85f, 1f, 1f);
+	internal static readonly Vector4 vector4_5 = new Vector4(0.35f, 0.85f, 1f, 1f);
 
 	public static void smethod_2664(List<Struct316> P_0)
 	{
@@ -240,15 +240,15 @@ internal static class Class579
 				vector2 = new Vector4(vector2.X + (1f - vector2.X) * 0.42f, vector2.Y + (1f - vector2.Y) * 0.42f, vector2.Z + (1f - vector2.Z) * 0.42f, 0.53f);
 				Vector4 vector3 = Class578.smethod_2663(obj, -12f) * 0.86f;
 				vector3.W = 0.75f;
-				Class627.smethod_2968(list, vector + new Vector3(0f, 0.1f, 0f), 0.65f * P_2, 0.3f, vector2, vector3, 40, 9);
+				MathHelper.smethod_2968(list, vector + new Vector3(0f, 0.1f, 0f), 0.65f * P_2, 0.3f, vector2, vector3, 40, 9);
 			}
 			else
 			{
 				list_1_0.Clear();
-				Class627.smethod_2924((vector4 - vector) / P_2);
-				if (Class627.smethod_2948(P_0, list_1_0, num, P_1, P_2))
+				MathHelper.smethod_2924((vector4 - vector) / P_2);
+				if (MathHelper.smethod_2948(P_0, list_1_0, num, P_1, P_2))
 				{
-					Class627.smethod_2941(list_1_0, 0, list_1_0.Count, Matrix4x4.CreateScale(P_2) * Matrix4x4.CreateTranslation(vector));
+					MathHelper.smethod_2941(list_1_0, 0, list_1_0.Count, Matrix4x4.CreateScale(P_2) * Matrix4x4.CreateTranslation(vector));
 					list.AddRange(list_1_0);
 				}
 			}
@@ -324,9 +324,9 @@ internal static class Class579
 		int count = P_0.Count;
 		Vector3 vector = new Vector3(Class588.smethod_2689(StringDecryptor.Decode_1407()) ? (-0.8f) : 0.8f, 0f, 0.15f);
 		bool flag = P_1 % 6.0 > 3.0;
-		Class627.smethod_2924((P_2 - vector) / 1.5f);
-		Class627.smethod_2926(P_0, P_1, (float)(P_1 * 7.0), 1f, flag, 0f);
-		Class627.smethod_2941(P_0, count, P_0.Count, Matrix4x4.CreateScale(1.5f) * Matrix4x4.CreateTranslation(vector));
+		MathHelper.smethod_2924((P_2 - vector) / 1.5f);
+		MathHelper.smethod_2926(P_0, P_1, (float)(P_1 * 7.0), 1f, flag, 0f);
+		MathHelper.smethod_2941(P_0, count, P_0.Count, Matrix4x4.CreateScale(1.5f) * Matrix4x4.CreateTranslation(vector));
 	}
 
 	public static void smethod_2675(List<Struct316> P_0, double P_1, Vector3 P_2)
@@ -340,7 +340,7 @@ internal static class Class579
 		{
 			int count = list.Count;
 			Class640.smethod_3035(list, P_0, num, vector - vector3);
-			Class627.smethod_2941(list, count, list.Count, Matrix4x4.CreateTranslation(vector3));
+			MathHelper.smethod_2941(list, count, list.Count, Matrix4x4.CreateTranslation(vector3));
 		};
 	}
 
@@ -375,7 +375,7 @@ internal static class Class579
 		}
 	}
 
-	private static Vector4 smethod_2680()
+	internal static Vector4 smethod_2680()
 	{
 		Color color = Class259.smethod_1404();
 		return new Vector4((float)(int)color.R / 255f, (float)(int)color.G / 255f, (float)(int)color.B / 255f, 1f);
@@ -457,15 +457,15 @@ internal static class Class579
 		int count = P_0.Count;
 		bool num = Class588.smethod_2689(StringDecryptor.Decode_1409());
 		Vector3 vector = P_2 - vector3;
-		Class627.smethod_2924(num ? (vector * new Vector3(-1f, 1f, 1f)) : vector);
-		Class627.smethod_2925(P_0, P_1);
+		MathHelper.smethod_2924(num ? (vector * new Vector3(-1f, 1f, 1f)) : vector);
+		MathHelper.smethod_2925(P_0, P_1);
 		Matrix4x4 matrix4x = (num ? Matrix4x4.CreateScale(-1f, 1f, 1f) : Matrix4x4.Identity);
-		Class627.smethod_2941(P_0, count, P_0.Count, matrix4x * Matrix4x4.CreateTranslation(vector3));
+		MathHelper.smethod_2941(P_0, count, P_0.Count, matrix4x * Matrix4x4.CreateTranslation(vector3));
 	}
 
 	public unsafe static void smethod_2685(Action<List<Struct316>, double, Vector3> P_0, Enum19 P_1, double P_2, float P_3, WriteableBitmap P_4, List<Struct316> P_5, List<Struct294> P_6, float P_7 = 1f, double? P_8 = null, float P_9 = 0.35f)
 	{
-		Class685.Struct318 place = new Class685.Struct318(Vector3.Zero, 0f, 1f);
+		RenderHelper.Struct318 place = new RenderHelper.Struct318(Vector3.Zero, 0f, 1f);
 		object obj = P_1 switch
 		{
 			Enum19.enum19 => (new Vector3(0f, 1.9f, 0f), 1.85f, 14f), 
@@ -502,17 +502,17 @@ internal static class Class579
 		P_5.Clear();
 		P_6.Clear();
 		smethod_2664(P_5);
-		float num5 = Class627.smethod_2958();
-		Class627.smethod_2959(P_9);
+		float num5 = MathHelper.smethod_2958();
+		MathHelper.smethod_2959(P_9);
 		try
 		{
 			P_0(P_5, P_2, place.method_1789(vector));
 		}
 		finally
 		{
-			Class627.smethod_2959(num5);
+			MathHelper.smethod_2959(num5);
 		}
-		Class685.smethod_3278(P_5, in place, in f, P_6);
+		RenderHelper.smethod_3278(P_5, in place, in f, P_6);
 		Class682.smethod_3240(P_6, P_4);
 	}
 

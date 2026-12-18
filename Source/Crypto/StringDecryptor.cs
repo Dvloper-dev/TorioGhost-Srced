@@ -7,7 +7,7 @@ namespace _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_
 internal class StringDecryptor
 {
 	[StructLayout(LayoutKind.Explicit, Pack = 1, Size = 71051)]
-	private struct _2
+	internal struct _2
 	{
 	}
 
@@ -7125,10 +7125,10 @@ internal class StringDecryptor
 
 	internal static string[] _5 = new string[3923];
 
-	private static string _6(int P_0, int P_1, int P_2)
+	internal static string _6(int P_0, int P_1, int P_2)
 	{
 		string text = Encoding.UTF8.GetString(_4, P_1, P_2);
-		_5[P_0] = text;
+		_5[P_0] = default!;
 		return text;
 	}
 

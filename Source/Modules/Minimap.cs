@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class Minimap : Class959
+internal sealed class Minimap : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Minimap class776 = new Minimap();
+	internal static readonly Minimap class776 = new Minimap();
 
 	[SpecialName]
 	[CompilerGenerated]

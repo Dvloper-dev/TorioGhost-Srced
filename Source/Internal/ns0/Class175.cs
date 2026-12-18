@@ -7,13 +7,13 @@ using ns5;
 
 namespace ns0;
 
-public class Class175
+public class ResourceRegistry
 {
-	private readonly Dictionary<string, nint> dictionary_2 = new Dictionary<string, nint>();
+	internal Dictionary<string, nint> dictionary_2 = new Dictionary<string, nint>();
 
-	private readonly Dictionary<string, List<nint>> dictionary_2_0 = new Dictionary<string, List<nint>>();
+	internal Dictionary<string, List<nint>> dictionary_2_0 = new Dictionary<string, List<nint>>();
 
-	private readonly Dictionary<string, List<byte>> dictionary_2_1 = new Dictionary<string, List<byte>>();
+	internal Dictionary<string, List<byte>> dictionary_2_1 = new Dictionary<string, List<byte>>();
 
 	public void method_859(string P_0, nint P_1)
 	{
@@ -82,7 +82,7 @@ public class Class175
 		return dictionary_2;
 	}
 
-	private static string smethod_1204(byte[] P_0, byte P_1)
+	internal static string smethod_1204(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

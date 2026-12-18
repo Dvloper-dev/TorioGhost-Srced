@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class DoubleClicker : Class959
+internal sealed class DoubleClicker : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly DoubleClicker class468 = new DoubleClicker();
+	internal static readonly DoubleClicker class468 = new DoubleClicker();
 
 	[SpecialName]
 	[CompilerGenerated]

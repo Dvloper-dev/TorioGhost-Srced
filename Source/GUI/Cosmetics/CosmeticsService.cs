@@ -26,23 +26,23 @@ internal static class CosmeticsService
 		StringDecryptor.Decode_2607()
 	};
 
-	private static List<CosmeticDef>? _items;
+	internal static List<CosmeticDef>? _items;
 
-	private static List<CosmeticDef> _equipped = new List<CosmeticDef>();
+	internal static List<CosmeticDef> _equipped = new List<CosmeticDef>();
 
-	private static float _hatY = 1.7f;
+	internal static float _hatY = 1.7f;
 
-	private static float _hatScale = 1f;
+	internal static float _hatScale = 1f;
 
-	private static long _cacheMs = -1L;
+	internal static long _cacheMs = -1L;
 
-	private static HashSet<string>? _favorites;
+	internal static HashSet<string>? _favorites;
 
 	public static IReadOnlyList<CosmeticDef> Items => _items ?? (_items = CosmeticCatalog.Build());
 
-	private static Class7 Cfg => Host.Config;
+	internal static Class7 Cfg => Host.Config;
 
-	private static HashSet<string> Favorites => _favorites ?? (_favorites = new HashSet<string>(Cfg.method_42(StringDecryptor.Decode_1633(), StringDecryptor.Decode_2639(), new List<string>()) ?? new List<string>()));
+	internal static HashSet<string> Favorites => _favorites ?? (_favorites = new HashSet<string>(Cfg.method_42(StringDecryptor.Decode_1633(), StringDecryptor.Decode_2639(), new List<string>()) ?? new List<string>()));
 
 	public static bool ShowOnStream
 	{
@@ -60,7 +60,7 @@ internal static class CosmeticsService
 
 	public static event Action? LooksChanged;
 
-	private static void Notify()
+	internal static void Notify()
 	{
 		Invalidate();
 		CosmeticsService.Changed?.Invoke();
@@ -102,7 +102,7 @@ internal static class CosmeticsService
 		_cacheMs = -1L;
 	}
 
-	private static void RefreshCache()
+	internal static void RefreshCache()
 	{
 		long tickCount = Environment.TickCount64;
 		if (_cacheMs >= 0 && tickCount - _cacheMs < 300)
@@ -151,7 +151,7 @@ internal static class CosmeticsService
 		{
 			CosmeticsSettings.Instance.method_2569(StringDecryptor.Decode_2640(), on);
 		}
-		Class532.smethod_2380(on);
+		HashHelper.smethod_2380(on);
 	}
 
 	public static void LoadProfileData()

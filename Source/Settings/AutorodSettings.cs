@@ -4,34 +4,34 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("autorod")]
-internal sealed class Class446 : Class1029
+[SettingCategoryAttribute("autorod")]
+internal sealed class Class446 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class446 class446 = new Class446();
+	internal static readonly Class446 class446 = new Class446();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private int int_0 = 100;
+	internal int int_0 = 100;
 
 	[CompilerGenerated]
-	private double @double = 3.0;
+	internal double @double = 3.0;
 
 	[CompilerGenerated]
-	private int int_1 = 100;
+	internal int int_1 = 100;
 
 	[CompilerGenerated]
-	private int int_2 = 500;
+	internal int int_2 = 500;
 
-	[Class1038("target_mobs", "Target Mobs", 411)]
+	[SettingEnum("target_mobs", "Target Mobs", 411)]
 	public bool property_184
 	{
 		[CompilerGenerated]
@@ -42,11 +42,11 @@ internal sealed class Class446 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("predict", "Prediction", 414)]
+	[SettingEnum("predict", "Prediction", 414)]
 	public bool property_185
 	{
 		[CompilerGenerated]
@@ -57,11 +57,11 @@ internal sealed class Class446 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1041("aim_mode", "Aim Mode", new string[] { "Silent", "Camera", "Off" }, 417)]
+	[SettingChoice("aim_mode", "Aim Mode", new string[] { "Silent", "Camera", "Off" }, 417)]
 	public int property_186
 	{
 		[CompilerGenerated]
@@ -72,11 +72,11 @@ internal sealed class Class446 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("chance", "Chance", 0.0, 100.0, 420, Unit = "%")]
+	[SettingRange("chance", "Chance", 0.0, 100.0, 420, Unit = "%")]
 	public int property_187
 	{
 		[CompilerGenerated]
@@ -87,11 +87,11 @@ internal sealed class Class446 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1039("min_distance", "Min Distance", 0.0, 6.0, 423, Step = 0.1, Format = "F1", Unit = " m")]
+	[SettingRange("min_distance", "Min Distance", 0.0, 6.0, 423, Step = 0.1, Format = "F1", Unit = " m")]
 	public double property_188
 	{
 		[CompilerGenerated]
@@ -102,11 +102,11 @@ internal sealed class Class446 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("delay_ms", "Delay After Hit", 0.0, 500.0, 426, Unit = " ms")]
+	[SettingRange("delay_ms", "Delay After Hit", 0.0, 500.0, 426, Unit = " ms")]
 	public int property_189
 	{
 		[CompilerGenerated]
@@ -117,11 +117,11 @@ internal sealed class Class446 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_1 = num;
+			int_1 = value;
 		}
 	}
 
-	[Class1039("cooldown_ms", "Cooldown", 0.0, 2000.0, 429, Unit = " ms")]
+	[SettingRange("cooldown_ms", "Cooldown", 0.0, 2000.0, 429, Unit = " ms")]
 	public int property_190
 	{
 		[CompilerGenerated]
@@ -132,7 +132,7 @@ internal sealed class Class446 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_2 = num;
+			int_2 = value;
 		}
 	}
 

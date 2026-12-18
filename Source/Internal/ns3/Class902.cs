@@ -12,14 +12,14 @@ namespace ns3;
 public sealed class Class902
 {
 	[CompilerGenerated]
-	private static class Class903
+	internal static class Class903
 	{
 		public static Action<nint> action_1;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class904
+	internal sealed class Class904
 	{
 		public static readonly Class904 class904 = new Class904();
 
@@ -29,25 +29,25 @@ public sealed class Class902
 		}
 	}
 
-	private static readonly Lazy<Class902> lazy_1 = new Lazy<Class902>(() => new Class902());
+	internal static readonly Lazy<Class902> lazy_1 = new Lazy<Class902>(() => new Class902());
 
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private Class175? class175;
+	internal ResourceRegistry? class175;
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private Task? task;
+	internal Task? task;
 
-	private int @int;
+	internal int @int;
 
-	private double @double;
-
-	[CompilerGenerated]
-	private Action<Struct389>? action_1;
+	internal double @double;
 
 	[CompilerGenerated]
-	private Action<nint>? action_1_0;
+	internal Action<Struct389>? action_1;
+
+	[CompilerGenerated]
+	internal Action<nint>? action_1_0;
 
 	public static Class902 sproperty_13 => lazy_1.Value;
 
@@ -120,11 +120,11 @@ public sealed class Class902
 		}
 	}
 
-	private Class902()
+	internal Class902()
 	{
 	}
 
-	public void method_2265(Class175? P_0)
+	public void method_2265(ResourceRegistry? P_0)
 	{
 		if (P_0 != null)
 		{
@@ -134,12 +134,12 @@ public sealed class Class902
 			}
 			if (@int > 0)
 			{
-				Class103.smethod_472(Class953.sproperty_16.method_2350());
+				ClientCore.smethod_472(Class953.sproperty_16.method_2350());
 			}
 		}
 	}
 
-	public bool method_2266(Class175? P_0 = null)
+	public bool method_2266(ResourceRegistry? P_0 = null)
 	{
 		if (P_0 != null)
 		{
@@ -156,12 +156,12 @@ public sealed class Class902
 			{
 				return false;
 			}
-			if (!Class103.smethod_471(class175, Class953.sproperty_16.method_2350()))
+			if (!ClientCore.smethod_471(class175, Class953.sproperty_16.method_2350()))
 			{
 				return false;
 			}
 			Class953.sproperty_16.method_2348(smethod_4196);
-			Class103.smethod_475();
+			ClientCore.smethod_475();
 			cancellationTokenSource = new CancellationTokenSource();
 			task = Task.Run(() => method_2270(cancellationTokenSource.Token));
 			@int = 1;
@@ -200,7 +200,7 @@ public sealed class Class902
 		{
 		}
 		cancellationTokenSource?.Dispose();
-		Class103.smethod_476();
+		ClientCore.smethod_476();
 	}
 
 	public void method_2268()
@@ -226,7 +226,7 @@ public sealed class Class902
 		{
 		}
 		cancellationTokenSource?.Dispose();
-		Class103.smethod_476();
+		ClientCore.smethod_476();
 	}
 
 	public bool method_2269(double P_0)
@@ -243,13 +243,13 @@ public sealed class Class902
 		return false;
 	}
 
-	private async Task method_2270(CancellationToken P_0)
+	internal async Task method_2270(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested)
 		{
 			try
 			{
-				List<nint> list = Class103.smethod_473();
+				List<nint> list = ClientCore.smethod_473();
 				Action<nint> action = action_1_0;
 				if (action != null)
 				{
@@ -258,10 +258,10 @@ public sealed class Class902
 						action(item);
 					}
 				}
-				int num = Class103.smethod_474();
+				int num = ClientCore.smethod_474();
 				if (num > 0)
 				{
-					Class103.smethod_475();
+					ClientCore.smethod_475();
 					nint num2 = Class953.sproperty_16.method_2350();
 					if (num2 != IntPtr.Zero)
 					{
@@ -288,22 +288,22 @@ public sealed class Class902
 		}
 	}
 
-	private static void smethod_4196(nint P_0)
+	internal static void smethod_4196(nint P_0)
 	{
-		Class103.smethod_472(P_0);
+		ClientCore.smethod_472(P_0);
 		if (P_0 == IntPtr.Zero)
 		{
-			Class103.smethod_475();
+			ClientCore.smethod_475();
 		}
 	}
 
-	private static double smethod_4197()
+	internal static double smethod_4197()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}
 
 	[CompilerGenerated]
-	private Task? method_2271()
+	internal Task? method_2271()
 	{
 		return method_2270(cancellationTokenSource.Token);
 	}

@@ -11,17 +11,17 @@ using TorioClient.GUI;
 
 namespace ns3;
 
-public static class Class848
+public static class UtilityHelper
 {
 	[CompilerGenerated]
-	private static class Class849
+	internal static class Class849
 	{
 		public static Class868.Delegate2 delegate2;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class850
+	internal sealed class Class850
 	{
 		public static readonly Class850 class850 = new Class850();
 
@@ -34,7 +34,7 @@ public static class Class848
 	}
 
 	[CompilerGenerated]
-	private sealed class Class851
+	internal sealed class Class851
 	{
 		public Class847 class847;
 
@@ -45,7 +45,7 @@ public static class Class848
 	}
 
 	[CompilerGenerated]
-	private sealed class Class852
+	internal sealed class Class852
 	{
 		public string @string;
 
@@ -56,7 +56,7 @@ public static class Class848
 	}
 
 	[CompilerGenerated]
-	private sealed class Class853
+	internal sealed class Class853
 	{
 		public string @string;
 
@@ -66,30 +66,30 @@ public static class Class848
 		}
 	}
 
-	private static readonly List<Class847> list_1 = new List<Class847>();
+	internal static readonly List<Class847> list_1 = new List<Class847>();
 
-	private static readonly Dictionary<string, bool> dictionary_2 = new Dictionary<string, bool>();
+	internal static readonly Dictionary<string, bool> dictionary_2 = new Dictionary<string, bool>();
 
-	private static Action<float>? action_1;
+	internal static Action<float>? action_1;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static bool @bool;
+	internal static bool @bool;
 
 	[CompilerGenerated]
-	private static bool bool_0 = false;
+	internal static bool bool_0 = false;
 
-	private static readonly ConcurrentDictionary<uint, byte> concurrentDictionary_2 = new ConcurrentDictionary<uint, byte>();
+	internal static readonly ConcurrentDictionary<uint, byte> concurrentDictionary_2 = new ConcurrentDictionary<uint, byte>();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static int @int = -1;
+	internal static int @int = -1;
 
-	private static int int_0 = Process.GetCurrentProcess().Id;
+	internal static int int_0 = Process.GetCurrentProcess().Id;
 
-	private static DateTime dateTime = DateTime.MinValue;
+	internal static DateTime dateTime = DateTime.MinValue;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -120,14 +120,14 @@ public static class Class848
 		concurrentDictionary_2.Clear();
 	}
 
-	private static bool smethod_3989(string P_0)
+	internal static bool smethod_3989(string P_0)
 	{
 		short num = smethod_4012(P_0);
 		if (num == 0)
 		{
 			return false;
 		}
-		if ((Class937.smethod_4325(num) & 0x8000) != 0)
+		if ((ProcessManager.smethod_4325(num) & 0x8000) != 0)
 		{
 			return true;
 		}
@@ -247,7 +247,7 @@ public static class Class848
 		{
 			return false;
 		}
-		return (Class937.smethod_4325(num) & 0x8000) != 0;
+		return (ProcessManager.smethod_4325(num) & 0x8000) != 0;
 	}
 
 	public static string? smethod_4001()
@@ -355,7 +355,7 @@ public static class Class848
 	{
 		if (P_0 != 0)
 		{
-			Class856.smethod_4017(P_0, !P_1);
+			MemoryPool.smethod_4017(P_0, !P_1);
 		}
 	}
 
@@ -383,17 +383,17 @@ public static class Class848
 		}
 		foreach (short item in hashSet)
 		{
-			if ((Class937.smethod_4325(item) & 0x8000) != 0)
+			if ((ProcessManager.smethod_4325(item) & 0x8000) != 0)
 			{
-				Class856.smethod_4017(item, false);
+				MemoryPool.smethod_4017(item, false);
 			}
 		}
-		Class856.smethod_4017(16, false);
-		Class856.smethod_4017(160, false);
-		Class856.smethod_4017(161, false);
-		Class856.smethod_4017(17, false);
-		Class856.smethod_4017(162, false);
-		Class856.smethod_4017(163, false);
+		MemoryPool.smethod_4017(16, false);
+		MemoryPool.smethod_4017(160, false);
+		MemoryPool.smethod_4017(161, false);
+		MemoryPool.smethod_4017(17, false);
+		MemoryPool.smethod_4017(162, false);
+		MemoryPool.smethod_4017(163, false);
 	}
 
 	public static void smethod_4005()
@@ -402,22 +402,22 @@ public static class Class848
 		short[] array = new short[2] { 91, 92 };
 		foreach (short num in array)
 		{
-			if ((Class937.smethod_4325(num) & 0x8000) != 0)
+			if ((ProcessManager.smethod_4325(num) & 0x8000) != 0)
 			{
-				Class856.smethod_4017(num, false);
+				MemoryPool.smethod_4017(num, false);
 			}
 		}
-		if ((Class937.smethod_4325(1) & 0x8000) != 0)
+		if ((ProcessManager.smethod_4325(1) & 0x8000) != 0)
 		{
-			Class856.smethod_4015(4);
+			MemoryPool.smethod_4015(4);
 		}
-		if ((Class937.smethod_4325(2) & 0x8000) != 0)
+		if ((ProcessManager.smethod_4325(2) & 0x8000) != 0)
 		{
-			Class856.smethod_4015(16);
+			MemoryPool.smethod_4015(16);
 		}
 	}
 
-	private static void smethod_4006()
+	internal static void smethod_4006()
 	{
 		lock (@object)
 		{
@@ -428,7 +428,7 @@ public static class Class848
 		}
 	}
 
-	private static void smethod_4007()
+	internal static void smethod_4007()
 	{
 		lock (@object)
 		{
@@ -437,24 +437,24 @@ public static class Class848
 		}
 	}
 
-	private static bool smethod_4008(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_4008(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0 && P_1 == 522 && action_1 != null)
 		{
-			float obj = (float)(short)(Marshal.PtrToStructure<Class937.Struct395>(P_2).@uint >> 16) / 120f;
+			float obj = (float)(short)(Marshal.PtrToStructure<ProcessManager.Struct395>(P_2).@uint >> 16) / 120f;
 			action_1(obj);
 		}
 		return false;
 	}
 
-	private static bool smethod_4009()
+	internal static bool smethod_4009()
 	{
-		nint num = Class937.smethod_4298();
+		nint num = ProcessManager.smethod_4298();
 		if (num == IntPtr.Zero)
 		{
 			return false;
 		}
-		Class937.smethod_4300(num, out var num2);
+		ProcessManager.smethod_4300(num, out var num2);
 		if (num2 == int_0)
 		{
 			return true;
@@ -468,7 +468,7 @@ public static class Class848
 			dateTime = DateTime.UtcNow;
 			try
 			{
-				Process process = Class937.smethod_4407();
+				Process process = ProcessManager.smethod_4407();
 				if (process != null)
 				{
 					@int = process.Id;
@@ -485,7 +485,7 @@ public static class Class848
 		return false;
 	}
 
-	private static async Task smethod_4010(CancellationToken P_0)
+	internal static async Task smethod_4010(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested)
 		{
@@ -536,7 +536,7 @@ public static class Class848
 					}
 					catch (Exception ex2)
 					{
-						Class918.smethod_4230(ex2, StringDecryptor.Decode_3819(), 355, StringDecryptor.Decode_3820());
+						MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3819(), 355, StringDecryptor.Decode_3820());
 					}
 				}
 				else if (!flag2 && value)
@@ -547,7 +547,7 @@ public static class Class848
 					}
 					catch (Exception ex3)
 					{
-						Class918.smethod_4230(ex3, StringDecryptor.Decode_3819(), 357, StringDecryptor.Decode_3820());
+						MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3819(), 357, StringDecryptor.Decode_3820());
 					}
 				}
 				lock (list_1)
@@ -566,7 +566,7 @@ public static class Class848
 		}
 	}
 
-	private static bool smethod_4011(string P_0)
+	internal static bool smethod_4011(string P_0)
 	{
 		foreach (string item in Class864.smethod_4055(P_0))
 		{

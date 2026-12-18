@@ -13,7 +13,7 @@ internal static class Class995
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class996
+	internal sealed class Class996
 	{
 		public static readonly Class996 class996 = new Class996();
 
@@ -45,22 +45,22 @@ internal static class Class995
 		}
 	}
 
-	private const int @int = 500;
+	internal const int @int = 500;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static Timer? timer;
+	internal static Timer? timer;
 
-	private static int int_1;
+	internal static int int_1;
 
-	private static IReadOnlyList<Class994> iReadOnlyList_1 = Array.Empty<Class994>();
+	internal static IReadOnlyList<Class994> iReadOnlyList_1 = Array.Empty<Class994>();
 
-	private static string @string = StringDecryptor.Decode_0();
+	internal static string @string = StringDecryptor.Decode_0();
 
 	[CompilerGenerated]
-	private static Action? action;
+	internal static Action? action;
 
 	[SpecialName]
 	public static IReadOnlyList<Class994> smethod_4629()
@@ -143,7 +143,7 @@ internal static class Class995
 		}
 	}
 
-	private static void smethod_4635()
+	internal static void smethod_4635()
 	{
 		if (Interlocked.Exchange(ref int_1, 1) == 1)
 		{
@@ -167,7 +167,7 @@ internal static class Class995
 			{
 				iReadOnlyList_1 = source;
 				flag = text != @string;
-				@string = text;
+				@string = default!;
 			}
 			if (flag)
 			{
@@ -183,16 +183,16 @@ internal static class Class995
 		}
 	}
 
-	private static List<Class994> smethod_4636()
+	internal static List<Class994> smethod_4636()
 	{
 		List<Class994> list = new List<Class994>();
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return list;
 		}
 		HashSet<string> hashSet = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-		foreach (var item in Class103.smethod_838(tuple.Value.Item4).Entities)
+		foreach (var item in ClientCore.smethod_838(tuple.Value.Item4).Entities)
 		{
 			if (item.Ptr != IntPtr.Zero && !string.IsNullOrWhiteSpace(item.Name))
 			{
@@ -204,7 +204,7 @@ internal static class Class995
 					double num2 = item.Y - tuple.Value.Item2;
 					double num3 = item.Z - tuple.Value.Item3;
 					list.Add(new Class994(text2, text, Math.Sqrt(num * num + num2 * num2 + num3 * num3), item.Ptr));
-					Class997.smethod_4645(text2, text, Class103.smethod_950(item.Ptr));
+					Class997.smethod_4645(text2, text, ClientCore.smethod_950(item.Ptr));
 				}
 			}
 		}
@@ -212,7 +212,7 @@ internal static class Class995
 		return list;
 	}
 
-	private static string smethod_4637(string P_0)
+	internal static string smethod_4637(string P_0)
 	{
 		P_0 = P_0.Trim();
 		int num = P_0.IndexOfAny(new char[2] { '\r', '\n' });

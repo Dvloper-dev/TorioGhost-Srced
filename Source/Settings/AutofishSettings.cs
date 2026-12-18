@@ -5,28 +5,28 @@ using ns4;
 
 namespace ns6;
 
-[Class1036("autofish")]
-internal sealed class Class222 : Class1029
+[SettingCategoryAttribute("autofish")]
+internal sealed class Class222 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class222 class222 = new Class222();
+	internal static readonly Class222 class222 = new Class222();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private double @double = 0.1;
+	internal double @double = 0.1;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(100.0, 300.0);
+	internal Struct444 struct444 = new Struct444(100.0, 300.0);
 
 	[CompilerGenerated]
-	private Struct444 struct444_0 = new Struct444(300.0, 800.0);
+	internal Struct444 struct444_0 = new Struct444(300.0, 800.0);
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1038("auto_switch", "Auto Switch", 278)]
+	[SettingEnum("auto_switch", "Auto Switch", 278)]
 	public bool property_40
 	{
 		[CompilerGenerated]
@@ -37,11 +37,11 @@ internal sealed class Class222 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("bite_depth", "Bite Depth", 0.05, 0.5, 282, Step = 0.01, Format = "F2", Unit = " m")]
+	[SettingRange("bite_depth", "Bite Depth", 0.05, 0.5, 282, Step = 0.01, Format = "F2", Unit = " m")]
 	public double property_41
 	{
 		[CompilerGenerated]
@@ -52,11 +52,11 @@ internal sealed class Class222 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1045("reel_delay_min", "reel_delay_max", "Reel Delay", 0.0, 1000.0, 285, Step = 10.0, Format = "F0", Unit = " ms")]
+	[SettingRange3("reel_delay_min", "reel_delay_max", "Reel Delay", 0.0, 1000.0, 285, Step = 10.0, Format = "F0", Unit = " ms")]
 	public Struct444 property_42
 	{
 		[CompilerGenerated]
@@ -67,11 +67,11 @@ internal sealed class Class222 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1045("recast_delay_min", "recast_delay_max", "Recast Delay", 100.0, 3000.0, 288, Step = 50.0, Format = "F0", Unit = " ms")]
+	[SettingRange3("recast_delay_min", "recast_delay_max", "Recast Delay", 100.0, 3000.0, 288, Step = 50.0, Format = "F0", Unit = " ms")]
 	public Struct444 property_43
 	{
 		[CompilerGenerated]
@@ -82,11 +82,11 @@ internal sealed class Class222 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444_0 = @struct;
+			struct444_0 = value;
 		}
 	}
 
-	[Class1038("stop_low_durability", "Stop On Low Durability", 292)]
+	[SettingEnum("stop_low_durability", "Stop On Low Durability", 292)]
 	public bool property_44
 	{
 		[CompilerGenerated]
@@ -97,7 +97,7 @@ internal sealed class Class222 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

@@ -5,31 +5,31 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("autocrystal")]
-internal sealed class Class437 : Class1029
+[SettingCategoryAttribute("autocrystal")]
+internal sealed class Class437 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class437 class437 = new Class437();
+	internal static readonly Class437 class437 = new Class437();
 
 	[CompilerGenerated]
-	private int @int = 16;
+	internal int @int = 16;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_275();
+	internal string @string = StringDecryptor.Decode_275();
 
 	[CompilerGenerated]
-	private double @double = 8.0;
+	internal double @double = 8.0;
 
 	[CompilerGenerated]
-	private double double_0 = 70.0;
+	internal double double_0 = 70.0;
 
-	[Class1039("cps", "CPS", 4.0, 30.0, 802)]
+	[SettingRange("cps", "CPS", 4.0, 30.0, 802)]
 	public int property_168
 	{
 		[CompilerGenerated]
@@ -40,11 +40,11 @@ internal sealed class Class437 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1038("hold_right_click", "Hold Right Click", 805)]
+	[SettingEnum("hold_right_click", "Hold Right Click", 805)]
 	public bool property_169
 	{
 		[CompilerGenerated]
@@ -55,11 +55,11 @@ internal sealed class Class437 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("own_obsidian_only", "Own Obsidian Only", 808)]
+	[SettingEnum("own_obsidian_only", "Own Obsidian Only", 808)]
 	public bool property_170
 	{
 		[CompilerGenerated]
@@ -70,11 +70,11 @@ internal sealed class Class437 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1041("aim", "Aim Mode", new string[] { "Off", "Silent", "Camera" }, 811, Values = new string[] { "off", "silent", "camera" })]
+	[SettingChoice("aim", "Aim Mode", new string[] { "Off", "Silent", "Camera" }, 811, Values = new string[] { "off", "silent", "camera" })]
 	public string property_171
 	{
 		[CompilerGenerated]
@@ -85,12 +85,12 @@ internal sealed class Class437 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1039("aim_smooth", "Aim Smoothness", 1.0, 20.0, 814)]
-	[Class1050("aim", new object[] { "camera" })]
+	[SettingRange("aim_smooth", "Aim Smoothness", 1.0, 20.0, 814)]
+	[SettingValues("aim", new object[] { "camera" })]
 	public double property_172
 	{
 		[CompilerGenerated]
@@ -101,12 +101,12 @@ internal sealed class Class437 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("aim_fov", "Aim FOV", 15.0, 360.0, 818, Unit = "°")]
-	[Class1050("aim", new object[] { "silent", "camera" })]
+	[SettingRange("aim_fov", "Aim FOV", 15.0, 360.0, 818, Unit = "°")]
+	[SettingValues("aim", new object[] { "silent", "camera" })]
 	public double property_173
 	{
 		[CompilerGenerated]
@@ -117,7 +117,7 @@ internal sealed class Class437 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 

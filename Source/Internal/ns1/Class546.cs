@@ -19,37 +19,37 @@ namespace ns1;
 
 internal static class Class546
 {
-	private enum Enum18
+	internal enum Enum18
 	{
 		enum18,
 		enum18_0,
 		enum18_1
 	}
 
-	private readonly struct Struct217 : IEquatable<Struct217>
+	internal struct Struct217 : IEquatable<Struct217>
 	{
 		[CompilerGenerated]
-		private readonly Int32Rect? nullable_1;
+		internal Int32Rect? nullable_1;
 
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		[CompilerGenerated]
-		private readonly int @int;
+		internal int @int;
 
 		[CompilerGenerated]
-		private readonly int int_0;
+		internal int int_0;
 
 		[CompilerGenerated]
-		private readonly int int_1;
+		internal int int_1;
 
 		[CompilerGenerated]
-		private readonly bool @bool;
+		internal bool @bool;
 
 		[CompilerGenerated]
-		private readonly Class103.Class107? class107;
+		internal ClientCore.Class107? class107;
 
-		public Class103.Class107? property_264
+		public ClientCore.Class107? property_264
 		{
 			[CompilerGenerated]
 			get
@@ -57,13 +57,13 @@ internal static class Class546
 				return class107;
 			}
 			[CompilerGenerated]
-			init
+			set
 			{
-				class107 = @class;
+				class107 = value;
 			}
 		}
 
-		public Struct217(Int32Rect? P_0, string P_1, int P_2, int P_3, int P_4, bool P_5, Class103.Class107? Block = null)
+		public Struct217(Int32Rect? P_0, string P_1, int P_2, int P_3, int P_4, bool P_5, ClientCore.Class107? Block = null)
 		{
 			nullable_1 = P_0;
 			@string = P_1;
@@ -173,7 +173,7 @@ internal static class Class546
 		}
 
 		[CompilerGenerated]
-		private bool method_1448(StringBuilder P_0)
+		internal bool method_1448(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3658());
 			P_0.Append(method_1436().ToString());
@@ -207,7 +207,7 @@ internal static class Class546
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return (((((EqualityComparer<Int32Rect?>.Default.GetHashCode(nullable_1) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(@string)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(@int)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_0)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_1)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<Class103.Class107>.Default.GetHashCode(class107);
+			return (((((EqualityComparer<Int32Rect?>.Default.GetHashCode(nullable_1) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(@string)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(@int)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_0)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_1)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<ClientCore.Class107>.Default.GetHashCode(class107);
 		}
 
 		[CompilerGenerated]
@@ -225,13 +225,13 @@ internal static class Class546
 		{
 			if (EqualityComparer<Int32Rect?>.Default.Equals(nullable_1, P_0.nullable_1) && EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<int>.Default.Equals(@int, P_0.@int) && EqualityComparer<int>.Default.Equals(int_0, P_0.int_0) && EqualityComparer<int>.Default.Equals(int_1, P_0.int_1) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool))
 			{
-				return EqualityComparer<Class103.Class107>.Default.Equals(class107, P_0.class107);
+				return EqualityComparer<ClientCore.Class107>.Default.Equals(class107, P_0.class107);
 			}
 			return false;
 		}
 
 		[CompilerGenerated]
-		public void method_1449(out Int32Rect? P_0, out string P_1, out int P_2, out int P_3, out int P_4, out bool P_5, out Class103.Class107? Block)
+		public void method_1449(out Int32Rect? P_0, out string P_1, out int P_2, out int P_3, out int P_4, out bool P_5, out ClientCore.Class107? Block)
 		{
 			P_0 = method_1436();
 			P_1 = method_1438();
@@ -245,7 +245,7 @@ internal static class Class546
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class547
+	internal sealed class Class547
 	{
 		public static readonly Class547 class547 = new Class547();
 
@@ -262,8 +262,8 @@ internal static class Class546
 
 		internal System.Windows.Size method_1451()
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_1317());
 			var (num2, num3) = smethod_2436((!HudEditor.IsOpen && !HudField.AnyOpen) ? @int : (bool_1 ? 6 : 4));
 			return new System.Windows.Size((double)num2 * num, (double)num3 * num);
@@ -275,31 +275,31 @@ internal static class Class546
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static Enum18 enum18;
+	internal static Enum18 enum18;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private const string @string = "armorhud";
+	internal const string @string = "armorhud";
 
-	private const long @long = 250L;
+	internal const long @long = 250L;
 
-	private static Struct217[] array = Array.Empty<Struct217>();
+	internal static Struct217[] array = Array.Empty<Struct217>();
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static volatile int @int = 4;
+	internal static volatile int @int = 4;
 
-	private const float @float = 22f;
+	internal const float @float = 22f;
 
-	private const float float_0 = 2f;
+	internal const float float_0 = 2f;
 
-	private static readonly string[] array_0 = new string[6]
+	internal static readonly string[] array_0 = new string[6]
 	{
 		StringDecryptor.Decode_1323(),
 		StringDecryptor.Decode_1324(),
@@ -324,8 +324,8 @@ internal static class Class546
 			IsEnabled = () => @bool,
 			GetSize = delegate
 			{
-				(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-				(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+				(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+				(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 				double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_1317());
 				var (num2, num3) = smethod_2436((!HudEditor.IsOpen && !HudField.AnyOpen) ? @int : (bool_1 ? 6 : 4));
 				return new System.Windows.Size((double)num2 * num, (double)num3 * num);
@@ -336,7 +336,7 @@ internal static class Class546
 		});
 	}
 
-	private static Struct217[] smethod_2435(Struct217[] P_0)
+	internal static Struct217[] smethod_2435(Struct217[] P_0)
 	{
 		int num = (bool_1 ? 6 : 4);
 		if (P_0.Length >= num)
@@ -348,17 +348,17 @@ internal static class Class546
 		{
 			string text = array_0[i];
 			Int32Rect? int32Rect = null;
-			if (Class103.smethod_248() && Class103.smethod_666(StringDecryptor.Decode_1319() + text, text, out var value))
+			if (ClientCore.smethod_248() && ClientCore.smethod_666(StringDecryptor.Decode_1319() + text, text, out var value))
 			{
 				int32Rect = value;
 			}
-			int num2 = Class103.smethod_239(text);
+			int num2 = ClientCore.smethod_239(text);
 			array[i] = new Struct217(int32Rect, text, num2, num2, 1, false);
 		}
 		return array;
 	}
 
-	private static (float W, float H) smethod_2436(int P_0)
+	internal static (float W, float H) smethod_2436(int P_0)
 	{
 		P_0 = Math.Max(P_0, 1);
 		float num = (float)P_0 * 22f + (float)(P_0 - 1) * 2f;
@@ -383,8 +383,8 @@ internal static class Class546
 		if (P_0 && !@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1309(), true);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1309(), true);
+			HashHelper.smethod_2391();
 		}
 		else if (!P_0 && @bool)
 		{
@@ -393,10 +393,10 @@ internal static class Class546
 			{
 				array = Array.Empty<Struct217>();
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1309(), false);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1309(), false);
+			HashHelper.smethod_2391();
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1309(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1309(), P_0);
 		return true;
 	}
 
@@ -413,28 +413,28 @@ internal static class Class546
 		}
 		long_0 = tickCount;
 		List<Struct217> list = new List<Struct217>(6);
-		Class103.Struct29[] array = Class103.smethod_236();
+		ClientCore.Struct29[] array = ClientCore.smethod_236();
 		if (array != null)
 		{
-			Class103.Struct29[] array2 = array;
+			ClientCore.Struct29[] array2 = array;
 			for (int i = 0; i < array2.Length; i++)
 			{
-				Class103.Struct29 @struct = array2[i];
+				ClientCore.Struct29 @struct = array2[i];
 				smethod_2440(list, @struct.method_362(), @struct.method_364());
 			}
 		}
 		if (bool_1)
 		{
-			int num = Class103.smethod_969();
+			int num = ClientCore.smethod_969();
 			if (num >= 0 && num <= 8)
 			{
-				Struct77[] array3 = Class103.smethod_602();
+				Struct77[] array3 = ClientCore.smethod_602();
 				if (array3 != null && num < array3.Length)
 				{
 					smethod_2440(list, array3[num], array3[num].method_813());
 				}
 			}
-			Struct77? struct2 = Class103.smethod_607();
+			Struct77? struct2 = ClientCore.smethod_607();
 			if (struct2.HasValue)
 			{
 				Struct77 valueOrDefault = struct2.GetValueOrDefault();
@@ -447,17 +447,17 @@ internal static class Class546
 		}
 	}
 
-	private static void smethod_2440(List<Struct217> P_0, Struct77 P_1, int P_2)
+	internal static void smethod_2440(List<Struct217> P_0, Struct77 P_1, int P_2)
 	{
 		if (!P_1.method_817())
 		{
 			Int32Rect? int32Rect = null;
-			if (Class103.smethod_248() && Class103.smethod_665(P_1.method_811(), P_1.method_805(), P_1.method_809(), out var value))
+			if (ClientCore.smethod_248() && ClientCore.smethod_665(P_1.method_811(), P_1.method_805(), P_1.method_809(), out var value))
 			{
 				int32Rect = value;
 			}
-			Class103.Class107 block = ((!int32Rect.HasValue) ? (Class103.smethod_325(P_1.method_815()) ?? Class103.smethod_341((P_1.method_811().Length > 0) ? P_1.method_811() : P_1.method_805())) : null);
-			int num = Class103.smethod_239((P_1.method_811().Length > 0) ? P_1.method_811() : P_1.method_805());
+			ClientCore.Class107 block = ((!int32Rect.HasValue) ? (ClientCore.smethod_325(P_1.method_815()) ?? ClientCore.smethod_341((P_1.method_811().Length > 0) ? P_1.method_811() : P_1.method_805())) : null);
+			int num = ClientCore.smethod_239((P_1.method_811().Length > 0) ? P_1.method_811() : P_1.method_805());
 			P_0.Add(new Struct217(int32Rect, P_1.method_805(), (num > 0) ? Math.Max(0, num - P_2) : 0, num, P_1.method_803(), P_1.method_818(), block));
 		}
 	}
@@ -481,12 +481,12 @@ internal static class Class546
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		float num = (float)((double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0));
 		float num2 = (float)((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0));
 		float num3 = (float)(HudLayout.ResScale(num2) * HudLayout.GetScale(StringDecryptor.Decode_1317()));
@@ -532,7 +532,7 @@ internal static class Class546
 						goto IL_02bb;
 					}
 				}
-				Class103.Class107 property_ = @struct.property_264;
+				ClientCore.Class107 property_ = @struct.property_264;
 				if ((object)property_ != null)
 				{
 					float num12 = num6 * 0.08f;
@@ -601,6 +601,6 @@ internal static class Class546
 	internal static void smethod_2442()
 	{
 		Class548 @class = Class548.smethod_2443();
-		smethod_2437(Class975.smethod_4609(StringDecryptor.Decode_1317()), @class.property_265, @class.property_266, @class.property_267);
+		smethod_2437(NotificationState.smethod_4609(StringDecryptor.Decode_1317()), @class.property_265, @class.property_266, @class.property_267);
 	}
 }

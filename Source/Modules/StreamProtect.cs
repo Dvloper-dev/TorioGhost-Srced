@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class StreamProtect : Class959
+internal sealed class StreamProtect : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly StreamProtect class282 = new StreamProtect();
+	internal static readonly StreamProtect class282 = new StreamProtect();
 
 	[SpecialName]
 	[CompilerGenerated]

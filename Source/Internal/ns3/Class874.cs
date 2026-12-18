@@ -9,31 +9,31 @@ namespace ns3;
 internal static class Class874
 {
 	[CompilerGenerated]
-	private static class Class875
+	internal static class Class875
 	{
 		public static Class868.Delegate2 delegate2;
 	}
 
-	private const int @int = 513;
+	internal const int @int = 513;
 
-	private const int int_0 = 514;
+	internal const int int_0 = 514;
 
-	private const int int_1 = 516;
+	internal const int int_1 = 516;
 
-	private const int int_2 = 517;
+	internal const int int_2 = 517;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static volatile bool bool_0;
+	internal static volatile bool bool_0;
 
 	[CompilerGenerated]
-	private static Action<bool>? action_1;
+	internal static Action<bool>? action_1;
 
-	private static int int_3;
+	internal static int int_3;
 
 	[SpecialName]
 	public static bool smethod_4077()
@@ -46,7 +46,7 @@ internal static class Class874
 	}
 
 	[SpecialName]
-	private static void smethod_4078(bool P_0)
+	internal static void smethod_4078(bool P_0)
 	{
 		@bool = P_0;
 	}
@@ -62,7 +62,7 @@ internal static class Class874
 	}
 
 	[SpecialName]
-	private static void smethod_4080(bool P_0)
+	internal static void smethod_4080(bool P_0)
 	{
 		bool_0 = P_0;
 	}
@@ -75,7 +75,7 @@ internal static class Class874
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2955(), 29, StringDecryptor.Decode_2956());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2955(), 29, StringDecryptor.Decode_2956());
 		}
 	}
 
@@ -143,11 +143,11 @@ internal static class Class874
 		}
 	}
 
-	private static bool smethod_4088(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_4088(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0)
 		{
-			Class937.Struct395 @struct = Marshal.PtrToStructure<Class937.Struct395>(P_2);
+			ProcessManager.Struct395 @struct = Marshal.PtrToStructure<ProcessManager.Struct395>(P_2);
 			if (P_1 == 516 || P_1 == 517)
 			{
 				try
@@ -156,7 +156,7 @@ internal static class Class874
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_2955(), 64, StringDecryptor.Decode_2958());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2955(), 64, StringDecryptor.Decode_2958());
 				}
 			}
 			if (@struct.nint != unchecked((nint)2882343476u))

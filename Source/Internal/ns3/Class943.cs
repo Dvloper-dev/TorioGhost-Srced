@@ -5,11 +5,11 @@ namespace ns3;
 
 public class Class943 : IDisposable
 {
-	private readonly Dictionary<string, Class942> dictionary_2 = new Dictionary<string, Class942>();
+	internal Dictionary<string, Class942> dictionary_2 = new Dictionary<string, Class942>();
 
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private bool @bool;
+	internal bool @bool;
 
 	public void method_2330(string P_0, double P_1, double P_2, int P_3, Action<double> P_4)
 	{
@@ -22,7 +22,7 @@ public class Class943 : IDisposable
 			}
 			Class942 @class = new Class942();
 			@class.method_2325(P_1, P_2, P_3, P_4);
-			dictionary_2[P_0] = @class;
+			dictionary_2[P_0] = value;
 		}
 	}
 

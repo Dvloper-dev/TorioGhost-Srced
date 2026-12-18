@@ -10,26 +10,26 @@ namespace ns0;
 
 internal static class Class201
 {
-	private const string @string = "helper";
+	internal const string @string = "helper";
 
-	private const int @int = 3;
+	internal const int @int = 3;
 
-	private static readonly Lazy<bool> lazy_1 = new Lazy<bool>(smethod_1238);
+	internal static readonly Lazy<bool> lazy_1 = new Lazy<bool>(smethod_1238);
 
 	[DllImport("helper", CallingConvention = CallingConvention.Cdecl, EntryPoint = "Helper_Abi")]
-	private static extern int smethod_1232();
+	internal static extern int smethod_1232();
 
 	[DllImport("helper", CallingConvention = CallingConvention.Cdecl, EntryPoint = "Helper_HasPattern")]
-	private static extern int smethod_1233([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1);
+	internal static extern int smethod_1233([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1);
 
 	[DllImport("helper", CallingConvention = CallingConvention.Cdecl, EntryPoint = "Helper_Scan")]
-	private static extern int smethod_1234([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1, byte[] P_2, int P_3, int P_4, out int P_5);
+	internal static extern int smethod_1234([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1, byte[] P_2, int P_3, int P_4, out int P_5);
 
 	[DllImport("helper", CallingConvention = CallingConvention.Cdecl, EntryPoint = "Helper_Verify")]
-	private static extern int smethod_1235([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1, byte[] P_2, int P_3);
+	internal static extern int smethod_1235([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1, byte[] P_2, int P_3);
 
 	[DllImport("helper", CallingConvention = CallingConvention.Cdecl, EntryPoint = "Helper_GetPatterns")]
-	private static extern int smethod_1236([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1, byte[] P_2, int P_3);
+	internal static extern int smethod_1236([MarshalAs(UnmanagedType.LPUTF8Str)] string P_0, [MarshalAs(UnmanagedType.LPUTF8Str)] string P_1, byte[] P_2, int P_3);
 
 	[SpecialName]
 	public static bool smethod_1237()
@@ -37,7 +37,7 @@ internal static class Class201
 		return lazy_1.Value;
 	}
 
-	private static bool smethod_1238()
+	internal static bool smethod_1238()
 	{
 		Class1077.smethod_4832(1307533170L);
 		try

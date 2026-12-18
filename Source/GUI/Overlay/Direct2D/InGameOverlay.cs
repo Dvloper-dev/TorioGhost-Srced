@@ -19,25 +19,25 @@ internal static class InGameOverlay
 
 	public const int Backdrop = 3;
 
-	private const long RetryMs = 3000L;
+	internal const long RetryMs = 3000L;
 
-	private static int _installing;
+	internal static int _installing;
 
-	private static long _nextTry;
+	internal static long _nextTry;
 
-	private static string _logged = StringDecryptor.Decode_0();
+	internal static string _logged = StringDecryptor.Decode_0();
 
-	private static string _loggedExport = StringDecryptor.Decode_0();
+	internal static string _loggedExport = StringDecryptor.Decode_0();
 
-	private static volatile bool _broken;
+	internal static volatile bool _broken;
 
-	private static long _exportAsked = -2000L;
+	internal static long _exportAsked = -2000L;
 
-	private const int ExportKeepMs = 2000;
+	internal const int ExportKeepMs = 2000;
 
 	public static bool Chosen => ClientSettings.Instance.OverlayInGame;
 
-	private static bool Allowed
+	internal static bool Allowed
 	{
 		get
 		{
@@ -49,7 +49,7 @@ internal static class InGameOverlay
 		}
 	}
 
-	private static bool HookAllowed
+	internal static bool HookAllowed
 	{
 		get
 		{
@@ -68,7 +68,7 @@ internal static class InGameOverlay
 			return false;
 		}
 		InGameWindows.Start();
-		if (layer == 2 && (!Class900.sproperty_12.method_2244() || (!InGameWindows.Drawing && (GuiOverlayManager.Instance.OverlayShown || HudEditor.IsOpen))))
+		if (layer == 2 && (!WindowManager.sproperty_12.method_2244() || (!InGameWindows.Drawing && (GuiOverlayManager.Instance.OverlayShown || HudEditor.IsOpen))))
 		{
 			return false;
 		}
@@ -81,17 +81,17 @@ internal static class InGameOverlay
 		return Ready(StringDecryptor.Decode_2526(), export: true);
 	}
 
-	private static bool Ready(string what, bool export)
+	internal static bool Ready(string what, bool export)
 	{
-		if (!Class103.smethod_860())
+		if (!ClientCore.smethod_860())
 		{
 			Install();
 			return false;
 		}
-		Class103.Struct41? @struct = Class103.smethod_864();
+		ClientCore.Struct41? @struct = ClientCore.smethod_864();
 		if (@struct.HasValue)
 		{
-			Class103.Struct41 valueOrDefault = @struct.GetValueOrDefault();
+			ClientCore.Struct41 valueOrDefault = @struct.GetValueOrDefault();
 			if (valueOrDefault.method_590() > 1)
 			{
 				Log(StringDecryptor.Decode_2527() + Reason(valueOrDefault));
@@ -118,7 +118,7 @@ internal static class InGameOverlay
 		return false;
 	}
 
-	private static string Reason(Class103.Struct41 s)
+	internal static string Reason(ClientCore.Struct41 s)
 	{
 		switch (s.method_590())
 		{
@@ -156,7 +156,7 @@ internal static class InGameOverlay
 		{
 			if (!Allowed)
 			{
-				Class103.smethod_875();
+				ClientCore.smethod_875();
 			}
 			Interlocked.Exchange(ref _nextTry, 0L);
 			_logged = (_loggedExport = StringDecryptor.Decode_0());
@@ -170,7 +170,7 @@ internal static class InGameOverlay
 		Log(StringDecryptor.Decode_2534() + why);
 	}
 
-	private static void Install()
+	internal static void Install()
 	{
 		if (Environment.TickCount64 < Interlocked.Read(in _nextTry) || Interlocked.Exchange(ref _installing, 1) != 0)
 		{
@@ -182,13 +182,13 @@ internal static class InGameOverlay
 			{
 				if (HookAllowed)
 				{
-					if (!Class103.smethod_862())
+					if (!ClientCore.smethod_862())
 					{
-						Log(StringDecryptor.Decode_3789() + Class103.smethod_858());
+						Log(StringDecryptor.Decode_3789() + ClientCore.smethod_858());
 					}
 					else if (!HookAllowed)
 					{
-						Class103.smethod_875();
+						ClientCore.smethod_875();
 					}
 				}
 			}
@@ -204,12 +204,12 @@ internal static class InGameOverlay
 		});
 	}
 
-	private static void Log(string text, bool export = false)
+	internal static void Log(string text, bool export = false)
 	{
 		ref string reference = ref export ? ref _loggedExport : ref _logged;
 		if (!(text == reference))
 		{
-			reference = text;
+			reference = default!;
 		}
 	}
 }

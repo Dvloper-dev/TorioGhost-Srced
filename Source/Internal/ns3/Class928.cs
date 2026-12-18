@@ -18,14 +18,14 @@ namespace ns3;
 internal static class Class928
 {
 	[CompilerGenerated]
-	private static class Class929
+	internal static class Class929
 	{
 		public static Action action;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class930
+	internal sealed class Class930
 	{
 		public static readonly Class930 class930 = new Class930();
 
@@ -62,7 +62,7 @@ internal static class Class928
 	}
 
 	[CompilerGenerated]
-	private sealed class Class931
+	internal sealed class Class931
 	{
 		public ConcurrentDictionary<Type, byte> concurrentDictionary_2;
 
@@ -90,7 +90,7 @@ internal static class Class928
 	}
 
 	[CompilerGenerated]
-	private sealed class Class932
+	internal sealed class Class932
 	{
 		public Type type;
 
@@ -125,7 +125,7 @@ internal static class Class928
 	}
 
 	[CompilerGenerated]
-	private sealed class Class933
+	internal sealed class Class933
 	{
 		public Type type;
 
@@ -152,17 +152,17 @@ internal static class Class928
 		}
 	}
 
-	private static readonly Type[] array = new Type[48]
+	internal static readonly Type[] array = new Type[48]
 	{
-		typeof(Class532),
+		typeof(HashHelper),
 		typeof(DirectRenderContext),
 		typeof(OverlayGpu),
 		typeof(Class940),
-		typeof(Class936),
-		typeof(Class103),
+		typeof(AimCalculator),
+		typeof(ClientCore),
 		typeof(Class919),
 		typeof(Class718),
-		typeof(Class685),
+		typeof(RenderHelper),
 		typeof(Class682),
 		typeof(Class670),
 		typeof(Class676),
@@ -171,8 +171,8 @@ internal static class Class928
 		typeof(Class608),
 		typeof(Class616),
 		typeof(Class637),
-		typeof(Class627),
-		typeof(Class665),
+		typeof(MathHelper),
+		typeof(StringHelper),
 		typeof(Class662),
 		typeof(Class668),
 		typeof(Class661),
@@ -204,18 +204,18 @@ internal static class Class928
 		typeof(Class199)
 	};
 
-	private const int @int = 4000;
+	internal const int @int = 4000;
 
-	private static Task? task;
+	internal static Task? task;
 
-	private const BindingFlags bindingFlags = BindingFlags.DeclaredOnly | BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
+	internal const BindingFlags bindingFlags = BindingFlags.DeclaredOnly | BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
 
 	public static Task smethod_4247()
 	{
 		return Task.WhenAny(task ?? (task = Task.Run((Action)smethod_4248)), Task.Delay(4000));
 	}
 
-	private static void smethod_4248()
+	internal static void smethod_4248()
 	{
 		Stopwatch.StartNew();
 		Task task = Task.Run(delegate
@@ -234,7 +234,7 @@ internal static class Class928
 		});
 		List<Type> list = new List<Type>();
 		HashSet<Type> hashSet = new HashSet<Type>(array);
-		foreach (Type item in Class532.smethod_2386())
+		foreach (Type item in HashHelper.smethod_2386())
 		{
 			hashSet.Add(item);
 		}
@@ -252,7 +252,7 @@ internal static class Class928
 		Parallel.ForEach(list, parallelOptions, delegate(Type P_0)
 		{
 			Class932 @class = new Class932();
-			@class.class931 = CS_0024_003C_003E8__locals1;
+			@class.class931 = default!;
 			@class.type = P_0;
 			Class910.smethod_4216(@class.method_2310);
 		});
@@ -265,14 +265,14 @@ internal static class Class928
 		Parallel.ForEach(list2, parallelOptions, delegate(Type P_0)
 		{
 			Class933 @class = new Class933();
-			@class.class931 = CS_0024_003C_003E8__locals1;
+			@class.class931 = default!;
 			@class.type = P_0;
 			Class910.smethod_4216(@class.method_2311);
 		});
 		task.Wait();
 	}
 
-	private static void smethod_4249(MethodBase P_0, ConcurrentDictionary<Type, byte> P_1)
+	internal static void smethod_4249(MethodBase P_0, ConcurrentDictionary<Type, byte> P_1)
 	{
 		try
 		{
@@ -295,7 +295,7 @@ internal static class Class928
 		}
 	}
 
-	private static void smethod_4250(Type P_0, ConcurrentDictionary<Type, byte> P_1)
+	internal static void smethod_4250(Type P_0, ConcurrentDictionary<Type, byte> P_1)
 	{
 		if (P_0.IsByRef || P_0.IsPointer || P_0.IsArray)
 		{
@@ -345,7 +345,7 @@ internal static class Class928
 		}
 	}
 
-	private static void smethod_4251(Type P_0, List<Type> P_1)
+	internal static void smethod_4251(Type P_0, List<Type> P_1)
 	{
 		P_1.Add(P_0);
 		if (!P_0.IsConstructedGenericType)
@@ -369,7 +369,7 @@ internal static class Class928
 		}
 	}
 
-	private static void smethod_4252(Type P_0, List<Type> P_1)
+	internal static void smethod_4252(Type P_0, List<Type> P_1)
 	{
 		if (!P_0.ContainsGenericParameters)
 		{
@@ -382,7 +382,7 @@ internal static class Class928
 		}
 	}
 
-	private static bool smethod_4253(MethodBase P_0)
+	internal static bool smethod_4253(MethodBase P_0)
 	{
 		if (P_0.IsAbstract || P_0.ContainsGenericParameters || (P_0.Attributes & MethodAttributes.PinvokeImpl) != MethodAttributes.PrivateScope)
 		{

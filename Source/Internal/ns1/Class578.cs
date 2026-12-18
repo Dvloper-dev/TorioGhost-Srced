@@ -9,7 +9,7 @@ namespace ns1;
 
 internal static class Class578
 {
-	private static readonly ConcurrentDictionary<string, float> concurrentDictionary_2 = new ConcurrentDictionary<string, float>();
+	internal static readonly ConcurrentDictionary<string, float> concurrentDictionary_2 = new ConcurrentDictionary<string, float>();
 
 	public static float smethod_2655(string P_0)
 	{

@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class ReachDisplaySpoof : Class959
+internal sealed class ReachDisplaySpoof : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ReachDisplaySpoof class277 = new ReachDisplaySpoof();
+	internal static readonly ReachDisplaySpoof class277 = new ReachDisplaySpoof();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -7,7 +7,7 @@ namespace ns0;
 
 public static class Class199
 {
-	private static readonly Dictionary<string, long> dictionary_2 = new Dictionary<string, long>(StringComparer.OrdinalIgnoreCase)
+	internal static readonly Dictionary<string, long> dictionary_2 = new Dictionary<string, long>(StringComparer.OrdinalIgnoreCase)
 	{
 		{
 			smethod_1229(new byte[4] { 202, 202, 203, 201 }, 249),
@@ -96,7 +96,7 @@ public static class Class199
 		}
 	}
 
-	private static string smethod_1229(byte[] P_0, byte P_1)
+	internal static string smethod_1229(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

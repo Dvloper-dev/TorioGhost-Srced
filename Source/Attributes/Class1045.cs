@@ -6,28 +6,28 @@ using ns4;
 namespace ns18;
 
 [AttributeUsage(AttributeTargets.Property)]
-internal sealed class Class1045 : Class1037
+internal sealed class SettingRange3 : SettingAttributeBase
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly double @double;
+	internal double @double;
 
 	[CompilerGenerated]
-	private readonly double double_0;
+	internal double double_0;
 
 	[CompilerGenerated]
-	private double double_1;
+	internal double double_1;
 
 	[CompilerGenerated]
-	private double double_2;
+	internal double double_2;
 
 	[CompilerGenerated]
-	private string string_0;
+	internal string CardId;
 
 	[CompilerGenerated]
-	private string string_1;
+	internal string string_1;
 
 	public double Step
 	{
@@ -39,7 +39,7 @@ internal sealed class Class1045 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
@@ -53,7 +53,7 @@ internal sealed class Class1045 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			double_2 = num;
+			double_2 = value;
 		}
 	}
 
@@ -62,12 +62,12 @@ internal sealed class Class1045 : Class1037
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
@@ -81,20 +81,19 @@ internal sealed class Class1045 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			string_1 = text;
+			string_1 = value;
 		}
 	}
 
-	public Class1045(string P_0, string P_1, string P_2, double P_3, double P_4, [CallerLineNumber] int line = 0)
+	public SettingRange3(string P_0, string P_1, string P_2, double P_3, double P_4, [CallerLineNumber] int line = 0)
 	{
 		@string = P_1;
 		@double = P_3;
 		double_0 = P_4;
 		double_1 = 1.0;
 		double_2 = 1.0;
-		string_0 = StringDecryptor.Decode_1093();
+		CardId = StringDecryptor.Decode_1093();
 		string_1 = StringDecryptor.Decode_0();
-		base._002Ector(P_0, P_2, line);
 	}
 
 	[SpecialName]

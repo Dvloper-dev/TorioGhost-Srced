@@ -3,16 +3,16 @@ using System.Runtime.CompilerServices;
 
 namespace ns4;
 
-internal abstract class Class1037(string, string, int) : Attribute()
+internal abstract class SettingAttributeBase(string P_0 = "", string P_1 = "", int P_2 = 0) : Attribute()
 {
 	[CompilerGenerated]
-	private readonly string @string = P_0;
+	internal string @string = P_0;
 
 	[CompilerGenerated]
-	private readonly string string_0 = P_1;
+	internal string CardId = P_1;
 
 	[CompilerGenerated]
-	private readonly int @int = P_2;
+	internal int @int = P_2;
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -11,7 +11,7 @@ namespace ns3;
 
 internal static class Class919
 {
-	private sealed class Class920
+	internal sealed class Class920
 	{
 		public bool @bool;
 
@@ -19,7 +19,7 @@ internal static class Class919
 
 		public long long_0;
 
-		public readonly List<(string What, long Ticks)> list_1 = new List<(string, long)>(64);
+		public List<(string What, long Ticks)> list_1 = new List<(string, long)>(64);
 
 		public long long_1;
 
@@ -41,7 +41,7 @@ internal static class Class919
 
 		public int int_1;
 
-		public readonly Dictionary<string, Class921> dictionary_2 = new Dictionary<string, Class921>();
+		public Dictionary<string, Class921> dictionary_2 = new Dictionary<string, Class921>();
 
 		public long long_4;
 
@@ -52,7 +52,7 @@ internal static class Class919
 		public long long_7;
 	}
 
-	private sealed class Class921
+	internal sealed class Class921
 	{
 		public long @long;
 
@@ -61,7 +61,7 @@ internal static class Class919
 		public int @int;
 	}
 
-	private struct Struct391
+	internal struct Struct391
 	{
 		public uint @uint;
 
@@ -86,7 +86,7 @@ internal static class Class919
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class922
+	internal sealed class Class922
 	{
 		public static readonly Class922 class922 = new Class922();
 
@@ -105,20 +105,20 @@ internal static class Class919
 		}
 	}
 
-	private const double @double = 20.0;
+	internal const double @double = 20.0;
 
-	private const double double_0 = 50.0;
+	internal const double double_0 = 50.0;
 
-	private const long @long = 10000L;
+	internal const long @long = 10000L;
 
-	private const int @int = 6;
+	internal const int @int = 6;
 
-	private const long long_0 = 10000L;
+	internal const long long_0 = 10000L;
 
-	private const int int_0 = 8;
+	internal const int int_0 = 8;
 
 	[ThreadStatic]
-	private static Class920? class920;
+	internal static Class920? class920;
 
 	public static long smethod_4231()
 	{
@@ -307,7 +307,7 @@ internal static class Class919
 		Console.WriteLine(stringBuilder.ToString());
 	}
 
-	private static void smethod_4237(Class920 P_0, string P_1, long P_2)
+	internal static void smethod_4237(Class920 P_0, string P_1, long P_2)
 	{
 		long tickCount = Environment.TickCount64;
 		if (P_0.long_7 == 0L)
@@ -425,12 +425,12 @@ internal static class Class919
 		P_0.long_7 = tickCount;
 	}
 
-	private static uint smethod_4238()
+	internal static uint smethod_4238()
 	{
 		try
 		{
 			Struct391 @struct;
-			return smethod_4239(Class937.smethod_4405(), out @struct, (uint)Marshal.SizeOf<Struct391>()) ? @struct.uint_0 : 0u;
+			return smethod_4239(ProcessManager.smethod_4405(), out @struct, (uint)Marshal.SizeOf<Struct391>()) ? @struct.uint_0 : 0u;
 		}
 		catch
 		{
@@ -440,5 +440,5 @@ internal static class Class919
 
 	[DllImport("kernel32.dll", EntryPoint = "K32GetProcessMemoryInfo")]
 	[return: MarshalAs(UnmanagedType.Bool)]
-	private static extern bool smethod_4239(nint P_0, out Struct391 P_1, uint P_2);
+	internal static extern bool smethod_4239(nint P_0, out Struct391 P_1, uint P_2);
 }

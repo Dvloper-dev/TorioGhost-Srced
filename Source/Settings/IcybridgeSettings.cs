@@ -5,29 +5,29 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("icybridge")]
-internal sealed class Class357 : Class1029
+[SettingCategoryAttribute("icybridge")]
+internal sealed class Class357 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class357 class357 = new Class357();
+	internal static readonly Class357 class357 = new Class357();
 
 	public const int @int = 0;
 
 	public const int int_0 = 1;
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_308();
+	internal string @string = StringDecryptor.Decode_308();
 
 	[CompilerGenerated]
-	private int int_1;
+	internal int int_1;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1041("mode", "Mode", new string[] { "Camera", "Silent" }, 806, Values = new string[] { "camera", "silent" })]
+	[SettingChoice("mode", "Mode", new string[] { "Camera", "Silent" }, 806, Values = new string[] { "camera", "silent" })]
 	public string property_101
 	{
 		[CompilerGenerated]
@@ -38,11 +38,11 @@ internal sealed class Class357 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1041("facing", "Facing", new string[] { "Forward", "Backward" }, 811)]
+	[SettingChoice("facing", "Facing", new string[] { "Forward", "Backward" }, 811)]
 	public int property_102
 	{
 		[CompilerGenerated]
@@ -53,11 +53,11 @@ internal sealed class Class357 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_1 = num;
+			int_1 = value;
 		}
 	}
 
-	[Class1038("auto_switch", "Auto Block Switch", 815)]
+	[SettingEnum("auto_switch", "Auto Block Switch", 815)]
 	public bool property_103
 	{
 		[CompilerGenerated]
@@ -68,12 +68,12 @@ internal sealed class Class357 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("switch_back", "Switch Back", 818)]
-	[Class1050("auto_switch", new object[] { true })]
+	[SettingEnum("switch_back", "Switch Back", 818)]
+	[SettingValues("auto_switch", new object[] { true })]
 	public bool property_104
 	{
 		[CompilerGenerated]
@@ -84,7 +84,7 @@ internal sealed class Class357 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

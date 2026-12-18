@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoBow : Class959
+internal sealed class AutoBow : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoBow class414 = new AutoBow();
+	internal static readonly AutoBow class414 = new AutoBow();
 
 	[SpecialName]
 	[CompilerGenerated]

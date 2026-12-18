@@ -15,7 +15,7 @@ internal static class Class415
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class416
+	internal sealed class Class416
 	{
 		public static readonly Class416 class416 = new Class416();
 
@@ -34,27 +34,27 @@ internal static class Class415
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static string @string = StringDecryptor.Decode_1183();
+	internal static string @string = StringDecryptor.Decode_1183();
 
-	private static int @int = 150;
+	internal static int @int = 150;
 
-	private static int int_0 = 650;
+	internal static int int_0 = 650;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private const int int_1 = 150;
+	internal const int int_1 = 150;
 
-	private const int int_2 = 60;
+	internal const int int_2 = 60;
 
-	private const int int_3 = 70;
+	internal const int int_3 = 70;
 
-	private static int int_4 = 0;
+	internal static int int_4 = 0;
 
 	public static void smethod_1995(bool P_0, string P_1, int P_2, int P_3, bool P_4 = true)
 	{
@@ -68,7 +68,7 @@ internal static class Class415
 		}
 		if (P_0)
 		{
-			Class988 @class = Class988.smethod_4625();
+			ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
 			string text = StringDecryptor.Decode_1184();
 			DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(2, 1);
 			defaultInterpolatedStringHandler.AppendFormatted(@int);
@@ -84,8 +84,8 @@ internal static class Class415
 
 	public static void smethod_1996()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_1184());
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_1184(), @string, delegate
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_1184());
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_1184(), @string, delegate
 		{
 			smethod_1999();
 		}));
@@ -93,12 +93,12 @@ internal static class Class415
 
 	public static void smethod_1997()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_1184());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_1184());
 		cancellationTokenSource?.Cancel();
 		cancellationTokenSource?.Dispose();
 		cancellationTokenSource = null;
 		Interlocked.Exchange(ref int_4, 0);
-		Class103.smethod_630(-1);
+		ClientCore.smethod_630(-1);
 	}
 
 	public static void smethod_1998(string P_0)
@@ -113,7 +113,7 @@ internal static class Class415
 		}
 	}
 
-	private static async Task smethod_1999()
+	internal static async Task smethod_1999()
 	{
 		if (Interlocked.CompareExchange(ref int_4, 1, 0) != 0)
 		{
@@ -137,16 +137,16 @@ internal static class Class415
 			Interlocked.Exchange(ref int_4, 0);
 			return;
 		}
-		if (!flag || Class896.sproperty_11.method_2210() || !Class900.sproperty_12.method_2244())
+		if (!flag || ThreadWorker.sproperty_11.method_2210() || !WindowManager.sproperty_12.method_2244())
 		{
 			Interlocked.Exchange(ref int_4, 0);
 			return;
 		}
 		CancellationToken cancellationToken = Class913.smethod_4218(ref cancellationTokenSource);
-		int num4 = Class103.smethod_969();
+		int num4 = ClientCore.smethod_969();
 		if (num4 < 0 || num4 > 8)
 		{
-			num4 = Class103.smethod_631();
+			num4 = ClientCore.smethod_631();
 		}
 		try
 		{
@@ -155,19 +155,19 @@ internal static class Class415
 			{
 				if (num4 != num3)
 				{
-					Class103.smethod_630(num3);
-					await Class856.smethod_4018((num3 + 1).ToString(), 12, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
+					ClientCore.smethod_630(num3);
+					await MemoryPool.smethod_4018((num3 + 1).ToString(), 12, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
 					long num5 = Environment.TickCount64 + 150;
 					while (true)
 					{
-						int num6 = Class103.smethod_969();
+						int num6 = ClientCore.smethod_969();
 						if (num6 < 0 || num6 == num3 || Environment.TickCount64 >= num5)
 						{
 							break;
 						}
 						await Task.Delay(5, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
 					}
-					int num7 = Class103.smethod_969();
+					int num7 = ClientCore.smethod_969();
 					if (num7 >= 0 && num7 != num3)
 					{
 						return;
@@ -208,30 +208,30 @@ internal static class Class415
 			{
 				if (flag2 && num4 >= 0 && num4 != num3)
 				{
-					Class103.smethod_630(num4);
-					await Class856.smethod_4018((num4 + 1).ToString(), 12, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
+					ClientCore.smethod_630(num4);
+					await MemoryPool.smethod_4018((num4 + 1).ToString(), 12, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
 					await Task.Delay(25, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
 				}
 			}
 			catch (Exception ex3)
 			{
-				Class918.smethod_4230(ex3, StringDecryptor.Decode_3609(), 194, StringDecryptor.Decode_3610());
+				MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3609(), 194, StringDecryptor.Decode_3610());
 			}
 			finally
 			{
-				Class103.smethod_630(-1);
+				ClientCore.smethod_630(-1);
 				Task.Delay(60).ContinueWith((Task P_0) => Interlocked.Exchange(ref int_4, 0));
 			}
 		}
 	}
 
-	private static async Task smethod_2000(int P_0, CancellationToken P_1)
+	internal static async Task smethod_2000(int P_0, CancellationToken P_1)
 	{
 		string text = Struct359.smethod_3927(StringDecryptor.Decode_85());
-		short num = (short)((!string.IsNullOrEmpty(text) && !text.Equals(StringDecryptor.Decode_966(), StringComparison.OrdinalIgnoreCase)) ? Class848.smethod_4012(text) : 0);
+		short num = (short)((!string.IsNullOrEmpty(text) && !text.Equals(StringDecryptor.Decode_966(), StringComparison.OrdinalIgnoreCase)) ? UtilityHelper.smethod_4012(text) : 0);
 		if (num == 0)
 		{
-			Class856.smethod_4015(8);
+			MemoryPool.smethod_4015(8);
 			try
 			{
 				await Task.Delay(P_0, P_1).ConfigureAwait(continueOnCapturedContext: false);
@@ -239,23 +239,23 @@ internal static class Class415
 			}
 			finally
 			{
-				Class856.smethod_4015(16);
+				MemoryPool.smethod_4015(16);
 			}
 		}
-		Class856.smethod_4017(num, true);
+		MemoryPool.smethod_4017(num, true);
 		try
 		{
 			await Task.Delay(P_0, P_1).ConfigureAwait(continueOnCapturedContext: false);
 		}
 		finally
 		{
-			Class856.smethod_4017(num, false);
+			MemoryPool.smethod_4017(num, false);
 		}
 	}
 
 	internal static void smethod_2001()
 	{
 		Class417 @class = Class417.smethod_2002();
-		smethod_1995(Class975.smethod_4609(StringDecryptor.Decode_100()), Class975.smethod_4610(StringDecryptor.Decode_1185()), @class.property_145, @class.property_146, @class.property_147);
+		smethod_1995(NotificationState.smethod_4609(StringDecryptor.Decode_100()), NotificationState.smethod_4610(StringDecryptor.Decode_1185()), @class.property_145, @class.property_146, @class.property_147);
 	}
 }

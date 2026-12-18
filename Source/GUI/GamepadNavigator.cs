@@ -11,27 +11,27 @@ namespace TorioClient.GUI;
 
 internal static class GamepadNavigator
 {
-	private const int TickMs = 8;
+	internal const int TickMs = 8;
 
-	private const int IdleMs = 50;
+	internal const int IdleMs = 50;
 
-	private const double CursorSpeed = 1.4;
+	internal const double CursorSpeed = 1.4;
 
-	private const double WheelPerSecond = 1400.0;
+	internal const double WheelPerSecond = 1400.0;
 
-	private const int WheelStep = 40;
+	internal const int WheelStep = 40;
 
-	private const float StickPush = 0.5f;
+	internal const float StickPush = 0.5f;
 
-	private const long RepeatDelayMs = 320L;
+	internal const long RepeatDelayMs = 320L;
 
-	private const long RepeatMs = 110L;
+	internal const long RepeatMs = 110L;
 
-	private const float AdjustDeadzone = 0.2f;
+	internal const float AdjustDeadzone = 0.2f;
 
-	private const double AdjustPerSecond = 0.9;
+	internal const double AdjustPerSecond = 0.9;
 
-	private static Thread? _thread;
+	internal static Thread? _thread;
 
 	public static void Start()
 	{
@@ -46,16 +46,16 @@ internal static class GamepadNavigator
 		}
 	}
 
-	private static bool GuiOpen()
+	internal static bool GuiOpen()
 	{
 		if (GuiOverlayManager.Instance.OverlayModeEnabled && GuiOverlayManager.Instance.OverlayShown)
 		{
-			return Class900.sproperty_12.method_2244();
+			return WindowManager.sproperty_12.method_2244();
 		}
 		return false;
 	}
 
-	private static void Loop()
+	internal static void Loop()
 	{
 		double num = 0.0;
 		double num2 = 0.0;
@@ -93,11 +93,11 @@ internal static class GamepadNavigator
 					{
 						if (flag)
 						{
-							Class856.smethod_4015(4);
+							MemoryPool.smethod_4015(4);
 						}
 						if (flag2)
 						{
-							Class856.smethod_4015(16);
+							MemoryPool.smethod_4015(16);
 						}
 						flag = (flag2 = false);
 						Class846.bool_0 = false;
@@ -107,8 +107,8 @@ internal static class GamepadNavigator
 					{
 						flag5 = false;
 					}
-					Class103.smethod_533(StringDecryptor.Decode_2042(), false);
-					Class103.smethod_534(StringDecryptor.Decode_2043(), flag5);
+					ClientCore.smethod_533(StringDecryptor.Decode_2042(), false);
+					ClientCore.smethod_534(StringDecryptor.Decode_2043(), flag5);
 					if (focusOn)
 					{
 						Ui(GamepadFocus.End);
@@ -137,7 +137,7 @@ internal static class GamepadNavigator
 					dir = Direction(item, item2);
 					num4 = (num5 = 4611686018427387903L);
 				}
-				Class103.smethod_533(StringDecryptor.Decode_2042(), true);
+				ClientCore.smethod_533(StringDecryptor.Decode_2042(), true);
 				if (isOpen && focusOn)
 				{
 					Ui(GamepadFocus.End);
@@ -154,9 +154,9 @@ internal static class GamepadNavigator
 				if (isOpen)
 				{
 					double num8 = Math.Sqrt(item3 * item3 + item4 * item4);
-					if (num8 > 0.0 && Class937.smethod_4326(out var @struct))
+					if (num8 > 0.0 && ProcessManager.smethod_4326(out var @struct))
 					{
-						double num9 = SystemParameters.PrimaryScreenHeight * ((double)Class900.sproperty_12.method_2252().DpiY / 96.0);
+						double num9 = SystemParameters.PrimaryScreenHeight * ((double)WindowManager.sproperty_12.method_2252().DpiY / 96.0);
 						double num10 = 1.4 * num9 * num8 * num8;
 						num += (double)item3 / num8 * num10 * num7;
 						num2 -= (double)item4 / num8 * num10 * num7;
@@ -166,7 +166,7 @@ internal static class GamepadNavigator
 						num2 -= (double)num12;
 						if (num11 != 0 || num12 != 0)
 						{
-							Class937.smethod_4314(@struct.@int + num11, @struct.int_0 + num12);
+							ProcessManager.smethod_4314(@struct.@int + num11, @struct.int_0 + num12);
 						}
 					}
 				}
@@ -226,7 +226,7 @@ internal static class GamepadNavigator
 					while (Math.Abs(num3) >= 40.0)
 					{
 						int num13 = Math.Sign(num3) * 40;
-						Class856.smethod_4016(num13);
+						MemoryPool.smethod_4016(num13);
 						num3 -= (double)num13;
 					}
 				}
@@ -313,13 +313,13 @@ internal static class GamepadNavigator
 					}
 					if (press)
 					{
-						Class856.smethod_4015(2);
+						MemoryPool.smethod_4015(2);
 						flag = true;
 					}
 				}
 				else if (!flag14 && flag)
 				{
-					Class856.smethod_4015(4);
+					MemoryPool.smethod_4015(4);
 					flag = false;
 				}
 				flag3 = flag14;
@@ -332,7 +332,7 @@ internal static class GamepadNavigator
 							GamepadFocus.CursorToCurrent();
 						});
 					}
-					Class856.smethod_4015(flag15 ? 8 : 16);
+					MemoryPool.smethod_4015(flag15 ? 8 : 16);
 					flag2 = flag15;
 				}
 				bool flag23 = !isListening && !flag22 && Class846.smethod_3974(StringDecryptor.Decode_2044());
@@ -364,7 +364,7 @@ internal static class GamepadNavigator
 		}
 	}
 
-	private static GamepadFocus.Dir? Direction(float lx, float ly)
+	internal static GamepadFocus.Dir? Direction(float lx, float ly)
 	{
 		if (Class846.smethod_3974(StringDecryptor.Decode_2051()))
 		{
@@ -393,7 +393,7 @@ internal static class GamepadNavigator
 		return (!(ly > 0f)) ? GamepadFocus.Dir.Down : GamepadFocus.Dir.Up;
 	}
 
-	private static void Ui(Action a)
+	internal static void Ui(Action a)
 	{
 		Dispatcher dispatcher = Application.Current?.Dispatcher;
 		if (dispatcher == null)
@@ -409,7 +409,7 @@ internal static class GamepadNavigator
 		}
 	}
 
-	private static void Close()
+	internal static void Close()
 	{
 		string guiKey = Class7.smethod_1()?.method_30(StringDecryptor.Decode_2053(), StringDecryptor.Decode_55()) ?? StringDecryptor.Decode_0();
 		Application.Current?.Dispatcher.BeginInvoke((Action)delegate

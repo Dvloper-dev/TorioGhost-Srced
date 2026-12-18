@@ -8,14 +8,14 @@ internal static class Class577
 {
 	public static bool smethod_2653(bool P_0)
 	{
-		return Class103.smethod_456(P_0);
+		return ClientCore.smethod_456(P_0);
 	}
 
 	internal static void smethod_2654()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
-			smethod_2653(Class975.smethod_4609(StringDecryptor.Decode_1405()));
+			smethod_2653(NotificationState.smethod_4609(StringDecryptor.Decode_1405()));
 		}
 	}
 }

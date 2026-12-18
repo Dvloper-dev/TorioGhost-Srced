@@ -9,21 +9,21 @@ namespace TorioClient.GUI.Overlay.Direct2D;
 
 internal sealed class GpuTrimmer
 {
-	private const long AfterReleaseMs = 1000L;
+	internal const long AfterReleaseMs = 1000L;
 
-	private const long MinIntervalMs = 5000L;
+	internal const long MinIntervalMs = 5000L;
 
-	private const long IdleIntervalMs = 30000L;
+	internal const long IdleIntervalMs = 30000L;
 
-	private static int _releases;
+	internal static int _releases;
 
-	private int _seen;
+	internal int _seen;
 
-	private long _seenAt;
+	internal long _seenAt;
 
-	private long _last = Environment.TickCount64;
+	internal long _last = Environment.TickCount64;
 
-	private bool _pending;
+	internal bool _pending;
 
 	public static void Released()
 	{
@@ -40,7 +40,7 @@ internal sealed class GpuTrimmer
 		int num = Volatile.Read(in _releases);
 		if (num != _seen)
 		{
-			_seen = num;
+			_seen = default!;
 			if (!_pending)
 			{
 				_pending = true;
@@ -60,7 +60,7 @@ internal sealed class GpuTrimmer
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2523(), 55, StringDecryptor.Decode_2524());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2523(), 55, StringDecryptor.Decode_2524());
 		}
 	}
 }

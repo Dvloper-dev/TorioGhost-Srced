@@ -18,45 +18,45 @@ namespace TorioClient.GUI.Hud;
 
 internal sealed class HudField : Grid
 {
-	private const double SnapPx = 6.0;
+	internal const double SnapPx = 6.0;
 
-	private readonly Grid _screen = new Grid
+	internal Grid _screen = new Grid
 	{
 		ClipToBounds = true
 	};
 
-	private readonly Image _picture = new Image
+	internal Image _picture = new Image
 	{
 		Stretch = Stretch.Fill,
 		Opacity = 0.65
 	};
 
-	private readonly Canvas _canvas = new Canvas
+	internal Canvas _canvas = new Canvas
 	{
 		Background = Brushes.Transparent
 	};
 
-	private readonly Line _guideV = Guide();
+	internal Line _guideV = Guide();
 
-	private readonly Line _guideH = Guide();
+	internal Line _guideH = Guide();
 
-	private readonly TextBlock _empty;
+	internal TextBlock _empty;
 
-	private readonly TextBlock _hint;
+	internal TextBlock _hint;
 
-	private readonly Grid _selectedBar = new Grid
+	internal Grid _selectedBar = new Grid
 	{
 		Visibility = Visibility.Collapsed
 	};
 
-	private readonly TextBlock _selectedName = new TextBlock
+	internal TextBlock _selectedName = new TextBlock
 	{
 		FontSize = 13.0,
 		FontWeight = FontWeights.SemiBold,
 		VerticalAlignment = VerticalAlignment.Center
 	};
 
-	private readonly TextBlock _sizeText = new TextBlock
+	internal TextBlock _sizeText = new TextBlock
 	{
 		FontSize = 12.0,
 		Width = 42.0,
@@ -64,7 +64,7 @@ internal sealed class HudField : Grid
 		VerticalAlignment = VerticalAlignment.Center
 	};
 
-	private readonly Slider _size = new Slider
+	internal Slider _size = new Slider
 	{
 		Minimum = 50.0,
 		Maximum = 300.0,
@@ -75,41 +75,41 @@ internal sealed class HudField : Grid
 		VerticalAlignment = VerticalAlignment.Center
 	};
 
-	private readonly WrapPanel _items = new WrapPanel();
+	internal WrapPanel _items = new WrapPanel();
 
-	private readonly ScrollViewer _itemsScroll;
+	internal ScrollViewer _itemsScroll;
 
-	private string _itemsKey = StringDecryptor.Decode_0();
+	internal string _itemsKey = StringDecryptor.Decode_0();
 
-	private readonly Dictionary<string, Border> _boxes = new Dictionary<string, Border>();
+	internal Dictionary<string, Border> _boxes = new Dictionary<string, Border>();
 
-	private readonly DispatcherTimer _timer;
+	internal DispatcherTimer _timer;
 
-	private double _w = 1920.0;
+	internal double _w = 1920.0;
 
-	private double _h = 1080.0;
+	internal double _h = 1080.0;
 
-	private double _k = 0.3;
+	internal double _k = 0.3;
 
-	private string? _selected;
+	internal string? _selected;
 
-	private string? _dragId;
+	internal string? _dragId;
 
-	private Point _dragMouse;
+	internal Point _dragMouse;
 
-	private Point _dragBox;
+	internal Point _dragBox;
 
-	private bool _moved;
+	internal bool _moved;
 
-	private bool _settingSize;
+	internal bool _settingSize;
 
-	private readonly Grid _area;
+	internal Grid _area;
 
-	private const double BoxLine = 1.2;
+	internal const double BoxLine = 1.2;
 
-	public bool IsOpen { get; private set; }
+	public bool IsOpen { get; internal set; }
 
-	public static bool AnyOpen { get; private set; }
+	public static bool AnyOpen { get; internal set; }
 
 	public event Action? CloseRequested;
 
@@ -281,7 +281,7 @@ internal sealed class HudField : Grid
 		};
 	}
 
-	private static Line Guide()
+	internal static Line Guide()
 	{
 		Line obj = new Line
 		{
@@ -319,7 +319,7 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private async Task LoadPictureAsync()
+	internal async Task LoadPictureAsync()
 	{
 		BitmapSource source = await Task.Run(() => GamePicture.Take(1456));
 		if (IsOpen)
@@ -328,18 +328,18 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private static Size GameSize()
+	internal static Size GameSize()
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			return new Size(1920.0, 1080.0);
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		return new Size((double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0), (double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0));
 	}
 
-	private void Fit(FrameworkElement area)
+	internal void Fit(FrameworkElement area)
 	{
 		if (IsOpen && !(area.ActualWidth < 50.0) && !(area.ActualHeight < 50.0))
 		{
@@ -353,7 +353,7 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private void Refresh()
+	internal void Refresh()
 	{
 		if (!IsOpen)
 		{
@@ -396,20 +396,20 @@ internal sealed class HudField : Grid
 		UpdateItems();
 	}
 
-	private static Size SizeOf(HudElement e)
+	internal static Size SizeOf(HudElement e)
 	{
 		Size size = e.GetSize();
 		return new Size(Math.Max(24.0, size.Width), Math.Max(16.0, size.Height));
 	}
 
-	private void Place(HudElement element, Border box)
+	internal void Place(HudElement element, Border box)
 	{
 		Size size = SizeOf(element);
 		Point point = HudLayout.TopLeft(element.Id, _w, _h, size);
 		SetBox(box, point.X, point.Y, size);
 	}
 
-	private void SetBox(Border box, double x, double y, Size size)
+	internal void SetBox(Border box, double x, double y, Size size)
 	{
 		Canvas.SetLeft(box, x * _k);
 		Canvas.SetTop(box, y * _k);
@@ -429,7 +429,7 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private Border MakeBox(HudElement element)
+	internal Border MakeBox(HudElement element)
 	{
 		string id = element.Id;
 		Border box = new Border
@@ -487,7 +487,7 @@ internal sealed class HudField : Grid
 		return box;
 	}
 
-	private static HudElement? Find(string? id)
+	internal static HudElement? Find(string? id)
 	{
 		if (id != null)
 		{
@@ -496,7 +496,7 @@ internal sealed class HudField : Grid
 		return null;
 	}
 
-	private void Select(string? id)
+	internal void Select(string? id)
 	{
 		if (_selected != null && _boxes.TryGetValue(_selected, out Border value))
 		{
@@ -520,7 +520,7 @@ internal sealed class HudField : Grid
 		UpdateItems();
 	}
 
-	private void ShowSize(string id)
+	internal void ShowSize(string id)
 	{
 		double value = HudLayout.GetScale(id) * 100.0;
 		_settingSize = true;
@@ -533,7 +533,7 @@ internal sealed class HudField : Grid
 		sizeText.Text = defaultInterpolatedStringHandler.ToStringAndClear();
 	}
 
-	private void Resize(double scale)
+	internal void Resize(double scale)
 	{
 		HudElement hudElement = Find(_selected);
 		if (hudElement != null)
@@ -553,14 +553,14 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private void ResetElement(string id)
+	internal void ResetElement(string id)
 	{
 		HudLayout.Reset(id);
 		ShowSize(id);
 		Refresh();
 	}
 
-	private void OnMove(object sender, MouseEventArgs e)
+	internal void OnMove(object sender, MouseEventArgs e)
 	{
 		HudElement hudElement = Find(_dragId);
 		if (hudElement != null && _boxes.TryGetValue(hudElement.Id, out Border value))
@@ -587,7 +587,7 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private double Snap(double at, double length, double full, double margin, ref double? guide)
+	internal double Snap(double at, double length, double full, double margin, ref double? guide)
 	{
 		double num = 6.0 / _k;
 		if (Math.Abs(at - margin) <= num)
@@ -610,7 +610,7 @@ internal sealed class HudField : Grid
 		return at;
 	}
 
-	private void ShowGuide(Line line, double? at, bool vertical)
+	internal void ShowGuide(Line line, double? at, bool vertical)
 	{
 		line.Visibility = ((!at.HasValue) ? Visibility.Collapsed : Visibility.Visible);
 		if (at.HasValue)
@@ -632,7 +632,7 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private void EndDrag()
+	internal void EndDrag()
 	{
 		string dragId = _dragId;
 		if (dragId != null)
@@ -653,7 +653,7 @@ internal sealed class HudField : Grid
 		}
 	}
 
-	private void UpdateItems()
+	internal void UpdateItems()
 	{
 		HudElement element = Find(_selected);
 		IReadOnlyList<(string, bool)> readOnlyList = element?.GetItems?.Invoke();
@@ -662,7 +662,7 @@ internal sealed class HudField : Grid
 		{
 			return;
 		}
-		_itemsKey = text;
+		_itemsKey = default!;
 		_items.Children.Clear();
 		_itemsScroll.Visibility = ((readOnlyList == null || readOnlyList.Count <= 0) ? Visibility.Collapsed : Visibility.Visible);
 		if (readOnlyList == null)

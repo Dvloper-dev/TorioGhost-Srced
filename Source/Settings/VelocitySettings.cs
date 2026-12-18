@@ -5,35 +5,35 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("velocity")]
-internal sealed class Class388 : Class1029
+[SettingCategoryAttribute("velocity")]
+internal sealed class Class388 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class388 class388 = new Class388();
+	internal static readonly Class388 class388 = new Class388();
 
-	private const double @double = 50.0;
+	internal const double @double = 50.0;
 
-	private const double double_0 = 5000.0;
-
-	[CompilerGenerated]
-	private int @int;
+	internal const double double_0 = 5000.0;
 
 	[CompilerGenerated]
-	private double double_1 = 0.99;
+	internal int @int;
 
 	[CompilerGenerated]
-	private double double_2 = 0.98;
+	internal double double_1 = 0.99;
 
 	[CompilerGenerated]
-	private double double_3 = 1.5;
+	internal double double_2 = 0.98;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(150.0, 150.0);
+	internal double double_3 = 1.5;
 
 	[CompilerGenerated]
-	private int int_0 = 100;
+	internal Struct444 struct444 = new Struct444(150.0, 150.0);
 
-	[Class1041("mode", "Mode", new string[] { "Normal", "Timer", "Delay" }, 315)]
+	[CompilerGenerated]
+	internal int int_0 = 100;
+
+	[SettingChoice("mode", "Mode", new string[] { "Normal", "Timer", "Delay" }, 315)]
 	public int property_114
 	{
 		[CompilerGenerated]
@@ -44,12 +44,12 @@ internal sealed class Class388 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("xz", "Horizontal", 0.0, 1.0, 319, Step = 0.01, Scale = 100.0, Unit = "%")]
-	[Class1050("mode", new object[] { 0 })]
+	[SettingRange("xz", "Horizontal", 0.0, 1.0, 319, Step = 0.01, Scale = 100.0, Unit = "%")]
+	[SettingValues("mode", new object[] { 0 })]
 	public double property_115
 	{
 		[CompilerGenerated]
@@ -60,12 +60,12 @@ internal sealed class Class388 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
-	[Class1039("y", "Vertical", 0.0, 1.0, 322, Step = 0.01, Scale = 100.0, Unit = "%")]
-	[Class1050("mode", new object[] { 0 })]
+	[SettingRange("y", "Vertical", 0.0, 1.0, 322, Step = 0.01, Scale = 100.0, Unit = "%")]
+	[SettingValues("mode", new object[] { 0 })]
 	public double property_116
 	{
 		[CompilerGenerated]
@@ -76,12 +76,12 @@ internal sealed class Class388 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_2 = num;
+			double_2 = value;
 		}
 	}
 
-	[Class1039("knockback_tick_multiplier", "Tick Speed", 0.1, 3.0, 326, Step = 0.1, Format = "F1", Unit = "x")]
-	[Class1050("mode", new object[] { 1 })]
+	[SettingRange("knockback_tick_multiplier", "Tick Speed", 0.1, 3.0, 326, Step = 0.1, Format = "F1", Unit = "x")]
+	[SettingValues("mode", new object[] { 1 })]
 	public double property_117
 	{
 		[CompilerGenerated]
@@ -92,12 +92,12 @@ internal sealed class Class388 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_3 = num;
+			double_3 = value;
 		}
 	}
 
-	[Class1045("delay_min_ms", "delay_max_ms", "Delay", 50.0, 5000.0, 330, Unit = " ms")]
-	[Class1050("mode", new object[] { 2 })]
+	[SettingRange3("delay_min_ms", "delay_max_ms", "Delay", 50.0, 5000.0, 330, Unit = " ms")]
+	[SettingValues("mode", new object[] { 2 })]
 	public Struct444 property_118
 	{
 		[CompilerGenerated]
@@ -108,12 +108,12 @@ internal sealed class Class388 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1039("delay_chance", "Chance", 0.0, 100.0, 333, Unit = "%")]
-	[Class1050("mode", new object[] { 2 })]
+	[SettingRange("delay_chance", "Chance", 0.0, 100.0, 333, Unit = "%")]
+	[SettingValues("mode", new object[] { 2 })]
 	public int property_119
 	{
 		[CompilerGenerated]
@@ -124,7 +124,7 @@ internal sealed class Class388 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 

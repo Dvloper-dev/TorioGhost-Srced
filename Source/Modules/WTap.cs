@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class WTap : Class959
+internal sealed class WTap : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly WTap class389 = new WTap();
+	internal static readonly WTap class389 = new WTap();
 
 	[SpecialName]
 	[CompilerGenerated]

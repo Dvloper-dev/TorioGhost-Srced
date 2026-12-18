@@ -4,22 +4,22 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("potcounter")]
-internal sealed class Class815 : Class1029
+[SettingCategoryAttribute("potcounter")]
+internal sealed class Class815 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class815 class815 = new Class815();
+	internal static readonly Class815 class815 = new Class815();
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private double @double = 5.0;
+	internal double @double = 5.0;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
-	[Class1041("mode", "Mode", new string[] { "Potion", "Soup" }, 158)]
+	[SettingChoice("mode", "Mode", new string[] { "Potion", "Soup" }, 158)]
 	public int property_401
 	{
 		[CompilerGenerated]
@@ -30,11 +30,11 @@ internal sealed class Class815 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("low_count", "Low Count Warning", 0.0, 20.0, 162)]
+	[SettingRange("low_count", "Low Count Warning", 0.0, 20.0, 162)]
 	public double property_402
 	{
 		[CompilerGenerated]
@@ -45,11 +45,11 @@ internal sealed class Class815 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("hide_empty", "Hide When Empty", 165)]
+	[SettingEnum("hide_empty", "Hide When Empty", 165)]
 	public bool property_403
 	{
 		[CompilerGenerated]
@@ -60,7 +60,7 @@ internal sealed class Class815 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

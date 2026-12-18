@@ -8,7 +8,7 @@ namespace ns1;
 
 internal sealed class Class510
 {
-	private sealed class Class511
+	internal sealed class Class511
 	{
 		public Struct209 struct209;
 
@@ -23,49 +23,49 @@ internal sealed class Class510
 		public Enum17 enum17;
 	}
 
-	private const long @long = 30000L;
+	internal const long @long = 30000L;
 
-	private const long long_0 = 2500L;
+	internal const long long_0 = 2500L;
 
-	private const float @float = 15f;
+	internal const float @float = 15f;
 
-	private const int @int = 2;
+	internal const int @int = 2;
 
-	private const int int_0 = 3;
+	internal const int int_0 = 3;
 
-	private const int int_1 = 2;
+	internal const int int_1 = 2;
 
-	private const long long_1 = 2000L;
+	internal const long long_1 = 2000L;
 
-	private const int int_2 = 2;
+	internal const int int_2 = 2;
 
-	private readonly Dictionary<nint, Class511> dictionary_2 = new Dictionary<nint, Class511>();
+	internal Dictionary<nint, Class511> dictionary_2 = new Dictionary<nint, Class511>();
 
-	private readonly HashSet<Enum17> hashSet_1 = new HashSet<Enum17>();
+	internal HashSet<Enum17> hashSet_1 = new HashSet<Enum17>();
 
-	private readonly HashSet<Enum17> hashSet_1_0 = new HashSet<Enum17>();
+	internal HashSet<Enum17> hashSet_1_0 = new HashSet<Enum17>();
 
-	private readonly HashSet<string> hashSet_1_1 = new HashSet<string>();
+	internal HashSet<string> hashSet_1_1 = new HashSet<string>();
 
-	private Struct209 struct209;
+	internal Struct209 struct209;
 
-	private long long_2;
+	internal long long_2;
 
-	private Enum17 enum17;
+	internal Enum17 enum17;
 
-	private bool? nullable_1;
+	internal bool? nullable_1;
 
-	private bool? nullable_1_0;
+	internal bool? nullable_1_0;
 
-	private long long_3 = -4611686018427387904L;
+	internal long long_3 = -4611686018427387904L;
 
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	private long long_4 = -4611686018427387904L;
+	internal long long_4 = -4611686018427387904L;
 
-	private readonly Dictionary<nint, Enum17> dictionary_2_0 = new Dictionary<nint, Enum17>();
+	internal Dictionary<nint, Enum17> dictionary_2_0 = new Dictionary<nint, Enum17>();
 
-	private readonly HashSet<nint> hashSet_1_2 = new HashSet<nint>();
+	internal HashSet<nint> hashSet_1_2 = new HashSet<nint>();
 
 	[SpecialName]
 	public Enum17 method_1357()
@@ -91,7 +91,7 @@ internal sealed class Class510
 		method_1360();
 	}
 
-	private void method_1360()
+	internal void method_1360()
 	{
 		enum17 = Enum17.enum17;
 		dictionary_2_0.Clear();
@@ -124,15 +124,15 @@ internal sealed class Class510
 		{
 			@struct = P_0;
 			@struct.method_1343(null);
-			P_0 = @struct;
+			P_0 = default!;
 			@struct = struct209;
 			@struct.method_1343(null);
-			struct209 = @struct;
+			struct209 = default!;
 			foreach (Class511 value3 in dictionary_2.Values)
 			{
 				@struct = value3.struct209;
 				@struct.method_1343(null);
-				value3.struct209 = @struct;
+				value3.struct209 = default!;
 			}
 		}
 		Enum17 @enum = struct209.method_1354()?.method_1336() ?? Enum17.enum17;
@@ -160,7 +160,7 @@ internal sealed class Class510
 		{
 			item2.Deconstruct(out var key, out @struct);
 			nint num = key;
-			Struct209 struct3 = @struct;
+			Struct209 struct3 = default!;
 			Struct209 obj;
 			if (hashSet_1_1.Count <= 1)
 			{
@@ -170,7 +170,7 @@ internal sealed class Class510
 			{
 				@struct = struct3;
 				@struct.method_1343(null);
-				obj = @struct;
+				obj = default!;
 			}
 			Struct209 struct4 = smethod_2310(obj);
 			if (!dictionary_2.TryGetValue(num, out Class511 value))
@@ -216,7 +216,7 @@ internal sealed class Class510
 		}
 	}
 
-	private void method_1362(Struct209 P_0, IReadOnlyDictionary<nint, Struct209> P_1, long P_2)
+	internal void method_1362(Struct209 P_0, IReadOnlyDictionary<nint, Struct209> P_1, long P_2)
 	{
 		if (P_0.method_1350() && nullable_1 == false)
 		{
@@ -304,7 +304,7 @@ internal sealed class Class510
 		return value.struct209.method_1354()?.method_1336() ?? Enum17.enum17;
 	}
 
-	private void method_1365(Struct209 P_0)
+	internal void method_1365(Struct209 P_0)
 	{
 		if (@bool)
 		{
@@ -323,7 +323,7 @@ internal sealed class Class510
 		}
 	}
 
-	private static Struct209 smethod_2310(Struct209 P_0)
+	internal static Struct209 smethod_2310(Struct209 P_0)
 	{
 		Struct208? @struct = P_0.method_1344();
 		if (@struct.HasValue)
@@ -341,7 +341,7 @@ internal sealed class Class510
 		return P_0;
 	}
 
-	private void method_1366(Struct209 P_0)
+	internal void method_1366(Struct209 P_0)
 	{
 		if (P_0.method_1342().HasValue && P_0.method_1346().Length > 0)
 		{
@@ -349,7 +349,7 @@ internal sealed class Class510
 		}
 	}
 
-	private static Struct209 smethod_2311(Struct209 P_0, Struct209 P_1, ref long P_2, long P_3)
+	internal static Struct209 smethod_2311(Struct209 P_0, Struct209 P_1, ref long P_2, long P_3)
 	{
 		Struct208? @struct = P_1.method_1344() ?? P_0.method_1344();
 		if (P_1.method_1340().HasValue || P_1.method_1342().HasValue)
@@ -667,7 +667,7 @@ internal sealed class Class510
 		return flag;
 	}
 
-	private static char? smethod_2317(string P_0, string P_1)
+	internal static char? smethod_2317(string P_0, string P_1)
 	{
 		if (P_0.Length == 0 || P_1.Length == 0)
 		{
@@ -708,7 +708,7 @@ internal sealed class Class510
 		return null;
 	}
 
-	private static Enum17 smethod_2318(char P_0)
+	internal static Enum17 smethod_2318(char P_0)
 	{
 		switch (P_0)
 		{

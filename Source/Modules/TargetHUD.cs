@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class TargetHUD : Class959
+internal sealed class TargetHUD : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly TargetHUD class819 = new TargetHUD();
+	internal static readonly TargetHUD class819 = new TargetHUD();
 
 	[SpecialName]
 	[CompilerGenerated]

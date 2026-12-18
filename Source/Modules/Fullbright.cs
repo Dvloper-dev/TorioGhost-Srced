@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class Fullbright : Class959
+internal sealed class Fullbright : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Fullbright class738 = new Fullbright();
+	internal static readonly Fullbright class738 = new Fullbright();
 
 	[SpecialName]
 	[CompilerGenerated]

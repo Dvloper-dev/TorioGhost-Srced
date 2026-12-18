@@ -5,25 +5,25 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("autototem")]
-internal sealed class Class459 : Class1029
+[SettingCategoryAttribute("autototem")]
+internal sealed class Class459 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class459 class459 = new Class459();
+	internal static readonly Class459 class459 = new Class459();
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(10.0, 30.0);
+	internal Struct444 struct444 = new Struct444(10.0, 30.0);
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
-	[Class1045("delay_min", "delay_max", "Delay", 0.0, 300.0, 308, Unit = " ms")]
+	[SettingRange3("delay_min", "delay_max", "Delay", 0.0, 300.0, 308, Unit = " ms")]
 	public Struct444 property_196
 	{
 		[CompilerGenerated]
@@ -34,11 +34,11 @@ internal sealed class Class459 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1038("count_notify", "Count Alert", 311)]
+	[SettingEnum("count_notify", "Count Alert", 311)]
 	public bool property_197
 	{
 		[CompilerGenerated]
@@ -49,11 +49,11 @@ internal sealed class Class459 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("inventory_only", "Inventory Only", 314)]
+	[SettingEnum("inventory_only", "Inventory Only", 314)]
 	public bool property_198
 	{
 		[CompilerGenerated]
@@ -64,11 +64,11 @@ internal sealed class Class459 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("keep_hotbar", "Keep Hotbar Totems", 317)]
+	[SettingEnum("keep_hotbar", "Keep Hotbar Totems", 317)]
 	public bool property_199
 	{
 		[CompilerGenerated]
@@ -79,7 +79,7 @@ internal sealed class Class459 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 

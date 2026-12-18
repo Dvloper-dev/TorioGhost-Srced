@@ -14,11 +14,11 @@ internal sealed class Class338
 
 	public const int int_0 = 320;
 
-	private readonly Func<List<Struct125>, Dictionary<Struct125, Enum48>> func_2;
+	internal Func<List<Struct125>, Dictionary<Struct125, Enum48>> func_2;
 
-	private readonly Dictionary<Struct125, Enum48> dictionary_2;
+	internal Dictionary<Struct125, Enum48> dictionary_2;
 
-	private readonly Dictionary<Struct125, Enum48> dictionary_2_0;
+	internal Dictionary<Struct125, Enum48> dictionary_2_0;
 
 	public int int_1;
 

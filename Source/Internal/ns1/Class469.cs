@@ -15,7 +15,7 @@ internal static class Class469
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class470
+	internal sealed class Class470
 	{
 		public static readonly Class470 class470 = new Class470();
 
@@ -27,41 +27,41 @@ internal static class Class469
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static bool bool_5;
+	internal static bool bool_5;
 
-	private static readonly bool[] array = new bool[9];
+	internal static readonly bool[] array = new bool[9];
 
-	private static bool bool_6;
+	internal static bool bool_6;
 
-	private static readonly bool[] array_0 = new bool[9];
+	internal static readonly bool[] array_0 = new bool[9];
 
-	private static bool bool_7;
+	internal static bool bool_7;
 
-	private static string[] array_1 = Array.Empty<string>();
+	internal static string[] array_1 = Array.Empty<string>();
 
-	private static bool bool_8;
+	internal static bool bool_8;
 
-	private static string[] array_2 = Array.Empty<string>();
+	internal static string[] array_2 = Array.Empty<string>();
 
-	private static bool bool_9 = true;
+	internal static bool bool_9 = true;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static Task? task;
+	internal static Task? task;
 
 	[SpecialName]
 	public static bool smethod_2198()
@@ -154,7 +154,7 @@ internal static class Class469
 		smethod_2201();
 	}
 
-	private static async Task smethod_2203(CancellationToken P_0)
+	internal static async Task smethod_2203(CancellationToken P_0)
 	{
 		bool flag = false;
 		bool flag2 = false;
@@ -195,20 +195,20 @@ internal static class Class469
 				}
 				bool flag13 = Class874.smethod_4077();
 				bool flag14 = Class874.smethod_4079();
-				bool flag15 = GuiOverlayManager.Instance.OverlayShown || (flag5 && Class896.sproperty_11.method_2210());
+				bool flag15 = GuiOverlayManager.Instance.OverlayShown || (flag5 && ThreadWorker.sproperty_11.method_2210());
 				bool flag16 = Class891.smethod_4185().method_2185();
-				string text = Class103.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
+				string text = ClientCore.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
 				bool flag17 = Class884.smethod_4139(text);
-				bool flag18 = Class103.smethod_573() && Class103.smethod_586() && flag17;
+				bool flag18 = ClientCore.smethod_573() && ClientCore.smethod_586() && flag17;
 				bool flag19 = flag6 && !flag16 && (flag7 || !text.Contains(StringDecryptor.Decode_578())) && (flag18 || (Class894.smethod_4187().method_2197() && Class894.smethod_4187().method_2198()));
-				bool flag20 = Class900.sproperty_12.method_2244();
+				bool flag20 = WindowManager.sproperty_12.method_2244();
 				bool num = Class884.smethod_4138(text);
 				bool flag21 = Class884.smethod_4135(flag10, allowedItems);
 				bool flag22 = !num && Class884.smethod_4135(flag11, allowedItems2);
 				bool flag23 = flag3 && flag20 && !flag15 && !flag19 && flag21;
 				if (flag23 && flag8)
 				{
-					int num2 = Class103.smethod_969();
+					int num2 = ClientCore.smethod_969();
 					if (num2 >= 0 && num2 < array.Length && !array[num2])
 					{
 						flag23 = false;
@@ -217,7 +217,7 @@ internal static class Class469
 				bool flag24 = flag4 && flag20 && !flag15 && !flag19 && flag22;
 				if (flag24 && flag9)
 				{
-					int num3 = Class103.smethod_969();
+					int num3 = ClientCore.smethod_969();
 					if (num3 >= 0 && num3 < array2.Length && !array2[num3])
 					{
 						flag24 = false;
@@ -226,13 +226,13 @@ internal static class Class469
 				if (flag23 && flag13 && !flag)
 				{
 					await Task.Delay(25, P_0);
-					Class856.smethod_4015(4);
+					MemoryPool.smethod_4015(4);
 					await Task.Delay(20, P_0);
-					Class856.smethod_4015(2);
+					MemoryPool.smethod_4015(2);
 					await Task.Delay(20, P_0);
 					if (!Class874.smethod_4077())
 					{
-						Class856.smethod_4015(4);
+						MemoryPool.smethod_4015(4);
 					}
 				}
 				if (!(flag24 && flag14) || flag2)
@@ -243,25 +243,25 @@ internal static class Class469
 				if (!(flag12 && flag25))
 				{
 					await Task.Delay(25, P_0);
-					Class856.smethod_4015(16);
+					MemoryPool.smethod_4015(16);
 					await Task.Delay(20, P_0);
-					Class856.smethod_4015(8);
+					MemoryPool.smethod_4015(8);
 					await Task.Delay(20, P_0);
 					if (!Class874.smethod_4079())
 					{
-						Class856.smethod_4015(16);
+						MemoryPool.smethod_4015(16);
 					}
 					goto IL_06e5;
 				}
 				await Task.Delay(20, P_0);
-				Class856.smethod_4015(16);
+				MemoryPool.smethod_4015(16);
 				await Task.Delay(25, P_0);
-				Class856.smethod_4015(8);
+				MemoryPool.smethod_4015(8);
 				while (Class874.smethod_4079() && !P_0.IsCancellationRequested)
 				{
 					await Task.Delay(10, P_0);
 				}
-				Class856.smethod_4015(16);
+				MemoryPool.smethod_4015(16);
 				flag2 = false;
 				goto end_IL_005d;
 				IL_06e5:
@@ -283,6 +283,6 @@ internal static class Class469
 
 	internal static void smethod_2204()
 	{
-		smethod_2199(Class975.smethod_4609(StringDecryptor.Decode_266()));
+		smethod_2199(NotificationState.smethod_4609(StringDecryptor.Decode_266()));
 	}
 }

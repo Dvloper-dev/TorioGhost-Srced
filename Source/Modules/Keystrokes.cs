@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class Keystrokes : Class959
+internal sealed class Keystrokes : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Keystrokes class767 = new Keystrokes();
+	internal static readonly Keystrokes class767 = new Keystrokes();
 
 	[SpecialName]
 	[CompilerGenerated]

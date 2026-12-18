@@ -22,7 +22,7 @@ namespace TorioClient.GUI.Overlay.Direct2D;
 
 internal static class InGameWindows
 {
-	private struct UpdateInfo
+	internal struct UpdateInfo
 	{
 		public int Size;
 
@@ -45,7 +45,7 @@ internal static class InGameWindows
 		public unsafe int* Dirty;
 	}
 
-	private sealed class Layered
+	internal sealed class Layered
 	{
 		public nint Hwnd;
 
@@ -69,7 +69,7 @@ internal static class InGameWindows
 
 		public int Version;
 
-		public readonly object Gate = new object();
+		public object Gate = new object();
 
 		public byte Alpha = byte.MaxValue;
 
@@ -103,63 +103,63 @@ internal static class InGameWindows
 			}
 			if (Mask != IntPtr.Zero)
 			{
-				Class937.smethod_4383(Mask);
+				ProcessManager.smethod_4383(Mask);
 			}
 			Mask = (MaskDc = (MaskBits = IntPtr.Zero));
 		}
 	}
 
-	private const byte Hidden = 1;
+	internal const byte Hidden = 1;
 
-	private const uint UlwAlpha = 2u;
+	internal const uint UlwAlpha = 2u;
 
-	private const uint GaRootOwner = 3u;
+	internal const uint GaRootOwner = 3u;
 
-	private const uint GwHwndNext = 2u;
+	internal const uint GwHwndNext = 2u;
 
-	private const int GuiFadeMs = 600;
+	internal const int GuiFadeMs = 600;
 
-	private const int RefreshMs = 200;
+	internal const int RefreshMs = 200;
 
-	private const int StuckMs = 1000;
+	internal const int StuckMs = 1000;
 
-	private const int AskMs = 100;
+	internal const int AskMs = 100;
 
-	private const int ReleaseMs = 3000;
+	internal const int ReleaseMs = 3000;
 
-	private const int MaxFailures = 3;
+	internal const int MaxFailures = 3;
 
-	private static readonly ConcurrentDictionary<nint, Layered> _windows = new ConcurrentDictionary<nint, Layered>();
+	internal static readonly ConcurrentDictionary<nint, Layered> _windows = new ConcurrentDictionary<nint, Layered>();
 
-	private static readonly object _gpu = new object();
+	internal static readonly object _gpu = new object();
 
-	private static ID3D11Device? _d3d;
+	internal static ID3D11Device? _d3d;
 
-	private static ID3D11DeviceContext? _d3dContext;
+	internal static ID3D11DeviceContext? _d3dContext;
 
-	private static ID2D1Factory1? _factory;
+	internal static ID2D1Factory1? _factory;
 
-	private static ID2D1Device? _d2dDevice;
+	internal static ID2D1Device? _d2dDevice;
 
-	private static ID2D1DeviceContext? _d2d;
+	internal static ID2D1DeviceContext? _d2d;
 
-	private static readonly AutoResetEvent _changed = new AutoResetEvent(initialState: false);
+	internal static readonly AutoResetEvent _changed = new AutoResetEvent(initialState: false);
 
-	private static readonly object _startLock = new object();
+	internal static readonly object _startLock = new object();
 
-	private static Thread? _thread;
+	internal static Thread? _thread;
 
-	private static volatile bool _active;
+	internal static volatile bool _active;
 
-	private static volatile nint _mainWindow;
+	internal static volatile nint _mainWindow;
 
-	private static long _guiShownAt = -600L;
+	internal static long _guiShownAt = -600L;
 
-	private static bool _hooked;
+	internal static bool _hooked;
 
-	private unsafe static delegate* unmanaged<nint, UpdateInfo*, int> _updateIndirect;
+	internal unsafe static delegate* unmanaged<nint, UpdateInfo*, int> _updateIndirect;
 
-	private unsafe static delegate* unmanaged<nint, nint, int*, int*, nint, int*, uint, uint*, uint, int> _update;
+	internal unsafe static delegate* unmanaged<nint, nint, int*, int*, nint, int*, uint, uint*, uint, int> _update;
 
 	public static bool Drawing => _active;
 
@@ -171,7 +171,7 @@ internal static class InGameWindows
 		}
 		try
 		{
-			nint num = Class937.smethod_4351(StringDecryptor.Decode_2536());
+			nint num = ProcessManager.smethod_4351(StringDecryptor.Decode_2536());
 			if (num == IntPtr.Zero)
 			{
 				num = NativeLibrary.Load(StringDecryptor.Decode_2536(), typeof(Visual).Assembly, null);
@@ -179,8 +179,8 @@ internal static class InGameWindows
 			nint handle = NativeLibrary.Load(StringDecryptor.Decode_2537());
 			_updateIndirect = (delegate* unmanaged<nint, UpdateInfo*, int>)NativeLibrary.GetExport(handle, StringDecryptor.Decode_2538());
 			_update = (delegate* unmanaged<nint, nint, int*, int*, nint, int*, uint, uint*, uint, int>)NativeLibrary.GetExport(handle, StringDecryptor.Decode_2539());
-			nint num2 = MakeLookup(NativeLibrary.GetExport(NativeLibrary.Load(StringDecryptor.Decode_2540()), StringDecryptor.Decode_2541()), (nint)_updateIndirect, (nint)(delegate*<nint, UpdateInfo*, int>)(&OnUpdateIndirect));
-			_hooked = num2 != IntPtr.Zero && (ReplaceImport(num, StringDecryptor.Decode_2541(), num2) & ReplaceImport(num, StringDecryptor.Decode_2539(), (nint)(delegate*<nint, nint, int*, int*, nint, int*, uint, uint*, uint, int>)(&OnUpdate)));
+;
+;
 			_ = _hooked;
 		}
 		catch (Exception)
@@ -188,7 +188,7 @@ internal static class InGameWindows
 		}
 	}
 
-	private unsafe static bool ReplaceImport(nint module, string name, nint to)
+	internal unsafe static bool ReplaceImport(nint module, string name, nint to)
 	{
 		int num = *(int*)(module + 60);
 		int num2 = *(int*)(module + num + 24 + 112 + 8);
@@ -221,7 +221,7 @@ internal static class InGameWindows
 		return false;
 	}
 
-	private static nint MakeLookup(nint getProcAddress, nint theirs, nint ours)
+	internal static nint MakeLookup(nint getProcAddress, nint theirs, nint ours)
 	{
 		byte[] array = new byte[46]
 		{
@@ -248,7 +248,7 @@ internal static class InGameWindows
 	}
 
 	[UnmanagedCallersOnly]
-	private unsafe static int OnUpdateIndirect(nint hwnd, UpdateInfo* info)
+	internal unsafe static int OnUpdateIndirect(nint hwnd, UpdateInfo* info)
 	{
 		if (info == null || info->Blend == null || (info->Flags & 2) == 0)
 		{
@@ -258,7 +258,7 @@ internal static class InGameWindows
 	}
 
 	[UnmanagedCallersOnly]
-	private unsafe static int OnUpdate(nint hwnd, nint dcDst, int* ptDst, int* size, nint dcSrc, int* ptSrc, uint key, uint* blend, uint flags)
+	internal unsafe static int OnUpdate(nint hwnd, nint dcDst, int* ptDst, int* size, nint dcSrc, int* ptSrc, uint key, uint* blend, uint flags)
 	{
 		if (blend == null || (flags & 2) == 0)
 		{
@@ -278,12 +278,12 @@ internal static class InGameWindows
 		});
 	}
 
-	private static uint WithAlpha(uint blend, byte alpha)
+	internal static uint WithAlpha(uint blend, byte alpha)
 	{
 		return (blend & 0xFF00FFFFu) | (uint)(alpha << 16);
 	}
 
-	private unsafe static int Give(nint hwnd, UpdateInfo info)
+	internal unsafe static int Give(nint hwnd, UpdateInfo info)
 	{
 		Layered orAdd = _windows.GetOrAdd(hwnd, (nint h) => new Layered
 		{
@@ -327,9 +327,9 @@ internal static class InGameWindows
 		}
 	}
 
-	private unsafe static bool InPlace(nint hwnd, int* at, int* size)
+	internal unsafe static bool InPlace(nint hwnd, int* at, int* size)
 	{
-		if (Class937.smethod_4297(hwnd, out var @struct) && (at == null || (*at == @struct.@int && at[1] == @struct.int_0)))
+		if (ProcessManager.smethod_4297(hwnd, out var @struct) && (at == null || (*at == @struct.@int && at[1] == @struct.int_0)))
 		{
 			if (size != null)
 			{
@@ -344,12 +344,12 @@ internal static class InGameWindows
 		return false;
 	}
 
-	private static bool TakesMouse(nint hwnd)
+	internal static bool TakesMouse(nint hwnd)
 	{
-		return ((ulong)Class937.smethod_4286(hwnd, -20) & 0x20uL) == 0;
+		return ((ulong)ProcessManager.smethod_4286(hwnd, -20) & 0x20uL) == 0;
 	}
 
-	private unsafe static bool Take(Layered w, nint dc, int* from, int* size, int* dirty)
+	internal unsafe static bool Take(Layered w, nint dc, int* from, int* size, int* dirty)
 	{
 		try
 		{
@@ -377,7 +377,7 @@ internal static class InGameWindows
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2542(), 249, StringDecryptor.Decode_2117());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2542(), 249, StringDecryptor.Decode_2117());
 			lock (_gpu)
 			{
 				w.Complete = false;
@@ -386,7 +386,7 @@ internal static class InGameWindows
 		}
 	}
 
-	private unsafe static bool Pixels(nint dc, out nint bits, out int width, out int height, out int stride)
+	internal unsafe static bool Pixels(nint dc, out nint bits, out int width, out int height, out int stride)
 	{
 		byte* ptr = stackalloc byte[104];
 		int num;
@@ -418,7 +418,7 @@ internal static class InGameWindows
 	}
 
 	[MethodImpl(MethodImplOptions.AggressiveOptimization)]
-	private unsafe static bool MakeMask(Layered w, nint dc, int* dirty, int* changed)
+	internal unsafe static bool MakeMask(Layered w, nint dc, int* dirty, int* changed)
 	{
 		ref int reference = ref *changed;
 		ref int reference2 = ref changed[1];
@@ -529,7 +529,7 @@ internal static class InGameWindows
 		return true;
 	}
 
-	private unsafe static void Store(Layered w, nint dc, int* size, int* dirty)
+	internal unsafe static void Store(Layered w, nint dc, int* size, int* dirty)
 	{
 		if (!Pixels(dc, out var bits, out var width, out var height, out var stride))
 		{
@@ -591,7 +591,7 @@ internal static class InGameWindows
 		w.Complete = true;
 	}
 
-	private unsafe static bool Grow(Layered w, nint bits, int stride, int l, int t, int r, int b)
+	internal unsafe static bool Grow(Layered w, nint bits, int stride, int l, int t, int r, int b)
 	{
 		int num = int.MaxValue;
 		int num2 = -1;
@@ -640,7 +640,7 @@ internal static class InGameWindows
 		w.Bitmap?.Dispose();
 		w.Bitmap = null;
 		w.Bitmap = _d2d.CreateBitmap(new SizeI(num3 - num, num4 - num2), IntPtr.Zero, 0u, new BitmapProperties1(new Vortice.DCommon.PixelFormat(Format.B8G8R8A8_UNorm, Vortice.DCommon.AlphaMode.Premultiplied), 96f, 96f, BitmapOptions.None));
-		int left = num;
+		int left = default!;
 		int top = num2;
 		int right = num3;
 		int bottom = num4;
@@ -651,9 +651,9 @@ internal static class InGameWindows
 		return true;
 	}
 
-	private static nint GetAncestorOrSelf(nint hwnd)
+	internal static nint GetAncestorOrSelf(nint hwnd)
 	{
-		nint num = Class937.smethod_4296(hwnd, 3u);
+		nint num = ProcessManager.smethod_4296(hwnd, 3u);
 		if (num == IntPtr.Zero)
 		{
 			return hwnd;
@@ -661,7 +661,7 @@ internal static class InGameWindows
 		return num;
 	}
 
-	private static bool BelongsInGame(Layered w)
+	internal static bool BelongsInGame(Layered w)
 	{
 		if (w.Root != _mainWindow)
 		{
@@ -709,7 +709,7 @@ internal static class InGameWindows
 		_changed.Set();
 	}
 
-	private static void Run()
+	internal static void Run()
 	{
 		InGameFrames frames = null;
 		List<(nint Hwnd, int X, int Y, int Version)> drawn = new List<(nint, int, int, int)>();
@@ -731,7 +731,7 @@ internal static class InGameWindows
 					Interlocked.Exchange(ref _guiShownAt, tickCount);
 				}
 				RemoveClosed();
-				(int, int, int, int)? tuple = (InGameOverlay.Use(1) ? Class900.sproperty_12.method_2245() : (((int, int, int, int)?)null));
+				(int, int, int, int)? tuple = (InGameOverlay.Use(1) ? WindowManager.sproperty_12.method_2245() : (((int, int, int, int)?)null));
 				if (!tuple.HasValue)
 				{
 					goto IL_00a9;
@@ -863,7 +863,7 @@ internal static class InGameWindows
 				}
 				catch (Exception ex2)
 				{
-					Class918.smethod_4230(ex2, StringDecryptor.Decode_2542(), 489, StringDecryptor.Decode_2504());
+					MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_2542(), 489, StringDecryptor.Decode_2504());
 				}
 				if (++num4 >= 3)
 				{
@@ -895,7 +895,7 @@ internal static class InGameWindows
 		}
 	}
 
-	private static bool Same(List<(nint, int, int, int)> a, List<(nint, int, int, int)> b)
+	internal static bool Same(List<(nint, int, int, int)> a, List<(nint, int, int, int)> b)
 	{
 		if (a.Count != b.Count)
 		{
@@ -913,13 +913,13 @@ internal static class InGameWindows
 		return true;
 	}
 
-	private static void FindShown(List<(Layered W, int X, int Y)> shown, (int Left, int Top, int Width, int Height) g, long tick)
+	internal static void FindShown(List<(Layered W, int X, int Y)> shown, (int Left, int Top, int Width, int Height) g, long tick)
 	{
 		shown.Clear();
 		int num = 0;
 		foreach (Layered value2 in _windows.Values)
 		{
-			if (Class937.smethod_4304(value2.Hwnd))
+			if (ProcessManager.smethod_4304(value2.Hwnd))
 			{
 				num++;
 			}
@@ -927,10 +927,10 @@ internal static class InGameWindows
 		nint num2 = GetTopWindow(IntPtr.Zero);
 		while (num2 != IntPtr.Zero && num > 0)
 		{
-			if (_windows.TryGetValue(num2, out Layered value) && Class937.smethod_4304(num2))
+			if (_windows.TryGetValue(num2, out Layered value) && ProcessManager.smethod_4304(num2))
 			{
 				num--;
-				if (BelongsInGame(value) && Class937.smethod_4297(num2, out var @struct))
+				if (BelongsInGame(value) && ProcessManager.smethod_4297(num2, out var @struct))
 				{
 					if (!value.Complete)
 					{
@@ -947,7 +947,7 @@ internal static class InGameWindows
 		shown.Reverse();
 	}
 
-	private static void Draw(ID2D1Bitmap1 target, List<(Layered W, int X, int Y)> shown)
+	internal static void Draw(ID2D1Bitmap1 target, List<(Layered W, int X, int Y)> shown)
 	{
 		lock (_gpu)
 		{
@@ -968,13 +968,13 @@ internal static class InGameWindows
 		}
 	}
 
-	private static void GiveBack()
+	internal static void GiveBack()
 	{
 		_active = false;
 		ApplyAlpha();
 	}
 
-	private unsafe static void ApplyAlpha()
+	internal unsafe static void ApplyAlpha()
 	{
 		foreach (Layered value in _windows.Values)
 		{
@@ -1025,7 +1025,7 @@ internal static class InGameWindows
 		}
 	}
 
-	private static void AskAgain(Layered w)
+	internal static void AskAgain(Layered w)
 	{
 		long tickCount = Environment.TickCount64;
 		if (tickCount - w.AskedAt >= 100)
@@ -1035,7 +1035,7 @@ internal static class InGameWindows
 		}
 	}
 
-	private static bool AllGivenBack()
+	internal static bool AllGivenBack()
 	{
 		foreach (Layered value in _windows.Values)
 		{
@@ -1047,14 +1047,14 @@ internal static class InGameWindows
 		return true;
 	}
 
-	private static void RemoveClosed()
+	internal static void RemoveClosed()
 	{
 		foreach (KeyValuePair<nint, Layered> window in _windows)
 		{
 			window.Deconstruct(out var key, out var value);
 			nint num = key;
 			Layered layered = value;
-			if (!Class937.smethod_4305(num))
+			if (!ProcessManager.smethod_4305(num))
 			{
 				if (!_windows.TryRemove(num, out value))
 				{
@@ -1069,7 +1069,7 @@ internal static class InGameWindows
 					}
 				}
 			}
-			else if (layered.Mask != IntPtr.Zero && !Class937.smethod_4304(num))
+			else if (layered.Mask != IntPtr.Zero && !ProcessManager.smethod_4304(num))
 			{
 				lock (layered.Gate)
 				{
@@ -1079,7 +1079,7 @@ internal static class InGameWindows
 		}
 	}
 
-	private static void MakeDevice()
+	internal static void MakeDevice()
 	{
 		D3D11.D3D11CreateDevice((IDXGIAdapter?)null, DriverType.Hardware, DeviceCreationFlags.BgraSupport, new Vortice.Direct3D.FeatureLevel[2]
 		{
@@ -1092,7 +1092,7 @@ internal static class InGameWindows
 		_d2d = _d2dDevice.CreateDeviceContext(DeviceContextOptions.None);
 	}
 
-	private static void ReleaseDevice()
+	internal static void ReleaseDevice()
 	{
 		foreach (Layered value in _windows.Values)
 		{
@@ -1111,35 +1111,35 @@ internal static class InGameWindows
 	}
 
 	[DllImport("kernel32.dll")]
-	private static extern nint VirtualAlloc(nint address, nuint size, uint type, uint protect);
+	internal static extern nint VirtualAlloc(nint address, nuint size, uint type, uint protect);
 
 	[DllImport("kernel32.dll")]
-	private static extern bool VirtualProtect(nint address, nuint size, uint protect, out uint old);
+	internal static extern bool VirtualProtect(nint address, nuint size, uint protect, out uint old);
 
 	[DllImport("gdi32.dll")]
-	private static extern nint GetCurrentObject(nint dc, uint type);
+	internal static extern nint GetCurrentObject(nint dc, uint type);
 
 	[DllImport("gdi32.dll")]
-	private unsafe static extern int GetObjectW(nint handle, int size, void* to);
+	internal unsafe static extern int GetObjectW(nint handle, int size, void* to);
 
 	[DllImport("gdi32.dll")]
-	private unsafe static extern nint CreateDIBSection(nint dc, int* info, uint usage, out nint bits, nint section, uint offset);
+	internal unsafe static extern nint CreateDIBSection(nint dc, int* info, uint usage, out nint bits, nint section, uint offset);
 
 	[DllImport("gdi32.dll")]
-	private static extern nint CreateCompatibleDC(nint dc);
+	internal static extern nint CreateCompatibleDC(nint dc);
 
 	[DllImport("gdi32.dll")]
-	private static extern bool DeleteDC(nint dc);
+	internal static extern bool DeleteDC(nint dc);
 
 	[DllImport("gdi32.dll")]
-	private static extern nint SelectObject(nint dc, nint handle);
+	internal static extern nint SelectObject(nint dc, nint handle);
 
 	[DllImport("user32.dll")]
-	private static extern nint GetTopWindow(nint parent);
+	internal static extern nint GetTopWindow(nint parent);
 
 	[DllImport("user32.dll")]
-	private static extern nint GetWindow(nint hwnd, uint command);
+	internal static extern nint GetWindow(nint hwnd, uint command);
 
 	[DllImport("user32.dll")]
-	private static extern bool InvalidateRect(nint hwnd, nint rect, bool erase);
+	internal static extern bool InvalidateRect(nint hwnd, nint rect, bool erase);
 }

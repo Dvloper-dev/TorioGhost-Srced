@@ -6,7 +6,7 @@ namespace ns3;
 
 internal static class Class864
 {
-	private const char @char = '|';
+	internal const char @char = '|';
 
 	public static bool smethod_4054(string? P_0)
 	{

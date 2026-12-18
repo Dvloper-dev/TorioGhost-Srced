@@ -11,7 +11,7 @@ namespace TorioClient.GUI.Players;
 
 internal static class McText
 {
-	private static readonly Dictionary<char, Color> Colors = new Dictionary<char, Color>
+	internal static readonly Dictionary<char, Color> Colors = new Dictionary<char, Color>
 	{
 		['0'] = C(0),
 		['1'] = C(170),
@@ -43,14 +43,14 @@ internal static class McText
 		['v'] = C(15429908)
 	};
 
-	private static readonly Dictionary<Color, SolidColorBrush> _brushes = new Dictionary<Color, SolidColorBrush>();
+	internal static readonly Dictionary<Color, SolidColorBrush> _brushes = new Dictionary<Color, SolidColorBrush>();
 
-	private static Color C(int rgb)
+	internal static Color C(int rgb)
 	{
 		return Color.FromRgb((byte)(rgb >> 16), (byte)(rgb >> 8), (byte)rgb);
 	}
 
-	private static Color Readable(Color c)
+	internal static Color Readable(Color c)
 	{
 		double num = (0.2126 * (double)(int)c.R + 0.7152 * (double)(int)c.G + 0.0722 * (double)(int)c.B) / 255.0;
 		if (num >= 0.35)
@@ -61,7 +61,7 @@ internal static class McText
 		return Color.FromRgb((byte)((double)(int)c.R + (double)(255 - c.R) * num2), (byte)((double)(int)c.G + (double)(255 - c.G) * num2), (byte)((double)(int)c.B + (double)(255 - c.B) * num2));
 	}
 
-	private static Brush BrushFor(Color c)
+	internal static Brush BrushFor(Color c)
 	{
 		lock (_brushes)
 		{

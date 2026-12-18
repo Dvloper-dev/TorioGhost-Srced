@@ -12,7 +12,7 @@ internal static class Class487
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class488
+	internal sealed class Class488
 	{
 		public static readonly Class488 class488 = new Class488();
 
@@ -21,21 +21,21 @@ internal static class Class487
 		internal void method_1316(double P_0)
 		{
 			@float = (float)Math.Clamp(P_0, 3.0, 7.0);
-			Class103.smethod_897(true, @float);
+			ClientCore.smethod_897(true, @float);
 		}
 	}
 
-	private static readonly Class943 class943 = new Class943();
+	internal static readonly Class943 class943 = new Class943();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static float @float = 3f;
+	internal static float @float = 3f;
 
-	private static float float_0 = 3f;
+	internal static float float_0 = 3f;
 
-	private static float float_1 = 3f;
+	internal static float float_1 = 3f;
 
-	private static int @int = 500;
+	internal static int @int = 500;
 
 	[SpecialName]
 	public static float smethod_2245()
@@ -78,7 +78,7 @@ internal static class Class487
 		{
 			if (P_2 && float_0 < float_1)
 			{
-				Class988 @class = Class988.smethod_4625();
+				ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
 				string text = StringDecryptor.Decode_1249();
 				DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(3, 2);
 				defaultInterpolatedStringHandler.AppendFormatted(Math.Round(float_0, 1));
@@ -89,27 +89,27 @@ internal static class Class487
 				smethod_2251();
 				return true;
 			}
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1249(), $"{Math.Round(@float, 1)}");
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1249(), $"{Math.Round(@float, 1)}");
 			smethod_2252();
-			return Class103.smethod_897(true, @float);
+			return ClientCore.smethod_897(true, @float);
 		}
 		smethod_2252();
-		return Class103.smethod_897(false, @float);
+		return ClientCore.smethod_897(false, @float);
 	}
 
-	private static void smethod_2251()
+	internal static void smethod_2251()
 	{
 		if (@bool && !(float_0 >= float_1))
 		{
 			class943.method_2330(StringDecryptor.Decode_1249(), float_0, float_1, @int, delegate(double P_0)
 			{
 				@float = (float)Math.Clamp(P_0, 3.0, 7.0);
-				Class103.smethod_897(true, @float);
+				ClientCore.smethod_897(true, @float);
 			});
 		}
 	}
 
-	private static void smethod_2252()
+	internal static void smethod_2252()
 	{
 		class943.method_2333();
 	}
@@ -117,7 +117,7 @@ internal static class Class487
 	internal static void smethod_2253()
 	{
 		Class489 @class = Class489.smethod_2254();
-		bool num = Class975.smethod_4609(StringDecryptor.Decode_232());
+		bool num = NotificationState.smethod_4609(StringDecryptor.Decode_232());
 		smethod_2250(num, (float)@class.property_231, @class.property_230, (float)@class.property_232.method_2637(), (float)@class.property_232.method_2639());
 		float num2 = (float)@class.property_233;
 		Class485.smethod_2243(num, Class485.smethod_2242(num2), num2);

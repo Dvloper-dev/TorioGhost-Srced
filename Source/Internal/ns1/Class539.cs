@@ -14,7 +14,7 @@ namespace ns1;
 
 internal static class Class539
 {
-	private struct Struct216
+	internal struct Struct216
 	{
 		public double @double;
 
@@ -23,26 +23,26 @@ internal static class Class539
 		public double double_1;
 	}
 
-	private static readonly LinkedList<Struct216> linkedList_1 = new LinkedList<Struct216>();
+	internal static readonly LinkedList<Struct216> linkedList_1 = new LinkedList<Struct216>();
 
-	private static bool @bool = true;
+	internal static bool @bool = true;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static double double_2 = 2.0;
+	internal static double double_2 = 2.0;
 
 	[SpecialName]
 	public static nint smethod_2409()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	[SpecialName]
@@ -83,7 +83,7 @@ internal static class Class539
 			{
 				linkedList_1.Clear();
 			}
-			(float, float, float, nint)? tuple = Class103.smethod_690();
+			(float, float, float, nint)? tuple = ClientCore.smethod_690();
 			if (tuple.HasValue)
 			{
 				double num = 1.62;
@@ -96,7 +96,7 @@ internal static class Class539
 			{
 				bool_1 = false;
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1302(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1302(), true);
 		}
 	}
 
@@ -108,12 +108,12 @@ internal static class Class539
 		{
 			linkedList_1.Clear();
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_1302(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1302(), false);
 	}
 
 	public static void smethod_2416()
 	{
-		Class532.smethod_2391();
+		HashHelper.smethod_2391();
 	}
 
 	internal static void smethod_2417()
@@ -122,7 +122,7 @@ internal static class Class539
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
@@ -147,7 +147,7 @@ internal static class Class539
 
 	public static void smethod_2418(DirectRenderContext P_0)
 	{
-		if (!@bool || !bool_0 || !Class900.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown)
+		if (!@bool || !bool_0 || !WindowManager.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown)
 		{
 			return;
 		}

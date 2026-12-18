@@ -10,22 +10,22 @@ namespace ns4;
 internal static class Class976
 {
 	[CompilerGenerated]
-	private static class Class977
+	internal static class Class977
 	{
 		public static ThreadStart threadStart;
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static (int X, int Y, int Z, int Face, float Hx, float Hy, float Hz) valueTuple_7;
+	internal static (int X, int Y, int Z, int Face, float Hx, float Hy, float Hz) valueTuple_7;
 
-	private static double @double;
+	internal static double @double;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static int @int;
+	internal static int @int;
 
-	private static int int_0;
+	internal static int int_0;
 
 	[SpecialName]
 	public static string smethod_4611()
@@ -42,7 +42,7 @@ internal static class Class976
 	{
 		lock (@object)
 		{
-			if (!Class103.smethod_575(P_0, P_1, P_2, P_3, (float)P_4, (float)P_5, (float)P_6))
+			if (!ClientCore.smethod_575(P_0, P_1, P_2, P_3, (float)P_4, (float)P_5, (float)P_6))
 			{
 				return false;
 			}
@@ -68,11 +68,11 @@ internal static class Class976
 		lock (@object)
 		{
 			@double = 0.0;
-			Class103.smethod_580();
+			ClientCore.smethod_580();
 		}
 	}
 
-	private static void smethod_4614()
+	internal static void smethod_4614()
 	{
 		try
 		{
@@ -84,12 +84,12 @@ internal static class Class976
 					if (Class941.smethod_4503() >= @double)
 					{
 						@bool = false;
-						Class103.smethod_580();
+						ClientCore.smethod_580();
 						break;
 					}
 					tuple = valueTuple_7;
 				}
-				if (Class103.smethod_579(tuple.Item1, tuple.Item2, tuple.Item3, tuple.Item4, tuple.Item5, tuple.Item6, tuple.Item7))
+				if (ClientCore.smethod_579(tuple.Item1, tuple.Item2, tuple.Item3, tuple.Item4, tuple.Item5, tuple.Item6, tuple.Item7))
 				{
 					@int++;
 				}
@@ -106,7 +106,7 @@ internal static class Class976
 			{
 				@bool = false;
 			}
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3221(), 76, StringDecryptor.Decode_3222());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3221(), 76, StringDecryptor.Decode_3222());
 		}
 		finally
 		{

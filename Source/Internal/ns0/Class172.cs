@@ -9,31 +9,31 @@ namespace ns0;
 internal sealed class Class172 : IEquatable<Class172>
 {
 	[CompilerGenerated]
-	private readonly Class171? class171;
+	internal Class171? class171;
 
 	[CompilerGenerated]
-	private readonly int? nullable_1;
+	internal int? nullable_1;
 
 	[CompilerGenerated]
-	private readonly int? nullable_1_0;
+	internal int? nullable_1_0;
 
 	[CompilerGenerated]
-	private readonly int? nullable_1_1;
+	internal int? nullable_1_1;
 
 	[CompilerGenerated]
-	private readonly int? nullable_1_2;
+	internal int? nullable_1_2;
 
 	[CompilerGenerated]
-	private readonly int? nullable_1_3;
+	internal int? nullable_1_3;
 
 	[CompilerGenerated]
-	private readonly int? nullable_1_4;
+	internal int? nullable_1_4;
 
 	[CompilerGenerated]
-	private readonly int? nullable_1_5;
+	internal int? nullable_1_5;
 
 	[CompilerGenerated]
-	private Type property_11
+	internal Type property_11
 	{
 		[CompilerGenerated]
 		get
@@ -57,7 +57,6 @@ internal sealed class Class172 : IEquatable<Class172>
 		nullable_1_3 = P_5;
 		nullable_1_4 = P_6;
 		nullable_1_5 = P_7;
-		base._002Ector();
 	}
 
 	[SpecialName]
@@ -191,7 +190,7 @@ internal sealed class Class172 : IEquatable<Class172>
 	}
 
 	[CompilerGenerated]
-	private bool method_853(StringBuilder P_0)
+	internal bool method_853(StringBuilder P_0)
 	{
 		RuntimeHelpers.EnsureSufficientExecutionStack();
 		P_0.Append(smethod_1200(new byte[7] { 249, 211, 202, 203, 224, 252, 226 }, 188));
@@ -293,14 +292,13 @@ internal sealed class Class172 : IEquatable<Class172>
 	[CompilerGenerated]
 	public Class172 method_854()
 	{
-		return new Class172(this);
+		return this;
 	}
 
 	[CompilerGenerated]
-	private Class172(Class172 original)
+	internal Class172(Class172 original)
 	{
 		Class1059.smethod_4789(195944036L);
-		base._002Ector();
 		class171 = original.class171;
 		nullable_1 = original.nullable_1;
 		nullable_1_0 = original.nullable_1_0;
@@ -328,7 +326,7 @@ internal sealed class Class172 : IEquatable<Class172>
 		P_7 = method_851();
 	}
 
-	private static string? smethod_1200(byte[]? P_0, byte P_1)
+	internal static string? smethod_1200(byte[]? P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

@@ -7,37 +7,37 @@ using ns4;
 
 namespace ns15;
 
-[Class1036("tracers")]
-internal sealed class Class829 : Class1029
+[SettingCategoryAttribute("tracers")]
+internal sealed class Class829 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class829 class829 = new Class829();
+	internal static readonly Class829 class829 = new Class829();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_237();
+	internal string @string = StringDecryptor.Decode_237();
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private int int_0;
+	internal int int_0;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private int int_1 = -1;
+	internal int int_1 = -1;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private double @double = 1.0;
+	internal double @double = 1.0;
 
 	[CompilerGenerated]
-	private double double_0 = 1.5;
+	internal double double_0 = 1.5;
 
-	[Class1049("targets", "Targets", ItemFilterPreset.ESPTargets, 260)]
+	[SettingItems("targets", "Targets", ItemFilterPreset.ESPTargets, 260)]
 	public string property_419
 	{
 		[CompilerGenerated]
@@ -48,11 +48,11 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1041("target_position", "Target Position", new string[] { "Eye (Head)", "Center (Body)", "Feet" }, 263)]
+	[SettingChoice("target_position", "Target Position", new string[] { "Eye (Head)", "Center (Body)", "Feet" }, 263)]
 	public int property_420
 	{
 		[CompilerGenerated]
@@ -63,11 +63,11 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1041("tracer_origin", "Tracer Origin", new string[] { "Bottom", "Center", "Top" }, 266)]
+	[SettingChoice("tracer_origin", "Tracer Origin", new string[] { "Bottom", "Center", "Top" }, 266)]
 	public int property_421
 	{
 		[CompilerGenerated]
@@ -78,11 +78,11 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1038("rainbow", "Rainbow Mode", 269)]
+	[SettingEnum("rainbow", "Rainbow Mode", 269)]
 	public bool property_422
 	{
 		[CompilerGenerated]
@@ -93,12 +93,12 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 272)]
-	[Class1050("rainbow", new object[] { false })]
+	[SettingColor("color_hue", "Color", 272)]
+	[SettingValues("rainbow", new object[] { false })]
 	public int property_423
 	{
 		[CompilerGenerated]
@@ -109,11 +109,11 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_1 = num;
+			int_1 = value;
 		}
 	}
 
-	[Class1038("glow", "Glow", 275)]
+	[SettingEnum("glow", "Glow", 275)]
 	public bool property_424
 	{
 		[CompilerGenerated]
@@ -124,12 +124,12 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1039("glow_strength", "Glow Strength", 0.25, 2.0, 278, Step = 0.05, Scale = 100.0, Unit = "%")]
-	[Class1050("glow", new object[] { true })]
+	[SettingRange("glow_strength", "Glow Strength", 0.25, 2.0, 278, Step = 0.05, Scale = 100.0, Unit = "%")]
+	[SettingValues("glow", new object[] { true })]
 	public double property_425
 	{
 		[CompilerGenerated]
@@ -140,11 +140,11 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("line_thickness", "Line Thickness", 0.5, 5.0, 281, Step = 0.1, Format = "F1", Unit = " px")]
+	[SettingRange("line_thickness", "Line Thickness", 0.5, 5.0, 281, Step = 0.1, Format = "F1", Unit = " px")]
 	public double property_426
 	{
 		[CompilerGenerated]
@@ -155,7 +155,7 @@ internal sealed class Class829 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 

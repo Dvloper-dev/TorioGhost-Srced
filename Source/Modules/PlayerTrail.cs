@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class PlayerTrail : Class959
+internal sealed class PlayerTrail : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly PlayerTrail class809 = new PlayerTrail();
+	internal static readonly PlayerTrail class809 = new PlayerTrail();
 
 	[SpecialName]
 	[CompilerGenerated]

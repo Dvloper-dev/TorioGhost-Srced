@@ -7,10 +7,10 @@ namespace ns4;
 public static class Class1007
 {
 	[CompilerGenerated]
-	private static Action<string>? action_1;
+	internal static Action<string>? action_1;
 
 	[CompilerGenerated]
-	private static string @string = string.Empty;
+	internal static string @string = string.Empty;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -51,7 +51,7 @@ public static class Class1007
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_4673(string P_0)
+	internal static void smethod_4673(string P_0)
 	{
 		@string = P_0;
 	}

@@ -4,13 +4,13 @@ using System.Runtime.CompilerServices;
 namespace ns2;
 
 [AttributeUsage(AttributeTargets.Method)]
-internal sealed class Class711(Enum30, int) : Attribute()
+internal sealed class Class711(Enum30 P_0, int P_1) : Attribute()
 {
 	[CompilerGenerated]
-	private readonly Enum30 enum30 = P_0;
+	internal Enum30 enum30 = P_0;
 
 	[CompilerGenerated]
-	private readonly int @int = P_1;
+	internal int @int = P_1;
 
 	[SpecialName]
 	[CompilerGenerated]

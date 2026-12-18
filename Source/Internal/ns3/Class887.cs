@@ -12,31 +12,31 @@ namespace ns3;
 
 public static class Class887
 {
-	public sealed class Class888(uint[], uint[], uint[], uint[], uint[], uint[], uint[]) : IEquatable<Class888>
+	public sealed class Class888(uint[] P_0, uint[] P_1, uint[] P_2, uint[] P_3, uint[] P_4, uint[] P_5, uint[] P_6) : IEquatable<Class888>
 	{
 		[CompilerGenerated]
-		private readonly uint[] array;
+		internal uint[] array = P_0;
 
 		[CompilerGenerated]
-		private readonly uint[] array_0;
+		internal uint[] array_0 = P_1;
 
 		[CompilerGenerated]
-		private readonly uint[] array_1;
+		internal uint[] array_1 = P_2;
 
 		[CompilerGenerated]
-		private readonly uint[] array_2;
+		internal uint[] array_2 = P_3;
 
 		[CompilerGenerated]
-		private readonly uint[] array_3;
+		internal uint[] array_3 = P_4;
 
 		[CompilerGenerated]
-		private readonly uint[] array_4;
+		internal uint[] array_4 = P_5;
 
 		[CompilerGenerated]
-		private readonly uint[] array_5;
+		internal uint[] array_5 = P_6;
 
 		[CompilerGenerated]
-		private Type property_437
+		internal Type property_437
 		{
 			[CompilerGenerated]
 			get
@@ -45,17 +45,6 @@ public static class Class887
 			}
 		}
 
-		public Class888(uint[] P_0, uint[] P_1, uint[] P_2, uint[] P_3, uint[] P_4, uint[] P_5, uint[] P_6)
-		{
-			array = P_0;
-			array_0 = P_1;
-			array_1 = P_2;
-			array_2 = P_3;
-			array_3 = P_4;
-			array_4 = P_5;
-			array_5 = P_6;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -170,7 +159,7 @@ public static class Class887
 		}
 
 		[CompilerGenerated]
-		private bool method_2180(StringBuilder P_0)
+		internal bool method_2180(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_3727());
@@ -223,7 +212,7 @@ public static class Class887
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_437 == P_0.property_437 && EqualityComparer<uint[]>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<uint[]>.Default.Equals(array_0, P_0.array_0) && EqualityComparer<uint[]>.Default.Equals(array_1, P_0.array_1) && EqualityComparer<uint[]>.Default.Equals(array_2, P_0.array_2) && EqualityComparer<uint[]>.Default.Equals(array_3, P_0.array_3) && EqualityComparer<uint[]>.Default.Equals(array_4, P_0.array_4))
+				if ((object)P_0 != null && property_437 == P_0.property_437 && EqualityComparer<uint[]>.Default.Equals(array_0, P_0.array_0) && EqualityComparer<uint[]>.Default.Equals(array_1, P_0.array_1) && EqualityComparer<uint[]>.Default.Equals(array_2, P_0.array_2) && EqualityComparer<uint[]>.Default.Equals(array_3, P_0.array_3) && EqualityComparer<uint[]>.Default.Equals(array_4, P_0.array_4))
 				{
 					return EqualityComparer<uint[]>.Default.Equals(array_5, P_0.array_5);
 				}
@@ -235,20 +224,9 @@ public static class Class887
 		[CompilerGenerated]
 		public Class888 method_2181()
 		{
-			return new Class888(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class888(Class888 P_0)
-		{
-			array = P_0.array;
-			array_0 = P_0.array_0;
-			array_1 = P_0.array_1;
-			array_2 = P_0.array_2;
-			array_3 = P_0.array_3;
-			array_4 = P_0.array_4;
-			array_5 = P_0.array_5;
-		}
 
 		[CompilerGenerated]
 		public void method_2182(out uint[] P_0, out uint[] P_1, out uint[] P_2, out uint[] P_3, out uint[] P_4, out uint[] P_5, out uint[] P_6)
@@ -264,14 +242,14 @@ public static class Class887
 	}
 
 	[CompilerGenerated]
-	private static class Class889
+	internal static class Class889
 	{
 		public static FileSystemEventHandler fileSystemEventHandler;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class890
+	internal sealed class Class890
 	{
 		public static readonly Class890 class890 = new Class890();
 
@@ -292,31 +270,31 @@ public static class Class887
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct383
+	internal struct Struct383
 	{
 		public Dictionary<string, List<uint>> dictionary_2;
 	}
 
-	private static FileSystemWatcher? fileSystemWatcher;
+	internal static FileSystemWatcher? fileSystemWatcher;
 
-	private static string? @string;
+	internal static string? @string;
 
-	private static DateTime dateTime = DateTime.MinValue;
+	internal static DateTime dateTime = DateTime.MinValue;
 
 	[CompilerGenerated]
-	private static Action? action;
+	internal static Action? action;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Dictionary<string, string>? dictionary_2;
+	internal static Dictionary<string, string>? dictionary_2;
 
-	private static DateTime dateTime_0;
+	internal static DateTime dateTime_0;
 
-	private static readonly TimeSpan timeSpan = TimeSpan.FromSeconds(30L);
+	internal static readonly TimeSpan timeSpan = TimeSpan.FromSeconds(30L);
 
-	private static Dictionary<string, string>? dictionary_2_0;
+	internal static Dictionary<string, string>? dictionary_2_0;
 
-	private static DateTime dateTime_1;
+	internal static DateTime dateTime_1;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -358,7 +336,7 @@ public static class Class887
 		return smethod_4173();
 	}
 
-	private static string? smethod_4173()
+	internal static string? smethod_4173()
 	{
 		try
 		{
@@ -407,7 +385,7 @@ public static class Class887
 		}
 	}
 
-	private static void smethod_4175(object P_0, FileSystemEventArgs P_1)
+	internal static void smethod_4175(object P_0, FileSystemEventArgs P_1)
 	{
 		smethod_4176();
 		if ((DateTime.UtcNow - dateTime).TotalMilliseconds < 500.0)
@@ -460,7 +438,7 @@ public static class Class887
 					}
 					catch (Exception ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_3027(), 135, StringDecryptor.Decode_3028());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3027(), 135, StringDecryptor.Decode_3028());
 					}
 				}
 				dictionary_2_0 = dictionary;
@@ -483,7 +461,7 @@ public static class Class887
 		}
 	}
 
-	private static Dictionary<string, string> smethod_4179()
+	internal static Dictionary<string, string> smethod_4179()
 	{
 		Dictionary<string, string> dictionary = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 		string text = smethod_4172();
@@ -738,7 +716,7 @@ public static class Class887
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3027(), 407, StringDecryptor.Decode_3042());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3027(), 407, StringDecryptor.Decode_3042());
 			}
 		}
 		return new Class888(smethod_4184(StringDecryptor.Decode_1107(), new uint[1] { 87u }, ref @struct), smethod_4184(StringDecryptor.Decode_1108(), new uint[1] { 83u }, ref @struct), smethod_4184(StringDecryptor.Decode_259(), new uint[1] { 65u }, ref @struct), smethod_4184(StringDecryptor.Decode_260(), new uint[1] { 68u }, ref @struct), smethod_4184(StringDecryptor.Decode_77(), new uint[1] { 32u }, ref @struct), smethod_4184(StringDecryptor.Decode_1142(), new uint[3] { 16u, 160u, 161u }, ref @struct), smethod_4184(StringDecryptor.Decode_1055(), new uint[3] { 17u, 162u, 163u }, ref @struct));

@@ -4,9 +4,9 @@ namespace ns0;
 
 internal static class Class102
 {
-	private const int @int = 5;
+	internal const int @int = 5;
 
-	private const int int_0 = 11;
+	internal const int int_0 = 11;
 
 	public const int int_1 = 7;
 

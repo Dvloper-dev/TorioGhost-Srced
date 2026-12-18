@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class TriggerBot : Class959
+internal sealed class TriggerBot : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly TriggerBot class519 = new TriggerBot();
+	internal static readonly TriggerBot class519 = new TriggerBot();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class MongraalResolution : Class959
+internal sealed class MongraalResolution : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly MongraalResolution class782 = new MongraalResolution();
+	internal static readonly MongraalResolution class782 = new MongraalResolution();
 
 	[SpecialName]
 	[CompilerGenerated]

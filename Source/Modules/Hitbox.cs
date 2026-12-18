@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class Hitbox : Class959
+internal sealed class Hitbox : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Hitbox class474 = new Hitbox();
+	internal static readonly Hitbox class474 = new Hitbox();
 
 	[SpecialName]
 	[CompilerGenerated]

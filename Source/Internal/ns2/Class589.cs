@@ -10,7 +10,7 @@ namespace ns2;
 
 internal static class Class589
 {
-	private struct Struct225
+	internal struct Struct225
 	{
 		public Vector3 vector3;
 
@@ -23,7 +23,7 @@ internal static class Class589
 		public float float_1;
 	}
 
-	private struct Struct226
+	internal struct Struct226
 	{
 		public Vector3 vector3;
 
@@ -32,19 +32,19 @@ internal static class Class589
 		public float @float;
 	}
 
-	private sealed class Class590(Struct226[,], Vector4, int) : IEquatable<Class590>
+	internal sealed class Class590(Struct226[,] P_0, Vector4 P_1, int P_2) : IEquatable<Class590>
 	{
 		[CompilerGenerated]
-		private readonly Struct226[,] array;
+		internal Struct226[,] array = P_0;
 
 		[CompilerGenerated]
-		private readonly Vector4 vector4;
+		internal Vector4 vector4 = P_1;
 
 		[CompilerGenerated]
-		private readonly int @int;
+		internal int @int = P_2;
 
 		[CompilerGenerated]
-		private Type property_286
+		internal Type property_286
 		{
 			[CompilerGenerated]
 			get
@@ -53,13 +53,6 @@ internal static class Class589
 			}
 		}
 
-		public Class590(Struct226[,] P_0, Vector4 P_1, int P_2)
-		{
-			array = P_0;
-			vector4 = P_1;
-			@int = P_2;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -118,7 +111,7 @@ internal static class Class589
 		}
 
 		[CompilerGenerated]
-		private bool method_1510(StringBuilder P_0)
+		internal bool method_1510(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_3664());
@@ -163,7 +156,7 @@ internal static class Class589
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_286 == P_0.property_286 && EqualityComparer<Struct226[,]>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<Vector4>.Default.Equals(vector4, P_0.vector4))
+				if ((object)P_0 != null && property_286 == P_0.property_286 && EqualityComparer<Vector4>.Default.Equals(vector4, P_0.vector4))
 				{
 					return EqualityComparer<int>.Default.Equals(@int, P_0.@int);
 				}
@@ -175,16 +168,9 @@ internal static class Class589
 		[CompilerGenerated]
 		public Class590 method_1511()
 		{
-			return new Class590(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class590(Class590 P_0)
-		{
-			array = P_0.array;
-			vector4 = P_0.vector4;
-			@int = P_0.@int;
-		}
 
 		[CompilerGenerated]
 		public void method_1512(out Struct226[,] P_0, out Vector4 P_1, out int P_2)
@@ -197,14 +183,14 @@ internal static class Class589
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct227
+	internal struct Struct227
 	{
 		public List<Class590> list_1;
 	}
 
-	private static readonly Vector3 vector3 = new Vector3(0.062f, -0.17f, -0.15f);
+	internal static readonly Vector3 vector3 = new Vector3(0.062f, -0.17f, -0.15f);
 
-	private static readonly Vector2[] array = new Vector2[6]
+	internal static readonly Vector2[] array = new Vector2[6]
 	{
 		new Vector2(0f, -0.02f),
 		new Vector2(0.045f, 0.085f),
@@ -214,31 +200,31 @@ internal static class Class589
 		new Vector2(0.4f, 0.225f)
 	};
 
-	private const float @float = 0.72f;
+	internal const float @float = 0.72f;
 
-	private static readonly Vector4 vector4 = new Vector4(0.925f, 0.935f, 0.985f, 1f);
+	internal static readonly Vector4 vector4 = new Vector4(0.925f, 0.935f, 0.985f, 1f);
 
-	private static readonly Vector4 vector4_0 = new Vector4(0.955f, 0.955f, 0.975f, 1f);
+	internal static readonly Vector4 vector4_0 = new Vector4(0.955f, 0.955f, 0.975f, 1f);
 
-	private static readonly Vector4 vector4_1 = new Vector4(0.985f, 0.972f, 0.945f, 1f);
+	internal static readonly Vector4 vector4_1 = new Vector4(0.985f, 0.972f, 0.945f, 1f);
 
-	private static readonly Lazy<List<Class590>> lazy_1 = new Lazy<List<Class590>>(smethod_2696);
+	internal static readonly Lazy<List<Class590>> lazy_1 = new Lazy<List<Class590>>(smethod_2696);
 
-	private static readonly List<Struct225> list_1 = new List<Struct225>(64);
+	internal static readonly List<Struct225> list_1 = new List<Struct225>(64);
 
-	private static readonly Random random = new Random();
+	internal static readonly Random random = new Random();
 
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0 = -1.0;
+	internal static double double_0 = -1.0;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static float float_0 = 1.3f;
+	internal static float float_0 = 1.3f;
 
-	private static float float_1 = 11f;
+	internal static float float_1 = 11f;
 
-	private const int @int = 15;
+	internal const int @int = 15;
 
 	public static void smethod_2693(List<Struct316> P_0, double P_1, float P_2, bool P_3, Vector3 P_4, Matrix4x4 P_5, Func<Vector3, Vector3> P_6, bool P_7 = true)
 	{
@@ -278,7 +264,7 @@ internal static class Class589
 		}
 	}
 
-	private static void smethod_2694(List<Struct316> P_0, int P_1, float P_2, float P_3, float P_4, Matrix4x4 P_5, Func<Vector3, Vector3> P_6, double P_7)
+	internal static void smethod_2694(List<Struct316> P_0, int P_1, float P_2, float P_3, float P_4, Matrix4x4 P_5, Func<Vector3, Vector3> P_6, double P_7)
 	{
 		Span<Vector3> span = stackalloc Vector3[25];
 		Span<Vector2> span2 = stackalloc Vector2[25];
@@ -357,7 +343,7 @@ internal static class Class589
 		}
 	}
 
-	private static void smethod_2695(List<Struct316> tris, Span<Vector3> P_1, Span<Vector3> P_2, Span<float> P_3, int P_4, int P_5, int P_6, int P_7, Vector4 P_8)
+	internal static void smethod_2695(List<Struct316> tris, Span<Vector3> P_1, Span<Vector3> P_2, Span<float> P_3, int P_4, int P_5, int P_6, int P_7, Vector4 P_8)
 	{
 		Vector3 vector = P_2[P_4] * P_7;
 		Vector3 vector2 = P_2[P_5] * P_7;
@@ -389,7 +375,7 @@ internal static class Class589
 		}
 	}
 
-	private static List<Class590> smethod_2696()
+	internal static List<Class590> smethod_2696()
 	{
 		Struct227 @struct = default(Struct227);
 		@struct.list_1 = new List<Class590>(96);
@@ -409,7 +395,7 @@ internal static class Class589
 		return @struct.list_1;
 	}
 
-	private static Class590 smethod_2697(Vector2 P_0, float P_1, float P_2, float P_3, float P_4, Vector4 P_5, int P_6, int P_7)
+	internal static Class590 smethod_2697(Vector2 P_0, float P_1, float P_2, float P_3, float P_4, Vector4 P_5, int P_6, int P_7)
 	{
 		Struct226[,] array = new Struct226[P_7, 5];
 		Vector2 vector = new Vector2(MathF.Cos(P_1), MathF.Sin(P_1));
@@ -458,7 +444,7 @@ internal static class Class589
 		list_1.Clear();
 	}
 
-	private static Vector2 smethod_2700(Vector2[] P_0, float P_1)
+	internal static Vector2 smethod_2700(Vector2[] P_0, float P_1)
 	{
 		int num = P_0.Length - 1;
 		float num2 = Math.Clamp(P_1, 0f, 1f) * (float)num;

@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class ESP : Class959
+internal sealed class ESP : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ESP class719 = new ESP();
+	internal static readonly ESP class719 = new ESP();
 
 	[SpecialName]
 	[CompilerGenerated]

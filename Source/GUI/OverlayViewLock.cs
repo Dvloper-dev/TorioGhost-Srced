@@ -8,9 +8,9 @@ namespace TorioClient.GUI;
 
 internal static class OverlayViewLock
 {
-	private const int IntervalMs = 20;
+	internal const int IntervalMs = 20;
 
-	private static int _running;
+	internal static int _running;
 
 	public static void Start()
 	{
@@ -20,15 +20,15 @@ internal static class OverlayViewLock
 		}
 	}
 
-	private static async Task LoopAsync()
+	internal static async Task LoopAsync()
 	{
 		bool held = false;
 		try
 		{
-			int num = Class103.smethod_823();
+			int num = ClientCore.smethod_823();
 			if (num >= 0 && num <= 2)
 			{
-				Class103.smethod_826(StringDecryptor.Decode_3776(), (byte)num);
+				ClientCore.smethod_826(StringDecryptor.Decode_3776(), (byte)num);
 				held = true;
 			}
 			while (GuiOverlayManager.Instance.OverlayShown)
@@ -43,7 +43,7 @@ internal static class OverlayViewLock
 		{
 			if (held)
 			{
-				Class103.smethod_827(StringDecryptor.Decode_3776());
+				ClientCore.smethod_827(StringDecryptor.Decode_3776());
 			}
 			Interlocked.Exchange(ref _running, 0);
 		}

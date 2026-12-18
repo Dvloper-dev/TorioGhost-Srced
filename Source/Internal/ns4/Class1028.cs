@@ -9,15 +9,15 @@ namespace ns4;
 internal sealed class Class1028
 {
 	[CompilerGenerated]
-	private readonly Class1037 class1037;
+	internal SettingAttributeBase class1037;
 
 	[CompilerGenerated]
-	private readonly PropertyInfo propertyInfo;
+	internal PropertyInfo propertyInfo;
 
 	[CompilerGenerated]
-	private readonly Class1050[] array;
+	internal SettingValues[] array;
 
-	public required Class1037 property_447
+	public SettingAttributeBase property_447
 	{
 		[CompilerGenerated]
 		get
@@ -25,13 +25,13 @@ internal sealed class Class1028
 			return class1037;
 		}
 		[CompilerGenerated]
-		init
+		set
 		{
-			class1037 = @class;
+			class1037 = value;
 		}
 	}
 
-	public required PropertyInfo property_448
+	public PropertyInfo property_448
 	{
 		[CompilerGenerated]
 		get
@@ -39,13 +39,13 @@ internal sealed class Class1028
 			return propertyInfo;
 		}
 		[CompilerGenerated]
-		init
+		set
 		{
 			this.propertyInfo = propertyInfo;
 		}
 	}
 
-	public required Class1050[] property_449
+	public SettingValues[] property_449
 	{
 		[CompilerGenerated]
 		get
@@ -53,7 +53,7 @@ internal sealed class Class1028
 			return array;
 		}
 		[CompilerGenerated]
-		init
+		set
 		{
 			this.array = array;
 		}
@@ -68,12 +68,12 @@ internal sealed class Class1028
 	[SpecialName]
 	public IEnumerable<string> method_2559()
 	{
-		Class1037 @class = property_447;
-		if (!(@class is Class1045 class2))
+		SettingAttributeBase @class = property_447;
+		if (!(@class is SettingRange3 class2))
 		{
-			if (!(@class is Class1047 class3))
+			if (!(@class is SettingSlots class3))
 			{
-				if (@class is Class1048 class4)
+				if (@class is SettingFilter class4)
 				{
 					return new string[2]
 					{

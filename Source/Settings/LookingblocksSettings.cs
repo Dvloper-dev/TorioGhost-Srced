@@ -4,28 +4,28 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("lookingblocks")]
-internal sealed class Class775 : Class1029
+[SettingCategoryAttribute("lookingblocks")]
+internal sealed class Class775 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class775 class775 = new Class775();
+	internal static readonly Class775 class775 = new Class775();
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private double @double = 0.25;
+	internal double @double = 0.25;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private int @int = -1;
+	internal int @int = -1;
 
 	[CompilerGenerated]
-	private double double_0 = 1.8;
+	internal double double_0 = 1.8;
 
-	[Class1038("fill", "Fill Block Faces", 272)]
+	[SettingEnum("fill", "Fill Block Faces", 272)]
 	public bool property_365
 	{
 		[CompilerGenerated]
@@ -36,12 +36,12 @@ internal sealed class Class775 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("fill_opacity", "Fill Opacity", 0.05, 0.9, 275, Step = 0.01, Scale = 100.0, Unit = "%")]
-	[Class1050("fill", new object[] { true })]
+	[SettingRange("fill_opacity", "Fill Opacity", 0.05, 0.9, 275, Step = 0.01, Scale = 100.0, Unit = "%")]
+	[SettingValues("fill", new object[] { true })]
 	public double property_366
 	{
 		[CompilerGenerated]
@@ -52,11 +52,11 @@ internal sealed class Class775 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("rainbow", "Rainbow Mode", 278)]
+	[SettingEnum("rainbow", "Rainbow Mode", 278)]
 	public bool property_367
 	{
 		[CompilerGenerated]
@@ -67,12 +67,12 @@ internal sealed class Class775 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 281)]
-	[Class1050("rainbow", new object[] { false })]
+	[SettingColor("color_hue", "Color", 281)]
+	[SettingValues("rainbow", new object[] { false })]
 	public int property_368
 	{
 		[CompilerGenerated]
@@ -83,11 +83,11 @@ internal sealed class Class775 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("line_thickness", "Line Thickness", 0.5, 5.0, 284, Step = 0.1, Format = "F1", Unit = " px")]
+	[SettingRange("line_thickness", "Line Thickness", 0.5, 5.0, 284, Step = 0.1, Format = "F1", Unit = " px")]
 	public double property_369
 	{
 		[CompilerGenerated]
@@ -98,7 +98,7 @@ internal sealed class Class775 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 

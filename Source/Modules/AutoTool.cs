@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoTool : Class959
+internal sealed class AutoTool : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoTool class223 = new AutoTool();
+	internal static readonly AutoTool class223 = new AutoTool();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -37,24 +37,24 @@ internal static class PlayerUi
 
 	public static readonly Brush Online = Frozen(Color.FromRgb(74, 222, 128));
 
-	private const string Ns = "xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation' xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml'";
+	internal const string Ns = "xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation' xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml'";
 
-	private static readonly ControlTemplate? ButtonTemplate = ParseTemplate(StringDecryptor.Decode_2495());
+	internal static readonly ControlTemplate? ButtonTemplate = ParseTemplate(StringDecryptor.Decode_2495());
 
-	private static readonly ControlTemplate? FlatTemplate = ParseTemplate(StringDecryptor.Decode_2496());
+	internal static readonly ControlTemplate? FlatTemplate = ParseTemplate(StringDecryptor.Decode_2496());
 
-	private static readonly ControlTemplate? ClearTemplate = ParseTemplate(StringDecryptor.Decode_2497());
+	internal static readonly ControlTemplate? ClearTemplate = ParseTemplate(StringDecryptor.Decode_2497());
 
 	public static readonly Style? ThinScroll = ParseStyle(StringDecryptor.Decode_2498());
 
-	private static Brush Frozen(Color c)
+	internal static Brush Frozen(Color c)
 	{
 		SolidColorBrush solidColorBrush = new SolidColorBrush(c);
 		solidColorBrush.Freeze();
 		return solidColorBrush;
 	}
 
-	private static Style? ParseStyle(string xaml)
+	internal static Style? ParseStyle(string xaml)
 	{
 		try
 		{
@@ -66,7 +66,7 @@ internal static class PlayerUi
 		}
 	}
 
-	private static ControlTemplate? ParseTemplate(string xaml)
+	internal static ControlTemplate? ParseTemplate(string xaml)
 	{
 		try
 		{
@@ -335,7 +335,7 @@ internal static class PlayerUi
 		};
 	}
 
-	private static Brush TileBrush(string name)
+	internal static Brush TileBrush(string name)
 	{
 		int num = 0;
 		string text = name.ToLowerInvariant();
@@ -352,7 +352,7 @@ internal static class PlayerUi
 		return solidColorBrush;
 	}
 
-	private static (byte, byte, byte) Hsv(double h, double s, double v)
+	internal static (byte, byte, byte) Hsv(double h, double s, double v)
 	{
 		double num = v * s;
 		double num2 = num * (1.0 - Math.Abs(h / 60.0 % 2.0 - 1.0));
@@ -373,11 +373,11 @@ internal static class PlayerUi
 							double num4 = num2;
 							num5 = num4;
 							num6 = 0.0;
-							num7 = num;
+							num7 = default!;
 						}
 						else
 						{
-							double num4 = num;
+							double num4 = default!;
 							num5 = num4;
 							num6 = 0.0;
 							num7 = num2;
@@ -386,7 +386,7 @@ internal static class PlayerUi
 					else
 					{
 						double num4 = num2;
-						double num8 = num;
+						double num8 = default!;
 						num5 = num8;
 						num6 = num4;
 						num7 = 0.0;
@@ -394,7 +394,7 @@ internal static class PlayerUi
 				}
 				else
 				{
-					double num8 = num;
+					double num8 = default!;
 					double num4 = num2;
 					num5 = num4;
 					num6 = num8;
@@ -403,7 +403,7 @@ internal static class PlayerUi
 			}
 			else
 			{
-				double num4 = num;
+				double num4 = default!;
 				num5 = 0.0;
 				num6 = num4;
 				num7 = num2;
@@ -414,7 +414,7 @@ internal static class PlayerUi
 			double num4 = num2;
 			num5 = 0.0;
 			num6 = num4;
-			num7 = num;
+			num7 = default!;
 		}
 		return ((byte)((num7 + num3) * 255.0), (byte)((num6 + num3) * 255.0), (byte)((num5 + num3) * 255.0));
 	}

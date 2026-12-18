@@ -3,11 +3,11 @@ using ns4;
 
 namespace TorioClient.GUI.Cosmetics;
 
-[Class1036("cosmetics")]
-internal sealed class CosmeticsSettings : Class1029
+[SettingCategoryAttribute("cosmetics")]
+internal sealed class CosmeticsSettings : SettingBase
 {
 	public static CosmeticsSettings Instance { get; } = new CosmeticsSettings();
 
-	[Class1043("show_on_stream", 189)]
+	[SettingOptions("show_on_stream", 189)]
 	public bool ShowOnStream { get; set; }
 }

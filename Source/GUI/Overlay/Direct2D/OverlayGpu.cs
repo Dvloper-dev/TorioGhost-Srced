@@ -102,11 +102,11 @@ internal static class OverlayGpu
 	{
 		public Camera Cam;
 
-		public readonly List<Line> Lines = new List<Line>(1024);
+		public List<Line> Lines = new List<Line>(1024);
 
-		private readonly List<FillVertex> _fill = new List<FillVertex>(1024);
+		internal List<FillVertex> _fill = new List<FillVertex>(1024);
 
-		private readonly List<FillVertex> _sil = new List<FillVertex>(1024);
+		internal List<FillVertex> _sil = new List<FillVertex>(1024);
 
 		public Vector4 SilColor;
 
@@ -189,7 +189,7 @@ internal static class OverlayGpu
 			});
 		}
 
-		private static void Quad(List<FillVertex> list, Vector3 a, Vector3 b, Vector3 c, Vector3 d, Vector4 p)
+		internal static void Quad(List<FillVertex> list, Vector3 a, Vector3 b, Vector3 c, Vector3 d, Vector4 p)
 		{
 			list.Add(new FillVertex
 			{
@@ -224,7 +224,7 @@ internal static class OverlayGpu
 		}
 	}
 
-	private struct FrameConstants
+	internal struct FrameConstants
 	{
 		public Vector4 O;
 
@@ -247,99 +247,99 @@ internal static class OverlayGpu
 		public Vector4 Style;
 	}
 
-	private sealed class Renderer : IDisposable
+	internal sealed class Renderer : IDisposable
 	{
-		public readonly ID3D11Device Device;
+		public ID3D11Device Device;
 
-		public readonly ID2D1DeviceContext D2D;
+		public ID2D1DeviceContext D2D;
 
-		private readonly ID3D11DeviceContext1 _ctx;
+		internal ID3D11DeviceContext1 _ctx;
 
-		private readonly ID3DDeviceContextState _state;
+		internal ID3DDeviceContextState _state;
 
-		private readonly ID3D11VertexShader _fillVs;
+		internal ID3D11VertexShader _fillVs;
 
-		private readonly ID3D11VertexShader _lineVs;
+		internal ID3D11VertexShader _lineVs;
 
-		private readonly ID3D11VertexShader _quadVs;
+		internal ID3D11VertexShader _quadVs;
 
-		private readonly ID3D11PixelShader _fillPs;
+		internal ID3D11PixelShader _fillPs;
 
-		private readonly ID3D11PixelShader _linePs;
+		internal ID3D11PixelShader _linePs;
 
-		private readonly ID3D11PixelShader _maskPs;
+		internal ID3D11PixelShader _maskPs;
 
-		private readonly ID3D11PixelShader _maskStylePs;
+		internal ID3D11PixelShader _maskStylePs;
 
-		private readonly ID3D11PixelShader _distXPs;
+		internal ID3D11PixelShader _distXPs;
 
-		private readonly ID3D11PixelShader _silPs;
+		internal ID3D11PixelShader _silPs;
 
-		private readonly ID3D11InputLayout _fillLayout;
+		internal ID3D11InputLayout _fillLayout;
 
-		private readonly ID3D11InputLayout _lineLayout;
+		internal ID3D11InputLayout _lineLayout;
 
-		private readonly ID3D11BlendState _blend;
+		internal ID3D11BlendState _blend;
 
-		private readonly ID3D11BlendState _blendNone;
+		internal ID3D11BlendState _blendNone;
 
-		private readonly ID3D11BlendState _blendMax;
+		internal ID3D11BlendState _blendMax;
 
-		private readonly ID3D11RasterizerState _raster;
+		internal ID3D11RasterizerState _raster;
 
-		private readonly ID3D11DepthStencilState _noDepth;
+		internal ID3D11DepthStencilState _noDepth;
 
-		private readonly ID3D11Buffer _cb;
+		internal ID3D11Buffer _cb;
 
-		private ID3D11Buffer? _fillVb;
+		internal ID3D11Buffer? _fillVb;
 
-		private ID3D11Buffer? _lineVb;
+		internal ID3D11Buffer? _lineVb;
 
-		private ID3D11Buffer? _silVb;
+		internal ID3D11Buffer? _silVb;
 
-		private int _fillCap;
+		internal int _fillCap;
 
-		private int _lineCap;
+		internal int _lineCap;
 
-		private int _silCap;
+		internal int _silCap;
 
-		private FillVertex[] _fillArr = new FillVertex[1024];
+		internal FillVertex[] _fillArr = new FillVertex[1024];
 
-		private FillVertex[] _silArr = new FillVertex[1024];
+		internal FillVertex[] _silArr = new FillVertex[1024];
 
-		private Line[] _lineArr = new Line[1024];
+		internal Line[] _lineArr = new Line[1024];
 
-		private int _w;
+		internal int _w;
 
-		private int _h;
+		internal int _h;
 
-		private ID3D11Texture2D? _tex;
+		internal ID3D11Texture2D? _tex;
 
-		private ID3D11RenderTargetView? _rtv;
+		internal ID3D11RenderTargetView? _rtv;
 
-		private ID2D1Bitmap1? _bitmap;
+		internal ID2D1Bitmap1? _bitmap;
 
-		private ID3D11Texture2D? _maskTex;
+		internal ID3D11Texture2D? _maskTex;
 
-		private ID3D11Texture2D? _distTex;
+		internal ID3D11Texture2D? _distTex;
 
-		private ID3D11RenderTargetView? _maskRtv;
+		internal ID3D11RenderTargetView? _maskRtv;
 
-		private ID3D11RenderTargetView? _distRtv;
+		internal ID3D11RenderTargetView? _distRtv;
 
-		private ID3D11ShaderResourceView? _maskSrv;
+		internal ID3D11ShaderResourceView? _maskSrv;
 
-		private ID3D11ShaderResourceView? _distSrv;
+		internal ID3D11ShaderResourceView? _distSrv;
 
-		private ID3D11Texture2D? _modelTex;
+		internal ID3D11Texture2D? _modelTex;
 
-		private long _modelUsed;
+		internal long _modelUsed;
 
-		private const long ModelIdleMs = 10000L;
+		internal const long ModelIdleMs = 10000L;
 
-		private ID3D11RenderTargetView? _modelRtv;
+		internal ID3D11RenderTargetView? _modelRtv;
 
-		private ID3D11ShaderResourceView? _modelSrv;
+		internal ID3D11ShaderResourceView? _modelSrv;
 
 		public Renderer(ID3D11Device device, ID2D1DeviceContext d2d)
 		{
@@ -586,7 +586,7 @@ internal static class OverlayGpu
 			rc.DrawBitmap(_bitmap, new RectangleF(0f, 0f, (float)width / num, (float)height / num));
 		}
 
-		private unsafe void SetConstants(in FrameConstants k)
+		internal unsafe void SetConstants(in FrameConstants k)
 		{
 			MappedSubresource mappedSubresource = _ctx.Map(_cb, MapMode.WriteDiscard);
 			try
@@ -599,7 +599,7 @@ internal static class OverlayGpu
 			}
 		}
 
-		private unsafe void Upload<T>(ref ID3D11Buffer? buffer, ref int capacity, ref T[] scratch, List<T> items) where T : unmanaged
+		internal unsafe void Upload<T>(ref ID3D11Buffer? buffer, ref int capacity, ref T[] scratch, List<T> items) where T : unmanaged
 		{
 			int count = items.Count;
 			int num = sizeof(T);
@@ -628,7 +628,7 @@ internal static class OverlayGpu
 			}
 		}
 
-		private void EnsureTargets(int w, int h)
+		internal void EnsureTargets(int w, int h)
 		{
 			if (w != _w || h != _h || !(_bitmap != null))
 			{
@@ -650,7 +650,7 @@ internal static class OverlayGpu
 			}
 		}
 
-		private void EnsureModelTarget()
+		internal void EnsureModelTarget()
 		{
 			if (!(_modelTex != null))
 			{
@@ -660,7 +660,7 @@ internal static class OverlayGpu
 			}
 		}
 
-		private void ReleaseModelTarget()
+		internal void ReleaseModelTarget()
 		{
 			if (_modelTex != null)
 			{
@@ -674,7 +674,7 @@ internal static class OverlayGpu
 			_modelTex = null;
 		}
 
-		private void ReleaseTargets()
+		internal void ReleaseTargets()
 		{
 			if (_bitmap != null)
 			{
@@ -738,10 +738,10 @@ internal static class OverlayGpu
 
 	public const int SilStyleVoid = 3;
 
-	private static volatile bool _failed;
+	internal static volatile bool _failed;
 
 	[ThreadStatic]
-	private static Renderer? _renderer;
+	internal static Renderer? _renderer;
 
 	public static readonly (int A, int B, int C, int D)[] BoxFaces = new(int, int, int, int)[6]
 	{
@@ -769,11 +769,11 @@ internal static class OverlayGpu
 		(3, 7, 1, 3)
 	};
 
-	private const float NearZ = 0.05f;
+	internal const float NearZ = 0.05f;
 
-	private const int MaxSilRadius = 32;
+	internal const int MaxSilRadius = 32;
 
-	private const string Hlsl = "\ncbuffer Frame : register(b0)\n{\n    float4 O; float4 Ex; float4 Ey; float4 Ez;\n    float4 Proj;    // halfW, halfH, scaleX, scaleY (DIPs)\n    float4 Misc;    // dip->pixel, near plane, pass (0 glow, 1 line), glow gain (Batch.GlowGain)\n    float4 Target;  // pixel width, height\n    float4 SilColor;\n    float4 SilParams;   // fill alpha, outline width (px), glow radius (px), search radius (px)\n    float4 Style;       // SilStyle, time (s)\n};\nTexture2D<float> Mask : register(t0);\nTexture2D<float> DistX : register(t1);\nTexture2D<float4> Model : register(t2);\n\nfloat3 ToView(float3 d) { return O.xyz + d.x * Ex.xyz + d.y * Ey.xyz + d.z * Ez.xyz; }\nfloat2 ToPix(float3 v) { return float2(Proj.x - v.x / v.z * Proj.z, Proj.y - v.y / v.z * Proj.w) * Misc.x; }\n\n// ---- fills: hardware clip does the near plane (z = vz - near, w = vz)\nstruct FIn { float3 pos : POSITION; float4 col : COLOR; };\nstruct FOut { float4 pos : SV_Position; float4 col : COLOR; };\nFOut FillVS(FIn i)\n{\n    FOut o;\n    float3 v = ToView(i.pos);\n    float ax = Misc.x * 2 / Target.x, ay = Misc.x * 2 / Target.y;\n    o.pos = float4((Proj.x * ax - 1) * v.z - v.x * Proj.z * ax,\n                   (1 - Proj.y * ay) * v.z + v.y * Proj.w * ay,\n                   v.z - Misc.y, v.z);\n    o.col = i.col;\n    return o;\n}\nfloat4 FillPS(FOut i) : SV_Target { return i.col; }\nfloat4 MaskPS(FOut i) : SV_Target { return float4(1, 1, 1, 1); }\n// A styled silhouette's mask also keeps where on the body each pixel is (the vertex colour carries it).\nstruct MOut { float4 mask : SV_Target0; float4 model : SV_Target1; };\nMOut MaskStylePS(FOut i) { MOut o; o.mask = float4(1, 1, 1, 1); o.model = i.col; return o; }\n\n// ---- lines: one instance per segment, 6 vertices = a screen-space rectangle around it (plus glow and caps)\nstruct LIn { float3 a : POSITION0; float3 b : POSITION1; float4 col : COLOR; float width : TEXCOORD0; float glow : TEXCOORD1; uint vid : SV_VertexID; };\nstruct LOut { float4 pos : SV_Position; float2 uv : TEXCOORD0; nointerpolation float4 col : COLOR; nointerpolation float3 shape : TEXCOORD1; };\nLOut LineVS(LIn i)\n{\n    LOut o;\n    o.col = i.col;\n    float3 a = ToView(i.a), b = ToView(i.b);\n    float n = Misc.y;\n    if (a.z < n && b.z < n) { o.pos = float4(2, 2, 0, 1); o.uv = 0; o.shape = 0; return o; }\n    if (a.z < n) a = lerp(a, b, (n - a.z) / (b.z - a.z));\n    else if (b.z < n) b = lerp(b, a, (n - b.z) / (a.z - b.z));\n    float2 pa = ToPix(a), pb = ToPix(b);\n    float2 d = pb - pa;\n    float len = length(d);\n    float2 dir = len > 1e-4 ? d / len : float2(1, 0);\n    float2 nrm = float2(-dir.y, dir.x);\n    float hw = max(i.width * 0.5 * Misc.x, 0.5);\n    float glow = Misc.z < 0.5 ? i.glow * Misc.x : 0;\n    float ext = hw + glow + 1;\n    uint c = i.vid % 6;\n    // corners: (0,0) (1,0) (1,1) / (0,0) (1,1) (0,1)\n    float s = (c == 1 || c == 2 || c == 4) ? 1 : 0;\n    float t = (c == 2 || c == 4 || c == 5) ? 1 : -1;\n    float u = s > 0.5 ? len + ext : -ext;\n    float v = t * ext;\n    float2 p = pa + dir * u + nrm * v;\n    o.pos = float4(p.x / Target.x * 2 - 1, 1 - p.y / Target.y * 2, 0, 1);\n    o.uv = float2(u, v);\n    o.shape = float3(len, hw, glow);\n    return o;\n}\nfloat4 LinePS(LOut i) : SV_Target\n{\n    // distance to the segment (round caps), in pixels\n    float dx = max(max(-i.uv.x, i.uv.x - i.shape.x), 0);\n    float d = length(float2(dx, i.uv.y));\n    float a;\n    if (Misc.z < 0.5)\n    {\n        if (i.shape.z <= 0) discard;\n        float g = saturate(1 - (d - i.shape.y) / i.shape.z);\n        a = saturate(g * g * 0.55 * Misc.w);\n    }\n    else a = saturate(i.shape.y + 0.5 - d);\n    a *= i.col.a;\n    if (a < 0.003) discard;\n    return float4(i.col.rgb * a, a);\n}\n\n// ---- silhouettes: distance to the mask, horizontal then vertical (exact within the search radius)\nstruct QOut { float4 pos : SV_Position; };\nQOut QuadVS(uint id : SV_VertexID)\n{\n    QOut o;\n    float2 uv = float2((id << 1) & 2, id & 2);\n    o.pos = float4(uv * float2(2, -2) + float2(-1, 1), 0, 1);\n    return o;\n}\nfloat DistXPS(QOut i) : SV_Target\n{\n    int2 p = int2(i.pos.xy);\n    int r = (int)SilParams.w, w = (int)Target.x;\n    float best = r + 1;\n    [loop] for (int o = -r; o <= r; o++)\n    {\n        int x = p.x + o;\n        if (x >= 0 && x < w && Mask.Load(int3(x, p.y, 0)) > 0.5) best = min(best, abs(o));\n    }\n    return best;\n}\n// Pixels from p to the nearest mask pixel (search radius + 1 when none is in reach).\nfloat SilDistance(int2 p)\n{\n    int r = (int)SilParams.w, h = (int)Target.y;\n    float best2 = (r + 1) * (r + 1);\n    [loop] for (int o = -r; o <= r; o++)\n    {\n        int y = p.y + o;\n        if (y >= 0 && y < h)\n        {\n            float dx = DistX.Load(int3(p.x, y, 0));\n            best2 = min(best2, dx * dx + o * o);\n        }\n    }\n    return sqrt(best2);\n}\n\n// ---- styled silhouettes (Batch.SilStyle; Chams Ink / Ember / Void). Inside the body the colour comes from where the\n// pixel is on the body (Model: model-space position in blocks, written with the mask), so the texture stays on the\n// parts; outside it, from the distance to the body and screen-space noise, animated by Style.y (seconds).\nfloat Hash13(float3 p) { p = frac(p * 0.1031); p += dot(p, p.zyx + 31.32); return frac((p.x + p.y) * p.z); }\nfloat Hash12(float2 p) { float3 q = frac(float3(p.xyx) * 0.1031); q += dot(q, q.yzx + 33.33); return frac((q.x + q.y) * q.z); }\nfloat Noise3(float3 p)\n{\n    float3 i = floor(p), f = frac(p);\n    f = f * f * (3 - 2 * f);\n    float a = Hash13(i), b = Hash13(i + float3(1, 0, 0)), c = Hash13(i + float3(0, 1, 0)), d = Hash13(i + float3(1, 1, 0));\n    float e = Hash13(i + float3(0, 0, 1)), g = Hash13(i + float3(1, 0, 1)), h = Hash13(i + float3(0, 1, 1)), k = Hash13(i + float3(1, 1, 1));\n    return lerp(lerp(lerp(a, b, f.x), lerp(c, d, f.x), f.y), lerp(lerp(e, g, f.x), lerp(h, k, f.x), f.y), f.z);\n}\nfloat Fbm3(float3 p)\n{\n    float v = 0, a = 0.5;\n    [unroll] for (int k = 0; k < 4; k++) { v += a * Noise3(p); p = p * 2.03 + 17.1; a *= 0.5; }\n    return v;\n}\n// One star per cell where the cell's hash passes the density, twinkling.\nfloat Stars(float2 q, float cell, float density, float t, float seed)\n{\n    float2 c = floor(q / cell);\n    float2 f = q / cell - c;\n    float h = Hash12(c + seed * 17.3);\n    if (h < density) return 0;\n    float2 at = float2(Hash12(c + seed + 7.1), Hash12(c + seed + 3.7)) * 0.7 + 0.15;\n    float r = length((f - at) * cell);\n    float tw = 0.55 + 0.45 * sin(t * (1.5 + h * 3) + h * 40);\n    return saturate(1.3 - r) * tw * (0.5 + (h - density) / (1 - density));\n}\n// Sparks drifting up the screen, two layers.\nfloat Sparks(float2 sp, float t)\n{\n    float s = 0;\n    [unroll] for (int L = 0; L < 2; L++)\n    {\n        float cell = 9 + L * 5;\n        float2 q = sp + float2(sin(sp.y * 0.05 + t + L) * 3, t * (26 + L * 14));\n        float2 c = floor(q / cell);\n        float2 f = q / cell - c;\n        float h = Hash12(c + L * 19.3);\n        if (h > 0.86)\n        {\n            float2 at = float2(Hash12(c + 4.2), Hash12(c + 9.7)) * 0.6 + 0.2;\n            float r = length((f - at) * cell);\n            float life = frac(h * 13 + t * 0.7);\n            s = max(s, saturate(1.4 - r) * (0.4 + 0.6 * (1 - life)));\n        }\n    }\n    return s;\n}\nfloat4 StyledSil(int2 p, bool inside)\n{\n    int st = (int)(Style.x + 0.5);\n    float t = Style.y;\n    float dip = Misc.x;\n    float2 sp = float2(p) / dip;\n    float3 acc = SilColor.rgb;\n    float3 col;\n    float a;\n    if (inside)\n    {\n        float3 m = Model.Load(int3(p, 0)).xyz;\n        float op = SilParams.x;\n        if (st == 1)        // ink: uneven sumi with faint vertical brush streaks\n        {\n            float n = Fbm3(m * 2.2 + float3(0, t * 0.04, 0));\n            float streak = Noise3(float3(m.x * 1.2, m.y * 9.0, m.z * 1.2));\n            col = lerp(float3(0.015, 0.015, 0.02), float3(0.16, 0.15, 0.15), smoothstep(0.3, 0.8, n * 0.8 + streak * 0.35));\n            a = op * (0.82 + 0.18 * n);\n        }\n        else if (st == 2)   // ember: charcoal, thin cracks glowing and pulsing\n        {\n            float n1 = Noise3(m * 3.0 + float3(0, -t * 0.08, 0));\n            float n2 = Noise3(m * 6.5 + 11.3);\n            float crack = pow(saturate(1 - abs(n1 * 2 - 1)), 10) + 0.6 * pow(saturate(1 - abs(n2 * 2 - 1)), 16);\n            float pulse = 0.6 + 0.4 * sin(t * 2.3 + Fbm3(m * 1.3) * 6.283);\n            float heat = saturate(crack * pulse * 1.4);\n            float3 coal = float3(0.075, 0.055, 0.05) * (0.6 + 0.8 * Fbm3(m * 4.0));\n            float3 fire = lerp(float3(0.9, 0.18, 0.02), float3(1.0, 0.78, 0.3), heat);\n            col = coal + fire * heat * 1.5;\n            a = max(op, heat);\n        }\n        else                // void: space seen through the body, nebula in the ESP colour, drifting stars\n        {\n            float2 drift = float2(t * 4, t * 1.5);\n            float neb = Fbm3(float3(sp * 0.006, t * 0.025));\n            float neb2 = Fbm3(float3(sp * 0.012 + 5.2, t * 0.018 + 3));\n            col = float3(0.008, 0.006, 0.03)\n                + acc * pow(saturate(neb), 2.6) * 1.1\n                + float3(0.28, 0.12, 0.5) * pow(saturate(neb2), 3.2) * 0.9;\n            float s = Stars(sp + drift * 0.3, 7, 0.9, t, 1) * 0.6 + Stars(sp + drift * 0.7, 12, 0.93, t, 2)\n                    + Stars(sp + drift * 1.4, 21, 0.95, t, 3) * 1.3;\n            col += float3(0.9, 0.92, 1.0) * s;\n            a = max(op, saturate(s));\n        }\n        a = saturate(a);\n        if (a < 0.003) discard;\n        return float4(saturate(col) * a, a);\n    }\n\n    float w = SilParams.y / dip;      // edge width, DIPs\n    float glowR = SilParams.z / dip;\n    float reach = st == 1 ? w + 7 : st == 2 ? 24 : w + 1;\n    float d = SilDistance(p) / dip;   // DIPs from the body\n    if (d > max(reach, w + glowR)) discard;\n    if (st == 1)        // ink: a brush-bled edge, black at the body, the ESP colour at its fringe\n    {\n        float wob = Fbm3(float3(sp * 0.09, t * 0.35)) * 2 - 1;\n        float edge = w + 1.5 + wob * 3.5 + Noise3(float3(sp * 0.4, t * 0.8)) * 1.2;\n        col = lerp(float3(0.02, 0.02, 0.025), acc, smoothstep(edge * 0.35, edge, d));\n        a = saturate(edge - d + 0.5);\n    }\n    else if (st == 2)   // ember: heat at the edge, sparks rising off it\n    {\n        float flick = 0.75 + 0.25 * Noise3(float3(sp * 0.15, t * 3));\n        float heat = exp(-d / (2.0 + w)) * flick;\n        float spark = Sparks(sp, t) * saturate(1 - d / 22);\n        col = lerp(float3(1.0, 0.3, 0.04), float3(1.0, 0.85, 0.45), spark);\n        a = saturate(max(heat * 0.9, spark));\n    }\n    else                // void: a crisp bright rim\n    {\n        float core = saturate(w + 0.5 - d);\n        col = lerp(acc, float3(1, 1, 1), 0.35 * core);\n        a = core;\n    }\n    if (glowR > 0)\n    {\n        float g = saturate(1 - (d - w) / glowR);\n        g = saturate(g * g * 0.55 * Misc.w);\n        float3 gc = st == 2 ? float3(1.0, 0.35, 0.05) : acc;\n        float ga = g * (1 - a);   // under the edge\n        col = (col * a + gc * ga) / max(a + ga, 1e-4);\n        a += ga;\n    }\n    if (a < 0.003) discard;\n    return float4(saturate(col) * a, a);\n}\n\nfloat4 SilPS(QOut i) : SV_Target\n{\n    int2 p = int2(i.pos.xy);\n    bool inside = Mask.Load(int3(p, 0)) > 0.5;\n    if (Style.x > 0.5) return StyledSil(p, inside);\n    if (inside)\n    {\n        float f = SilParams.x;\n        if (f < 0.003) discard;\n        return float4(SilColor.rgb * f, f);\n    }\n    float d = SilDistance(p);\n    float core = saturate(SilParams.y + 0.5 - d);\n    float g = SilParams.z > 0 ? saturate(1 - (d - SilParams.y) / SilParams.z) : 0;\n    g = saturate(g * g * 0.55 * Misc.w);\n    float a = core + g * (1 - core);\n    if (a < 0.003) discard;\n    return float4(SilColor.rgb * a, a);\n}";
+	internal const string Hlsl = "\ncbuffer Frame : register(b0)\n{\n    float4 O; float4 Ex; float4 Ey; float4 Ez;\n    float4 Proj;    // halfW, halfH, scaleX, scaleY (DIPs)\n    float4 Misc;    // dip->pixel, near plane, pass (0 glow, 1 line), glow gain (Batch.GlowGain)\n    float4 Target;  // pixel width, height\n    float4 SilColor;\n    float4 SilParams;   // fill alpha, outline width (px), glow radius (px), search radius (px)\n    float4 Style;       // SilStyle, time (s)\n};\nTexture2D<float> Mask : register(t0);\nTexture2D<float> DistX : register(t1);\nTexture2D<float4> Model : register(t2);\n\nfloat3 ToView(float3 d) { return O.xyz + d.x * Ex.xyz + d.y * Ey.xyz + d.z * Ez.xyz; }\nfloat2 ToPix(float3 v) { return float2(Proj.x - v.x / v.z * Proj.z, Proj.y - v.y / v.z * Proj.w) * Misc.x; }\n\n// ---- fills: hardware clip does the near plane (z = vz - near, w = vz)\nstruct FIn { float3 pos : POSITION; float4 col : COLOR; };\nstruct FOut { float4 pos : SV_Position; float4 col : COLOR; };\nFOut FillVS(FIn i)\n{\n    FOut o;\n    float3 v = ToView(i.pos);\n    float ax = Misc.x * 2 / Target.x, ay = Misc.x * 2 / Target.y;\n    o.pos = float4((Proj.x * ax - 1) * v.z - v.x * Proj.z * ax,\n                   (1 - Proj.y * ay) * v.z + v.y * Proj.w * ay,\n                   v.z - Misc.y, v.z);\n    o.col = i.col;\n    return o;\n}\nfloat4 FillPS(FOut i) : SV_Target { return i.col; }\nfloat4 MaskPS(FOut i) : SV_Target { return float4(1, 1, 1, 1); }\n// A styled silhouette's mask also keeps where on the body each pixel is (the vertex colour carries it).\nstruct MOut { float4 mask : SV_Target0; float4 model : SV_Target1; };\nMOut MaskStylePS(FOut i) { MOut o; o.mask = float4(1, 1, 1, 1); o.model = i.col; return o; }\n\n// ---- lines: one instance per segment, 6 vertices = a screen-space rectangle around it (plus glow and caps)\nstruct LIn { float3 a : POSITION0; float3 b : POSITION1; float4 col : COLOR; float width : TEXCOORD0; float glow : TEXCOORD1; uint vid : SV_VertexID; };\nstruct LOut { float4 pos : SV_Position; float2 uv : TEXCOORD0; nointerpolation float4 col : COLOR; nointerpolation float3 shape : TEXCOORD1; };\nLOut LineVS(LIn i)\n{\n    LOut o;\n    o.col = i.col;\n    float3 a = ToView(i.a), b = ToView(i.b);\n    float n = Misc.y;\n    if (a.z < n && b.z < n) { o.pos = float4(2, 2, 0, 1); o.uv = 0; o.shape = 0; return o; }\n    if (a.z < n) a = lerp(a, b, (n - a.z) / (b.z - a.z));\n    else if (b.z < n) b = lerp(b, a, (n - b.z) / (a.z - b.z));\n    float2 pa = ToPix(a), pb = ToPix(b);\n    float2 d = pb - pa;\n    float len = length(d);\n    float2 dir = len > 1e-4 ? d / len : float2(1, 0);\n    float2 nrm = float2(-dir.y, dir.x);\n    float hw = max(i.width * 0.5 * Misc.x, 0.5);\n    float glow = Misc.z < 0.5 ? i.glow * Misc.x : 0;\n    float ext = hw + glow + 1;\n    uint c = i.vid % 6;\n    // corners: (0,0) (1,0) (1,1) / (0,0) (1,1) (0,1)\n    float s = (c == 1 || c == 2 || c == 4) ? 1 : 0;\n    float t = (c == 2 || c == 4 || c == 5) ? 1 : -1;\n    float u = s > 0.5 ? len + ext : -ext;\n    float v = t * ext;\n    float2 p = pa + dir * u + nrm * v;\n    o.pos = float4(p.x / Target.x * 2 - 1, 1 - p.y / Target.y * 2, 0, 1);\n    o.uv = float2(u, v);\n    o.shape = float3(len, hw, glow);\n    return o;\n}\nfloat4 LinePS(LOut i) : SV_Target\n{\n    // distance to the segment (round caps), in pixels\n    float dx = max(max(-i.uv.x, i.uv.x - i.shape.x), 0);\n    float d = length(float2(dx, i.uv.y));\n    float a;\n    if (Misc.z < 0.5)\n    {\n        if (i.shape.z <= 0) discard;\n        float g = saturate(1 - (d - i.shape.y) / i.shape.z);\n        a = saturate(g * g * 0.55 * Misc.w);\n    }\n    else a = saturate(i.shape.y + 0.5 - d);\n    a *= i.col.a;\n    if (a < 0.003) discard;\n    return float4(i.col.rgb * a, a);\n}\n\n// ---- silhouettes: distance to the mask, horizontal then vertical (exact within the search radius)\nstruct QOut { float4 pos : SV_Position; };\nQOut QuadVS(uint id : SV_VertexID)\n{\n    QOut o;\n    float2 uv = float2((id << 1) & 2, id & 2);\n    o.pos = float4(uv * float2(2, -2) + float2(-1, 1), 0, 1);\n    return o;\n}\nfloat DistXPS(QOut i) : SV_Target\n{\n    int2 p = int2(i.pos.xy);\n    int r = (int)SilParams.w, w = (int)Target.x;\n    float best = r + 1;\n    [loop] for (int o = -r; o <= r; o++)\n    {\n        int x = p.x + o;\n        if (x >= 0 && x < w && Mask.Load(int3(x, p.y, 0)) > 0.5) best = min(best, abs(o));\n    }\n    return best;\n}\n// Pixels from p to the nearest mask pixel (search radius + 1 when none is in reach).\nfloat SilDistance(int2 p)\n{\n    int r = (int)SilParams.w, h = (int)Target.y;\n    float best2 = (r + 1) * (r + 1);\n    [loop] for (int o = -r; o <= r; o++)\n    {\n        int y = p.y + o;\n        if (y >= 0 && y < h)\n        {\n            float dx = DistX.Load(int3(p.x, y, 0));\n            best2 = min(best2, dx * dx + o * o);\n        }\n    }\n    return sqrt(best2);\n}\n\n// ---- styled silhouettes (Batch.SilStyle; Chams Ink / Ember / Void). Inside the body the colour comes from where the\n// pixel is on the body (Model: model-space position in blocks, written with the mask), so the texture stays on the\n// parts; outside it, from the distance to the body and screen-space noise, animated by Style.y (seconds).\nfloat Hash13(float3 p) { p = frac(p * 0.1031); p += dot(p, p.zyx + 31.32); return frac((p.x + p.y) * p.z); }\nfloat Hash12(float2 p) { float3 q = frac(float3(p.xyx) * 0.1031); q += dot(q, q.yzx + 33.33); return frac((q.x + q.y) * q.z); }\nfloat Noise3(float3 p)\n{\n    float3 i = floor(p), f = frac(p);\n    f = f * f * (3 - 2 * f);\n    float a = Hash13(i), b = Hash13(i + float3(1, 0, 0)), c = Hash13(i + float3(0, 1, 0)), d = Hash13(i + float3(1, 1, 0));\n    float e = Hash13(i + float3(0, 0, 1)), g = Hash13(i + float3(1, 0, 1)), h = Hash13(i + float3(0, 1, 1)), k = Hash13(i + float3(1, 1, 1));\n    return lerp(lerp(lerp(a, b, f.x), lerp(c, d, f.x), f.y), lerp(lerp(e, g, f.x), lerp(h, k, f.x), f.y), f.z);\n}\nfloat Fbm3(float3 p)\n{\n    float v = 0, a = 0.5;\n    [unroll] for (int k = 0; k < 4; k++) { v += a * Noise3(p); p = p * 2.03 + 17.1; a *= 0.5; }\n    return v;\n}\n// One star per cell where the cell's hash passes the density, twinkling.\nfloat Stars(float2 q, float cell, float density, float t, float seed)\n{\n    float2 c = floor(q / cell);\n    float2 f = q / cell - c;\n    float h = Hash12(c + seed * 17.3);\n    if (h < density) return 0;\n    float2 at = float2(Hash12(c + seed + 7.1), Hash12(c + seed + 3.7)) * 0.7 + 0.15;\n    float r = length((f - at) * cell);\n    float tw = 0.55 + 0.45 * sin(t * (1.5 + h * 3) + h * 40);\n    return saturate(1.3 - r) * tw * (0.5 + (h - density) / (1 - density));\n}\n// Sparks drifting up the screen, two layers.\nfloat Sparks(float2 sp, float t)\n{\n    float s = 0;\n    [unroll] for (int L = 0; L < 2; L++)\n    {\n        float cell = 9 + L * 5;\n        float2 q = sp + float2(sin(sp.y * 0.05 + t + L) * 3, t * (26 + L * 14));\n        float2 c = floor(q / cell);\n        float2 f = q / cell - c;\n        float h = Hash12(c + L * 19.3);\n        if (h > 0.86)\n        {\n            float2 at = float2(Hash12(c + 4.2), Hash12(c + 9.7)) * 0.6 + 0.2;\n            float r = length((f - at) * cell);\n            float life = frac(h * 13 + t * 0.7);\n            s = max(s, saturate(1.4 - r) * (0.4 + 0.6 * (1 - life)));\n        }\n    }\n    return s;\n}\nfloat4 StyledSil(int2 p, bool inside)\n{\n    int st = (int)(Style.x + 0.5);\n    float t = Style.y;\n    float dip = Misc.x;\n    float2 sp = float2(p) / dip;\n    float3 acc = SilColor.rgb;\n    float3 col;\n    float a;\n    if (inside)\n    {\n        float3 m = Model.Load(int3(p, 0)).xyz;\n        float op = SilParams.x;\n        if (st == 1)        // ink: uneven sumi with faint vertical brush streaks\n        {\n            float n = Fbm3(m * 2.2 + float3(0, t * 0.04, 0));\n            float streak = Noise3(float3(m.x * 1.2, m.y * 9.0, m.z * 1.2));\n            col = lerp(float3(0.015, 0.015, 0.02), float3(0.16, 0.15, 0.15), smoothstep(0.3, 0.8, n * 0.8 + streak * 0.35));\n            a = op * (0.82 + 0.18 * n);\n        }\n        else if (st == 2)   // ember: charcoal, thin cracks glowing and pulsing\n        {\n            float n1 = Noise3(m * 3.0 + float3(0, -t * 0.08, 0));\n            float n2 = Noise3(m * 6.5 + 11.3);\n            float crack = pow(saturate(1 - abs(n1 * 2 - 1)), 10) + 0.6 * pow(saturate(1 - abs(n2 * 2 - 1)), 16);\n            float pulse = 0.6 + 0.4 * sin(t * 2.3 + Fbm3(m * 1.3) * 6.283);\n            float heat = saturate(crack * pulse * 1.4);\n            float3 coal = float3(0.075, 0.055, 0.05) * (0.6 + 0.8 * Fbm3(m * 4.0));\n            float3 fire = lerp(float3(0.9, 0.18, 0.02), float3(1.0, 0.78, 0.3), heat);\n            col = coal + fire * heat * 1.5;\n            a = max(op, heat);\n        }\n        else                // void: space seen through the body, nebula in the ESP colour, drifting stars\n        {\n            float2 drift = float2(t * 4, t * 1.5);\n            float neb = Fbm3(float3(sp * 0.006, t * 0.025));\n            float neb2 = Fbm3(float3(sp * 0.012 + 5.2, t * 0.018 + 3));\n            col = float3(0.008, 0.006, 0.03)\n                + acc * pow(saturate(neb), 2.6) * 1.1\n                + float3(0.28, 0.12, 0.5) * pow(saturate(neb2), 3.2) * 0.9;\n            float s = Stars(sp + drift * 0.3, 7, 0.9, t, 1) * 0.6 + Stars(sp + drift * 0.7, 12, 0.93, t, 2)\n                    + Stars(sp + drift * 1.4, 21, 0.95, t, 3) * 1.3;\n            col += float3(0.9, 0.92, 1.0) * s;\n            a = max(op, saturate(s));\n        }\n        a = saturate(a);\n        if (a < 0.003) discard;\n        return float4(saturate(col) * a, a);\n    }\n\n    float w = SilParams.y / dip;      // edge width, DIPs\n    float glowR = SilParams.z / dip;\n    float reach = st == 1 ? w + 7 : st == 2 ? 24 : w + 1;\n    float d = SilDistance(p) / dip;   // DIPs from the body\n    if (d > max(reach, w + glowR)) discard;\n    if (st == 1)        // ink: a brush-bled edge, black at the body, the ESP colour at its fringe\n    {\n        float wob = Fbm3(float3(sp * 0.09, t * 0.35)) * 2 - 1;\n        float edge = w + 1.5 + wob * 3.5 + Noise3(float3(sp * 0.4, t * 0.8)) * 1.2;\n        col = lerp(float3(0.02, 0.02, 0.025), acc, smoothstep(edge * 0.35, edge, d));\n        a = saturate(edge - d + 0.5);\n    }\n    else if (st == 2)   // ember: heat at the edge, sparks rising off it\n    {\n        float flick = 0.75 + 0.25 * Noise3(float3(sp * 0.15, t * 3));\n        float heat = exp(-d / (2.0 + w)) * flick;\n        float spark = Sparks(sp, t) * saturate(1 - d / 22);\n        col = lerp(float3(1.0, 0.3, 0.04), float3(1.0, 0.85, 0.45), spark);\n        a = saturate(max(heat * 0.9, spark));\n    }\n    else                // void: a crisp bright rim\n    {\n        float core = saturate(w + 0.5 - d);\n        col = lerp(acc, float3(1, 1, 1), 0.35 * core);\n        a = core;\n    }\n    if (glowR > 0)\n    {\n        float g = saturate(1 - (d - w) / glowR);\n        g = saturate(g * g * 0.55 * Misc.w);\n        float3 gc = st == 2 ? float3(1.0, 0.35, 0.05) : acc;\n        float ga = g * (1 - a);   // under the edge\n        col = (col * a + gc * ga) / max(a + ga, 1e-4);\n        a += ga;\n    }\n    if (a < 0.003) discard;\n    return float4(saturate(col) * a, a);\n}\n\nfloat4 SilPS(QOut i) : SV_Target\n{\n    int2 p = int2(i.pos.xy);\n    bool inside = Mask.Load(int3(p, 0)) > 0.5;\n    if (Style.x > 0.5) return StyledSil(p, inside);\n    if (inside)\n    {\n        float f = SilParams.x;\n        if (f < 0.003) discard;\n        return float4(SilColor.rgb * f, f);\n    }\n    float d = SilDistance(p);\n    float core = saturate(SilParams.y + 0.5 - d);\n    float g = SilParams.z > 0 ? saturate(1 - (d - SilParams.y) / SilParams.z) : 0;\n    g = saturate(g * g * 0.55 * Misc.w);\n    float a = core + g * (1 - core);\n    if (a < 0.003) discard;\n    return float4(SilColor.rgb * a, a);\n}";
 
 	public static bool Enabled { get; set; } = true;
 

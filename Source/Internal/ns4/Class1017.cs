@@ -17,20 +17,20 @@ public static class Class1017
 {
 	[UnmanagedFunctionPointer(CallingConvention.StdCall)]
 	[return: MarshalAs(UnmanagedType.Bool)]
-	private delegate bool Delegate8();
+	internal delegate bool Delegate8();
 
 	[UnmanagedFunctionPointer(CallingConvention.StdCall, SetLastError = true)]
 	[return: MarshalAs(UnmanagedType.Bool)]
-	private delegate bool Delegate9(nint P_0, [MarshalAs(UnmanagedType.Bool)] out bool P_1);
+	internal delegate bool Delegate9(nint P_0, [MarshalAs(UnmanagedType.Bool)] out bool P_1);
 
 	[UnmanagedFunctionPointer(CallingConvention.StdCall, SetLastError = true)]
 	[return: MarshalAs(UnmanagedType.Bool)]
-	private delegate bool Delegate10(nint P_0, ref Struct442 P_1);
+	internal delegate bool Delegate10(nint P_0, ref Struct442 P_1);
 
 	[UnmanagedFunctionPointer(CallingConvention.StdCall, SetLastError = true)]
-	private delegate int Delegate11(nint P_0, int P_1, out nint P_2, uint P_3, out uint P_4);
+	internal delegate int Delegate11(nint P_0, int P_1, out nint P_2, uint P_3, out uint P_4);
 
-	private struct Struct442
+	internal struct Struct442
 	{
 		public ulong @ulong;
 
@@ -110,18 +110,18 @@ public static class Class1017
 	}
 
 	[CompilerGenerated]
-	private static class Class1018
+	internal static class Class1018
 	{
 		public static ThreadStart threadStart;
 	}
 
-	private static Thread? thread;
+	internal static Thread? thread;
 
-	private static volatile bool @bool = false;
+	internal static volatile bool @bool = false;
 
-	private static byte[]? array;
+	internal static byte[]? array;
 
-	private static readonly string[] array_0 = new string[27]
+	internal static readonly string[] array_0 = new string[27]
 	{
 		smethod_4721(new byte[5] { 196, 207, 209, 211, 221 }, 160),
 		smethod_4721(new byte[5] { 151, 147, 115, 113, 123 }, 254),
@@ -189,7 +189,7 @@ public static class Class1017
 		}, 232)
 	};
 
-	private static readonly string[] array_1 = new string[9]
+	internal static readonly string[] array_1 = new string[9]
 	{
 		smethod_4721(new byte[6] { 194, 141, 136, 217, 220, 216 }, 186),
 		smethod_4721(new byte[6] { 197, 141, 141, 164, 163, 165 }, 189),
@@ -214,7 +214,7 @@ public static class Class1017
 		smethod_4721(new byte[7] { 194, 200, 204, 142, 223, 194, 222 }, 171)
 	};
 
-	private static readonly string[] array_2 = new string[6]
+	internal static readonly string[] array_2 = new string[6]
 	{
 		smethod_4721(new byte[11]
 		{
@@ -244,7 +244,7 @@ public static class Class1017
 		}, 217)
 	};
 
-	private static readonly string[] array_3 = new string[7]
+	internal static readonly string[] array_3 = new string[7]
 	{
 		smethod_4721(new byte[6] { 42, 48, 41, 62, 18, 4 }, 92),
 		smethod_4721(new byte[10] { 74, 84, 76, 75, 53, 32, 46, 33, 43, 61 }, 60),
@@ -255,13 +255,13 @@ public static class Class1017
 		smethod_4721(new byte[7] { 147, 128, 140, 135, 134, 138, 158 }, 224)
 	};
 
-	private static Delegate8? delegate8;
+	internal static Delegate8? delegate8;
 
-	private static Delegate9? delegate9;
+	internal static Delegate9? delegate9;
 
-	private static Delegate10? delegate10;
+	internal static Delegate10? delegate10;
 
-	private static Delegate11? delegate11;
+	internal static Delegate11? delegate11;
 
 	public static void smethod_4704()
 	{
@@ -288,7 +288,7 @@ public static class Class1017
 		}
 	}
 
-	private static void smethod_4705()
+	internal static void smethod_4705()
 	{
 		if (false)
 		{
@@ -513,7 +513,7 @@ public static class Class1017
 		return false;
 	}
 
-	private static void smethod_4710()
+	internal static void smethod_4710()
 	{
 		Class1073.smethod_4821(1998023018L);
 		try
@@ -562,7 +562,7 @@ public static class Class1017
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	private static void smethod_4712()
+	internal static void smethod_4712()
 	{
 		try
 		{
@@ -586,12 +586,12 @@ public static class Class1017
 	}
 
 	[DllImport("kernel32.dll", CharSet = CharSet.Ansi, EntryPoint = "GetModuleHandle", SetLastError = true)]
-	private static extern nint smethod_4713(string P_0);
+	internal static extern nint smethod_4713(string P_0);
 
 	[DllImport("kernel32.dll", CharSet = CharSet.Ansi, EntryPoint = "GetProcAddress", SetLastError = true)]
-	private static extern nint smethod_4714(nint P_0, string P_1);
+	internal static extern nint smethod_4714(nint P_0, string P_1);
 
-	private static nint smethod_4715(string P_0, string P_1)
+	internal static nint smethod_4715(string P_0, string P_1)
 	{
 		nint num = smethod_4713(P_0);
 		if (num != IntPtr.Zero)
@@ -601,7 +601,7 @@ public static class Class1017
 		return IntPtr.Zero;
 	}
 
-	private static nint smethod_4716(string P_0)
+	internal static nint smethod_4716(string P_0)
 	{
 		return smethod_4715(smethod_4721(new byte[12]
 		{
@@ -612,7 +612,7 @@ public static class Class1017
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	private static bool smethod_4717()
+	internal static bool smethod_4717()
 	{
 		if (false)
 		{
@@ -643,7 +643,7 @@ public static class Class1017
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	private static bool smethod_4718(nint P_0, out bool P_1)
+	internal static bool smethod_4718(nint P_0, out bool P_1)
 	{
 		P_1 = false;
 		try
@@ -672,7 +672,7 @@ public static class Class1017
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	private static bool smethod_4719(nint P_0, ref Struct442 P_1)
+	internal static bool smethod_4719(nint P_0, ref Struct442 P_1)
 	{
 		try
 		{
@@ -699,7 +699,7 @@ public static class Class1017
 
 	[DebuggerHidden]
 	[DebuggerStepThrough]
-	private static int smethod_4720(nint P_0, int P_1, out nint P_2, uint P_3, out uint P_4)
+	internal static int smethod_4720(nint P_0, int P_1, out nint P_2, uint P_3, out uint P_4)
 	{
 		if (false)
 		{
@@ -732,7 +732,7 @@ public static class Class1017
 		}
 	}
 
-	private static string smethod_4721(byte[] P_0, byte P_1)
+	internal static string smethod_4721(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

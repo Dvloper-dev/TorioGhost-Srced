@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class Clutch : Class959
+internal sealed class Clutch : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Clutch class326 = new Clutch();
+	internal static readonly Clutch class326 = new Clutch();
 
 	[SpecialName]
 	[CompilerGenerated]

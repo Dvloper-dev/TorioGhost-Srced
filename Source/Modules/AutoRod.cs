@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class AutoRod : Class959
+internal sealed class AutoRod : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoRod class443 = new AutoRod();
+	internal static readonly AutoRod class443 = new AutoRod();
 
 	[SpecialName]
 	[CompilerGenerated]

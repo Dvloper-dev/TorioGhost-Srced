@@ -4,16 +4,16 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("hideandseekhelper")]
-internal sealed class Class745 : Class1029
+[SettingCategoryAttribute("hideandseekhelper")]
+internal sealed class Class745 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class745 class745 = new Class745();
+	internal static readonly Class745 class745 = new Class745();
 
 	[CompilerGenerated]
-	private double @double = 100.0;
+	internal double @double = 100.0;
 
-	[Class1039("max_distance", "Max Distance", 10.0, 300.0, 481, Unit = " m")]
+	[SettingRange("max_distance", "Max Distance", 10.0, 300.0, 481, Unit = " m")]
 	public double property_330
 	{
 		[CompilerGenerated]
@@ -24,7 +24,7 @@ internal sealed class Class745 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 

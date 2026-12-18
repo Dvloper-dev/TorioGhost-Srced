@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoFish : Class959
+internal sealed class AutoFish : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoFish class219 = new AutoFish();
+	internal static readonly AutoFish class219 = new AutoFish();
 
 	[SpecialName]
 	[CompilerGenerated]

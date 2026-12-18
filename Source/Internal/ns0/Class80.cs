@@ -58,7 +58,7 @@ public static class Class80
 				array[0] = defaultInterpolatedStringHandler.ToStringAndClear();
 				array[1] = ((text4 == null) ? StringDecryptor.Decode_0() : (StringDecryptor.Decode_420() + text4.Replace(StringDecryptor.Decode_421(), StringDecryptor.Decode_422()) + StringDecryptor.Decode_423()));
 				array[2] = StringDecryptor.Decode_424();
-				array[3] = text;
+				array[3] = default!;
 				array[4] = StringDecryptor.Decode_425();
 				array[5] = text2;
 				array[6] = StringDecryptor.Decode_426();
@@ -120,7 +120,7 @@ public static class Class80
 				obj[5] = defaultInterpolatedStringHandler.ToStringAndClear();
 				obj[6] = ((text4 == null) ? StringDecryptor.Decode_0() : (StringDecryptor.Decode_438() + text4 + StringDecryptor.Decode_439()));
 				obj[7] = StringDecryptor.Decode_440();
-				obj[8] = text;
+				obj[8] = default!;
 				obj[9] = StringDecryptor.Decode_441();
 				obj[10] = text2;
 				obj[11] = StringDecryptor.Decode_442();

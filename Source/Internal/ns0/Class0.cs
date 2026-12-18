@@ -8,10 +8,10 @@ namespace ns0;
 public class Class0
 {
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_0();
+	internal string @string = StringDecryptor.Decode_0();
 
 	[CompilerGenerated]
-	private List<Class1> list_1 = new List<Class1>();
+	internal List<Class1> list_1 = new List<Class1>();
 
 	[JsonPropertyName("tag_name")]
 	public string property_0
@@ -24,7 +24,7 @@ public class Class0
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
@@ -39,7 +39,7 @@ public class Class0
 		[CompilerGenerated]
 		set
 		{
-			list_1 = list;
+			list_1 = default!;
 		}
 	}
 }

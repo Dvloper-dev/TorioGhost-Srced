@@ -18,7 +18,7 @@ namespace ns2;
 
 internal static class Class747
 {
-	private struct Struct336
+	internal struct Struct336
 	{
 		public double @double;
 
@@ -47,7 +47,7 @@ internal static class Class747
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct337
+	internal struct Struct337
 	{
 		public double @double;
 
@@ -56,41 +56,41 @@ internal static class Class747
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct338
+	internal struct Struct338
 	{
 		public Vector2 vector2;
 	}
 
-	private const int @int = 1;
+	internal const int @int = 1;
 
-	private static readonly List<Struct336> list_1 = new List<Struct336>();
+	internal static readonly List<Struct336> list_1 = new List<Struct336>();
 
-	private static readonly Random random = new Random();
+	internal static readonly Random random = new Random();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static long @long;
+	internal static long @long;
 
-	private static int int_0 = 0;
+	internal static int int_0 = 0;
 
-	private static int int_1 = 10;
+	internal static int int_1 = 10;
 
-	private static double @double = 1.0;
+	internal static double @double = 1.0;
 
-	private static bool bool_1 = false;
+	internal static bool bool_1 = false;
 
-	private static bool bool_2 = false;
+	internal static bool bool_2 = false;
 
-	private static SolidColorBrush solidColorBrush = smethod_3588(System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180));
+	internal static SolidColorBrush solidColorBrush = smethod_3588(System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180));
 
-	private static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180);
+	internal static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180);
 
 	[SpecialName]
 	public static nint smethod_3575()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	[SpecialName]
@@ -142,7 +142,7 @@ internal static class Class747
 		{
 			@bool = true;
 			Class891.smethod_4185().method_2189();
-			Class532.smethod_2389(StringDecryptor.Decode_1296(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1296(), true);
 		}
 	}
 
@@ -153,7 +153,7 @@ internal static class Class747
 		{
 			list_1.Clear();
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_1296(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1296(), false);
 	}
 
 	public static void smethod_3583()
@@ -163,7 +163,7 @@ internal static class Class747
 
 	public static void smethod_3584()
 	{
-		Class532.smethod_2391();
+		HashHelper.smethod_2391();
 	}
 
 	internal static void smethod_3585()
@@ -179,7 +179,7 @@ internal static class Class747
 			@long = num2;
 			smethod_3587(num3, num4, num5);
 		}
-		bool_0 = num;
+		bool_0 = default!;
 		lock (list_1)
 		{
 			double num6 = 0.016;
@@ -205,15 +205,15 @@ internal static class Class747
 		}
 	}
 
-	private static bool smethod_3586(out double P_0, out double P_1, out double P_2)
+	internal static bool smethod_3586(out double P_0, out double P_1, out double P_2)
 	{
 		P_0 = (P_1 = (P_2 = 0.0));
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return false;
 		}
-		(float, float)? tuple2 = Class103.smethod_691();
+		(float, float)? tuple2 = ClientCore.smethod_691();
 		if (!tuple2.HasValue)
 		{
 			return false;
@@ -232,7 +232,7 @@ internal static class Class747
 			P_2 = (double)tuple.Value.Item3 + num6 * num7;
 			return true;
 		}
-		(int, List<(float, float, float, nint, string)>) tuple3 = Class103.smethod_838(tuple.Value.Item4);
+		(int, List<(float, float, float, nint, string)>) tuple3 = ClientCore.smethod_838(tuple.Value.Item4);
 		if (tuple3.Item2 != null && tuple3.Item2.Count > 0)
 		{
 			double num8 = tuple.Value.Item1;
@@ -263,7 +263,7 @@ internal static class Class747
 		return false;
 	}
 
-	private static void smethod_3587(double P_0, double P_1, double P_2)
+	internal static void smethod_3587(double P_0, double P_1, double P_2)
 	{
 		long num = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
 		lock (list_1)
@@ -295,7 +295,7 @@ internal static class Class747
 		}
 	}
 
-	private static SolidColorBrush smethod_3588(System.Windows.Media.Color P_0)
+	internal static SolidColorBrush smethod_3588(System.Windows.Media.Color P_0)
 	{
 		SolidColorBrush solidColorBrush = new SolidColorBrush(P_0);
 		if (solidColorBrush.CanFreeze)
@@ -312,7 +312,7 @@ internal static class Class747
 
 	public static void smethod_3590(DirectRenderContext P_0)
 	{
-		if (!@bool || !Class900.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || Class896.sproperty_11.method_2210())
+		if (!@bool || !WindowManager.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
@@ -366,7 +366,7 @@ internal static class Class747
 		}
 	}
 
-	private static void smethod_3591(DirectRenderContext P_0, Vector2 P_1, float P_2, double P_3, System.Windows.Media.Color P_4, float P_5, bool P_6)
+	internal static void smethod_3591(DirectRenderContext P_0, Vector2 P_1, float P_2, double P_3, System.Windows.Media.Color P_4, float P_5, bool P_6)
 	{
 		Struct337 @struct = default(Struct337);
 		@struct.@double = P_3;
@@ -381,7 +381,7 @@ internal static class Class747
 		P_0.FillPolygon(color: new Color4((float)(int)P_4.R / 255f, (float)(int)P_4.G / 255f, (float)(int)P_4.B / 255f, P_5), points: smethod_3595(P_2, ref @struct));
 	}
 
-	private static void smethod_3592(DirectRenderContext P_0, Vector2 P_1, float P_2, System.Windows.Media.Color P_3, float P_4, bool P_5)
+	internal static void smethod_3592(DirectRenderContext P_0, Vector2 P_1, float P_2, System.Windows.Media.Color P_3, float P_4, bool P_5)
 	{
 		if (P_5)
 		{
@@ -392,7 +392,7 @@ internal static class Class747
 		P_0.DrawEllipse(P_1, P_2, P_2, color2, 2f);
 	}
 
-	private static void smethod_3593(DirectRenderContext P_0, Vector2 P_1, float P_2, System.Windows.Media.Color P_3, float P_4, bool P_5)
+	internal static void smethod_3593(DirectRenderContext P_0, Vector2 P_1, float P_2, System.Windows.Media.Color P_3, float P_4, bool P_5)
 	{
 		Struct338 @struct = default(Struct338);
 		@struct.vector2 = P_1;
@@ -411,7 +411,7 @@ internal static class Class747
 	{
 		Class748 @class = Class748.smethod_3597();
 		smethod_3578(@class.property_333);
-		smethod_3579(Class975.smethod_4609(StringDecryptor.Decode_1890()), @class.property_331, @class.property_335, @class.property_336, @class.property_332, @class.property_333);
+		smethod_3579(NotificationState.smethod_4609(StringDecryptor.Decode_1890()), @class.property_331, @class.property_335, @class.property_336, @class.property_332, @class.property_333);
 	}
 
 	[CompilerGenerated]

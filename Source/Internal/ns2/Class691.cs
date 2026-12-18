@@ -14,20 +14,20 @@ namespace ns2;
 internal sealed class Class691
 {
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
-	private readonly byte[] array;
+	internal byte[] array;
 
-	private BitmapSource? bitmapSource;
+	internal BitmapSource? bitmapSource;
 
-	private ID2D1DeviceContext? iD2D1DeviceContext;
+	internal ID2D1DeviceContext? iD2D1DeviceContext;
 
-	private ID2D1Bitmap1? iD2D1Bitmap1;
+	internal ID2D1Bitmap1? iD2D1Bitmap1;
 
-	private ID2D1BitmapBrush? iD2D1BitmapBrush;
+	internal ID2D1BitmapBrush? iD2D1BitmapBrush;
 
 	[SpecialName]
 	[CompilerGenerated]

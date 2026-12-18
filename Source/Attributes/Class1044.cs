@@ -5,12 +5,12 @@ using ns4;
 namespace ns18;
 
 [AttributeUsage(AttributeTargets.Property)]
-internal sealed class Class1044 : Class1037
+internal sealed class SettingRange2 : SettingAttributeBase
 {
 	[CompilerGenerated]
-	private readonly string[] array = new string[2] { P_2, P_3 };
+	internal string[] array = new string[2] { default!, default! };
 
-	public Class1044(string P_0, string P_1, string P_2, string P_3, [CallerLineNumber] int line = 0)
+	public SettingRange2(string P_0, string P_1, string P_2, string P_3, [CallerLineNumber] int line = 0)
 		: base(P_0, P_1, line)
 	{
 	}

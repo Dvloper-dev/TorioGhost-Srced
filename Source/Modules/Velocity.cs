@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class Velocity : Class959
+internal sealed class Velocity : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Velocity class385 = new Velocity();
+	internal static readonly Velocity class385 = new Velocity();
 
 	[SpecialName]
 	[CompilerGenerated]

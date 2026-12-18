@@ -6,16 +6,16 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns3;
 
-public readonly struct Struct389 : IEquatable<Struct389>
+public struct Struct389 : IEquatable<Struct389>
 {
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly double @double;
+	internal double @double;
 
 	[CompilerGenerated]
-	private readonly nint nint;
+	internal nint nint;
 
 	public Struct389(int P_0, double P_1, nint P_2)
 	{
@@ -81,7 +81,7 @@ public readonly struct Struct389 : IEquatable<Struct389>
 	}
 
 	[CompilerGenerated]
-	private bool method_2279(StringBuilder P_0)
+	internal bool method_2279(StringBuilder P_0)
 	{
 		P_0.Append(StringDecryptor.Decode_3053());
 		P_0.Append(method_2273().ToString());

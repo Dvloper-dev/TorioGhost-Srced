@@ -7,21 +7,21 @@ namespace ns4;
 
 public static class Class1021
 {
-	private unsafe delegate int Delegate12(nint P_0, nint P_1, void* P_2, nuint P_3, nuint* P_4);
+	internal unsafe delegate int Delegate12(nint P_0, nint P_1, void* P_2, nuint P_3, nuint* P_4);
 
-	private unsafe delegate int Delegate13(nint P_0, nint P_1, void* P_2, nuint P_3, nuint* P_4);
+	internal unsafe delegate int Delegate13(nint P_0, nint P_1, void* P_2, nuint P_3, nuint* P_4);
 
-	private unsafe delegate int Delegate14(nint P_0, nint* P_1, nuint P_2, nuint* P_3, uint P_4, uint P_5);
+	internal unsafe delegate int Delegate14(nint P_0, nint* P_1, nuint P_2, nuint* P_3, uint P_4, uint P_5);
 
-	private unsafe delegate int Delegate15(nint P_0, nint* P_1, nuint* P_2, uint P_3, uint* P_4);
+	internal unsafe delegate int Delegate15(nint P_0, nint* P_1, nuint* P_2, uint P_3, uint* P_4);
 
-	private static readonly Delegate12? delegate12;
+	internal static readonly Delegate12? delegate12;
 
-	private static readonly Delegate13? delegate13;
+	internal static readonly Delegate13? delegate13;
 
-	private static readonly Delegate14? delegate14;
+	internal static readonly Delegate14? delegate14;
 
-	private static readonly Delegate15? delegate15;
+	internal static readonly Delegate15? delegate15;
 
 	static Class1021()
 	{
@@ -89,7 +89,7 @@ public static class Class1021
 			{
 				nuint num = 0u;
 				int num2 = delegate12(P_0, P_1, ptr, P_3, &num);
-				P_4 = num;
+				P_4 = default!;
 				return num2 == 0;
 			}
 		}
@@ -109,7 +109,7 @@ public static class Class1021
 			{
 				nuint num = 0u;
 				int num2 = delegate13(P_0, P_1, ptr, P_3, &num);
-				P_4 = num;
+				P_4 = default!;
 				return num2 == 0;
 			}
 		}
@@ -148,24 +148,24 @@ public static class Class1021
 	}
 
 	[DllImport("kernel32.dll", EntryPoint = "GetModuleHandleA", SetLastError = true)]
-	private static extern nint smethod_4733(string P_0);
+	internal static extern nint smethod_4733(string P_0);
 
 	[DllImport("kernel32.dll", EntryPoint = "GetProcAddress", SetLastError = true)]
-	private static extern nint smethod_4734(nint P_0, string P_1);
+	internal static extern nint smethod_4734(nint P_0, string P_1);
 
 	[DllImport("kernel32.dll", EntryPoint = "ReadProcessMemory", SetLastError = true)]
-	private static extern bool smethod_4735(nint P_0, nint P_1, byte[] P_2, nuint P_3, out nuint P_4);
+	internal static extern bool smethod_4735(nint P_0, nint P_1, byte[] P_2, nuint P_3, out nuint P_4);
 
 	[DllImport("kernel32.dll", EntryPoint = "WriteProcessMemory", SetLastError = true)]
-	private static extern bool smethod_4736(nint P_0, nint P_1, byte[] P_2, nuint P_3, out nuint P_4);
+	internal static extern bool smethod_4736(nint P_0, nint P_1, byte[] P_2, nuint P_3, out nuint P_4);
 
 	[DllImport("kernel32.dll", EntryPoint = "VirtualAllocEx", SetLastError = true)]
-	private static extern nint smethod_4737(nint P_0, nint P_1, nuint P_2, uint P_3, uint P_4);
+	internal static extern nint smethod_4737(nint P_0, nint P_1, nuint P_2, uint P_3, uint P_4);
 
 	[DllImport("kernel32.dll", EntryPoint = "VirtualProtectEx", SetLastError = true)]
-	private static extern bool smethod_4738(nint P_0, nint P_1, nuint P_2, uint P_3, out uint P_4);
+	internal static extern bool smethod_4738(nint P_0, nint P_1, nuint P_2, uint P_3, out uint P_4);
 
-	private static string smethod_4739(byte[] P_0, byte P_1)
+	internal static string smethod_4739(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

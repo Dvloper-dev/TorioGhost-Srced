@@ -11,11 +11,11 @@ namespace ns4;
 
 internal static class Class965
 {
-	private const string @string = ".net";
+	internal const string @string = ".net";
 
-	private const string string_0 = "wpfgfx_cor3.dll";
+	internal const string CardId = "wpfgfx_cor3.dll";
 
-	private static int @int;
+	internal static int @int;
 
 	public static string? smethod_4591()
 	{
@@ -33,7 +33,7 @@ internal static class Class965
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3197(), 27, StringDecryptor.Decode_3198());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3197(), 27, StringDecryptor.Decode_3198());
 		}
 		return null;
 	}
@@ -110,7 +110,7 @@ internal static class Class965
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3197(), 62, StringDecryptor.Decode_3215());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3197(), 62, StringDecryptor.Decode_3215());
 		}
 	}
 }

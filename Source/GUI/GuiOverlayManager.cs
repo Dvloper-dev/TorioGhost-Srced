@@ -21,43 +21,43 @@ namespace TorioClient.GUI;
 
 public sealed class GuiOverlayManager
 {
-	private delegate nint WndProcDelegate(nint hWnd, uint msg, nint wParam, nint lParam);
+	internal delegate nint WndProcDelegate(nint hWnd, uint msg, nint wParam, nint lParam);
 
-	private sealed class NativeBlurBackdrop
+	internal sealed class NativeBlurBackdrop
 	{
-		private const string BlurClassName = "TorioAcrylicBackdropClass";
+		internal const string BlurClassName = "TorioAcrylicBackdropClass";
 
-		private const string DimClassName = "TorioDimBackdropClass";
+		internal const string DimClassName = "TorioDimBackdropClass";
 
-		private static ushort _blurClassAtom;
+		internal static ushort _blurClassAtom;
 
-		private static ushort _dimClassAtom;
+		internal static ushort _dimClassAtom;
 
-		private static WndProcDelegate? _wndProcKeepAlive;
+		internal static WndProcDelegate? _wndProcKeepAlive;
 
-		private nint _hwnd;
+		internal nint _hwnd;
 
-		private readonly WndProcDelegate _wndProcInstance;
+		internal WndProcDelegate _wndProcInstance;
 
-		private readonly string _className;
+		internal string _className;
 
-		private int _lastX = int.MinValue;
+		internal int _lastX = int.MinValue;
 
-		private int _lastY;
+		internal int _lastY;
 
-		private int _lastW;
+		internal int _lastW;
 
-		private int _lastH;
+		internal int _lastH;
 
-		private double _appliedRadius = -1.0;
+		internal double _appliedRadius = -1.0;
 
-		private int _regionW;
+		internal int _regionW;
 
-		private int _regionH;
+		internal int _regionH;
 
-		private double _appliedDpiX = 1.0;
+		internal double _appliedDpiX = 1.0;
 
-		private double _appliedDpiY = 1.0;
+		internal double _appliedDpiY = 1.0;
 
 		public nint Handle => _hwnd;
 
@@ -68,7 +68,7 @@ public sealed class GuiOverlayManager
 			EnsureClassRegistered(solidBlack);
 		}
 
-		private static void EnsureClassRegistered(bool solidBlack)
+		internal static void EnsureClassRegistered(bool solidBlack)
 		{
 			if ((solidBlack ? _dimClassAtom : _blurClassAtom) == 0)
 			{
@@ -76,36 +76,36 @@ public sealed class GuiOverlayManager
 				{
 					_wndProcKeepAlive = StaticWndProc;
 				}
-				Class937.Struct397 @struct = new Class937.Struct397
+				ProcessManager.Struct397 @struct = new ProcessManager.Struct397
 				{
 					@uint = 0u,
 					nint = Marshal.GetFunctionPointerForDelegate(_wndProcKeepAlive),
-					nint_0 = Class937.smethod_4351(null),
-					nint_3 = (solidBlack ? Class937.smethod_4403(4) : IntPtr.Zero),
-					string_0 = (solidBlack ? StringDecryptor.Decode_3760() : StringDecryptor.Decode_3759())
+					nint_0 = ProcessManager.smethod_4351(null),
+					nint_3 = (solidBlack ? ProcessManager.smethod_4403(4) : IntPtr.Zero),
+					CardId = (solidBlack ? StringDecryptor.Decode_3760() : StringDecryptor.Decode_3759())
 				};
-				ushort num = Class937.smethod_4320(ref @struct);
+				ushort num = ProcessManager.smethod_4320(ref @struct);
 				if (solidBlack)
 				{
-					_dimClassAtom = num;
+					_dimClassAtom = default!;
 				}
 				else
 				{
-					_blurClassAtom = num;
+					_blurClassAtom = default!;
 				}
 			}
 		}
 
-		private static nint StaticWndProc(nint hWnd, uint msg, nint wParam, nint lParam)
+		internal static nint StaticWndProc(nint hWnd, uint msg, nint wParam, nint lParam)
 		{
 			if (msg == 2)
 			{
 				return 0;
 			}
-			return Class937.smethod_4322(hWnd, msg, wParam, lParam);
+			return ProcessManager.smethod_4322(hWnd, msg, wParam, lParam);
 		}
 
-		private nint WndProc(nint hWnd, uint msg, nint wParam, nint lParam)
+		internal nint WndProc(nint hWnd, uint msg, nint wParam, nint lParam)
 		{
 			return StaticWndProc(hWnd, msg, wParam, lParam);
 		}
@@ -116,20 +116,20 @@ public sealed class GuiOverlayManager
 			{
 				uint num = 134742176u;
 				uint num2 = 2147483648u;
-				_hwnd = Class937.smethod_4321(num, _className, StringDecryptor.Decode_0(), num2, x, y, width, height, IntPtr.Zero, IntPtr.Zero, Class937.smethod_4351(null), IntPtr.Zero);
+				_hwnd = ProcessManager.smethod_4321(num, _className, StringDecryptor.Decode_0(), num2, x, y, width, height, IntPtr.Zero, IntPtr.Zero, ProcessManager.smethod_4351(null), IntPtr.Zero);
 			}
 			if (_hwnd != IntPtr.Zero)
 			{
 				int num3 = 2;
-				Class937.smethod_4319(_hwnd, 33u, ref num3, 4u);
+				ProcessManager.smethod_4319(_hwnd, 33u, ref num3, 4u);
 				int num4 = -2;
-				Class937.smethod_4319(_hwnd, 34u, ref num4, 4u);
+				ProcessManager.smethod_4319(_hwnd, 34u, ref num4, 4u);
 				_lastX = x;
 				_lastY = y;
 				_lastW = width;
 				_lastH = height;
-				Class937.smethod_4289(_hwnd, ownerHwnd, x, y, width, height, 16u);
-				Class937.smethod_4290(_hwnd, 4);
+				ProcessManager.smethod_4289(_hwnd, ownerHwnd, x, y, width, height, 16u);
+				ProcessManager.smethod_4290(_hwnd, 4);
 			}
 		}
 
@@ -144,10 +144,10 @@ public sealed class GuiOverlayManager
 				_appliedDpiY = dpiY;
 				int num = (int)Math.Round(radius * 2.0 * dpiX);
 				int num2 = (int)Math.Round(radius * 2.0 * dpiY);
-				nint num3 = Class937.smethod_4402(0, 0, _lastW, _lastH, num, num2);
-				if (num3 != IntPtr.Zero && Class937.smethod_4404(_hwnd, num3, true) == 0)
+				nint num3 = ProcessManager.smethod_4402(0, 0, _lastW, _lastH, num, num2);
+				if (num3 != IntPtr.Zero && ProcessManager.smethod_4404(_hwnd, num3, true) == 0)
 				{
-					Class937.smethod_4383(num3);
+					ProcessManager.smethod_4383(num3);
 				}
 			}
 		}
@@ -157,7 +157,7 @@ public sealed class GuiOverlayManager
 			if (_hwnd != IntPtr.Zero && !(_appliedRadius < 0.0))
 			{
 				_appliedRadius = -1.0;
-				Class937.smethod_4404(_hwnd, IntPtr.Zero, true);
+				ProcessManager.smethod_4404(_hwnd, IntPtr.Zero, true);
 			}
 		}
 
@@ -176,7 +176,7 @@ public sealed class GuiOverlayManager
 			_lastY = y;
 			_lastW = width;
 			_lastH = height;
-			Class937.smethod_4289(_hwnd, insertAfter, x, y, width, height, 16u);
+			ProcessManager.smethod_4289(_hwnd, insertAfter, x, y, width, height, 16u);
 			if (flag && _appliedRadius > 0.0)
 			{
 				ApplyCornerRadius(_appliedRadius, _appliedDpiX, _appliedDpiY);
@@ -193,7 +193,7 @@ public sealed class GuiOverlayManager
 		{
 			if (_hwnd != IntPtr.Zero)
 			{
-				Class937.smethod_4290(_hwnd, 4);
+				ProcessManager.smethod_4290(_hwnd, 4);
 			}
 		}
 
@@ -201,7 +201,7 @@ public sealed class GuiOverlayManager
 		{
 			if (_hwnd != IntPtr.Zero)
 			{
-				Class937.smethod_4290(_hwnd, 0);
+				ProcessManager.smethod_4290(_hwnd, 0);
 			}
 		}
 
@@ -209,7 +209,7 @@ public sealed class GuiOverlayManager
 		{
 			if (_hwnd != IntPtr.Zero)
 			{
-				Class937.smethod_4315(_hwnd);
+				ProcessManager.smethod_4315(_hwnd);
 				_hwnd = IntPtr.Zero;
 			}
 		}
@@ -222,79 +222,79 @@ public sealed class GuiOverlayManager
 		None
 	}
 
-	private const byte BlurBackdropAlpha = byte.MaxValue;
+	internal const byte BlurBackdropAlpha = byte.MaxValue;
 
-	private const byte DimBackdropAlpha = 89;
+	internal const byte DimBackdropAlpha = 89;
 
-	private NativeBlurBackdrop? _blurBackdrop;
+	internal NativeBlurBackdrop? _blurBackdrop;
 
-	private NativeBlurBackdrop? _dimBackdrop;
+	internal NativeBlurBackdrop? _dimBackdrop;
 
-	private volatile NativeBlurBackdrop[] _panelBackdrops = Array.Empty<NativeBlurBackdrop>();
+	internal volatile NativeBlurBackdrop[] _panelBackdrops = Array.Empty<NativeBlurBackdrop>();
 
-	private bool _backdropInGame;
+	internal bool _backdropInGame;
 
-	private CapturedBackdrop? _captured;
+	internal CapturedBackdrop? _captured;
 
-	private long _capturedRetryAt;
+	internal long _capturedRetryAt;
 
-	private const int CapturedRetryMs = 30000;
+	internal const int CapturedRetryMs = 30000;
 
-	private static readonly Lazy<GuiOverlayManager> LazyInstance = new Lazy<GuiOverlayManager>(() => new GuiOverlayManager());
+	internal static readonly Lazy<GuiOverlayManager> LazyInstance = new Lazy<GuiOverlayManager>(() => new GuiOverlayManager());
 
-	private const long WS_EX_LAYERED = 524288L;
+	internal const long WS_EX_LAYERED = 524288L;
 
-	private const long WS_EX_TRANSPARENT = 32L;
+	internal const long WS_EX_TRANSPARENT = 32L;
 
-	private const long WS_POPUP = 2147483648L;
+	internal const long WS_POPUP = 2147483648L;
 
-	private MainWindow? _window;
+	internal MainWindow? _window;
 
-	private nint _mainWindowHwnd = IntPtr.Zero;
+	internal nint _mainWindowHwnd = IntPtr.Zero;
 
-	private DispatcherTimer? _timer;
+	internal DispatcherTimer? _timer;
 
-	private bool _overlayModeEnabled;
+	internal bool _overlayModeEnabled;
 
-	private bool _overlayShown;
+	internal bool _overlayShown;
 
-	private DateTime _overlayRestoreGraceUntil = DateTime.MinValue;
+	internal DateTime _overlayRestoreGraceUntil = DateTime.MinValue;
 
-	private volatile bool _requireKeyRelease;
+	internal volatile bool _requireKeyRelease;
 
-	private bool _isMainScreen;
+	internal bool _isMainScreen;
 
-	private double _scale = 1.0;
+	internal double _scale = 1.0;
 
-	private string _hotkey = StringDecryptor.Decode_2058();
+	internal string _hotkey = StringDecryptor.Decode_2058();
 
-	private byte _blurOpacity = byte.MaxValue;
+	internal byte _blurOpacity = byte.MaxValue;
 
-	private OverlayBackground _background;
+	internal OverlayBackground _background;
 
-	private bool _blockGameInput = true;
+	internal bool _blockGameInput = true;
 
-	private long _lastMcUnderneathCheckTick;
+	internal long _lastMcUnderneathCheckTick;
 
-	private bool _cachedIsMinecraftUnderneath;
+	internal bool _cachedIsMinecraftUnderneath;
 
-	private bool _toolWindowStyleEnforced;
+	internal bool _toolWindowStyleEnforced;
 
-	private bool _prewarming;
+	internal bool _prewarming;
 
-	private (int W, int H) _prewarmedSize;
+	internal (int W, int H) _prewarmedSize;
 
-	private nint _cloakedHwnd;
+	internal nint _cloakedHwnd;
 
-	private DispatcherTimer? _uncloakTimer;
+	internal DispatcherTimer? _uncloakTimer;
 
-	private double _lastAppliedScale = -1.0;
+	internal double _lastAppliedScale = -1.0;
 
 	public static GuiOverlayManager Instance => LazyInstance.Value;
 
 	public bool HideUntilReady { get; set; }
 
-	private bool _blurEnabled => _background == OverlayBackground.Blur;
+	internal bool _blurEnabled => _background == OverlayBackground.Blur;
 
 	public bool BlurEnabled => _blurEnabled;
 
@@ -312,7 +312,7 @@ public sealed class GuiOverlayManager
 
 	public bool BlockGameInput => _blockGameInput;
 
-	private static bool InWorld => Class905.sproperty_14.method_2281() == 1;
+	internal static bool InWorld => DisposableResource.sproperty_14.method_2281() == 1;
 
 	public event Action<bool>? MainScreenStateChanged;
 
@@ -346,30 +346,30 @@ public sealed class GuiOverlayManager
 		}
 		if (_blurBackdrop != null && _blurBackdrop.Handle != IntPtr.Zero)
 		{
-			Class937.smethod_4288(_blurBackdrop.Handle, enabled ? 17u : 0u);
+			ProcessManager.smethod_4288(_blurBackdrop.Handle, enabled ? 17u : 0u);
 		}
 		if (_dimBackdrop != null && _dimBackdrop.Handle != IntPtr.Zero)
 		{
-			Class937.smethod_4288(_dimBackdrop.Handle, enabled ? 17u : 0u);
+			ProcessManager.smethod_4288(_dimBackdrop.Handle, enabled ? 17u : 0u);
 		}
 		NativeBlurBackdrop[] panelBackdrops = _panelBackdrops;
 		foreach (NativeBlurBackdrop nativeBlurBackdrop in panelBackdrops)
 		{
 			if (nativeBlurBackdrop.Handle != IntPtr.Zero)
 			{
-				Class937.smethod_4288(nativeBlurBackdrop.Handle, enabled ? 17u : 0u);
+				ProcessManager.smethod_4288(nativeBlurBackdrop.Handle, enabled ? 17u : 0u);
 			}
 		}
 	}
 
-	private void SetAcrylicBlur(nint targetHwnd, bool enable, uint abgrTintColor = 16777216u, bool useClassicBlurNoTint = false)
+	internal void SetAcrylicBlur(nint targetHwnd, bool enable, uint abgrTintColor = 16777216u, bool useClassicBlurNoTint = false)
 	{
 		if (targetHwnd == IntPtr.Zero)
 		{
 			return;
 		}
 		int num = (enable ? ((!useClassicBlurNoTint) ? 4 : 3) : 0);
-		Class937.Struct398 structure = new Class937.Struct398
+		ProcessManager.Struct398 structure = new ProcessManager.Struct398
 		{
 			@int = num,
 			int_0 = 0,
@@ -381,13 +381,13 @@ public sealed class GuiOverlayManager
 		try
 		{
 			Marshal.StructureToPtr(structure, num3, fDeleteOld: false);
-			Class937.Struct399 @struct = new Class937.Struct399
+			ProcessManager.Struct399 @struct = new ProcessManager.Struct399
 			{
 				@int = 19,
 				int_0 = num2,
 				nint = num3
 			};
-			Class937.smethod_4317(targetHwnd, ref @struct);
+			ProcessManager.smethod_4317(targetHwnd, ref @struct);
 		}
 		finally
 		{
@@ -395,11 +395,11 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private bool SyncBackdropInGame(bool glass)
+	internal bool SyncBackdropInGame(bool glass)
 	{
 		if (InGameOverlay.Use(3))
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue)
 			{
 				(int, int, int, int) valueOrDefault = tuple.GetValueOrDefault();
@@ -411,7 +411,7 @@ public sealed class GuiOverlayManager
 						list.Add((item.X, item.Y, item.Width, item.Height, item.Radius));
 					}
 				}
-				if (!Class103.smethod_869(_blurEnabled ? 1 : ((_background == OverlayBackground.Dark) ? 2 : 0), 89, list))
+				if (!ClientCore.smethod_869(_blurEnabled ? 1 : ((_background == OverlayBackground.Dark) ? 2 : 0), 89, list))
 				{
 					return false;
 				}
@@ -422,10 +422,10 @@ public sealed class GuiOverlayManager
 		return false;
 	}
 
-	private List<CapturedBackdrop.Panel> GlassPanels((int Left, int Top, int Width, int Height) game)
+	internal List<CapturedBackdrop.Panel> GlassPanels((int Left, int Top, int Width, int Height) game)
 	{
 		List<CapturedBackdrop.Panel> list = new List<CapturedBackdrop.Panel>();
-		(uint, uint) tuple = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple = WindowManager.sproperty_12.method_2252();
 		double num = ((tuple.Item1 != 0) ? ((double)tuple.Item1 / 96.0) : 1.0);
 		DropdownClickGui dropdownClickGui = _window.dropdownClickGui;
 		if (dropdownClickGui != null && dropdownClickGui.Visibility == Visibility.Visible)
@@ -455,11 +455,11 @@ public sealed class GuiOverlayManager
 		return list;
 	}
 
-	private bool SyncCapturedBackdrop(bool glass, nint ownerHwnd)
+	internal bool SyncCapturedBackdrop(bool glass, nint ownerHwnd)
 	{
 		if (glass || _blurEnabled)
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue)
 			{
 				(int, int, int, int) valueOrDefault = tuple.GetValueOrDefault();
@@ -490,30 +490,30 @@ public sealed class GuiOverlayManager
 		return false;
 	}
 
-	private void DestroyCaptured()
+	internal void DestroyCaptured()
 	{
 		CapturedBackdrop? captured = _captured;
 		_captured = null;
 		captured?.Destroy();
 	}
 
-	private void ClearBackdropInGame()
+	internal void ClearBackdropInGame()
 	{
 		if (_backdropInGame)
 		{
 			_backdropInGame = false;
-			Class103.smethod_870();
+			ClientCore.smethod_870();
 		}
 	}
 
-	private void HideBackdropWindows()
+	internal void HideBackdropWindows()
 	{
 		HideWindowsBlur();
 		_dimBackdrop?.Hide();
 		_captured?.Hide();
 	}
 
-	private void HideWindowsBlur()
+	internal void HideWindowsBlur()
 	{
 		_blurBackdrop?.Hide();
 		NativeBlurBackdrop[] panelBackdrops = _panelBackdrops;
@@ -523,7 +523,7 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private void EnableBlurBehind(bool enable)
+	internal void EnableBlurBehind(bool enable)
 	{
 		if (_window == null)
 		{
@@ -548,11 +548,11 @@ public sealed class GuiOverlayManager
 		});
 	}
 
-	private (int x, int y, int width, int height) GetBlurBackdropRect()
+	internal (int x, int y, int width, int height) GetBlurBackdropRect()
 	{
 		if (_overlayModeEnabled && _isMainScreen && _blurEnabled)
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue && tuple.Value.Item3 > 100 && tuple.Value.Item4 > 100)
 			{
 				return (x: tuple.Value.Item1, y: tuple.Value.Item2, width: tuple.Value.Item3, height: tuple.Value.Item4);
@@ -561,7 +561,7 @@ public sealed class GuiOverlayManager
 		return GetMainClientAreaScreenRect();
 	}
 
-	private (int x, int y, int width, int height) GetMainClientAreaScreenRect()
+	internal (int x, int y, int width, int height) GetMainClientAreaScreenRect()
 	{
 		if (_window == null)
 		{
@@ -580,15 +580,15 @@ public sealed class GuiOverlayManager
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2055(), 429, StringDecryptor.Decode_2056());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2055(), 429, StringDecryptor.Decode_2056());
 			}
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		int num4 = tuple?.Item1 ?? ((int)Math.Round(_window.Left));
 		int num5 = tuple?.Item2 ?? ((int)Math.Round(_window.Top));
 		int num6 = tuple?.Item3 ?? ((int)Math.Round((_window.ActualWidth > 0.0) ? _window.ActualWidth : _window.Width));
 		int num7 = tuple?.Item4 ?? ((int)Math.Round((_window.ActualHeight > 0.0) ? _window.ActualHeight : _window.Height));
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num8 = ((tuple2.Item1 != 0) ? ((double)tuple2.Item1 / 96.0) : 1.0);
 		double num9 = ((tuple2.Item2 != 0) ? ((double)tuple2.Item2 / 96.0) : 1.0);
 		double num10 = ((_lastAppliedScale > 0.0) ? _lastAppliedScale : 1.0);
@@ -648,7 +648,7 @@ public sealed class GuiOverlayManager
 			return;
 		}
 		bool flag2 = _window.dropdownClickGui != null && _window.dropdownClickGui.Visibility == Visibility.Visible;
-		(uint, uint) tuple = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple = WindowManager.sproperty_12.method_2252();
 		double num = ((tuple.Item1 != 0) ? ((double)tuple.Item1 / 96.0) : 1.0);
 		double dpiY = ((tuple.Item2 != 0) ? ((double)tuple.Item2 / 96.0) : 1.0);
 		if (_blurEnabled)
@@ -672,8 +672,8 @@ public sealed class GuiOverlayManager
 			{
 				_blurBackdrop.CreateOrShow(item, item2, item3, item4, num2);
 				SetAcrylicBlur(_blurBackdrop.Handle, enable: true, 0u, useClassicBlurNoTint: true);
-				Class937.smethod_4318(_blurBackdrop.Handle, 0u, byte.MaxValue, 2u);
-				Class937.smethod_4288(_blurBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
+				ProcessManager.smethod_4318(_blurBackdrop.Handle, 0u, byte.MaxValue, 2u);
+				ProcessManager.smethod_4288(_blurBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
 			}
 			else
 			{
@@ -713,8 +713,8 @@ public sealed class GuiOverlayManager
 				{
 					nativeBlurBackdrop.CreateOrShow(x, y, width, height, handle);
 					SetAcrylicBlur(nativeBlurBackdrop.Handle, enable: true, 0u, useClassicBlurNoTint: true);
-					Class937.smethod_4318(nativeBlurBackdrop.Handle, 0u, byte.MaxValue, 2u);
-					Class937.smethod_4288(nativeBlurBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
+					ProcessManager.smethod_4318(nativeBlurBackdrop.Handle, 0u, byte.MaxValue, 2u);
+					ProcessManager.smethod_4288(nativeBlurBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
 				}
 				else
 				{
@@ -752,8 +752,8 @@ public sealed class GuiOverlayManager
 			{
 				_blurBackdrop.CreateOrShow(x2, y2, width2, height2, handle);
 				SetAcrylicBlur(_blurBackdrop.Handle, enable: true, 0u, useClassicBlurNoTint: true);
-				Class937.smethod_4318(_blurBackdrop.Handle, 0u, byte.MaxValue, 2u);
-				Class937.smethod_4288(_blurBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
+				ProcessManager.smethod_4318(_blurBackdrop.Handle, 0u, byte.MaxValue, 2u);
+				ProcessManager.smethod_4288(_blurBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
 			}
 			else
 			{
@@ -769,9 +769,9 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private void SyncDimBackdrop(bool visible, nint ownerHwnd)
+	internal void SyncDimBackdrop(bool visible, nint ownerHwnd)
 	{
-		(int, int, int, int)? tuple = (visible ? Class900.sproperty_12.method_2245() : (((int, int, int, int)?)null));
+		(int, int, int, int)? tuple = (visible ? WindowManager.sproperty_12.method_2245() : (((int, int, int, int)?)null));
 		if (!tuple.HasValue || tuple.Value.Item3 <= 100 || tuple.Value.Item4 <= 100)
 		{
 			_dimBackdrop?.Hide();
@@ -791,12 +791,12 @@ public sealed class GuiOverlayManager
 		if (_dimBackdrop.Handle == IntPtr.Zero)
 		{
 			_dimBackdrop.CreateOrShow(x, y, width, item4, ownerHwnd);
-			Class937.smethod_4318(_dimBackdrop.Handle, 0u, 89, 2u);
-			Class937.smethod_4288(_dimBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
+			ProcessManager.smethod_4318(_dimBackdrop.Handle, 0u, 89, 2u);
+			ProcessManager.smethod_4288(_dimBackdrop.Handle, Class283.smethod_1536() ? 17u : 0u);
 		}
 		else
 		{
-			if (!Class937.smethod_4304(_dimBackdrop.Handle))
+			if (!ProcessManager.smethod_4304(_dimBackdrop.Handle))
 			{
 				_dimBackdrop.Show();
 			}
@@ -805,28 +805,28 @@ public sealed class GuiOverlayManager
 		KeepDimBelowBackdrops(ownerHwnd);
 	}
 
-	private static nint AboveBackground(nint ownerHwnd)
+	internal static nint AboveBackground(nint ownerHwnd)
 	{
 		nint num = Class549.smethod_2462();
-		if (ownerHwnd == IntPtr.Zero || num == IntPtr.Zero || !Class937.smethod_4304(num))
+		if (ownerHwnd == IntPtr.Zero || num == IntPtr.Zero || !ProcessManager.smethod_4304(num))
 		{
 			return ownerHwnd;
 		}
-		if (Class937.smethod_4294(ownerHwnd, 2u) != num)
+		if (ProcessManager.smethod_4294(ownerHwnd, 2u) != num)
 		{
 			PlaceBehindMainWindow(num, ownerHwnd);
 		}
 		return num;
 	}
 
-	private void KeepDimBelowBackdrops(nint ownerHwnd)
+	internal void KeepDimBelowBackdrops(nint ownerHwnd)
 	{
 		if (_dimBackdrop == null || _dimBackdrop.Handle == IntPtr.Zero || ownerHwnd == IntPtr.Zero)
 		{
 			return;
 		}
 		nint handle = _dimBackdrop.Handle;
-		if (!Class937.smethod_4304(handle))
+		if (!ProcessManager.smethod_4304(handle))
 		{
 			return;
 		}
@@ -834,20 +834,20 @@ public sealed class GuiOverlayManager
 		nint num2 = ownerHwnd;
 		for (int i = 0; i < 64; i++)
 		{
-			num2 = Class937.smethod_4294(num2, 2u);
+			num2 = ProcessManager.smethod_4294(num2, 2u);
 			if (num2 == IntPtr.Zero || (!IsBlurBackdropHwnd(num2) && num2 != Class549.smethod_2462()))
 			{
 				break;
 			}
 			num = num2;
 		}
-		if (Class937.smethod_4294(num, 2u) != handle)
+		if (ProcessManager.smethod_4294(num, 2u) != handle)
 		{
-			Class937.smethod_4289(handle, num, 0, 0, 0, 0, 19u);
+			ProcessManager.smethod_4289(handle, num, 0, 0, 0, 0, 19u);
 		}
 	}
 
-	private bool IsBlurBackdropHwnd(nint hwnd)
+	internal bool IsBlurBackdropHwnd(nint hwnd)
 	{
 		if (_blurBackdrop != null && _blurBackdrop.Handle == hwnd)
 		{
@@ -868,7 +868,7 @@ public sealed class GuiOverlayManager
 		return false;
 	}
 
-	private void DestroyBackdrops()
+	internal void DestroyBackdrops()
 	{
 		Dispatcher dispatcher = _window?.Dispatcher ?? Application.Current?.Dispatcher;
 		if (dispatcher != null && !dispatcher.CheckAccess())
@@ -883,7 +883,7 @@ public sealed class GuiOverlayManager
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2055(), 694, StringDecryptor.Decode_2057());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2055(), 694, StringDecryptor.Decode_2057());
 		}
 		NativeBlurBackdrop blurBackdrop = _blurBackdrop;
 		NativeBlurBackdrop? dimBackdrop = _dimBackdrop;
@@ -911,7 +911,7 @@ public sealed class GuiOverlayManager
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_2055(), 705, StringDecryptor.Decode_2057());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_2055(), 705, StringDecryptor.Decode_2057());
 			}
 		}
 	}
@@ -958,11 +958,11 @@ public sealed class GuiOverlayManager
 		_requireKeyRelease = false;
 	}
 
-	private GuiOverlayManager()
+	internal GuiOverlayManager()
 	{
 	}
 
-	private void EnforceToolWindowStyle()
+	internal void EnforceToolWindowStyle()
 	{
 		if (_window == null)
 		{
@@ -971,7 +971,7 @@ public sealed class GuiOverlayManager
 		nint handle = new WindowInteropHelper(_window).Handle;
 		if (handle != IntPtr.Zero)
 		{
-			long num = ((IntPtr)Class937.smethod_4286(handle, -20)).ToInt64();
+			long num = ((IntPtr)ProcessManager.smethod_4286(handle, -20)).ToInt64();
 			bool num2 = (num & 0x80) != 0;
 			bool flag = (num & 0x40000) != 0;
 			bool flag2 = (num & 0x8000000) != 0;
@@ -980,19 +980,19 @@ public sealed class GuiOverlayManager
 				num &= 0xFFFBFFFFu;
 				num |= 0x80;
 				num |= 0x8000000;
-				Class937.smethod_4287(handle, -20, new IntPtr(num));
-				Class937.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 55u);
+				ProcessManager.smethod_4287(handle, -20, new IntPtr(num));
+				ProcessManager.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 55u);
 			}
 		}
 	}
 
-	private void RestoreNormalWindowStyles(nint hwnd)
+	internal void RestoreNormalWindowStyles(nint hwnd)
 	{
 		if (hwnd == IntPtr.Zero)
 		{
 			return;
 		}
-		long num = ((IntPtr)Class937.smethod_4286(hwnd, -20)).ToInt64();
+		long num = ((IntPtr)ProcessManager.smethod_4286(hwnd, -20)).ToInt64();
 		if (App.IsDisguised)
 		{
 			if (Class283.smethod_1536())
@@ -1000,23 +1000,23 @@ public sealed class GuiOverlayManager
 				num |= 0x80;
 				num &= 0xFFFBFFFFu;
 				num &= 0xF7FFFFFFu;
-				Class937.smethod_4287(hwnd, -20, new IntPtr(num));
-				Class937.smethod_4289(hwnd, IntPtr.Zero, 0, 0, 0, 0, 55u);
-				Class937.smethod_4401(hwnd);
+				ProcessManager.smethod_4287(hwnd, -20, new IntPtr(num));
+				ProcessManager.smethod_4289(hwnd, IntPtr.Zero, 0, 0, 0, 0, 55u);
+				ProcessManager.smethod_4401(hwnd);
 				return;
 			}
 			num &= 0xFFFFFF7Fu;
 			num &= 0xF7FFFFFFu;
 			num |= 0x40000;
-			Class937.smethod_4287(hwnd, -20, new IntPtr(num));
-			Class937.smethod_4289(hwnd, IntPtr.Zero, 0, 0, 0, 0, 55u);
+			ProcessManager.smethod_4287(hwnd, -20, new IntPtr(num));
+			ProcessManager.smethod_4289(hwnd, IntPtr.Zero, 0, 0, 0, 0, 55u);
 			if (_window != null)
 			{
 				_window.UpdateTaskbarVisibility();
 			}
 			else
 			{
-				Class937.smethod_4401(hwnd);
+				ProcessManager.smethod_4401(hwnd);
 			}
 		}
 		else
@@ -1026,8 +1026,8 @@ public sealed class GuiOverlayManager
 				num &= 0xFFFFFF7Fu;
 				num &= 0xF7FFFFFFu;
 				num |= 0x40000;
-				Class937.smethod_4287(hwnd, -20, new IntPtr(num));
-				Class937.smethod_4289(hwnd, IntPtr.Zero, 0, 0, 0, 0, 55u);
+				ProcessManager.smethod_4287(hwnd, -20, new IntPtr(num));
+				ProcessManager.smethod_4289(hwnd, IntPtr.Zero, 0, 0, 0, 0, 55u);
 			}
 			if (_window != null)
 			{
@@ -1035,7 +1035,7 @@ public sealed class GuiOverlayManager
 			}
 			else
 			{
-				Class937.smethod_4400(hwnd);
+				ProcessManager.smethod_4400(hwnd);
 			}
 		}
 	}
@@ -1069,8 +1069,8 @@ public sealed class GuiOverlayManager
 			Interval = TimeSpan.FromMilliseconds(16L, 0L)
 		};
 		_timer.Tick += Timer_Tick;
-		Class900.sproperty_12.method_2240(OnMinecraftActiveChanged);
-		Class896.sproperty_11.method_2214(OnMenuChanged);
+		WindowManager.sproperty_12.method_2240(OnMinecraftActiveChanged);
+		ThreadWorker.sproperty_11.method_2214(OnMenuChanged);
 		UpdateOverlayState();
 		PrepareOverlayScalingAndBounds();
 	}
@@ -1090,9 +1090,9 @@ public sealed class GuiOverlayManager
 		}
 		void Action()
 		{
-			if (Class900.sproperty_12.method_2250() == IntPtr.Zero)
+			if (WindowManager.sproperty_12.method_2250() == IntPtr.Zero)
 			{
-				Class900.sproperty_12.method_2247();
+				WindowManager.sproperty_12.method_2247();
 			}
 			InvalidateScaleCache();
 			if (_overlayModeEnabled && _isMainScreen)
@@ -1115,30 +1115,30 @@ public sealed class GuiOverlayManager
 		return result;
 	}
 
-	private bool CheckIsMinecraftUnderneathInternal()
+	internal bool CheckIsMinecraftUnderneathInternal()
 	{
-		nint num = Class900.sproperty_12.method_2250();
-		if (num == IntPtr.Zero || !Class937.smethod_4305(num))
+		nint num = WindowManager.sproperty_12.method_2250();
+		if (num == IntPtr.Zero || !ProcessManager.smethod_4305(num))
 		{
-			Class900.sproperty_12.method_2247();
-			num = Class900.sproperty_12.method_2250();
-			if (num == IntPtr.Zero || !Class937.smethod_4305(num))
+			WindowManager.sproperty_12.method_2247();
+			num = WindowManager.sproperty_12.method_2250();
+			if (num == IntPtr.Zero || !ProcessManager.smethod_4305(num))
 			{
 				return false;
 			}
 		}
-		if (Class937.smethod_4291(num) || !Class937.smethod_4304(num))
+		if (ProcessManager.smethod_4291(num) || !ProcessManager.smethod_4304(num))
 		{
 			return false;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 <= 100 || tuple.Value.Item4 <= 100)
 		{
 			return false;
 		}
-		nint num2 = Class937.smethod_4298();
-		Class937.smethod_4300(num, out var num3);
-		Class937.smethod_4300(num2, out var num4);
+		nint num2 = ProcessManager.smethod_4298();
+		ProcessManager.smethod_4300(num, out var num3);
+		ProcessManager.smethod_4300(num2, out var num4);
 		if (num2 == num || (num3 != 0 && num4 == num3))
 		{
 			return true;
@@ -1156,16 +1156,16 @@ public sealed class GuiOverlayManager
 		nint num5 = mainWindowHwnd;
 		for (int i = 0; i < 50; i++)
 		{
-			num5 = Class937.smethod_4294(num5, 2u);
+			num5 = ProcessManager.smethod_4294(num5, 2u);
 			if (num5 == IntPtr.Zero)
 			{
 				break;
 			}
-			if (!Class937.smethod_4304(num5) || Class937.smethod_4291(num5))
+			if (!ProcessManager.smethod_4304(num5) || ProcessManager.smethod_4291(num5))
 			{
 				continue;
 			}
-			Class937.smethod_4300(num5, out var num6);
+			ProcessManager.smethod_4300(num5, out var num6);
 			if (num6 != processId)
 			{
 				if (num5 != num && (num3 == 0 || num6 != num3))
@@ -1190,13 +1190,13 @@ public sealed class GuiOverlayManager
 		{
 			_overlayShown = false;
 			_requireKeyRelease = false;
-			Class848.smethod_3985(false);
+			UtilityHelper.smethod_3985(false);
 			Class1024.smethod_4753().method_2544();
-			Class848.smethod_4004();
-			Class937.smethod_4310(IntPtr.Zero);
-			Class103.smethod_1000(false);
-			Class103.smethod_469(false);
-			Class103.smethod_637(Class835.smethod_3905());
+			UtilityHelper.smethod_4004();
+			ProcessManager.smethod_4310(IntPtr.Zero);
+			ClientCore.smethod_1000(false);
+			ClientCore.smethod_469(false);
+			ClientCore.smethod_637(Class835.smethod_3905());
 			EnableBlurBehind(enable: false);
 			if (_window != null)
 			{
@@ -1212,23 +1212,23 @@ public sealed class GuiOverlayManager
 		}
 		else
 		{
-			if (Class900.sproperty_12.method_2250() == IntPtr.Zero)
+			if (WindowManager.sproperty_12.method_2250() == IntPtr.Zero)
 			{
-				Class900.sproperty_12.method_2247();
+				WindowManager.sproperty_12.method_2247();
 			}
 			bool flag2 = _window != null && (_window.Dispatcher.CheckAccess() ? (_window.Visibility == Visibility.Visible) : _window.Dispatcher.Invoke(() => _window.Visibility == Visibility.Visible));
-			bool hasValue = Class900.sproperty_12.method_2245().HasValue;
+			bool hasValue = WindowManager.sproperty_12.method_2245().HasValue;
 			bool flag3 = IsMinecraftUnderneath();
-			Class900.sproperty_12.method_2238();
+			WindowManager.sproperty_12.method_2238();
 			if (preserveOpenStateIfVisible && flag2 && hasValue && _isMainScreen)
 			{
 				_overlayShown = true;
-				Class848.smethod_3985(flag3);
+				UtilityHelper.smethod_3985(flag3);
 			}
 			else
 			{
 				_overlayShown = false;
-				Class848.smethod_3985(false);
+				UtilityHelper.smethod_3985(false);
 			}
 		}
 		UpdateOverlayState();
@@ -1236,7 +1236,7 @@ public sealed class GuiOverlayManager
 		if (_overlayModeEnabled && _overlayShown && _window != null)
 		{
 			bool num = IsMinecraftUnderneath();
-			isMcActive = Class900.sproperty_12.method_2238();
+			isMcActive = WindowManager.sproperty_12.method_2238();
 			if (num)
 			{
 				if (_window.Dispatcher.CheckAccess())
@@ -1328,9 +1328,9 @@ public sealed class GuiOverlayManager
 		RegisterHotkey();
 	}
 
-	private void RegisterHotkey()
+	internal void RegisterHotkey()
 	{
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_2059(), _hotkey, delegate
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_2059(), _hotkey, delegate
 		{
 			if (!_requireKeyRelease)
 			{
@@ -1345,10 +1345,10 @@ public sealed class GuiOverlayManager
 				}
 				if (_overlayModeEnabled && _isMainScreen)
 				{
-					if (!Class900.sproperty_12.method_2244())
+					if (!WindowManager.sproperty_12.method_2244())
 					{
-						Class900.sproperty_12.method_2247();
-						if (!Class900.sproperty_12.method_2244())
+						WindowManager.sproperty_12.method_2247();
+						if (!WindowManager.sproperty_12.method_2244())
 						{
 							return;
 						}
@@ -1409,20 +1409,20 @@ public sealed class GuiOverlayManager
 				_timer.Stop();
 				_timer = null;
 			}
-			Class900.sproperty_12.method_2241(OnMinecraftActiveChanged);
-			Class896.sproperty_11.method_2215(OnMenuChanged);
+			WindowManager.sproperty_12.method_2241(OnMinecraftActiveChanged);
+			ThreadWorker.sproperty_11.method_2215(OnMenuChanged);
 			_overlayShown = false;
 			Class1024.smethod_4753().method_2544();
-			Class848.smethod_4004();
-			Class103.smethod_1000(false);
-			Class103.smethod_469(false);
-			Class103.smethod_637(false);
+			UtilityHelper.smethod_4004();
+			ClientCore.smethod_1000(false);
+			ClientCore.smethod_469(false);
+			ClientCore.smethod_637(false);
 			DestroyBackdrops();
-			Class937.smethod_4310(IntPtr.Zero);
+			ProcessManager.smethod_4310(IntPtr.Zero);
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2060(), 545, StringDecryptor.Decode_2061());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2060(), 545, StringDecryptor.Decode_2061());
 		}
 	}
 
@@ -1441,17 +1441,17 @@ public sealed class GuiOverlayManager
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2060(), 560, StringDecryptor.Decode_2062());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2060(), 560, StringDecryptor.Decode_2062());
 		}
 		_overlayShown = false;
 		_toolWindowStyleEnforced = false;
 		Class1024.smethod_4753().method_2544();
-		Class848.smethod_4004();
-		Class848.smethod_3985(false);
-		Class103.smethod_1000(false);
-		Class103.smethod_469(false);
-		Class103.smethod_637(false);
-		Class937.smethod_4310(IntPtr.Zero);
+		UtilityHelper.smethod_4004();
+		UtilityHelper.smethod_3985(false);
+		ClientCore.smethod_1000(false);
+		ClientCore.smethod_469(false);
+		ClientCore.smethod_637(false);
+		ProcessManager.smethod_4310(IntPtr.Zero);
 		InvalidateScaleCache();
 		DestroyBackdrops();
 		if (_window.Dispatcher.CheckAccess())
@@ -1517,12 +1517,12 @@ public sealed class GuiOverlayManager
 		_requireKeyRelease = false;
 		_toolWindowStyleEnforced = false;
 		Class1024.smethod_4753().method_2544();
-		Class848.smethod_4004();
-		Class848.smethod_3985(false);
-		Class103.smethod_1000(false);
-		Class103.smethod_469(false);
-		Class103.smethod_637(Class835.smethod_3905());
-		Class937.smethod_4310(IntPtr.Zero);
+		UtilityHelper.smethod_4004();
+		UtilityHelper.smethod_3985(false);
+		ClientCore.smethod_1000(false);
+		ClientCore.smethod_469(false);
+		ClientCore.smethod_637(Class835.smethod_3905());
+		ProcessManager.smethod_4310(IntPtr.Zero);
 		InvalidateScaleCache();
 		DestroyBackdrops();
 		RegisterHotkey();
@@ -1554,7 +1554,7 @@ public sealed class GuiOverlayManager
 					_window.border_0.Visibility = Visibility.Collapsed;
 				}
 				InvalidateScaleCache();
-				Class900.sproperty_12.method_2247();
+				WindowManager.sproperty_12.method_2247();
 				UpdateWindowPosition();
 				ApplyWindowScaling(force: true);
 				EnforceToolWindowStyle();
@@ -1626,7 +1626,7 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private void ToggleOverlayVisibility(bool playSound, bool centerCursor = true, bool keepCursorFree = false)
+	internal void ToggleOverlayVisibility(bool playSound, bool centerCursor = true, bool keepCursorFree = false)
 	{
 		if (!_overlayModeEnabled || !_isMainScreen || (HudEditor.IsOpen && !_overlayShown))
 		{
@@ -1650,13 +1650,13 @@ public sealed class GuiOverlayManager
 				_window.Dispatcher.Invoke(_window.CancelAllInput);
 			}
 		}
-		Class848.smethod_3985(_overlayShown);
-		if (_overlayShown && Class103.smethod_468())
+		UtilityHelper.smethod_3985(_overlayShown);
+		if (_overlayShown && ClientCore.smethod_468())
 		{
 			centerCursor = false;
 		}
-		Class103.smethod_469(_overlayShown || keepCursorFree);
-		Class103.smethod_637(_overlayShown || Class835.smethod_3905());
+		ClientCore.smethod_469(_overlayShown || keepCursorFree);
+		ClientCore.smethod_637(_overlayShown || Class835.smethod_3905());
 		Class699.smethod_3379();
 		if (playSound)
 		{
@@ -1677,9 +1677,9 @@ public sealed class GuiOverlayManager
 			{
 				_window.DismissOverlayConfirmModal();
 				_window.ApplyOverlayGuiVisibility();
-				if (Class900.sproperty_12.method_2250() == IntPtr.Zero)
+				if (WindowManager.sproperty_12.method_2250() == IntPtr.Zero)
 				{
-					Class900.sproperty_12.method_2247();
+					WindowManager.sproperty_12.method_2247();
 				}
 				ShowOverlayWindowPrepared();
 				EnableBlurBehind(enable: true);
@@ -1693,13 +1693,13 @@ public sealed class GuiOverlayManager
 					_window.UpdateLayout();
 					_window.PlayOverlayShowAnimation();
 				}
-				Class937.smethod_4310(IntPtr.Zero);
+				ProcessManager.smethod_4310(IntPtr.Zero);
 				SyncGuiBoundsForInputBlocker();
 				_requireKeyRelease = true;
 				Class1024.smethod_4753().method_2543();
 				if (_blockGameInput)
 				{
-					Class848.smethod_4004();
+					UtilityHelper.smethod_4004();
 				}
 			});
 			Task.Run(async delegate
@@ -1709,13 +1709,13 @@ public sealed class GuiOverlayManager
 				{
 					_window.Dispatcher.Invoke(delegate
 					{
-						Class937.smethod_4310(IntPtr.Zero);
-						(int, int, int, int)? tuple = (centerCursor ? Class900.sproperty_12.method_2245() : (((int, int, int, int)?)null));
+						ProcessManager.smethod_4310(IntPtr.Zero);
+						(int, int, int, int)? tuple = (centerCursor ? WindowManager.sproperty_12.method_2245() : (((int, int, int, int)?)null));
 						if (tuple.HasValue)
 						{
 							int num = tuple.Value.Item1 + tuple.Value.Item3 / 2;
 							int num2 = tuple.Value.Item2 + tuple.Value.Item4 / 2;
-							Class937.smethod_4314(num, num2);
+							ProcessManager.smethod_4314(num, num2);
 						}
 						SyncGuiBoundsForInputBlocker();
 					});
@@ -1731,7 +1731,7 @@ public sealed class GuiOverlayManager
 		}
 		if (_blockGameInput)
 		{
-			Class848.smethod_4004();
+			UtilityHelper.smethod_4004();
 		}
 		EnableBlurBehind(enable: false);
 		if (_window != null)
@@ -1745,7 +1745,7 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private void OnMinecraftActiveChanged(bool mcActive)
+	internal void OnMinecraftActiveChanged(bool mcActive)
 	{
 		if (!_overlayModeEnabled || !_isMainScreen || _window == null)
 		{
@@ -1759,12 +1759,12 @@ public sealed class GuiOverlayManager
 				{
 					ShowOverlayWindowPrepared();
 					RefreshZOrder();
-					Class937.smethod_4310(IntPtr.Zero);
+					ProcessManager.smethod_4310(IntPtr.Zero);
 					SyncGuiBoundsForInputBlocker();
 					Class1024.smethod_4753().method_2543();
 					if (_blockGameInput)
 					{
-						Class848.smethod_4004();
+						UtilityHelper.smethod_4004();
 					}
 				}
 			}
@@ -1777,7 +1777,7 @@ public sealed class GuiOverlayManager
 		});
 	}
 
-	private void OnMenuChanged(bool isMenuOpen)
+	internal void OnMenuChanged(bool isMenuOpen)
 	{
 		if (!_overlayModeEnabled || !_isMainScreen || _window == null || isMenuOpen || !_overlayShown)
 		{
@@ -1787,13 +1787,13 @@ public sealed class GuiOverlayManager
 		{
 			if (_overlayShown && _window != null)
 			{
-				Class937.smethod_4310(IntPtr.Zero);
+				ProcessManager.smethod_4310(IntPtr.Zero);
 				RefreshZOrder();
 			}
 		});
 	}
 
-	private void UpdateOverlayState()
+	internal void UpdateOverlayState()
 	{
 		if (_window == null)
 		{
@@ -1813,9 +1813,9 @@ public sealed class GuiOverlayManager
 				Class1024.smethod_4753().method_2544();
 				if (_blockGameInput)
 				{
-					Class848.smethod_4004();
+					UtilityHelper.smethod_4004();
 				}
-				Class937.smethod_4310(IntPtr.Zero);
+				ProcessManager.smethod_4310(IntPtr.Zero);
 			}
 			EnforceToolWindowStyle();
 			_toolWindowStyleEnforced = true;
@@ -1833,7 +1833,7 @@ public sealed class GuiOverlayManager
 			});
 			if (_overlayShown)
 			{
-				if (Class900.sproperty_12.method_2238())
+				if (WindowManager.sproperty_12.method_2238())
 				{
 					ShowOverlayWindowPrepared();
 					RefreshZOrder();
@@ -1857,8 +1857,8 @@ public sealed class GuiOverlayManager
 		}
 		RegisterHotkey();
 		Class1024.smethod_4753().method_2544();
-		Class848.smethod_4004();
-		Class937.smethod_4310(IntPtr.Zero);
+		UtilityHelper.smethod_4004();
+		ProcessManager.smethod_4310(IntPtr.Zero);
 		bool flag = Class283.smethod_1536() && _isMainScreen;
 		nint handle = new WindowInteropHelper(_window).Handle;
 		if (!flag)
@@ -1909,7 +1909,7 @@ public sealed class GuiOverlayManager
 		});
 	}
 
-	private void ShowOverlayWindowPrepared()
+	internal void ShowOverlayWindowPrepared()
 	{
 		if (_window == null)
 		{
@@ -1933,11 +1933,11 @@ public sealed class GuiOverlayManager
 		Uncloak();
 		_window.Visibility = Visibility.Visible;
 		nint handle = new WindowInteropHelper(_window).Handle;
-		if (handle != IntPtr.Zero && Class937.smethod_4291(handle))
+		if (handle != IntPtr.Zero && ProcessManager.smethod_4291(handle))
 		{
 			if (!RestoreOntoGame(handle))
 			{
-				Class937.smethod_4290(handle, 4);
+				ProcessManager.smethod_4290(handle, 4);
 			}
 			UpdateWindowPosition();
 		}
@@ -1946,35 +1946,35 @@ public sealed class GuiOverlayManager
 		_window.UpdateLayout();
 	}
 
-	private static bool RestoreOntoGame(nint hwnd)
+	internal static bool RestoreOntoGame(nint hwnd)
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 <= 100 || tuple.Value.Item4 <= 100)
 		{
 			return false;
 		}
-		Class937.Struct413 @struct = new Class937.Struct413
+		ProcessManager.Struct413 @struct = new ProcessManager.Struct413
 		{
-			@int = Marshal.SizeOf<Class937.Struct413>()
+			@int = Marshal.SizeOf<ProcessManager.Struct413>()
 		};
-		if (!Class937.smethod_4292(hwnd, ref @struct))
+		if (!ProcessManager.smethod_4292(hwnd, ref @struct))
 		{
 			return false;
 		}
 		(int, int, int, int) value = tuple.Value;
 		@struct.int_0 = 0;
 		@struct.int_1 = 4;
-		@struct.struct393 = new Class937.Struct393
+		@struct.struct393 = new ProcessManager.Struct393
 		{
 			@int = value.Item1,
 			int_0 = value.Item2,
 			int_1 = value.Item1 + value.Item3,
 			int_2 = value.Item2 + value.Item4
 		};
-		return Class937.smethod_4293(hwnd, ref @struct);
+		return ProcessManager.smethod_4293(hwnd, ref @struct);
 	}
 
-	private void Uncloak()
+	internal void Uncloak()
 	{
 		_uncloakTimer?.Stop();
 		_uncloakTimer = null;
@@ -1985,13 +1985,13 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private void UncloakOnceHidden()
+	internal void UncloakOnceHidden()
 	{
 		if (_window == null || _cloakedHwnd == IntPtr.Zero)
 		{
 			return;
 		}
-		if (!Class937.smethod_4304(_cloakedHwnd))
+		if (!ProcessManager.smethod_4304(_cloakedHwnd))
 		{
 			Uncloak();
 			return;
@@ -2005,7 +2005,7 @@ public sealed class GuiOverlayManager
 		{
 			if (_cloakedHwnd != IntPtr.Zero && !_prewarming)
 			{
-				if (Class937.smethod_4304(_cloakedHwnd))
+				if (ProcessManager.smethod_4304(_cloakedHwnd))
 				{
 					MainWindow? window = _window;
 					if (window == null || window.Visibility != Visibility.Visible)
@@ -2019,13 +2019,13 @@ public sealed class GuiOverlayManager
 		_uncloakTimer.Start();
 	}
 
-	private void PrewarmOverlayWindow()
+	internal void PrewarmOverlayWindow()
 	{
 		if (_window == null || _prewarming || _overlayShown || !_overlayModeEnabled || !_isMainScreen || _window.Visibility == Visibility.Visible)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 <= 100 || tuple.Value.Item4 <= 100)
 		{
 			return;
@@ -2060,9 +2060,9 @@ public sealed class GuiOverlayManager
 			}
 			_window.UpdateWindowRegion();
 			_window.Visibility = Visibility.Visible;
-			if (Class937.smethod_4291(handle) && !RestoreOntoGame(handle))
+			if (ProcessManager.smethod_4291(handle) && !RestoreOntoGame(handle))
 			{
-				Class937.smethod_4290(handle, 4);
+				ProcessManager.smethod_4290(handle, 4);
 			}
 			UpdateWindowPosition();
 			SyncLayoutToHwnd();
@@ -2071,7 +2071,7 @@ public sealed class GuiOverlayManager
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2060(), 1201, StringDecryptor.Decode_2063());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2060(), 1201, StringDecryptor.Decode_2063());
 		}
 		int frames = 0;
 		EventHandler onFrame = null;
@@ -2109,7 +2109,7 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private void Timer_Tick(object? sender, EventArgs e)
+	internal void Timer_Tick(object? sender, EventArgs e)
 	{
 		if (!_overlayModeEnabled || !_isMainScreen || _window == null)
 		{
@@ -2119,10 +2119,10 @@ public sealed class GuiOverlayManager
 		{
 			PrewarmOverlayWindow();
 		}
-		if (_overlayShown && Class900.sproperty_12.method_2238())
+		if (_overlayShown && WindowManager.sproperty_12.method_2238())
 		{
 			UpdateWindowPosition();
-			Class937.smethod_4310(IntPtr.Zero);
+			ProcessManager.smethod_4310(IntPtr.Zero);
 			if (_window.Visibility != Visibility.Visible)
 			{
 				ShowOverlayWindowPrepared();
@@ -2188,13 +2188,13 @@ public sealed class GuiOverlayManager
 		}
 		_window.Dispatcher.Invoke(delegate
 		{
-			List<Class937.Struct393> list = new List<Class937.Struct393>();
+			List<ProcessManager.Struct393> list = new List<ProcessManager.Struct393>();
 			if (_window.grid_4 != null && _window.grid_4.Visibility == Visibility.Visible)
 			{
 				(int, int, int, int)? tuple = _window.dropdownClickGui?.GetElementScreenRect(_window.grid_4);
 				if (tuple.HasValue)
 				{
-					list.Add(new Class937.Struct393
+					list.Add(new ProcessManager.Struct393
 					{
 						@int = tuple.Value.Item1,
 						int_0 = tuple.Value.Item2,
@@ -2207,7 +2207,7 @@ public sealed class GuiOverlayManager
 			{
 				foreach (var (num, num2, num3, num4) in _window.dropdownClickGui.GetInteractiveScreenRects())
 				{
-					list.Add(new Class937.Struct393
+					list.Add(new ProcessManager.Struct393
 					{
 						@int = num,
 						int_0 = num2,
@@ -2219,7 +2219,7 @@ public sealed class GuiOverlayManager
 			else
 			{
 				var (num5, num6, num7, num8) = GetMainClientAreaScreenRect();
-				list.Add(new Class937.Struct393
+				list.Add(new ProcessManager.Struct393
 				{
 					@int = num5,
 					int_0 = num6,
@@ -2273,7 +2273,7 @@ public sealed class GuiOverlayManager
 		}
 		double num = _scale * 1.35;
 		double num2 = _scale * 0.985764;
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (tuple.HasValue && tuple.Value.Item3 > 100 && tuple.Value.Item4 > 100)
 		{
 			double num3 = Math.Min((double)tuple.Value.Item3 / 1920.0, (double)tuple.Value.Item4 / 1080.0);
@@ -2285,11 +2285,11 @@ public sealed class GuiOverlayManager
 		}
 		if (force || !(Math.Abs(num - _lastAppliedScale) < 0.0001))
 		{
-			_lastAppliedScale = num;
+			_lastAppliedScale = default!;
 			if (_window.scaleTransform_1 != null)
 			{
-				_window.scaleTransform_1.ScaleX = num;
-				_window.scaleTransform_1.ScaleY = num;
+				_window.scaleTransform_1.ScaleX = default!;
+				_window.scaleTransform_1.ScaleY = default!;
 			}
 			if (_window.scaleTransform_0 != null)
 			{
@@ -2298,24 +2298,24 @@ public sealed class GuiOverlayManager
 			}
 			if (_window.scaleTransform_2 != null)
 			{
-				_window.scaleTransform_2.ScaleX = num;
-				_window.scaleTransform_2.ScaleY = num;
+				_window.scaleTransform_2.ScaleX = default!;
+				_window.scaleTransform_2.ScaleY = default!;
 			}
 		}
 	}
 
-	private void UpdateWindowPosition()
+	internal void UpdateWindowPosition()
 	{
 		if (_window == null)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 <= 100 || tuple.Value.Item4 <= 100)
 		{
 			return;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = ((tuple2.Item1 != 0) ? ((double)tuple2.Item1 / 96.0) : 1.0);
 		double num2 = ((tuple2.Item2 != 0) ? ((double)tuple2.Item2 / 96.0) : 1.0);
 		double num3 = (double)tuple.Value.Item1 / num;
@@ -2340,45 +2340,45 @@ public sealed class GuiOverlayManager
 		}
 	}
 
-	private void SyncLayoutToHwnd()
+	internal void SyncLayoutToHwnd()
 	{
 		if (_window == null || _window.Visibility != Visibility.Visible)
 		{
 			return;
 		}
 		nint handle = new WindowInteropHelper(_window).Handle;
-		if (handle != IntPtr.Zero && !Class937.smethod_4291(handle) && Class937.smethod_4306(handle, out var @struct) && @struct.method_2316() > 0 && @struct.method_2317() > 0)
+		if (handle != IntPtr.Zero && !ProcessManager.smethod_4291(handle) && ProcessManager.smethod_4306(handle, out var @struct) && @struct.method_2316() > 0 && @struct.method_2317() > 0)
 		{
 			_window.UpdateLayout();
 			DpiScale dpi = VisualTreeHelper.GetDpi(_window);
 			if (!(Math.Abs(_window.ActualWidth * dpi.DpiScaleX - (double)@struct.method_2316()) <= 1.0) || !(Math.Abs(_window.ActualHeight * dpi.DpiScaleY - (double)@struct.method_2317()) <= 1.0))
 			{
-				Class937.smethod_4397(handle, 5u, 0, (@struct.method_2317() << 16) | (@struct.method_2316() & 0xFFFF));
+				ProcessManager.smethod_4397(handle, 5u, 0, (@struct.method_2317() << 16) | (@struct.method_2316() & 0xFFFF));
 				_window.UpdateLayout();
 			}
 		}
 	}
 
-	private void SnapHwndToGame((int Left, int Top, int Width, int Height) mc)
+	internal void SnapHwndToGame((int Left, int Top, int Width, int Height) mc)
 	{
 		nint handle = new WindowInteropHelper(_window).Handle;
-		if (handle != IntPtr.Zero && !Class937.smethod_4291(handle) && Class937.smethod_4306(handle, out var @struct))
+		if (handle != IntPtr.Zero && !ProcessManager.smethod_4291(handle) && ProcessManager.smethod_4306(handle, out var @struct))
 		{
-			Class937.Struct392 struct2 = new Class937.Struct392
+			ProcessManager.Struct392 struct2 = new ProcessManager.Struct392
 			{
 				@int = 0,
 				int_0 = 0
 			};
-			if (Class937.smethod_4307(handle, ref struct2) && (Math.Abs(struct2.@int - mc.Left) > 1 || Math.Abs(struct2.int_0 - mc.Top) > 1 || Math.Abs(@struct.method_2316() - mc.Width) > 1 || Math.Abs(@struct.method_2317() - mc.Height) > 1))
+			if (ProcessManager.smethod_4307(handle, ref struct2) && (Math.Abs(struct2.@int - mc.Left) > 1 || Math.Abs(struct2.int_0 - mc.Top) > 1 || Math.Abs(@struct.method_2316() - mc.Width) > 1 || Math.Abs(@struct.method_2317() - mc.Height) > 1))
 			{
-				Class937.smethod_4289(handle, IntPtr.Zero, mc.Left, mc.Top, mc.Width, mc.Height, 20u);
+				ProcessManager.smethod_4289(handle, IntPtr.Zero, mc.Left, mc.Top, mc.Width, mc.Height, 20u);
 			}
 		}
 	}
 
 	public void RefreshZOrder()
 	{
-		if (!_overlayModeEnabled || !_overlayShown || _window == null || !Class900.sproperty_12.method_2238())
+		if (!_overlayModeEnabled || !_overlayShown || _window == null || !WindowManager.sproperty_12.method_2238())
 		{
 			return;
 		}
@@ -2389,37 +2389,37 @@ public sealed class GuiOverlayManager
 			{
 				_window.Topmost = false;
 				_window.Topmost = true;
-				Class937.smethod_4289(handle, Class937.nint, 0, 0, 0, 0, 19u);
+				ProcessManager.smethod_4289(handle, ProcessManager.nint, 0, 0, 0, 0, 19u);
 				nint num = (_blurEnabled ? AboveBackground(handle) : handle);
 				if (_blurBackdrop != null && _blurBackdrop.Handle != IntPtr.Zero)
 				{
-					Class937.smethod_4289(_blurBackdrop.Handle, num, 0, 0, 0, 0, 19u);
+					ProcessManager.smethod_4289(_blurBackdrop.Handle, num, 0, 0, 0, 0, 19u);
 				}
 				if (_captured != null && _captured.Handle != IntPtr.Zero)
 				{
-					Class937.smethod_4289(_captured.Handle, num, 0, 0, 0, 0, 19u);
+					ProcessManager.smethod_4289(_captured.Handle, num, 0, 0, 0, 0, 19u);
 				}
 				NativeBlurBackdrop[] panelBackdrops = _panelBackdrops;
 				foreach (NativeBlurBackdrop nativeBlurBackdrop in panelBackdrops)
 				{
 					if (nativeBlurBackdrop.Handle != IntPtr.Zero)
 					{
-						Class937.smethod_4289(nativeBlurBackdrop.Handle, handle, 0, 0, 0, 0, 19u);
+						ProcessManager.smethod_4289(nativeBlurBackdrop.Handle, handle, 0, 0, 0, 0, 19u);
 					}
 				}
 				KeepDimBelowBackdrops(handle);
 				nint mainWindowHwnd = LowestGuiLayer(handle);
-				PlaceBehindMainWindow(Class532.smethod_2377(), mainWindowHwnd);
+				PlaceBehindMainWindow(HashHelper.smethod_2377(), mainWindowHwnd);
 				PlaceBehindMainWindow(Class694.smethod_3320(), mainWindowHwnd);
 				PlaceBehindMainWindow(Class549.smethod_2462(), PanelLayerBottom(handle));
 				PlaceBehindMainWindow(Class699.smethod_3352(), mainWindowHwnd);
-				Class937.smethod_4289(handle, Class937.nint, 0, 0, 0, 0, 19u);
+				ProcessManager.smethod_4289(handle, ProcessManager.nint, 0, 0, 0, 0, 19u);
 			}
 			Class294.smethod_1577();
 		});
 	}
 
-	private nint LowestGuiLayer(nint mainWindowHwnd)
+	internal nint LowestGuiLayer(nint mainWindowHwnd)
 	{
 		if (_dimBackdrop == null || _dimBackdrop.Handle == IntPtr.Zero || _background != OverlayBackground.Dark)
 		{
@@ -2437,7 +2437,7 @@ public sealed class GuiOverlayManager
 		return _dimBackdrop.Handle;
 	}
 
-	private nint PanelLayerBottom(nint mainWindowHwnd)
+	internal nint PanelLayerBottom(nint mainWindowHwnd)
 	{
 		HashSet<nint> hashSet = new HashSet<nint>();
 		NativeBlurBackdrop[] panelBackdrops = _panelBackdrops;
@@ -2460,7 +2460,7 @@ public sealed class GuiOverlayManager
 			{
 				break;
 			}
-			nint num2 = Class937.smethod_4294(num, 2u);
+			nint num2 = ProcessManager.smethod_4294(num, 2u);
 			if (num2 == IntPtr.Zero || !hashSet.Contains(num2))
 			{
 				break;
@@ -2491,15 +2491,15 @@ public sealed class GuiOverlayManager
 		}
 		if (num != IntPtr.Zero)
 		{
-			Class937.smethod_4289(hwnd, num, 0, 0, 0, 0, 19u);
+			ProcessManager.smethod_4289(hwnd, num, 0, 0, 0, 0, 19u);
 		}
 	}
 
-	private static void PlaceBehindMainWindow(nint overlayHwnd, nint mainWindowHwnd)
+	internal static void PlaceBehindMainWindow(nint overlayHwnd, nint mainWindowHwnd)
 	{
 		if (overlayHwnd != IntPtr.Zero && mainWindowHwnd != IntPtr.Zero && (!DirectOverlayEngine.IsRunning || overlayHwnd != DirectOverlayEngine.WindowHandle))
 		{
-			Class937.smethod_4289(overlayHwnd, mainWindowHwnd, 0, 0, 0, 0, 19u);
+			ProcessManager.smethod_4289(overlayHwnd, mainWindowHwnd, 0, 0, 0, 0, 19u);
 		}
 	}
 }

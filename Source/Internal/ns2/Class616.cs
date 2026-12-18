@@ -11,7 +11,7 @@ namespace ns2;
 
 internal static class Class616
 {
-	private sealed class Class617
+	internal sealed class Class617
 	{
 		public double @double = -1.0;
 
@@ -23,7 +23,7 @@ internal static class Class616
 	}
 
 	[CompilerGenerated]
-	private sealed class Class618
+	internal sealed class Class618
 	{
 		public Class841 class841;
 
@@ -38,7 +38,7 @@ internal static class Class616
 	}
 
 	[CompilerGenerated]
-	private sealed class Class619
+	internal sealed class Class619
 	{
 		public Class841 class841;
 
@@ -54,22 +54,22 @@ internal static class Class616
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct267
+	internal struct Struct267
 	{
 		public float[] array;
 	}
 
-	private const float @float = 64f;
+	internal const float @float = 64f;
 
-	private const float float_0 = 28f;
+	internal const float float_0 = 28f;
 
-	private static readonly Class668 class668 = new Class668();
+	internal static readonly Class668 class668 = new Class668();
 
-	private static readonly Dictionary<nint, Class617> dictionary_2 = new Dictionary<nint, Class617>();
+	internal static readonly Dictionary<nint, Class617> dictionary_2 = new Dictionary<nint, Class617>();
 
-	private static readonly List<Struct316> list_1 = new List<Struct316>(512);
+	internal static readonly List<Struct316> list_1 = new List<Struct316>(512);
 
-	private static readonly string[] array = new string[4]
+	internal static readonly string[] array = new string[4]
 	{
 		StringDecryptor.Decode_1393(),
 		StringDecryptor.Decode_1403(),
@@ -77,13 +77,13 @@ internal static class Class616
 		StringDecryptor.Decode_1404()
 	};
 
-	private const long @long = 300L;
+	internal const long @long = 300L;
 
-	private static long long_0 = -300L;
+	internal static long long_0 = -300L;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static bool smethod_2876(string? P_0)
+	internal static bool smethod_2876(string? P_0)
 	{
 		return Class906.smethod_4198(P_0);
 	}
@@ -98,27 +98,27 @@ internal static class Class616
 		long_0 = tickCount;
 		Class841 class841 = Class841.smethod_3928();
 		bool flag = false;
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (tuple.HasValue)
 		{
-			List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.GetValueOrDefault().Item4).Entities;
+			List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.GetValueOrDefault().Item4).Entities;
 			if (item != null)
 			{
 				flag = item.Exists(((float X, float Y, float Z, nint Ptr, string Name) e) => smethod_2876(e.Name) || class841.method_2074(e.Name));
 			}
 		}
-		return @bool = flag;
+		return @bool = default!;
 	}
 
 	public static void smethod_2878(in Struct315 f, List<Struct294> P_1)
 	{
 		Class841 class841 = Class841.smethod_3928();
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		List<(float, float, float, nint, string)> list = (Class103.smethod_838(tuple.Value.Item4).Entities ?? new List<(float, float, float, nint, string)>()).FindAll(((float X, float Y, float Z, nint Ptr, string Name) e) => smethod_2876(e.Name) || class841.method_2074(e.Name));
+		List<(float, float, float, nint, string)> list = (ClientCore.smethod_838(tuple.Value.Item4).Entities ?? new List<(float, float, float, nint, string)>()).FindAll(((float X, float Y, float Z, nint Ptr, string Name) e) => smethod_2876(e.Name) || class841.method_2074(e.Name));
 		if (list.Count == 0)
 		{
 			dictionary_2.Clear();
@@ -126,7 +126,7 @@ internal static class Class616
 		}
 		else
 		{
-			if (!Class103.smethod_371())
+			if (!ClientCore.smethod_371())
 			{
 				return;
 			}
@@ -146,7 +146,7 @@ internal static class Class616
 				{
 					value2 = (dictionary_2[item] = new Class617());
 				}
-				value2.double_2 = num;
+				value2.double_2 = default!;
 				list2.Add((item, item2.vector3_0));
 				if (!Class670.smethod_3208(item))
 				{
@@ -175,7 +175,7 @@ internal static class Class616
 					float[] array2 = Class668.smethod_3191(value5);
 					if (array2 != null && (array2[5] != 1f || array2[6] != 0f))
 					{
-						num4 = Class665.smethod_3177(array2, body, 0f);
+						num4 = StringHelper.smethod_3177(array2, body, 0f);
 					}
 				}
 				smethod_2879(value2, item2, num);
@@ -194,8 +194,8 @@ internal static class Class616
 				list_1.Clear();
 				Class608.smethod_2849(list_1, num, Class608.smethod_2848(vector, identity), num6, 0.0, value2.double_1, num7, smethod_2876(item2.@string) ? Enum22.enum22_6 : Enum22.enum22);
 				smethod_2880(list_1, dictionary, vector, identity);
-				Class685.Struct318 place = new Class685.Struct318(item2.vector3_0, item2.@float, 1f);
-				Class685.smethod_3278(list_1, in place, in f, P_1);
+				RenderHelper.Struct318 place = new RenderHelper.Struct318(item2.vector3_0, item2.@float, 1f);
+				RenderHelper.smethod_3278(list_1, in place, in f, P_1);
 			}
 			Class670.smethod_3207(in f, list2.ToArray());
 			List<nint> list3 = null;
@@ -217,7 +217,7 @@ internal static class Class616
 		}
 	}
 
-	private static void smethod_2879(Class617 P_0, Class668.Class669 P_1, double P_2)
+	internal static void smethod_2879(Class617 P_0, Class668.Class669 P_1, double P_2)
 	{
 		if (P_0.@double < 0.0)
 		{

@@ -6,11 +6,11 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns3;
 
-internal static class Class918
+internal static class MemoryManager
 {
-	private const long @long = 30000L;
+	internal const long @long = 30000L;
 
-	private static readonly ConcurrentDictionary<string, long> concurrentDictionary_2 = new ConcurrentDictionary<string, long>();
+	internal static readonly ConcurrentDictionary<string, long> concurrentDictionary_2 = new ConcurrentDictionary<string, long>();
 
 	public static void smethod_4230(Exception P_0, [CallerFilePath] string file = "", [CallerLineNumber] int line = 0, [CallerMemberName] string member = "")
 	{

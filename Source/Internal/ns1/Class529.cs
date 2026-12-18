@@ -10,29 +10,29 @@ namespace ns1;
 
 internal static class Class529
 {
-	private static ID2D1Bitmap? iD2D1Bitmap;
+	internal static ID2D1Bitmap? iD2D1Bitmap;
 
-	private static ID2D1DeviceContext? iD2D1DeviceContext;
+	internal static ID2D1DeviceContext? iD2D1DeviceContext;
 
-	private static int @int = -1;
+	internal static int @int = -1;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
 	public static ID2D1Bitmap? smethod_2372(ID2D1DeviceContext P_0)
 	{
 		lock (@object)
 		{
-			if ((object)P_0 == iD2D1DeviceContext && @int == Class103.smethod_246())
+			if ((object)P_0 == iD2D1DeviceContext && @int == ClientCore.smethod_246())
 			{
 				return iD2D1Bitmap;
 			}
 			iD2D1Bitmap?.Dispose();
 			iD2D1Bitmap = null;
 			iD2D1DeviceContext = P_0;
-			@int = Class103.smethod_246();
-			byte[] sproperty_ = Class103.sproperty_4;
-			int num = Class103.smethod_242();
-			int num2 = Class103.smethod_244();
+			@int = ClientCore.smethod_246();
+			byte[] sproperty_ = ClientCore.sproperty_4;
+			int num = ClientCore.smethod_242();
+			int num2 = ClientCore.smethod_244();
 			if (sproperty_ == null || num <= 0 || num2 <= 0)
 			{
 				return null;

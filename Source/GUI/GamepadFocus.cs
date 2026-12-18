@@ -25,7 +25,7 @@ internal static class GamepadFocus
 		Right
 	}
 
-	private sealed record Adjuster(Action<double, double> Adjust, Action End)
+	internal sealed record Adjuster(Action<double, double> Adjust, Action End)
 	{
 		[CompilerGenerated]
 		public override string ToString()
@@ -53,7 +53,7 @@ internal static class GamepadFocus
 		}
 	}
 
-	private sealed class FocusAdorner : Adorner
+	internal sealed class FocusAdorner : Adorner
 	{
 		public FocusAdorner(UIElement el)
 			: base(el)
@@ -76,7 +76,7 @@ internal static class GamepadFocus
 			dc.DrawGeometry(solidColorBrush2, pen, RoundedRect(r, RadiusOf(frameworkElement), num / 2.0));
 		}
 
-		private static CornerRadius RadiusOf(FrameworkElement el)
+		internal static CornerRadius RadiusOf(FrameworkElement el)
 		{
 			if (el is Border border)
 			{
@@ -98,7 +98,7 @@ internal static class GamepadFocus
 			return new CornerRadius(4.0);
 		}
 
-		private static Geometry RoundedRect(Rect r, CornerRadius c, double inset)
+		internal static Geometry RoundedRect(Rect r, CornerRadius c, double inset)
 		{
 			double max = Math.Min(r.Width, r.Height) / 2.0;
 			double num = Math.Clamp(c.TopLeft - inset, 0.0, max);
@@ -135,15 +135,15 @@ internal static class GamepadFocus
 		}
 	}
 
-	private static FrameworkElement? _current;
+	internal static FrameworkElement? _current;
 
-	private static FocusAdorner? _adorner;
+	internal static FocusAdorner? _adorner;
 
-	private static volatile int _cursorX = int.MinValue;
+	internal static volatile int _cursorX = int.MinValue;
 
-	private static volatile int _cursorY;
+	internal static volatile int _cursorY;
 
-	private static readonly RoutedEvent[] ClickEvents = new RoutedEvent[5]
+	internal static readonly RoutedEvent[] ClickEvents = new RoutedEvent[5]
 	{
 		UIElement.MouseLeftButtonDownEvent,
 		UIElement.PreviewMouseLeftButtonDownEvent,
@@ -152,21 +152,21 @@ internal static class GamepadFocus
 		UIElement.MouseUpEvent
 	};
 
-	private static readonly PropertyInfo? HandlersStore = typeof(UIElement).GetProperty(StringDecryptor.Decode_2040(), BindingFlags.Instance | BindingFlags.NonPublic);
+	internal static readonly PropertyInfo? HandlersStore = typeof(UIElement).GetProperty(StringDecryptor.Decode_2040(), BindingFlags.Instance | BindingFlags.NonPublic);
 
-	private static MethodInfo? _getHandlers;
+	internal static MethodInfo? _getHandlers;
 
-	private static bool _editing;
+	internal static bool _editing;
 
-	private static readonly ConditionalWeakTable<FrameworkElement, Adjuster> Adjusters = new ConditionalWeakTable<FrameworkElement, Adjuster>();
+	internal static readonly ConditionalWeakTable<FrameworkElement, Adjuster> Adjusters = new ConditionalWeakTable<FrameworkElement, Adjuster>();
 
-	private static volatile bool _adjusting;
+	internal static volatile bool _adjusting;
 
-	private static readonly List<Func<bool>> BackHandlers = new List<Func<bool>>();
+	internal static readonly List<Func<bool>> BackHandlers = new List<Func<bool>>();
 
 	public static FrameworkElement? Modal;
 
-	private static Window? Root => Application.Current?.MainWindow;
+	internal static Window? Root => Application.Current?.MainWindow;
 
 	public static FrameworkElement? Current
 	{
@@ -203,7 +203,7 @@ internal static class GamepadFocus
 		Adjusters.AddOrUpdate(el, new Adjuster(adjust, end));
 	}
 
-	private static Adjuster? AdjusterOf(FrameworkElement? el)
+	internal static Adjuster? AdjusterOf(FrameworkElement? el)
 	{
 		if (el == null || !Adjusters.TryGetValue(el, out Adjuster value))
 		{
@@ -220,7 +220,7 @@ internal static class GamepadFocus
 		}
 	}
 
-	private static void StopEdit()
+	internal static void StopEdit()
 	{
 		bool editing = _editing;
 		_editing = false;
@@ -238,7 +238,7 @@ internal static class GamepadFocus
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2031(), 82, StringDecryptor.Decode_2032());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2031(), 82, StringDecryptor.Decode_2032());
 			}
 		}
 	}
@@ -264,7 +264,7 @@ internal static class GamepadFocus
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2031(), 95, StringDecryptor.Decode_2033());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2031(), 95, StringDecryptor.Decode_2033());
 			}
 		}
 		return false;
@@ -457,7 +457,7 @@ internal static class GamepadFocus
 	public static bool UserMovedMouse()
 	{
 		int cursorX = _cursorX;
-		if (cursorX == int.MinValue || !Class937.smethod_4326(out var @struct))
+		if (cursorX == int.MinValue || !ProcessManager.smethod_4326(out var @struct))
 		{
 			return false;
 		}
@@ -559,7 +559,7 @@ internal static class GamepadFocus
 		return true;
 	}
 
-	private static void StepSlider(Slider slider, bool up)
+	internal static void StepSlider(Slider slider, bool up)
 	{
 		double num = slider.Maximum - slider.Minimum;
 		double num2 = ((slider.SmallChange >= num / 200.0 && slider.SmallChange < num / 4.0) ? slider.SmallChange : (num / 50.0));
@@ -574,7 +574,7 @@ internal static class GamepadFocus
 		slider.Value = Math.Clamp(slider.Value + (up ? num2 : (0.0 - num2)), slider.Minimum, slider.Maximum);
 	}
 
-	private static FrameworkElement? Nearest(Window root, FrameworkElement cur, Dir dir, ScrollViewer? within)
+	internal static FrameworkElement? Nearest(Window root, FrameworkElement cur, Dir dir, ScrollViewer? within)
 	{
 		Rect r = Bounds(Frame(cur), root);
 		Point point = Center(r);
@@ -624,7 +624,7 @@ internal static class GamepadFocus
 		return result;
 	}
 
-	private static ScrollViewer? ScrollableToward(FrameworkElement cur, Dir dir)
+	internal static ScrollViewer? ScrollableToward(FrameworkElement cur, Dir dir)
 	{
 		if ((uint)(dir - 2) <= 1u)
 		{
@@ -659,8 +659,8 @@ internal static class GamepadFocus
 					Point point2 = root.PointToScreen(valueOrDefault);
 					int num = (int)Math.Round(point2.X);
 					int num2 = (_cursorY = (int)Math.Round(point2.Y));
-					_cursorX = num;
-					Class937.smethod_4314(num, num2);
+					_cursorX = default!;
+					ProcessManager.smethod_4314(num, num2);
 					return true;
 				}
 			}
@@ -672,7 +672,7 @@ internal static class GamepadFocus
 		}
 	}
 
-	private static void Select(FrameworkElement el)
+	internal static void Select(FrameworkElement el)
 	{
 		StopEdit();
 		_current = el;
@@ -681,7 +681,7 @@ internal static class GamepadFocus
 		CursorToCurrent();
 	}
 
-	private static void Show(FrameworkElement el)
+	internal static void Show(FrameworkElement el)
 	{
 		el = Frame(el);
 		if (_adorner?.AdornedElement != el)
@@ -696,7 +696,7 @@ internal static class GamepadFocus
 		}
 	}
 
-	private static FrameworkElement Frame(FrameworkElement el)
+	internal static FrameworkElement Frame(FrameworkElement el)
 	{
 		if (!(el is TextBoxBase))
 		{
@@ -717,7 +717,7 @@ internal static class GamepadFocus
 		return result;
 	}
 
-	private static void RemoveAdorner()
+	internal static void RemoveAdorner()
 	{
 		if (_adorner != null)
 		{
@@ -726,7 +726,7 @@ internal static class GamepadFocus
 		}
 	}
 
-	private static List<(FrameworkElement El, Rect R)> Candidates(Window root)
+	internal static List<(FrameworkElement El, Rect R)> Candidates(Window root)
 	{
 		List<(FrameworkElement, Rect)> list = new List<(FrameworkElement, Rect)>();
 		double maxW = root.ActualWidth * 0.6;
@@ -765,7 +765,7 @@ internal static class GamepadFocus
 		}
 	}
 
-	private static bool TakesClick(FrameworkElement fe)
+	internal static bool TakesClick(FrameworkElement fe)
 	{
 		if ((fe is ButtonBase || fe is Slider || fe is TextBoxBase || fe is ComboBox) ? true : false)
 		{
@@ -799,7 +799,7 @@ internal static class GamepadFocus
 		return false;
 	}
 
-	private static Point? HitPoint(FrameworkElement fe, Window root, Rect r)
+	internal static Point? HitPoint(FrameworkElement fe, Window root, Rect r)
 	{
 		if (r.IsEmpty)
 		{
@@ -826,7 +826,7 @@ internal static class GamepadFocus
 		return null;
 	}
 
-	private static bool OnTop(FrameworkElement fe, Window root, Point p)
+	internal static bool OnTop(FrameworkElement fe, Window root, Point p)
 	{
 		if (p.X < 0.0 || p.Y < 0.0 || p.X > root.ActualWidth || p.Y > root.ActualHeight)
 		{
@@ -846,7 +846,7 @@ internal static class GamepadFocus
 		return false;
 	}
 
-	private static bool IsUsable(FrameworkElement fe)
+	internal static bool IsUsable(FrameworkElement fe)
 	{
 		if (fe.IsVisible && PresentationSource.FromVisual(fe) != null)
 		{
@@ -859,7 +859,7 @@ internal static class GamepadFocus
 		return false;
 	}
 
-	private static Rect Bounds(FrameworkElement fe, Visual root)
+	internal static Rect Bounds(FrameworkElement fe, Visual root)
 	{
 		try
 		{
@@ -871,17 +871,17 @@ internal static class GamepadFocus
 		}
 	}
 
-	private static Point Center(Rect r)
+	internal static Point Center(Rect r)
 	{
 		return new Point(r.X + r.Width / 2.0, r.Y + r.Height / 2.0);
 	}
 
 	[Conditional("DEBUG")]
-	private static void Log(string msg)
+	internal static void Log(string msg)
 	{
 	}
 
-	private static string Describe(FrameworkElement el, Rect r)
+	internal static string Describe(FrameworkElement el, Rect r)
 	{
 		string value = (string.IsNullOrEmpty(el.Name) ? StringDecryptor.Decode_0() : (StringDecryptor.Decode_2035() + el.Name + StringDecryptor.Decode_421()));
 		string text2;
@@ -937,7 +937,7 @@ internal static class GamepadFocus
 		return defaultInterpolatedStringHandler.ToStringAndClear();
 	}
 
-	private static string? FirstText(DependencyObject d)
+	internal static string? FirstText(DependencyObject d)
 	{
 		for (int i = 0; i < VisualTreeHelper.GetChildrenCount(d); i++)
 		{

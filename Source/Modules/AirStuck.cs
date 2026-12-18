@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AirStuck : Class959
+internal sealed class AirStuck : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AirStuck class309 = new AirStuck();
+	internal static readonly AirStuck class309 = new AirStuck();
 
 	[SpecialName]
 	[CompilerGenerated]

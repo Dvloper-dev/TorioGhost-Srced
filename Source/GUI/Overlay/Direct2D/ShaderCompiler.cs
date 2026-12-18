@@ -9,9 +9,9 @@ namespace TorioClient.GUI.Overlay.Direct2D;
 
 internal static class ShaderCompiler
 {
-	private static readonly ConcurrentDictionary<(string Name, string Entry, string Target), Lazy<byte[]>> Cache = new ConcurrentDictionary<(string, string, string), Lazy<byte[]>>();
+	internal static readonly ConcurrentDictionary<(string Name, string Entry, string Target), Lazy<byte[]>> Cache = new ConcurrentDictionary<(string, string, string), Lazy<byte[]>>();
 
-	private const uint OptimizationLevel3 = 32768u;
+	internal const uint OptimizationLevel3 = 32768u;
 
 	public static byte[] Compile(string source, string entry, string target, string name)
 	{
@@ -35,9 +35,9 @@ internal static class ShaderCompiler
 	}
 
 	[DllImport("d3dcompiler_47.dll", CharSet = CharSet.Ansi, ExactSpelling = true)]
-	private static extern int D3DCompile(byte[] srcData, nuint srcDataSize, string? sourceName, nint defines, nint include, string entryPoint, string target, uint flags1, uint flags2, out nint code, out nint errorMsgs);
+	internal static extern int D3DCompile(byte[] srcData, nuint srcDataSize, string? sourceName, nint defines, nint include, string entryPoint, string target, uint flags1, uint flags2, out nint code, out nint errorMsgs);
 
-	private static byte[] CompileNow(string source, string entry, string target, string name)
+	internal static byte[] CompileNow(string source, string entry, string target, string name)
 	{
 		byte[] bytes = Encoding.ASCII.GetBytes(source);
 		nint code;
@@ -59,7 +59,7 @@ internal static class ShaderCompiler
 				{
 					text = Encoding.ASCII.GetString(BlobBytes(errorMsgs));
 				}
-				string text2 = text;
+				string text2 = default!;
 				throw new InvalidOperationException(StringDecryptor.Decode_2555() + entry + StringDecryptor.Decode_2556() + text2);
 			}
 			return BlobBytes(code);
@@ -71,7 +71,7 @@ internal static class ShaderCompiler
 		}
 	}
 
-	private unsafe static byte[] BlobBytes(nint blob)
+	internal unsafe static byte[] BlobBytes(nint blob)
 	{
 		nint num = *(nint*)blob;
 		delegate* unmanaged[Stdcall]<nint, nint> delegate_002A = (delegate* unmanaged[Stdcall]<nint, nint>)(*(IntPtr*)(num + (nint)3 * (nint)sizeof(nint)));
@@ -83,7 +83,7 @@ internal static class ShaderCompiler
 		return array;
 	}
 
-	private unsafe static void Release(nint com)
+	internal unsafe static void Release(nint com)
 	{
 		if (com != 0)
 		{

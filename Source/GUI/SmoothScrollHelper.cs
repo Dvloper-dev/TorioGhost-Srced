@@ -21,19 +21,19 @@ public sealed class SmoothScrollHelper
 
 	public static readonly DependencyProperty ControllerProperty = DependencyProperty.RegisterAttached(StringDecryptor.Decode_2477(), typeof(SmoothScrollHelper), typeof(SmoothScrollHelper), new PropertyMetadata(null));
 
-	private readonly ScrollViewer _scrollViewer;
+	internal ScrollViewer _scrollViewer;
 
-	private double _currentOffset;
+	internal double _currentOffset;
 
-	private double _velocity;
+	internal double _velocity;
 
-	private bool _isAnimating;
+	internal bool _isAnimating;
 
-	private bool _isProgrammaticScroll;
+	internal bool _isProgrammaticScroll;
 
-	private long _lastTimestamp;
+	internal long _lastTimestamp;
 
-	private long _lastWheelTimestamp;
+	internal long _lastWheelTimestamp;
 
 	public double StepSize { get; set; } = 88.0;
 
@@ -88,7 +88,7 @@ public sealed class SmoothScrollHelper
 		return (SmoothScrollHelper)obj.GetValue(ControllerProperty);
 	}
 
-	private static void OnIsEnabledChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnIsEnabledChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (!(d is ScrollViewer scrollViewer))
 		{
@@ -112,7 +112,7 @@ public sealed class SmoothScrollHelper
 		}
 	}
 
-	private static void OnStepSizeChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnStepSizeChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (d is ScrollViewer scrollViewer && scrollViewer.GetValue(ControllerProperty) is SmoothScrollHelper smoothScrollHelper)
 		{
@@ -120,7 +120,7 @@ public sealed class SmoothScrollHelper
 		}
 	}
 
-	private static void OnDecayRateChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnDecayRateChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (d is ScrollViewer scrollViewer && scrollViewer.GetValue(ControllerProperty) is SmoothScrollHelper smoothScrollHelper)
 		{
@@ -128,7 +128,7 @@ public sealed class SmoothScrollHelper
 		}
 	}
 
-	private static void OnAirDragChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnAirDragChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (d is ScrollViewer scrollViewer && scrollViewer.GetValue(ControllerProperty) is SmoothScrollHelper smoothScrollHelper)
 		{
@@ -162,7 +162,7 @@ public sealed class SmoothScrollHelper
 		_scrollViewer.ClearValue(ControllerProperty);
 	}
 
-	private void OnPreviewMouseWheel(object sender, MouseWheelEventArgs e)
+	internal void OnPreviewMouseWheel(object sender, MouseWheelEventArgs e)
 	{
 		HandleMouseWheel(e);
 	}
@@ -235,7 +235,7 @@ public sealed class SmoothScrollHelper
 		e.Handled = true;
 	}
 
-	private bool IsFromOwnVisualTree(object? originalSource)
+	internal bool IsFromOwnVisualTree(object? originalSource)
 	{
 		DependencyObject dependencyObject = originalSource as DependencyObject;
 		if (dependencyObject == null)
@@ -266,7 +266,7 @@ public sealed class SmoothScrollHelper
 		return false;
 	}
 
-	private void OnRendering(object? sender, EventArgs e)
+	internal void OnRendering(object? sender, EventArgs e)
 	{
 		if (_scrollViewer == null || !_isAnimating)
 		{
@@ -325,7 +325,7 @@ public sealed class SmoothScrollHelper
 		}
 	}
 
-	private void ApplyScrollOffset(double offset)
+	internal void ApplyScrollOffset(double offset)
 	{
 		_isProgrammaticScroll = true;
 		try
@@ -338,7 +338,7 @@ public sealed class SmoothScrollHelper
 		}
 	}
 
-	private void OnScrollChanged(object sender, ScrollChangedEventArgs e)
+	internal void OnScrollChanged(object sender, ScrollChangedEventArgs e)
 	{
 		if (!_isProgrammaticScroll && e.VerticalChange != 0.0 && Math.Abs(_scrollViewer.VerticalOffset - _currentOffset) > 2.0)
 		{
@@ -351,7 +351,7 @@ public sealed class SmoothScrollHelper
 		}
 	}
 
-	private void OnUnloaded(object sender, RoutedEventArgs e)
+	internal void OnUnloaded(object sender, RoutedEventArgs e)
 	{
 		Stop();
 	}

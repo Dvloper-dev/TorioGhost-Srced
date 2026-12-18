@@ -6,11 +6,11 @@ namespace ns1;
 
 internal static class Class528
 {
-	private const double @double = 0.35;
+	internal const double @double = 0.35;
 
-	private const double double_0 = 1.85;
+	internal const double double_0 = 1.85;
 
-	private static readonly (int A, int B)[] array = new(int, int)[12]
+	internal static readonly (int A, int B)[] array = new(int, int)[12]
 	{
 		(0, 1),
 		(1, 2),
@@ -26,7 +26,7 @@ internal static class Class528
 		(3, 7)
 	};
 
-	private static readonly int[][] array_0 = new int[6][]
+	internal static readonly int[][] array_0 = new int[6][]
 	{
 		new int[4] { 0, 1, 2, 3 },
 		new int[4] { 4, 5, 6, 7 },
@@ -36,9 +36,9 @@ internal static class Class528
 		new int[4] { 3, 0, 4, 7 }
 	};
 
-	private static readonly Color4 color4 = new Color4(1f, 1f, 1f, 0.12f);
+	internal static readonly Color4 color4 = new Color4(1f, 1f, 1f, 0.12f);
 
-	private static readonly Color4 color4_0 = new Color4(1f, 1f, 1f, 0.85f);
+	internal static readonly Color4 color4_0 = new Color4(1f, 1f, 1f, 0.85f);
 
 	public static void smethod_2371(DirectRenderContext P_0, in Struct214 proj, double P_2, double P_3, double P_4)
 	{

@@ -14,9 +14,9 @@ namespace TorioClient.GUI;
 
 internal static class ServerProfilesPanel
 {
-	private static string? _open;
+	internal static string? _open;
 
-	private static string _typed = StringDecryptor.Decode_0();
+	internal static string _typed = StringDecryptor.Decode_0();
 
 	public static bool IsOpen(string profile)
 	{
@@ -100,9 +100,9 @@ internal static class ServerProfilesPanel
 		return stackPanel;
 	}
 
-	private static FrameworkElement AddRow(string profile)
+	internal static FrameworkElement AddRow(string profile)
 	{
-		var (host, box) = PlayerUi.Input(Class885.smethod_4148(StringDecryptor.Decode_2470()));
+		var (host, box) = PlayerUi.Input(VectorHelper.smethod_4148(StringDecryptor.Decode_2470()));
 		box.MaxLength = 253;
 		box.Text = _typed;
 		box.TextChanged += delegate
@@ -118,7 +118,7 @@ internal static class ServerProfilesPanel
 		{
 			box.Text = StringDecryptor.Decode_0();
 		});
-		Button button = AddButton(Class885.smethod_4148(StringDecryptor.Decode_2471()));
+		Button button = AddButton(VectorHelper.smethod_4148(StringDecryptor.Decode_2471()));
 		button.Click += delegate(object _, RoutedEventArgs e)
 		{
 			e.Handled = true;
@@ -185,7 +185,7 @@ internal static class ServerProfilesPanel
 		void ShowCurrent()
 		{
 			string sproperty_ = Class1008.sproperty_19;
-			string text = Class885.smethod_4148(StringDecryptor.Decode_3777());
+			string text = VectorHelper.smethod_4148(StringDecryptor.Decode_3777());
 			current.Content = ((sproperty_ == null) ? text : (text + StringDecryptor.Decode_16() + Class1008.smethod_4679(sproperty_) + StringDecryptor.Decode_49()));
 			current.IsEnabled = sproperty_ != null && !Class1008.smethod_4678(profile, sproperty_);
 			current.Opacity = (current.IsEnabled ? 1.0 : 0.45);

@@ -15,13 +15,13 @@ internal static class Class783
 	public const double double_0 = 2.0;
 
 	[CompilerGenerated]
-	private static bool @bool;
+	internal static bool @bool;
 
 	[CompilerGenerated]
-	private static double double_1 = 1.0;
+	internal static double double_1 = 1.0;
 
 	[CompilerGenerated]
-	private static double double_2 = 1.0;
+	internal static double double_2 = 1.0;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -32,7 +32,7 @@ internal static class Class783
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3710(bool P_0)
+	internal static void smethod_3710(bool P_0)
 	{
 		@bool = P_0;
 	}
@@ -46,7 +46,7 @@ internal static class Class783
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3712(double P_0)
+	internal static void smethod_3712(double P_0)
 	{
 		double_1 = P_0;
 	}
@@ -60,7 +60,7 @@ internal static class Class783
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3714(double P_0)
+	internal static void smethod_3714(double P_0)
 	{
 		double_2 = P_0;
 	}
@@ -75,15 +75,15 @@ internal static class Class783
 	public static void smethod_3716(bool P_0, bool P_1 = true)
 	{
 		smethod_3710(P_0);
-		if (P_0 && P_1 && !Class103.smethod_485())
+		if (P_0 && P_1 && !ClientCore.smethod_485())
 		{
 			NotificationManager.ShowNotification(StringDecryptor.Decode_1961(), 2.0);
 		}
-		Class103.smethod_486(P_0 ? ((float)smethod_3711()) : 1f, P_0 ? ((float)smethod_3713()) : 1f);
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1962(), P_0);
+		ClientCore.smethod_486(P_0 ? ((float)smethod_3711()) : 1f, P_0 ? ((float)smethod_3713()) : 1f);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1962(), P_0);
 		if (P_0)
 		{
-			Class988 @class = Class988.smethod_4625();
+			ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
 			string text = StringDecryptor.Decode_1962();
 			DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(3, 2);
 			defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_447());
@@ -97,6 +97,6 @@ internal static class Class783
 	internal static void smethod_3717(bool P_0 = true)
 	{
 		Class784 @class = Class784.smethod_3718();
-		smethod_3715(Class975.smethod_4609(StringDecryptor.Decode_1965()), @class.property_380, @class.property_381, P_0);
+		smethod_3715(NotificationState.smethod_4609(StringDecryptor.Decode_1965()), @class.property_380, @class.property_381, P_0);
 	}
 }

@@ -6,25 +6,25 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("stickyaim")]
-internal sealed class Class509 : Class1029
+[SettingCategoryAttribute("stickyaim")]
+internal sealed class Class509 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class509 class509 = new Class509();
+	internal static readonly Class509 class509 = new Class509();
 
-	private const double @double = 0.01;
+	internal const double @double = 0.01;
 
-	private const double double_0 = 0.5;
+	internal const double double_0 = 0.5;
 
-	private const double double_1 = 0.001;
-
-	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(0.075, 0.075);
+	internal const double double_1 = 0.001;
 
 	[CompilerGenerated]
-	private Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3615());
+	internal Struct444 struct444 = new Struct444(0.075, 0.075);
 
-	[Class1045("min", "max", "Pulse", 0.01, 0.5, 190, Step = 0.001, Scale = 1000.0, Unit = " ms")]
+	[CompilerGenerated]
+	internal Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3615());
+
+	[SettingRange3("min", "max", "Pulse", 0.01, 0.5, 190, Step = 0.001, Scale = 1000.0, Unit = " ms")]
 	public Struct444 property_247
 	{
 		[CompilerGenerated]
@@ -35,11 +35,11 @@ internal sealed class Class509 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1048("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 193)]
+	[SettingFilter("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 193)]
 	public Class1053 property_248
 	{
 		[CompilerGenerated]
@@ -50,7 +50,7 @@ internal sealed class Class509 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1053 = @class;
+			class1053 = value;
 		}
 	}
 

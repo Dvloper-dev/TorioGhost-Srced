@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class Watermark : Class959
+internal sealed class Watermark : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Watermark class693 = new Watermark();
+	internal static readonly Watermark class693 = new Watermark();
 
 	[SpecialName]
 	[CompilerGenerated]

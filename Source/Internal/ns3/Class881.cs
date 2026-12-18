@@ -17,14 +17,14 @@ public static class Class881
 	}
 
 	[CompilerGenerated]
-	private static class Class882
+	internal static class Class882
 	{
 		public static Func<string, bool> func_2;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class883
+	internal sealed class Class883
 	{
 		public static readonly Class883 class883 = new Class883();
 
@@ -75,27 +75,27 @@ public static class Class881
 		}
 	}
 
-	private const long @long = 150L;
+	internal const long @long = 150L;
 
-	private const long long_0 = 3000L;
+	internal const long long_0 = 3000L;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Struct77[]? array;
+	internal static Struct77[]? array;
 
-	private static long long_1;
+	internal static long long_1;
 
-	private static long long_2;
+	internal static long long_2;
 
-	private const long long_3 = 1000L;
+	internal const long long_3 = 1000L;
 
-	private static readonly Dictionary<string, long> dictionary_2 = new Dictionary<string, long>();
+	internal static readonly Dictionary<string, long> dictionary_2 = new Dictionary<string, long>();
 
 	public const int @int = 39;
 
 	public const int int_0 = 40;
 
-	private static readonly string[] array_0 = new string[28]
+	internal static readonly string[] array_0 = new string[28]
 	{
 		StringDecryptor.Decode_573(),
 		StringDecryptor.Decode_574(),
@@ -127,7 +127,7 @@ public static class Class881
 		StringDecryptor.Decode_844()
 	};
 
-	private static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+	internal static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
 	{
 		StringDecryptor.Decode_588(),
 		StringDecryptor.Decode_644(),
@@ -151,7 +151,7 @@ public static class Class881
 		StringDecryptor.Decode_2977()
 	};
 
-	private static readonly string[] array_1 = new string[32]
+	internal static readonly string[] array_1 = new string[32]
 	{
 		StringDecryptor.Decode_2975(),
 		StringDecryptor.Decode_668(),
@@ -194,7 +194,7 @@ public static class Class881
 		{
 			if (Class881.array == null || tickCount - long_1 >= 150)
 			{
-				Struct77[] array = Class103.smethod_602();
+				Struct77[] array = ClientCore.smethod_602();
 				if (array != null)
 				{
 					Class881.array = array;
@@ -328,11 +328,11 @@ public static class Class881
 			}
 			dictionary_2[key] = tickCount;
 		}
-		string text = (Class103.smethod_593() ? (StringDecryptor.Decode_2967() + P_1 + StringDecryptor.Decode_2968()) : StringDecryptor.Decode_2966());
+		string text = (ClientCore.smethod_593() ? (StringDecryptor.Decode_2967() + P_1 + StringDecryptor.Decode_2968()) : StringDecryptor.Decode_2966());
 		NotificationManager.ShowNotification(P_0 + StringDecryptor.Decode_1054() + text, 1.5);
 	}
 
-	private static bool smethod_4134(string P_0, string P_1)
+	internal static bool smethod_4134(string P_0, string P_1)
 	{
 		return P_0.Contains(P_1, StringComparison.OrdinalIgnoreCase);
 	}

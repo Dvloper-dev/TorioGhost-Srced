@@ -25,31 +25,31 @@ internal static class Class786
 		enum37_1
 	}
 
-	private sealed class Class787(float, float, float, float, Enum37, bool, bool) : IEquatable<Class787>
+	internal sealed class Class787(float P_0, float P_1, float P_2, float P_3, Enum37 P_4, bool P_5, bool P_6) : IEquatable<Class787>
 	{
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float = P_0;
 
 		[CompilerGenerated]
-		private readonly float float_0;
+		internal float float_0 = P_1;
 
 		[CompilerGenerated]
-		private readonly float float_1;
+		internal float float_1 = P_2;
 
 		[CompilerGenerated]
-		private readonly float float_2;
+		internal float float_2 = P_3;
 
 		[CompilerGenerated]
-		private readonly Enum37 enum37;
+		internal Enum37 enum37 = P_4;
 
 		[CompilerGenerated]
-		private readonly bool @bool;
+		internal bool @bool = P_5;
 
 		[CompilerGenerated]
-		private readonly bool bool_0;
+		internal bool bool_0 = P_6;
 
 		[CompilerGenerated]
-		private Type property_382
+		internal Type property_382
 		{
 			[CompilerGenerated]
 			get
@@ -58,17 +58,6 @@ internal static class Class786
 			}
 		}
 
-		public Class787(float P_0, float P_1, float P_2, float P_3, Enum37 P_4, bool P_5, bool P_6)
-		{
-			@float = P_0;
-			float_0 = P_1;
-			float_1 = P_2;
-			float_2 = P_3;
-			enum37 = P_4;
-			@bool = P_5;
-			bool_0 = P_6;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -183,7 +172,7 @@ internal static class Class786
 		}
 
 		[CompilerGenerated]
-		private bool method_2018(StringBuilder P_0)
+		internal bool method_2018(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_3746());
@@ -236,7 +225,7 @@ internal static class Class786
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_382 == P_0.property_382 && EqualityComparer<float>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<float>.Default.Equals(float_0, P_0.float_0) && EqualityComparer<float>.Default.Equals(float_1, P_0.float_1) && EqualityComparer<float>.Default.Equals(float_2, P_0.float_2) && EqualityComparer<Enum37>.Default.Equals(enum37, P_0.enum37) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool))
+				if ((object)P_0 != null && property_382 == P_0.property_382 && EqualityComparer<float>.Default.Equals(float_0, P_0.float_0) && EqualityComparer<float>.Default.Equals(float_1, P_0.float_1) && EqualityComparer<float>.Default.Equals(float_2, P_0.float_2) && EqualityComparer<Enum37>.Default.Equals(enum37, P_0.enum37) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool))
 				{
 					return EqualityComparer<bool>.Default.Equals(bool_0, P_0.bool_0);
 				}
@@ -248,20 +237,9 @@ internal static class Class786
 		[CompilerGenerated]
 		public Class787 method_2019()
 		{
-			return new Class787(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class787(Class787 P_0)
-		{
-			@float = P_0.@float;
-			float_0 = P_0.float_0;
-			float_1 = P_0.float_1;
-			float_2 = P_0.float_2;
-			enum37 = P_0.enum37;
-			@bool = P_0.@bool;
-			bool_0 = P_0.bool_0;
-		}
 
 		[CompilerGenerated]
 		public void method_2020(out float P_0, out float P_1, out float P_2, out float P_3, out Enum37 P_4, out bool P_5, out bool P_6)
@@ -277,7 +255,7 @@ internal static class Class786
 	}
 
 	[CompilerGenerated]
-	private static class Class788
+	internal static class Class788
 	{
 		public static Action<Class85.Enum2> action_1;
 
@@ -290,7 +268,7 @@ internal static class Class786
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class789
+	internal sealed class Class789
 	{
 		public static readonly Class789 class789 = new Class789();
 
@@ -306,7 +284,7 @@ internal static class Class786
 	}
 
 	[CompilerGenerated]
-	private sealed class Class790
+	internal sealed class Class790
 	{
 		public CancellationTokenSource cancellationTokenSource;
 
@@ -316,75 +294,75 @@ internal static class Class786
 		}
 	}
 
-	private const string @string = "murder_weapon";
+	internal const string @string = "murder_weapon";
 
-	private static readonly HashSet<(long Rid, string Hand, bool Playing)> hashSet_1 = new HashSet<(long, string, bool)>();
+	internal static readonly HashSet<(long Rid, string Hand, bool Playing)> hashSet_1 = new HashSet<(long, string, bool)>();
 
-	private const long @long = 500L;
+	internal const long @long = 500L;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static readonly HashSet<string> hashSet_1_0 = new HashSet<string>();
+	internal static readonly HashSet<string> hashSet_1_0 = new HashSet<string>();
 
-	private const string string_0 = "bow";
+	internal const string CardId = "bow";
 
-	private const int @int = 100;
+	internal const int @int = 100;
 
-	private const long long_1 = 1000L;
+	internal const long long_1 = 1000L;
 
-	private const long long_2 = 3000L;
+	internal const long long_2 = 3000L;
 
-	private static readonly Color4 color4 = new Color4(1f, 0.2f, 0.2f);
+	internal static readonly Color4 color4 = new Color4(1f, 0.2f, 0.2f);
 
-	private static readonly Color4 color4_0 = new Color4(0.3f, 0.6f, 1f);
+	internal static readonly Color4 color4_0 = new Color4(0.3f, 0.6f, 1f);
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<nint, Enum37> dictionary_2 = new Dictionary<nint, Enum37>();
+	internal static readonly Dictionary<nint, Enum37> dictionary_2 = new Dictionary<nint, Enum37>();
 
-	private static readonly Dictionary<long, Enum37> dictionary_2_0 = new Dictionary<long, Enum37>();
+	internal static readonly Dictionary<long, Enum37> dictionary_2_0 = new Dictionary<long, Enum37>();
 
-	private const long long_3 = 1000L;
+	internal const long long_3 = 1000L;
 
-	private static long long_4;
+	internal static long long_4;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool = default!;
 
-	private static volatile bool bool_0;
+	internal static volatile bool bool_0 = default!;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2 = true;
+	internal static bool bool_2 = true;
 
-	private static bool bool_3 = true;
+	internal static bool bool_3 = true;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static long long_5;
+	internal static long long_5;
 
-	private static long long_6;
+	internal static long long_6;
 
-	private static readonly List<Class787> list_1 = new List<Class787>();
+	internal static readonly List<Class787> list_1 = new List<Class787>();
 
-	private const float @float = 2f;
+	internal const float @float = 2f;
 
-	private const float float_0 = 13f;
+	internal const float float_0 = 13f;
 
-	private static readonly Dictionary<nint, (Vector3 At, bool Moved)> dictionary_2_1 = new Dictionary<nint, (Vector3, bool)>();
+	internal static readonly Dictionary<nint, (Vector3 At, bool Moved)> dictionary_2_1 = new Dictionary<nint, (Vector3, bool)>();
 
-	private const int int_0 = 3;
+	internal const int int_0 = 3;
 
-	private const float float_1 = 1.5f;
+	internal const float float_1 = 1.5f;
 
-	private const int int_1 = 3;
+	internal const int int_1 = 3;
 
-	private const long long_7 = 4000L;
+	internal const long long_7 = 4000L;
 
-	private static long long_8;
+	internal static long long_8;
 
-	private static bool smethod_3720(string? P_0)
+	internal static bool smethod_3720(string? P_0)
 	{
 		if (P_0 != null)
 		{
@@ -460,8 +438,8 @@ internal static class Class786
 		}
 		if (P_0)
 		{
-			Class905.sproperty_14.method_2283(smethod_3734);
-			Class905.sproperty_14.method_2285(smethod_3734);
+			DisposableResource.sproperty_14.method_2283(smethod_3734);
+			DisposableResource.sproperty_14.method_2285(smethod_3734);
 			Class85.smethod_82(smethod_3735);
 			Class85.smethod_88(smethod_3736);
 			smethod_3737(StringDecryptor.Decode_1967());
@@ -474,30 +452,30 @@ internal static class Class786
 			thread.IsBackground = true;
 			thread.Name = StringDecryptor.Decode_1304();
 			thread.Start();
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1304(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1304(), true);
 			if (Class85.smethod_91() == Class85.Enum2.enum2_1)
 			{
 				smethod_3725(true);
 			}
 			return true;
 		}
-		Class905.sproperty_14.method_2284(smethod_3734);
-		Class905.sproperty_14.method_2286(smethod_3734);
+		DisposableResource.sproperty_14.method_2284(smethod_3734);
+		DisposableResource.sproperty_14.method_2286(smethod_3734);
 		Class85.smethod_83(smethod_3735);
 		Class85.smethod_89(smethod_3736);
 		Class786.cancellationTokenSource?.Cancel();
 		Class786.cancellationTokenSource = null;
 		smethod_3725(false);
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1304(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1304(), P_0);
 		return true;
 	}
 
 	internal static void smethod_3724()
 	{
-		smethod_3723(Class975.smethod_4609(StringDecryptor.Decode_1968()));
+		smethod_3723(NotificationState.smethod_4609(StringDecryptor.Decode_1968()));
 	}
 
-	private static void smethod_3725(bool P_0)
+	internal static void smethod_3725(bool P_0)
 	{
 		if (bool_0 == P_0 && (P_0 || !smethod_3727()))
 		{
@@ -505,7 +483,7 @@ internal static class Class786
 			return;
 		}
 		bool_0 = P_0;
-		Class532.smethod_2389(StringDecryptor.Decode_1304(), P_0);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1304(), P_0);
 		if (!P_0)
 		{
 			lock (list_1)
@@ -517,12 +495,12 @@ internal static class Class786
 		smethod_3726();
 	}
 
-	private static void smethod_3726()
+	internal static void smethod_3726()
 	{
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_1304(), (@bool && bool_0) ? StringDecryptor.Decode_1886() : StringDecryptor.Decode_0());
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1304(), (@bool && bool_0) ? StringDecryptor.Decode_1886() : StringDecryptor.Decode_0());
 	}
 
-	private static bool smethod_3727()
+	internal static bool smethod_3727()
 	{
 		lock (@object)
 		{
@@ -530,7 +508,7 @@ internal static class Class786
 		}
 	}
 
-	private static void smethod_3728(Class85.Enum2 P_0)
+	internal static void smethod_3728(Class85.Enum2 P_0)
 	{
 		if (@bool && !bool_0 && P_0 == Class85.Enum2.enum2_1)
 		{
@@ -577,23 +555,23 @@ internal static class Class786
 		List<Class787> list = new List<Class787>();
 		bool flag = !Class720.smethod_3465();
 		bool flag2 = !Class799.smethod_3771();
-		if (smethod_3722() && (flag || flag2) && smethod_3727() && !Class896.sproperty_11.method_2210())
+		if (smethod_3722() && (flag || flag2) && smethod_3727() && !ThreadWorker.sproperty_11.method_2210())
 		{
 			Struct214? @struct = Struct214.smethod_2375();
 			if (@struct.HasValue)
 			{
 				Struct214 valueOrDefault = @struct.GetValueOrDefault();
-				(float, float, float, nint)? tuple = Class103.smethod_690();
+				(float, float, float, nint)? tuple = ClientCore.smethod_690();
 				if (tuple.HasValue)
 				{
 					(float, float, float, nint) valueOrDefault2 = tuple.GetValueOrDefault();
 					double num = 1.62;
-					foreach (var item in Class103.smethod_838(valueOrDefault2.Item4, true).Entities)
+					foreach (var item in ClientCore.smethod_838(valueOrDefault2.Item4, true).Entities)
 					{
 						Enum37 @enum = smethod_3729(item.Ptr);
 						if (@enum != Enum37.enum37)
 						{
-							Vector3 vector = Class103.smethod_208(item.Ptr, item.X, item.Y, item.Z);
+							Vector3 vector = ClientCore.smethod_208(item.Ptr, item.X, item.Y, item.Z);
 							double num2 = item.X + vector.X;
 							double num3 = (double)(item.Y + vector.Y) - num;
 							double num4 = item.Z + vector.Z;
@@ -644,17 +622,17 @@ internal static class Class786
 		}
 	}
 
-	private static void smethod_3734()
+	internal static void smethod_3734()
 	{
 		smethod_3737(StringDecryptor.Decode_1974());
 	}
 
-	private static void smethod_3735()
+	internal static void smethod_3735()
 	{
 		smethod_3737(StringDecryptor.Decode_1975());
 	}
 
-	private static void smethod_3736()
+	internal static void smethod_3736()
 	{
 		if (bool_0)
 		{
@@ -666,7 +644,7 @@ internal static class Class786
 		}
 	}
 
-	private static void smethod_3737(string P_0)
+	internal static void smethod_3737(string P_0)
 	{
 		lock (@object)
 		{
@@ -682,7 +660,7 @@ internal static class Class786
 		}
 	}
 
-	private static void smethod_3738(CancellationToken P_0)
+	internal static void smethod_3738(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested)
 		{
@@ -692,13 +670,13 @@ internal static class Class786
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_1977(), 278, StringDecryptor.Decode_1277());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1977(), 278, StringDecryptor.Decode_1277());
 			}
 			Thread.Sleep(100);
 		}
 	}
 
-	private static bool smethod_3739(List<(float X, float Y, float Z, nint Ptr, string Name)> players, long P_1)
+	internal static bool smethod_3739(List<(float X, float Y, float Z, nint Ptr, string Name)> players, long P_1)
 	{
 		int num = 0;
 		foreach (var player in players)
@@ -731,7 +709,7 @@ internal static class Class786
 		return true;
 	}
 
-	private static void smethod_3740()
+	internal static void smethod_3740()
 	{
 		if (Class85.smethod_90() != Class85.Enum3.enum3_1 || Class85.smethod_91() != Class85.Enum2.enum2)
 		{
@@ -744,7 +722,7 @@ internal static class Class786
 			return;
 		}
 		long_0 = tickCount + 500;
-		Struct77[] array = Class103.smethod_602();
+		Struct77[] array = ClientCore.smethod_602();
 		if (array != null)
 		{
 			Struct77[] array2 = array;
@@ -759,12 +737,12 @@ internal static class Class786
 				}
 			}
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4, true).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4, true).Entities;
 		if (item == null)
 		{
 			return;
@@ -830,14 +808,14 @@ internal static class Class786
 		}
 	}
 
-	private static bool smethod_3741(string? P_0)
+	internal static bool smethod_3741(string? P_0)
 	{
 		return P_0?.Trim().Equals(StringDecryptor.Decode_1887(), StringComparison.OrdinalIgnoreCase) ?? false;
 	}
 
-	private static void smethod_3742()
+	internal static void smethod_3742()
 	{
-		if (Class905.sproperty_14.method_2281() != 1)
+		if (DisposableResource.sproperty_14.method_2281() != 1)
 		{
 			return;
 		}
@@ -852,12 +830,12 @@ internal static class Class786
 			return;
 		}
 		bool flag = Class85.smethod_90() == Class85.Enum3.enum3_0;
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4, true).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4, true).Entities;
 		if (item == null || item.Count == 0)
 		{
 			return;

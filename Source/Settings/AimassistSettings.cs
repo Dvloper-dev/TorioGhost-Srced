@@ -7,58 +7,58 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("aimassist")]
-internal sealed class Class403 : Class1029
+[SettingCategoryAttribute("aimassist")]
+internal sealed class Class403 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class403 class403 = new Class403();
+	internal static readonly Class403 class403 = new Class403();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_1162();
+	internal string @string = StringDecryptor.Decode_1162();
 
 	[CompilerGenerated]
-	private double @double = 5.0;
+	internal double @double = 5.0;
 
 	[CompilerGenerated]
-	private double double_0 = 10.0;
+	internal double double_0 = 10.0;
 
 	[CompilerGenerated]
-	private double double_1 = 10.0;
+	internal double double_1 = 10.0;
 
 	[CompilerGenerated]
-	private double double_2 = 5.3;
+	internal double double_2 = 5.3;
 
 	[CompilerGenerated]
-	private double double_3 = 100.0;
+	internal double double_3 = 100.0;
 
 	[CompilerGenerated]
-	private double double_4 = 0.8;
+	internal double double_4 = 0.8;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private new string string_0 = StringDecryptor.Decode_313();
+	internal new string CardId = StringDecryptor.Decode_313();
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private bool bool_1 = true;
+	internal bool bool_1 = true;
 
 	[CompilerGenerated]
-	private bool bool_2 = true;
+	internal bool bool_2 = true;
 
 	[CompilerGenerated]
-	private bool bool_3;
+	internal bool bool_3;
 
 	[CompilerGenerated]
-	private Class1052 class1052 = new Class1052(false, new bool[9]);
+	internal Class1052 class1052 = new Class1052(false, new bool[9]);
 
 	[CompilerGenerated]
-	private Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3605());
+	internal Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3605());
 
-	[Class1041("aim_mode", "Aim Mode", new string[] { "Mouse Input", "Camera Direct", "Human" }, 912, Values = new string[] { "mouse", "camera", "human" })]
+	[SettingChoice("aim_mode", "Aim Mode", new string[] { "Mouse Input", "Camera Direct", "Human" }, 912, Values = new string[] { "mouse", "camera", "human" })]
 	public string property_123
 	{
 		[CompilerGenerated]
@@ -69,12 +69,12 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1039("sensitivity", "Sensitivity", 0.0, 20.0, 915, Step = 0.1, Format = "F1")]
-	[Class1050("aim_mode", new object[] { "mouse" })]
+	[SettingRange("sensitivity", "Sensitivity", 0.0, 20.0, 915, Step = 0.1, Format = "F1")]
+	[SettingValues("aim_mode", new object[] { "mouse" })]
 	public double property_124
 	{
 		[CompilerGenerated]
@@ -85,12 +85,12 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("camera_smoothness", "Aim Smoothness", 0.0, 20.0, 918, Step = 0.1, Format = "F1")]
-	[Class1050("aim_mode", new object[] { "camera" })]
+	[SettingRange("camera_smoothness", "Aim Smoothness", 0.0, 20.0, 918, Step = 0.1, Format = "F1")]
+	[SettingValues("aim_mode", new object[] { "camera" })]
 	public double property_125
 	{
 		[CompilerGenerated]
@@ -101,12 +101,12 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 
-	[Class1039("human_strength", "Strength", 1.0, 30.0, 923, Step = 1.0)]
-	[Class1050("aim_mode", new object[] { "human" })]
+	[SettingRange("human_strength", "Strength", 1.0, 30.0, 923, Step = 1.0)]
+	[SettingValues("aim_mode", new object[] { "human" })]
 	public double property_126
 	{
 		[CompilerGenerated]
@@ -117,11 +117,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
-	[Class1039("max_dist", "Max Range", 3.0, 8.0, 926, Step = 0.01, Format = "F2")]
+	[SettingRange("max_dist", "Max Range", 3.0, 8.0, 926, Step = 0.01, Format = "F2")]
 	public double property_127
 	{
 		[CompilerGenerated]
@@ -132,11 +132,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_2 = num;
+			double_2 = value;
 		}
 	}
 
-	[Class1039("fov_percent", "Aim Area", 0.0, 100.0, 929, Unit = "%")]
+	[SettingRange("fov_percent", "Aim Area", 0.0, 100.0, 929, Unit = "%")]
 	public double property_128
 	{
 		[CompilerGenerated]
@@ -147,11 +147,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_3 = num;
+			double_3 = value;
 		}
 	}
 
-	[Class1039("y_offset_player", "Player Y Offset", 0.0, 1.0, 932, Step = 0.01, Format = "F2")]
+	[SettingRange("y_offset_player", "Player Y Offset", 0.0, 1.0, 932, Step = 0.01, Format = "F2")]
 	public double property_129
 	{
 		[CompilerGenerated]
@@ -162,11 +162,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_4 = num;
+			double_4 = value;
 		}
 	}
 
-	[Class1038("aim_only_on_autoclicker", "Left Auto-Click Only", 935)]
+	[SettingEnum("aim_only_on_autoclicker", "Left Auto-Click Only", 935)]
 	public bool property_130
 	{
 		[CompilerGenerated]
@@ -177,26 +177,26 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1041("break_blocks", "Break Blocks", new string[] { "Off", "Not With Sword", "With Any Item" }, 938, Values = new string[] { "off", "no_sword", "any" })]
+	[SettingChoice("break_blocks", "Break Blocks", new string[] { "Off", "Not With Sword", "With Any Item" }, 938, Values = new string[] { "off", "no_sword", "any" })]
 	public string property_131
 	{
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
-	[Class1038("block_holding_check", "Holding Blocks", 941)]
+	[SettingEnum("block_holding_check", "Holding Blocks", 941)]
 	public bool property_132
 	{
 		[CompilerGenerated]
@@ -207,11 +207,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("strafe_increase", "Strafe Increase", 944)]
+	[SettingEnum("strafe_increase", "Strafe Increase", 944)]
 	public bool property_133
 	{
 		[CompilerGenerated]
@@ -222,11 +222,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1038("aim_vertically", "Aim Vertically", 947)]
+	[SettingEnum("aim_vertically", "Aim Vertically", 947)]
 	public bool property_134
 	{
 		[CompilerGenerated]
@@ -237,11 +237,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1038("target_mobs", "Target Mobs", 951)]
+	[SettingEnum("target_mobs", "Target Mobs", 951)]
 	public bool property_135
 	{
 		[CompilerGenerated]
@@ -252,11 +252,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_3 = flag;
+			bool_3 = value;
 		}
 	}
 
-	[Class1047("slot_check", "slots", "Slot Check", 954)]
+	[SettingSlots("slot_check", "slots", "Slot Check", 954)]
 	public Class1052 property_136
 	{
 		[CompilerGenerated]
@@ -267,11 +267,11 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1052 = @class;
+			class1052 = value;
 		}
 	}
 
-	[Class1048("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 957)]
+	[SettingFilter("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 957)]
 	public Class1053 property_137
 	{
 		[CompilerGenerated]
@@ -282,7 +282,7 @@ internal sealed class Class403 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1053 = @class;
+			class1053 = value;
 		}
 	}
 

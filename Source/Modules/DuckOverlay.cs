@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class DuckOverlay : Class959
+internal sealed class DuckOverlay : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly DuckOverlay class698 = new DuckOverlay();
+	internal static readonly DuckOverlay class698 = new DuckOverlay();
 
 	[SpecialName]
 	[CompilerGenerated]

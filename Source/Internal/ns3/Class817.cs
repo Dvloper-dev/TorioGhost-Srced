@@ -19,7 +19,7 @@ namespace ns3;
 
 internal static class Class817
 {
-	private enum Enum38
+	internal enum Enum38
 	{
 		enum38,
 		enum38_0
@@ -27,7 +27,7 @@ internal static class Class817
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct350
+	internal struct Struct350
 	{
 		public Struct214 struct214;
 
@@ -38,54 +38,54 @@ internal static class Class817
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct351
+	internal struct Struct351
 	{
 		public double @double;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static Enum38 enum38 = Enum38.enum38;
+	internal static Enum38 enum38 = Enum38.enum38;
 
-	private static Class259.Enum11 enum11;
+	internal static Class259.Enum11 enum11;
 
-	private static float @float = 1f;
+	internal static float @float = 1f;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private const int @int = 40;
+	internal const int @int = 40;
 
-	private const float float_0 = 6f;
+	internal const float float_0 = 6f;
 
-	private const double @double = 0.6;
+	internal const double @double = 0.6;
 
-	private const double double_0 = 1.8;
+	internal const double double_0 = 1.8;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static double double_2;
+	internal static double double_2;
 
-	private static double double_3;
+	internal static double double_3;
 
-	private static double double_4 = 0.6;
+	internal static double double_4 = 0.6;
 
-	private static double double_5 = 1.8;
+	internal static double double_5 = 1.8;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static float float_1;
+	internal static float float_1;
 
-	private static long @long;
+	internal static long @long;
 
-	private static readonly List<List<Vector2>> list_1 = new List<List<Vector2>>();
+	internal static readonly List<List<Vector2>> list_1 = new List<List<Vector2>>();
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
 	[SpecialName]
 	public static bool smethod_3836()
@@ -107,16 +107,16 @@ internal static class Class817
 		if (P_0 && !@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1298(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1298(), true);
 		}
 		else if (!P_0 && @bool)
 		{
 			@bool = false;
 			nint = IntPtr.Zero;
 			float_1 = 0f;
-			Class532.smethod_2389(StringDecryptor.Decode_1298(), false);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1298(), false);
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1298(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1298(), P_0);
 		return true;
 	}
 
@@ -133,17 +133,17 @@ internal static class Class817
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
 		bool flag = false;
-		foreach (var item3 in Class103.smethod_838(tuple.Value.Item4).Entities)
+		foreach (var item3 in ClientCore.smethod_838(tuple.Value.Item4).Entities)
 		{
 			if (item3.Ptr == num)
 			{
-				Vector3 vector = Class103.smethod_208(item3.Ptr, item3.X, item3.Y, item3.Z);
+				Vector3 vector = ClientCore.smethod_208(item3.Ptr, item3.X, item3.Y, item3.Z);
 				double_1 = item3.X + vector.X;
 				double_2 = (double)(item3.Y + vector.Y) - 1.62;
 				double_3 = item3.Z + vector.Z;
@@ -155,9 +155,9 @@ internal static class Class817
 		}
 		if (!flag)
 		{
-			foreach (Class103.Struct28 item4 in Class103.smethod_196())
+			foreach (ClientCore.Struct28 item4 in ClientCore.smethod_196())
 			{
-				Class103.Struct28 a = item4;
+				ClientCore.Struct28 a = item4;
 				if (a.method_338() == num)
 				{
 					Class718.Enum33 @enum = Class718.smethod_3451(a.method_340());
@@ -176,12 +176,12 @@ internal static class Class817
 		}
 		if (flag)
 		{
-			nint = num;
+			nint = default!;
 			bool_3 = true;
 		}
 	}
 
-	private static Color4 smethod_3840(float P_0, float P_1 = 0f)
+	internal static Color4 smethod_3840(float P_0, float P_1 = 0f)
 	{
 		System.Windows.Media.Color color = Class259.smethod_1406(enum11, P_1, P_1, Class818.smethod_3849().property_406);
 		return new Color4((float)(int)color.R / 255f, (float)(int)color.G / 255f, (float)(int)color.B / 255f, P_0);
@@ -204,7 +204,7 @@ internal static class Class817
 			return;
 		}
 		float num2 = float_1 * float_1 * (3f - 2f * float_1);
-		if (!Class900.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || Class896.sproperty_11.method_2210())
+		if (!WindowManager.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
@@ -290,7 +290,7 @@ internal static class Class817
 
 	internal static void smethod_3842()
 	{
-		smethod_3837(Class975.smethod_4609(StringDecryptor.Decode_2015()), Class818.smethod_3849());
+		smethod_3837(NotificationState.smethod_4609(StringDecryptor.Decode_2015()), Class818.smethod_3849());
 	}
 
 	[CompilerGenerated]

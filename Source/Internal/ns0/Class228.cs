@@ -13,7 +13,7 @@ namespace ns0;
 internal static class Class228
 {
 	[CompilerGenerated]
-	private static class Class229
+	internal static class Class229
 	{
 		public static Action<Struct389> action_1;
 
@@ -24,7 +24,7 @@ internal static class Class228
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class230
+	internal sealed class Class230
 	{
 		public static readonly Class230 class230 = new Class230();
 
@@ -36,15 +36,15 @@ internal static class Class228
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static string @string = StringDecryptor.Decode_713();
+	internal static string @string = StringDecryptor.Decode_713();
 
 	public static void smethod_1316(string P_0)
 	{
@@ -95,9 +95,9 @@ internal static class Class228
 		Class89.smethod_107().method_281(@class);
 	}
 
-	private static void smethod_1320()
+	internal static void smethod_1320()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_714());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_714());
 		if (bool_2)
 		{
 			bool_2 = false;
@@ -106,34 +106,34 @@ internal static class Class228
 		}
 	}
 
-	private static void smethod_1321()
+	internal static void smethod_1321()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_714());
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_714(), @string, smethod_1322, null, smethod_1323));
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_714());
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_714(), @string, smethod_1322, null, smethod_1323));
 	}
 
-	private static void smethod_1322()
+	internal static void smethod_1322()
 	{
-		if (!Class896.sproperty_11.method_2210() && Class900.sproperty_12.method_2244())
+		if (!ThreadWorker.sproperty_11.method_2210() && WindowManager.sproperty_12.method_2244())
 		{
 			bool_2 = true;
 			Class946.smethod_4531(true);
-			Class103.smethod_906();
+			ClientCore.smethod_906();
 			Class89.smethod_107().method_290(true);
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_715(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_715(), true);
 			NotificationManager.ShowNotification(StringDecryptor.Decode_716());
 			Class539.smethod_2414();
 		}
 	}
 
-	private static void smethod_1323()
+	internal static void smethod_1323()
 	{
 		if (bool_2)
 		{
 			bool_2 = false;
 			Class946.smethod_4531(false);
 			Class89.smethod_107().method_290(false);
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_715(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_715(), false);
 			NotificationManager.ShowNotification(StringDecryptor.Decode_717());
 			Class539.smethod_2415();
 		}
@@ -146,13 +146,13 @@ internal static class Class228
 			bool_2 = false;
 			Class946.smethod_4531(false);
 			Class89.smethod_107().method_290(false);
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_715(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_715(), false);
 			NotificationManager.ShowNotification(StringDecryptor.Decode_717());
 			Class539.smethod_2415();
 		}
 	}
 
-	private static void smethod_1325(Struct389 P_0)
+	internal static void smethod_1325(Struct389 P_0)
 	{
 		if (@bool && bool_0)
 		{
@@ -166,15 +166,15 @@ internal static class Class228
 
 	internal static void smethod_1326()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
-			bool flag = Class975.smethod_4609(StringDecryptor.Decode_50());
+			bool flag = NotificationState.smethod_4609(StringDecryptor.Decode_50());
 			Class231 @class = Class231.smethod_1327();
 			Class88 class2 = Class89.smethod_107().method_276();
 			class2.method_240(flag);
 			class2.method_244(@class.property_47);
 			Class89.smethod_107().method_281(class2);
-			smethod_1316(Class975.smethod_4610(StringDecryptor.Decode_50()));
+			smethod_1316(NotificationState.smethod_4610(StringDecryptor.Decode_50()));
 			smethod_1317(@class.property_48);
 			if (flag)
 			{

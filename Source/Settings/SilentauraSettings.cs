@@ -5,40 +5,40 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("silentaura")]
-internal sealed class Class504 : Class1029
+[SettingCategoryAttribute("silentaura")]
+internal sealed class Class504 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class504 class504 = new Class504();
+	internal static readonly Class504 class504 = new Class504();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private double @double = 5.3;
+	internal double @double = 5.3;
 
 	[CompilerGenerated]
-	private double double_0 = 360.0;
+	internal double double_0 = 360.0;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(8.0, 12.0);
+	internal Struct444 struct444 = new Struct444(8.0, 12.0);
 
 	[CompilerGenerated]
-	private double double_1 = 47.0;
+	internal double double_1 = 47.0;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private bool bool_3;
+	internal bool bool_3;
 
-	[Class1038("target_mobs", "Target Mobs", 472)]
+	[SettingEnum("target_mobs", "Target Mobs", 472)]
 	public bool property_238
 	{
 		[CompilerGenerated]
@@ -49,11 +49,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("range", "Range", 1.0, 8.0, 475, Step = 0.1, Format = "F1", Unit = " blocks")]
+	[SettingRange("range", "Range", 1.0, 8.0, 475, Step = 0.1, Format = "F1", Unit = " blocks")]
 	public double property_239
 	{
 		[CompilerGenerated]
@@ -64,11 +64,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("fov", "FOV Cone", 15.0, 360.0, 478, Unit = "°")]
+	[SettingRange("fov", "FOV Cone", 15.0, 360.0, 478, Unit = "°")]
 	public double property_240
 	{
 		[CompilerGenerated]
@@ -79,11 +79,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 
-	[Class1045("cps_min", "cps_max", "CPS", 1.0, 30.0, 481, Step = 0.1, Format = "F1")]
+	[SettingRange3("cps_min", "cps_max", "CPS", 1.0, 30.0, 481, Step = 0.1, Format = "F1")]
 	public Struct444 property_241
 	{
 		[CompilerGenerated]
@@ -94,11 +94,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1039("smoothing", "Smoothing", 0.0, 100.0, 484, Unit = "%")]
+	[SettingRange("smoothing", "Smoothing", 0.0, 100.0, 484, Unit = "%")]
 	public double property_242
 	{
 		[CompilerGenerated]
@@ -109,11 +109,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
-	[Class1038("only_while_attacking", "Only While Attacking", 487)]
+	[SettingEnum("only_while_attacking", "Only While Attacking", 487)]
 	public bool property_243
 	{
 		[CompilerGenerated]
@@ -124,11 +124,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("only_weapon", "Only Weapon", 490)]
+	[SettingEnum("only_weapon", "Only Weapon", 490)]
 	public bool property_244
 	{
 		[CompilerGenerated]
@@ -139,11 +139,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1038("through_walls", "Through Walls", 493)]
+	[SettingEnum("through_walls", "Through Walls", 493)]
 	public bool property_245
 	{
 		[CompilerGenerated]
@@ -154,11 +154,11 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1038("third_person", "Third Person While Active", 496)]
+	[SettingEnum("third_person", "Third Person While Active", 496)]
 	public bool property_246
 	{
 		[CompilerGenerated]
@@ -169,7 +169,7 @@ internal sealed class Class504 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_3 = flag;
+			bool_3 = value;
 		}
 	}
 

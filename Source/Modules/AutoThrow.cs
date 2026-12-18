@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class AutoThrow : Class959
+internal sealed class AutoThrow : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoThrow class447 = new AutoThrow();
+	internal static readonly AutoThrow class447 = new AutoThrow();
 
 	[SpecialName]
 	[CompilerGenerated]

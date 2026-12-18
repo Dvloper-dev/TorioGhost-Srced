@@ -18,7 +18,7 @@ namespace TorioClient;
 public class LoadingPage : UserControl, IComponentConnector
 {
 	[CompilerGenerated]
-	private sealed class Class18
+	internal sealed class Class18
 	{
 		public LoadingPage loadingPage;
 
@@ -35,7 +35,7 @@ public class LoadingPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class19
+	internal sealed class Class19
 	{
 		public LoadingPage loadingPage;
 
@@ -49,7 +49,7 @@ public class LoadingPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class20
+	internal sealed class Class20
 	{
 		public LoadingPage loadingPage;
 
@@ -76,7 +76,7 @@ public class LoadingPage : UserControl, IComponentConnector
 				textBlock_.Text = defaultInterpolatedStringHandler.ToStringAndClear();
 				return;
 			}
-			loadingPage.int_1 = num;
+			loadingPage.int_1 = default!;
 			if (loadingPage.brush_0 == null)
 			{
 				loadingPage.brush_0 = (SolidColorBrush)loadingPage.FindResource(StringDecryptor.Decode_372());
@@ -100,7 +100,7 @@ public class LoadingPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class21
+	internal sealed class Class21
 	{
 		public LoadingPage loadingPage;
 
@@ -120,7 +120,7 @@ public class LoadingPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class22
+	internal sealed class Class22
 	{
 		public LoadingPage loadingPage;
 
@@ -140,7 +140,7 @@ public class LoadingPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class23
+	internal sealed class Class23
 	{
 		public LoadingPage loadingPage;
 
@@ -154,24 +154,24 @@ public class LoadingPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private Action? action;
+	internal Action? action;
 
 	[CompilerGenerated]
-	private Action? action_0;
+	internal Action? action_0;
 
-	private const int @int = 16;
+	internal const int @int = 16;
 
-	private Brush? brush;
+	internal Brush? brush;
 
-	private Brush? brush_0;
+	internal Brush? brush_0;
 
-	private double @double;
+	internal double @double;
 
-	private int int_0;
+	internal int int_0;
 
-	private int int_1 = -1;
+	internal int int_1 = -1;
 
-	private int int_2 = -1;
+	internal int int_2 = -1;
 
 	internal Border border;
 
@@ -189,7 +189,7 @@ public class LoadingPage : UserControl, IComponentConnector
 
 	internal Button button_0;
 
-	private bool @bool;
+	internal bool @bool;
 
 	public event Action? OnRetryRequested
 	{
@@ -254,14 +254,14 @@ public class LoadingPage : UserControl, IComponentConnector
 	public LoadingPage()
 	{
 		InitializeComponent();
-		Class885.smethod_4160(this, StringDecryptor.Decode_371());
+		VectorHelper.smethod_4160(this, StringDecryptor.Decode_371());
 		base.Loaded += delegate
 		{
 			InitSegments();
 		};
 	}
 
-	private void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
+	internal void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		if (e.NewSize.Width > 0.0 && e.NewSize.Height > 0.0)
 		{
@@ -269,7 +269,7 @@ public class LoadingPage : UserControl, IComponentConnector
 		}
 	}
 
-	private void InitSegments()
+	internal void InitSegments()
 	{
 		if (brush_0 == null)
 		{
@@ -348,7 +348,7 @@ public class LoadingPage : UserControl, IComponentConnector
 				}
 				else
 				{
-					int_1 = num;
+					int_1 = default!;
 					if (brush_0 == null)
 					{
 						brush_0 = (SolidColorBrush)FindResource(StringDecryptor.Decode_372());
@@ -415,22 +415,22 @@ public class LoadingPage : UserControl, IComponentConnector
 		});
 	}
 
-	private void RetryButton_Click(object sender, RoutedEventArgs e)
+	internal void RetryButton_Click(object sender, RoutedEventArgs e)
 	{
 		action?.Invoke();
 	}
 
-	private void SwitchVersionButton_Click(object sender, RoutedEventArgs e)
+	internal void SwitchVersionButton_Click(object sender, RoutedEventArgs e)
 	{
 		action_0?.Invoke();
 	}
 
-	private void CloseButton_Click(object sender, RoutedEventArgs e)
+	internal void CloseButton_Click(object sender, RoutedEventArgs e)
 	{
 		Application.Current.MainWindow?.Close();
 	}
 
-	private void MinimizeButton_Click(object sender, RoutedEventArgs e)
+	internal void MinimizeButton_Click(object sender, RoutedEventArgs e)
 	{
 		if (Class283.smethod_1536() || App.IsDisguised)
 		{

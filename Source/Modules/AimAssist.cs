@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AimAssist : Class959
+internal sealed class AimAssist : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AimAssist class395 = new AimAssist();
+	internal static readonly AimAssist class395 = new AimAssist();
 
 	[SpecialName]
 	[CompilerGenerated]

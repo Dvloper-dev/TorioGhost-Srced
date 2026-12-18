@@ -4,22 +4,22 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("autobow")]
-internal sealed class Class417 : Class1029
+[SettingCategoryAttribute("autobow")]
+internal sealed class Class417 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class417 class417 = new Class417();
+	internal static readonly Class417 class417 = new Class417();
 
 	[CompilerGenerated]
-	private int @int = 150;
+	internal int @int = 150;
 
 	[CompilerGenerated]
-	private int int_0 = 650;
+	internal int int_0 = 650;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1039("delay_ms", "Use Delay", 50.0, 500.0, 240, Unit = " ms")]
+	[SettingRange("delay_ms", "Use Delay", 50.0, 500.0, 240, Unit = " ms")]
 	public int property_145
 	{
 		[CompilerGenerated]
@@ -30,11 +30,11 @@ internal sealed class Class417 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("bow_hold_ms", "Bow Hold", 80.0, 2000.0, 243, Unit = " ms")]
+	[SettingRange("bow_hold_ms", "Bow Hold", 80.0, 2000.0, 243, Unit = " ms")]
 	public int property_146
 	{
 		[CompilerGenerated]
@@ -45,11 +45,11 @@ internal sealed class Class417 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1038("switch_back", "Switch Back", 246)]
+	[SettingEnum("switch_back", "Switch Back", 246)]
 	public bool property_147
 	{
 		[CompilerGenerated]
@@ -60,7 +60,7 @@ internal sealed class Class417 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

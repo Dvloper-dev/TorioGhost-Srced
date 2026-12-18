@@ -7,7 +7,7 @@ namespace ns1;
 
 internal static class Class473
 {
-	private static bool @bool;
+	internal static bool @bool;
 
 	[SpecialName]
 	public static bool smethod_2207()
@@ -18,17 +18,17 @@ internal static class Class473
 	public static bool smethod_2208(bool P_0)
 	{
 		@bool = P_0;
-		return Class103.smethod_552(P_0);
+		return ClientCore.smethod_552(P_0);
 	}
 
 	public static void smethod_2209()
 	{
 		@bool = false;
-		Class103.smethod_552(false);
+		ClientCore.smethod_552(false);
 	}
 
 	internal static void smethod_2210()
 	{
-		smethod_2208(Class975.smethod_4609(StringDecryptor.Decode_1241()));
+		smethod_2208(NotificationState.smethod_4609(StringDecryptor.Decode_1241()));
 	}
 }

@@ -24,7 +24,7 @@ internal static class Class207
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class208
+	internal sealed class Class208
 	{
 		public static readonly Class208 class208 = new Class208();
 
@@ -32,16 +32,16 @@ internal static class Class207
 
 		internal void method_942()
 		{
-			if (@bool || (!Class973.sproperty_17.method_2388() && !Class900.sproperty_12.method_2244()) || Class896.sproperty_11.method_2210() || !Class103.smethod_387() || (!Class103.smethod_389() && !Class103.smethod_388()) || !Class103.smethod_690().HasValue)
+			if (@bool || (!Class973.sproperty_17.method_2388() && !WindowManager.sproperty_12.method_2244()) || ThreadWorker.sproperty_11.method_2210() || !ClientCore.smethod_387() || (!ClientCore.smethod_389() && !ClientCore.smethod_388()) || !ClientCore.smethod_690().HasValue)
 			{
 				return;
 			}
-			float? num = Class103.smethod_403();
-			float? num2 = Class103.smethod_404();
+			float? num = ClientCore.smethod_403();
+			float? num2 = ClientCore.smethod_404();
 			if (num.HasValue || num2.HasValue)
 			{
 				@bool = true;
-				Class988.smethod_4625().method_2471(StringDecryptor.Decode_550(), true);
+				ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_550(), true);
 				Class946.smethod_4531(true);
 				bool flag = enum8 == Enum8.enum8_0;
 				if (enum8 == Enum8.enum8_1)
@@ -59,23 +59,23 @@ internal static class Class207
 		}
 	}
 
-	private static string @string = StringDecryptor.Decode_554();
+	internal static string @string = StringDecryptor.Decode_554();
 
-	private static int @int = 10;
+	internal static int @int = 10;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static Enum8 enum8 = Enum8.enum8;
+	internal static Enum8 enum8 = Enum8.enum8;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static double @double = 0.085;
+	internal static double @double = 0.085;
 
-	private static double double_0 = 0.085;
+	internal static double double_0 = 0.085;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
 	public static void smethod_1255(string P_0, double P_1, Enum8 P_2, double P_3, double P_4)
 	{
@@ -98,16 +98,16 @@ internal static class Class207
 	public static void smethod_1256()
 	{
 		bool_1 = true;
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_550(), @string, delegate
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_550(), @string, delegate
 		{
-			if (!@bool && (Class973.sproperty_17.method_2388() || Class900.sproperty_12.method_2244()) && !Class896.sproperty_11.method_2210() && Class103.smethod_387() && (Class103.smethod_389() || Class103.smethod_388()) && Class103.smethod_690().HasValue)
+			if (!@bool && (Class973.sproperty_17.method_2388() || WindowManager.sproperty_12.method_2244()) && !ThreadWorker.sproperty_11.method_2210() && ClientCore.smethod_387() && (ClientCore.smethod_389() || ClientCore.smethod_388()) && ClientCore.smethod_690().HasValue)
 			{
-				float? num = Class103.smethod_403();
-				float? num2 = Class103.smethod_404();
+				float? num = ClientCore.smethod_403();
+				float? num2 = ClientCore.smethod_404();
 				if (num.HasValue || num2.HasValue)
 				{
 					@bool = true;
-					Class988.smethod_4625().method_2471(StringDecryptor.Decode_550(), true);
+					ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_550(), true);
 					Class946.smethod_4531(true);
 					bool flag = enum8 == Enum8.enum8_0;
 					if (enum8 == Enum8.enum8_1)
@@ -129,13 +129,13 @@ internal static class Class207
 	public static void smethod_1257()
 	{
 		bool_1 = false;
-		Class848.smethod_3993(StringDecryptor.Decode_550());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_550());
 		cancellationTokenSource?.Cancel();
 		cancellationTokenSource?.Dispose();
 		cancellationTokenSource = null;
 	}
 
-	private static async Task smethod_1258(float? P_0, float? P_1, bool P_2, CancellationToken P_3)
+	internal static async Task smethod_1258(float? P_0, float? P_1, bool P_2, CancellationToken P_3)
 	{
 		try
 		{
@@ -148,7 +148,7 @@ internal static class Class207
 			while (!P_3.IsCancellationRequested)
 			{
 				double totalMilliseconds = stopwatch.Elapsed.TotalMilliseconds;
-				if (totalMilliseconds >= num || GuiOverlayManager.Instance.OverlayShown || !Class900.sproperty_12.method_2244())
+				if (totalMilliseconds >= num || GuiOverlayManager.Instance.OverlayShown || !WindowManager.sproperty_12.method_2244())
 				{
 					break;
 				}
@@ -157,28 +157,28 @@ internal static class Class207
 				double num6 = num3 * num2 * num5;
 				if (P_0.HasValue)
 				{
-					Class103.smethod_407(Class936.smethod_4260((float)((double)P_0.Value + num6)));
+					ClientCore.smethod_407(AimCalculator.smethod_4260((float)((double)P_0.Value + num6)));
 				}
 				if (P_1.HasValue)
 				{
-					Class103.smethod_408(Class936.smethod_4260((float)((double)P_1.Value + num6)));
+					ClientCore.smethod_408(AimCalculator.smethod_4260((float)((double)P_1.Value + num6)));
 				}
 				await Task.Delay(4, P_3).ConfigureAwait(continueOnCapturedContext: false);
 			}
-			if (!P_3.IsCancellationRequested && Class900.sproperty_12.method_2244())
+			if (!P_3.IsCancellationRequested && WindowManager.sproperty_12.method_2244())
 			{
 				if (P_0.HasValue)
 				{
-					Class103.smethod_407(P_0.Value);
+					ClientCore.smethod_407(P_0.Value);
 				}
 				if (P_1.HasValue)
 				{
-					Class103.smethod_408(P_1.Value);
+					ClientCore.smethod_408(P_1.Value);
 				}
 			}
 			if (!P_3.IsCancellationRequested && double_0 > 0.0)
 			{
-				Class103.smethod_999(@double + Random.Shared.NextDouble() * (double_0 - @double), P_3);
+				ClientCore.smethod_999(@double + Random.Shared.NextDouble() * (double_0 - @double), P_3);
 			}
 		}
 		catch (OperationCanceledException)
@@ -186,13 +186,13 @@ internal static class Class207
 		}
 		catch (Exception ex2)
 		{
-			Class918.smethod_4230(ex2, StringDecryptor.Decode_3429(), 178, StringDecryptor.Decode_3430());
+			MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3429(), 178, StringDecryptor.Decode_3430());
 		}
 		finally
 		{
 			Class396.smethod_1909();
 			@bool = false;
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_550(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_550(), false);
 			Class946.smethod_4531(false);
 		}
 	}
@@ -203,8 +203,8 @@ internal static class Class207
 		string property_ = @class.property_35;
 		Enum8 @enum = ((property_ == StringDecryptor.Decode_551()) ? Enum8.enum8_0 : ((property_ == StringDecryptor.Decode_552()) ? Enum8.enum8_1 : ((property_ == StringDecryptor.Decode_553()) ? Enum8.enum8_2 : Enum8.enum8)));
 		Enum8 enum2 = @enum;
-		smethod_1255(Class975.smethod_4610(StringDecryptor.Decode_290()), @class.property_33, enum2, @class.property_34.method_2637(), @class.property_34.method_2639());
-		if (Class975.smethod_4609(StringDecryptor.Decode_290()))
+		smethod_1255(NotificationState.smethod_4610(StringDecryptor.Decode_290()), @class.property_33, enum2, @class.property_34.method_2637(), @class.property_34.method_2639());
+		if (NotificationState.smethod_4609(StringDecryptor.Decode_290()))
 		{
 			smethod_1256();
 		}

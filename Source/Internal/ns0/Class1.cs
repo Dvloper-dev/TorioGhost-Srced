@@ -7,10 +7,10 @@ namespace ns0;
 public class Class1
 {
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_0();
+	internal string @string = StringDecryptor.Decode_0();
 
 	[CompilerGenerated]
-	private string string_0 = StringDecryptor.Decode_0();
+	internal string CardId = StringDecryptor.Decode_0();
 
 	[JsonPropertyName("name")]
 	public string property_2
@@ -23,7 +23,7 @@ public class Class1
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class Class1
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 }

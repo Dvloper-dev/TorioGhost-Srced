@@ -16,27 +16,27 @@ namespace ns1;
 
 internal static class Class448
 {
-	private readonly struct Struct187 : IEquatable<Struct187>
+	internal struct Struct187 : IEquatable<Struct187>
 	{
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		[CompilerGenerated]
-		private readonly string string_0;
+		internal string CardId;
 
 		[CompilerGenerated]
-		private readonly Func<string, bool> func_2;
+		internal Func<string, bool> func_2;
 
 		[CompilerGenerated]
-		private readonly bool @bool;
+		internal bool @bool;
 
 		[CompilerGenerated]
-		private readonly bool bool_0;
+		internal bool bool_0;
 
 		public Struct187(string P_0, string P_1, Func<string, bool> P_2, bool P_3, bool P_4)
 		{
 			@string = P_0;
-			string_0 = P_1;
+			CardId = P_1;
 			func_2 = P_2;
 			@bool = P_3;
 			bool_0 = P_4;
@@ -60,14 +60,14 @@ internal static class Class448
 		[CompilerGenerated]
 		public string method_1285()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_1286(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -127,7 +127,7 @@ internal static class Class448
 		}
 
 		[CompilerGenerated]
-		private bool method_1293(StringBuilder P_0)
+		internal bool method_1293(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3622());
 			P_0.Append((object?)method_1283());
@@ -157,7 +157,7 @@ internal static class Class448
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return (((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<Func<string, bool>>.Default.GetHashCode(func_2)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(bool_0);
+			return (((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<Func<string, bool>>.Default.GetHashCode(func_2)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(bool_0);
 		}
 
 		[CompilerGenerated]
@@ -173,7 +173,7 @@ internal static class Class448
 		[CompilerGenerated]
 		public bool Equals(Struct187 P_0)
 		{
-			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0) && EqualityComparer<Func<string, bool>>.Default.Equals(func_2, P_0.func_2) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool))
+			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId) && EqualityComparer<Func<string, bool>>.Default.Equals(func_2, P_0.func_2) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool))
 			{
 				return EqualityComparer<bool>.Default.Equals(bool_0, P_0.bool_0);
 			}
@@ -191,10 +191,10 @@ internal static class Class448
 		}
 	}
 
-	private sealed class Class449
+	internal sealed class Class449
 	{
 		[CompilerGenerated]
-		private sealed class Class450
+		internal sealed class Class450
 		{
 			public Class449 class449;
 
@@ -204,7 +204,7 @@ internal static class Class448
 			{
 				while (!cancellationToken.IsCancellationRequested)
 				{
-					Class907.smethod_4203(-89.9f, class449.@float);
+					TimerHelper.smethod_4203(-89.9f, class449.@float);
 					try
 					{
 						await Task.Delay(40, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
@@ -217,13 +217,13 @@ internal static class Class448
 			}
 		}
 
-		private readonly int @int;
+		internal int @int;
 
-		private readonly (float Yaw, float Pitch)? nullable_1;
+		internal (float Yaw, float Pitch)? nullable_1;
 
-		private readonly float @float;
+		internal float @float;
 
-		private CancellationTokenSource? cancellationTokenSource;
+		internal CancellationTokenSource? cancellationTokenSource;
 
 		public Class449(int P_0)
 		{
@@ -232,16 +232,16 @@ internal static class Class448
 			switch (P_0)
 			{
 			case 2:
-				nullable_1 = Class103.smethod_411();
+				nullable_1 = ClientCore.smethod_411();
 				if (nullable_1.HasValue)
 				{
-					Class103.smethod_412(nullable_1.Value.Yaw, 89.9f);
+					ClientCore.smethod_412(nullable_1.Value.Yaw, 89.9f);
 				}
 				break;
 			case 1:
 			{
-				@float = Class103.smethod_691()?.Yaw ?? 0f;
-				if (!Class907.smethod_4203(-89.9f, @float))
+				@float = ClientCore.smethod_691()?.Yaw ?? 0f;
+				if (!TimerHelper.smethod_4203(-89.9f, @float))
 				{
 					break;
 				}
@@ -251,7 +251,7 @@ internal static class Class448
 				{
 					while (!cancellationToken.IsCancellationRequested)
 					{
-						Class907.smethod_4203(-89.9f, class449.@float);
+						TimerHelper.smethod_4203(-89.9f, class449.@float);
 						try
 						{
 							await Task.Delay(40, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
@@ -281,21 +281,21 @@ internal static class Class448
 		{
 			if (@int == 2 && nullable_1.HasValue)
 			{
-				Class103.smethod_412(nullable_1.Value.Yaw, nullable_1.Value.Pitch);
+				ClientCore.smethod_412(nullable_1.Value.Yaw, nullable_1.Value.Pitch);
 			}
 			else if (@int == 1 && cancellationTokenSource != null)
 			{
 				cancellationTokenSource.Cancel();
 				cancellationTokenSource.Dispose();
 				cancellationTokenSource = null;
-				Class907.smethod_4208();
+				TimerHelper.smethod_4208();
 			}
 		}
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class451
+	internal sealed class Class451
 	{
 		public static readonly Class451 class451 = new Class451();
 
@@ -385,30 +385,30 @@ internal static class Class448
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static string @string = StringDecryptor.Decode_554();
+	internal static string @string = StringDecryptor.Decode_554();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static int @int = 150;
+	internal static int @int = 150;
 
-	private static int int_0 = 150;
+	internal static int int_0 = 150;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static string[] array = Array.Empty<string>();
+	internal static string[] array = Array.Empty<string>();
 
-	private static int int_1 = 0;
+	internal static int int_1 = 0;
 
 	[CompilerGenerated]
-	private static int int_2;
+	internal static int int_2;
 
-	private const float @float = -89.9f;
+	internal const float @float = -89.9f;
 
 	public static void smethod_2136(bool P_0, string P_1, int P_2, int P_3, bool P_4 = false, string[]? allowedItems = null, bool P_6 = true)
 	{
@@ -427,7 +427,7 @@ internal static class Class448
 			string value = smethod_2141(array).method_1283();
 			if (@int < int_0)
 			{
-				Class988 @class = Class988.smethod_4625();
+				ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
 				string text = StringDecryptor.Decode_105();
 				DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(6, 3);
 				defaultInterpolatedStringHandler.AppendFormatted(value);
@@ -440,7 +440,7 @@ internal static class Class448
 			}
 			else
 			{
-				Class988 class2 = Class988.smethod_4625();
+				ConcurrentQueue class2 = ConcurrentQueue.smethod_4625();
 				string text2 = StringDecryptor.Decode_105();
 				DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(5, 2);
 				defaultInterpolatedStringHandler.AppendFormatted(value);
@@ -459,8 +459,8 @@ internal static class Class448
 
 	public static void smethod_2137()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_105());
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_105(), @string, delegate
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_105());
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_105(), @string, delegate
 		{
 			smethod_2144();
 		}));
@@ -468,12 +468,12 @@ internal static class Class448
 
 	public static void smethod_2138()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_105());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_105());
 		cancellationTokenSource?.Cancel();
 		cancellationTokenSource?.Dispose();
 		cancellationTokenSource = null;
 		Interlocked.Exchange(ref int_1, 0);
-		Class103.smethod_630(-1);
+		ClientCore.smethod_630(-1);
 	}
 
 	public static void smethod_2139(string P_0)
@@ -488,12 +488,12 @@ internal static class Class448
 		}
 	}
 
-	private static bool smethod_2140(string P_0, string P_1)
+	internal static bool smethod_2140(string P_0, string P_1)
 	{
 		return P_0.Contains(P_1, StringComparison.OrdinalIgnoreCase);
 	}
 
-	private static Struct187 smethod_2141(string[] P_0)
+	internal static Struct187 smethod_2141(string[] P_0)
 	{
 		string text = P_0.Select((string text2) => text2.Trim().ToLowerInvariant()).FirstOrDefault((string text2) => text2.Length > 0) ?? StringDecryptor.Decode_1205();
 		if (text != null)
@@ -570,7 +570,7 @@ internal static class Class448
 		int_2 = P_0;
 	}
 
-	private static async Task smethod_2144()
+	internal static async Task smethod_2144()
 	{
 		if (Interlocked.CompareExchange(ref int_1, 1, 0) != 0)
 		{
@@ -598,13 +598,13 @@ internal static class Class448
 			Interlocked.Exchange(ref int_1, 0);
 			return;
 		}
-		if (!flag || Class896.sproperty_11.method_2210() || !Class900.sproperty_12.method_2244())
+		if (!flag || ThreadWorker.sproperty_11.method_2210() || !WindowManager.sproperty_12.method_2244())
 		{
 			Interlocked.Exchange(ref int_1, 0);
 			return;
 		}
 		CancellationToken cancellationToken = Class913.smethod_4218(ref cancellationTokenSource);
-		int num4 = Class103.smethod_969();
+		int num4 = ClientCore.smethod_969();
 		bool flag4 = flag3;
 		Class449 @class = null;
 		try
@@ -627,16 +627,16 @@ internal static class Class448
 						await Task.Delay(@class.method_1295(), cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
 					}
 				}
-				Class103.smethod_630(num2);
-				await Class856.smethod_4018((num2 + 1).ToString(), 12, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
+				ClientCore.smethod_630(num2);
+				await MemoryPool.smethod_4018((num2 + 1).ToString(), 12, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
 				await Task.Delay(30, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
 				if (!flag4 && num > 30)
 				{
 					await Task.Delay(num - 30, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
 				}
-				Class856.smethod_4015(8);
+				MemoryPool.smethod_4015(8);
 				await Task.Delay(35, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
-				Class856.smethod_4015(16);
+				MemoryPool.smethod_4015(16);
 				if (@struct.method_1289())
 				{
 					Class479.smethod_2228();
@@ -644,12 +644,12 @@ internal static class Class448
 				if (flag4 && num3 >= 0 && num3 < 9)
 				{
 					await Task.Delay(Math.Clamp(num, 50, 500), cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
-					Class103.smethod_630(num3);
-					await Class856.smethod_4018((num3 + 1).ToString(), 12, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
+					ClientCore.smethod_630(num3);
+					await MemoryPool.smethod_4018((num3 + 1).ToString(), 12, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
 					await Task.Delay(30, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
-					Class856.smethod_4015(8);
+					MemoryPool.smethod_4015(8);
 					await Task.Delay(35, cancellationToken).ConfigureAwait(continueOnCapturedContext: false);
-					Class856.smethod_4015(16);
+					MemoryPool.smethod_4015(16);
 				}
 				if (@class != null)
 				{
@@ -679,19 +679,19 @@ internal static class Class448
 					if (num4 >= 0 && num4 != num6)
 					{
 						await Task.Delay(30, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
-						Class103.smethod_630(num4);
-						await Class856.smethod_4018((num4 + 1).ToString(), 12, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
+						ClientCore.smethod_630(num4);
+						await MemoryPool.smethod_4018((num4 + 1).ToString(), 12, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
 						await Task.Delay(20, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
 					}
 				}
 			}
 			catch (Exception ex3)
 			{
-				Class918.smethod_4230(ex3, StringDecryptor.Decode_3631(), 323, StringDecryptor.Decode_3632());
+				MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3631(), 323, StringDecryptor.Decode_3632());
 			}
 			finally
 			{
-				Class103.smethod_630(-1);
+				ClientCore.smethod_630(-1);
 				Task.Delay(40).ContinueWith((Task P_0) => Interlocked.Exchange(ref int_1, 0));
 			}
 		}
@@ -702,6 +702,6 @@ internal static class Class448
 		Class452 @class = Class452.smethod_2146();
 		bool flag = @class.property_191 == StringDecryptor.Decode_1206();
 		smethod_2143(@class.property_194);
-		smethod_2136(Class975.smethod_4609(StringDecryptor.Decode_105()), Class975.smethod_4610(StringDecryptor.Decode_1219()), flag ? @class.property_193 : ((int)@class.property_192.method_2637()), flag ? @class.property_193 : ((int)@class.property_192.method_2639()), true, new string[1] { @class.property_191 }, @class.property_195);
+		smethod_2136(NotificationState.smethod_4609(StringDecryptor.Decode_105()), NotificationState.smethod_4610(StringDecryptor.Decode_1219()), flag ? @class.property_193 : ((int)@class.property_192.method_2637()), flag ? @class.property_193 : ((int)@class.property_192.method_2639()), true, new string[1] { @class.property_191 }, @class.property_195);
 	}
 }

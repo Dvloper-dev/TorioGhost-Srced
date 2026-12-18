@@ -5,31 +5,31 @@ using ns4;
 
 namespace ns11;
 
-[Class1036("array_list")]
-internal sealed class Class558 : Class1029
+[SettingCategoryAttribute("array_list")]
+internal sealed class Class558 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class558 class558 = new Class558();
+	internal static readonly Class558 class558 = new Class558();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_1322();
+	internal string @string = StringDecryptor.Decode_1322();
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private int @int = -1;
+	internal int @int = -1;
 
 	[CompilerGenerated]
-	private bool bool_2;
+	internal bool bool_2;
 
-	[Class1041("font", "Font", new string[] { "Poetsen One", "Minecraft Regular", "Minecraft Ten", "Lexend Deca" }, 1106, Values = new string[] { "Poetsen One", "Minecraft Regular", "Minecraft Ten", "Lexend Deca" })]
+	[SettingChoice("font", "Font", new string[] { "Poetsen One", "Minecraft Regular", "Minecraft Ten", "Lexend Deca" }, 1106, Values = new string[] { "Poetsen One", "Minecraft Regular", "Minecraft Ten", "Lexend Deca" })]
 	public string property_268
 	{
 		[CompilerGenerated]
@@ -40,11 +40,11 @@ internal sealed class Class558 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1038("enable_glow", "Enable Glow", 1110)]
+	[SettingEnum("enable_glow", "Enable Glow", 1110)]
 	public bool property_269
 	{
 		[CompilerGenerated]
@@ -55,11 +55,11 @@ internal sealed class Class558 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("rainbow", "Rainbow Mode", 1113)]
+	[SettingEnum("rainbow", "Rainbow Mode", 1113)]
 	public bool property_270
 	{
 		[CompilerGenerated]
@@ -70,11 +70,11 @@ internal sealed class Class558 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("gradient", "Gradient", 1116)]
+	[SettingEnum("gradient", "Gradient", 1116)]
 	public bool property_271
 	{
 		[CompilerGenerated]
@@ -85,12 +85,12 @@ internal sealed class Class558 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 1119)]
-	[Class1050("rainbow", new object[] { false })]
+	[SettingColor("color_hue", "Color", 1119)]
+	[SettingValues("rainbow", new object[] { false })]
 	public int property_272
 	{
 		[CompilerGenerated]
@@ -101,11 +101,11 @@ internal sealed class Class558 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1038("connect_lines", "Connect Lines", 1122)]
+	[SettingEnum("connect_lines", "Connect Lines", 1122)]
 	public bool property_273
 	{
 		[CompilerGenerated]
@@ -116,7 +116,7 @@ internal sealed class Class558 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 

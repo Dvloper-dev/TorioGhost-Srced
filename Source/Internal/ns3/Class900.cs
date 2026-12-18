@@ -8,10 +8,10 @@ using TorioClient.GUI.Hud;
 
 namespace ns3;
 
-public sealed class Class900 : IDisposable
+public sealed class WindowManager : IDisposable
 {
 	[CompilerGenerated]
-	private sealed class Class901
+	internal sealed class Class901
 	{
 		public int @int;
 
@@ -19,8 +19,8 @@ public sealed class Class900 : IDisposable
 
 		internal bool method_2259(nint P_0, nint P_1)
 		{
-			Class937.smethod_4300(P_0, out var num);
-			if (num == @int && Class937.smethod_4304(P_0))
+			ProcessManager.smethod_4300(P_0, out var num);
+			if (num == @int && ProcessManager.smethod_4304(P_0))
 			{
 				(int, int, int, int)? tuple = smethod_4195(P_0);
 				if (tuple.HasValue && tuple.Value.Item3 > 100 && tuple.Value.Item4 > 100)
@@ -33,32 +33,32 @@ public sealed class Class900 : IDisposable
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Class900? class900;
+	internal static WindowManager? class900;
 
-	private readonly object object_0 = new object();
+	internal object object_0 = new object();
 
-	private readonly object object_1 = new object();
+	internal object object_1 = new object();
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private Task? task;
+	internal Task? task;
 
-	private nint nint;
+	internal nint nint;
 
-	private bool @bool;
-
-	[CompilerGenerated]
-	private bool bool_0;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private (int Left, int Top, int Width, int Height)? nullable_1;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private Action<bool>? action_1;
+	internal (int Left, int Top, int Width, int Height)? nullable_1;
 
-	public static Class900 sproperty_12
+	[CompilerGenerated]
+	internal Action<bool>? action_1;
+
+	public static WindowManager sproperty_12
 	{
 		get
 		{
@@ -66,7 +66,7 @@ public sealed class Class900 : IDisposable
 			{
 				if (class900 == null)
 				{
-					class900 = new Class900();
+					class900 = new WindowManager();
 				}
 				class900.method_2242();
 				return class900;
@@ -82,7 +82,7 @@ public sealed class Class900 : IDisposable
 			return nullable_1;
 		}
 		[CompilerGenerated]
-		private set
+		internal set
 		{
 			nullable_1 = value;
 		}
@@ -97,7 +97,7 @@ public sealed class Class900 : IDisposable
 
 	[SpecialName]
 	[CompilerGenerated]
-	private void method_2239(bool P_0)
+	internal void method_2239(bool P_0)
 	{
 		bool_0 = P_0;
 	}
@@ -132,7 +132,7 @@ public sealed class Class900 : IDisposable
 		while ((object)action != action2);
 	}
 
-	private Class900()
+	internal WindowManager()
 	{
 	}
 
@@ -205,7 +205,7 @@ public sealed class Class900 : IDisposable
 	{
 		lock (object_0)
 		{
-			if (nint != IntPtr.Zero && Class937.smethod_4305(nint))
+			if (nint != IntPtr.Zero && ProcessManager.smethod_4305(nint))
 			{
 				method_2248();
 				return;
@@ -215,11 +215,11 @@ public sealed class Class900 : IDisposable
 		method_2254();
 	}
 
-	private void method_2248()
+	internal void method_2248()
 	{
 		try
 		{
-			if (Class937.smethod_4291(nint))
+			if (ProcessManager.smethod_4291(nint))
 			{
 				method_2256(false, null);
 			}
@@ -255,7 +255,7 @@ public sealed class Class900 : IDisposable
 		{
 			return IntPtr.Zero;
 		}
-		return Class937.smethod_4309(nint, 2u);
+		return ProcessManager.smethod_4309(nint, 2u);
 	}
 
 	public (uint DpiX, uint DpiY) method_2252()
@@ -265,7 +265,7 @@ public sealed class Class900 : IDisposable
 		{
 			try
 			{
-				if (Class937.smethod_4391(num, 0, out var item, out var item2) == 0)
+				if (ProcessManager.smethod_4391(num, 0, out var item, out var item2) == 0)
 				{
 					return (DpiX: item, DpiY: item2);
 				}
@@ -277,7 +277,7 @@ public sealed class Class900 : IDisposable
 		return (DpiX: 96u, DpiY: 96u);
 	}
 
-	private async Task method_2253(CancellationToken P_0)
+	internal async Task method_2253(CancellationToken P_0)
 	{
 		bool flag = method_2254();
 		method_2257(flag);
@@ -300,15 +300,15 @@ public sealed class Class900 : IDisposable
 		}
 	}
 
-	private bool method_2254()
+	internal bool method_2254()
 	{
 		try
 		{
-			if (nint == IntPtr.Zero || !Class937.smethod_4305(nint))
+			if (nint == IntPtr.Zero || !ProcessManager.smethod_4305(nint))
 			{
 				nint = smethod_4194();
 			}
-			if (nint == IntPtr.Zero || Class937.smethod_4291(nint))
+			if (nint == IntPtr.Zero || ProcessManager.smethod_4291(nint))
 			{
 				method_2256(false, null);
 				return false;
@@ -323,7 +323,7 @@ public sealed class Class900 : IDisposable
 		}
 	}
 
-	private bool method_2255()
+	internal bool method_2255()
 	{
 		(int, int, int, int)? rect = smethod_4195(nint);
 		if (!rect.HasValue)
@@ -331,21 +331,21 @@ public sealed class Class900 : IDisposable
 			method_2256(false, null);
 			return false;
 		}
-		nint num = Class937.smethod_4298();
+		nint num = ProcessManager.smethod_4298();
 		if (num == IntPtr.Zero)
 		{
 			method_2256(false, rect);
 			return false;
 		}
-		Class937.smethod_4300(nint, out var num2);
-		Class937.smethod_4300(num, out var num3);
+		ProcessManager.smethod_4300(nint, out var num2);
+		ProcessManager.smethod_4300(num, out var num3);
 		if (num == nint || (num2 != 0 && num3 == num2))
 		{
 			method_2256(true, rect);
 			return true;
 		}
 		uint processId = (uint)Environment.ProcessId;
-		nint num4 = Class937.smethod_4353();
+		nint num4 = ProcessManager.smethod_4353();
 		if (num3 != processId || num == num4)
 		{
 			method_2256(false, rect);
@@ -358,7 +358,7 @@ public sealed class Class900 : IDisposable
 		return flag;
 	}
 
-	private void method_2256(bool P_0, (int Left, int Top, int Width, int Height)? rect)
+	internal void method_2256(bool P_0, (int Left, int Top, int Width, int Height)? rect)
 	{
 		lock (object_0)
 		{
@@ -367,7 +367,7 @@ public sealed class Class900 : IDisposable
 		}
 	}
 
-	private void method_2257(bool P_0)
+	internal void method_2257(bool P_0)
 	{
 		Action<bool> action;
 		lock (object_1)
@@ -383,21 +383,21 @@ public sealed class Class900 : IDisposable
 		}
 	}
 
-	private static nint smethod_4194()
+	internal static nint smethod_4194()
 	{
 		try
 		{
-			Process process = Class937.smethod_4407();
+			Process process = ProcessManager.smethod_4407();
 			if (process == null || process.HasExited)
 			{
 				return IntPtr.Zero;
 			}
 			int @int = process.Id;
 			nint nint = IntPtr.Zero;
-			Class937.smethod_4316(delegate(nint P_0, nint P_1)
+			ProcessManager.smethod_4316(delegate(nint P_0, nint P_1)
 			{
-				Class937.smethod_4300(P_0, out var num);
-				if (num == @int && Class937.smethod_4304(P_0))
+				ProcessManager.smethod_4300(P_0, out var num);
+				if (num == @int && ProcessManager.smethod_4304(P_0))
 				{
 					(int, int, int, int)? tuple = smethod_4195(P_0);
 					if (tuple.HasValue && tuple.Value.Item3 > 100 && tuple.Value.Item4 > 100)
@@ -413,7 +413,7 @@ public sealed class Class900 : IDisposable
 				return nint;
 			}
 			nint mainWindowHandle = process.MainWindowHandle;
-			if (mainWindowHandle != IntPtr.Zero && Class937.smethod_4304(mainWindowHandle))
+			if (mainWindowHandle != IntPtr.Zero && ProcessManager.smethod_4304(mainWindowHandle))
 			{
 				return mainWindowHandle;
 			}
@@ -424,9 +424,9 @@ public sealed class Class900 : IDisposable
 		return IntPtr.Zero;
 	}
 
-	private static (int Left, int Top, int Width, int Height)? smethod_4195(nint P_0)
+	internal static (int Left, int Top, int Width, int Height)? smethod_4195(nint P_0)
 	{
-		if (!Class937.smethod_4306(P_0, out var @struct))
+		if (!ProcessManager.smethod_4306(P_0, out var @struct))
 		{
 			return null;
 		}
@@ -436,12 +436,12 @@ public sealed class Class900 : IDisposable
 		{
 			return null;
 		}
-		Class937.Struct392 struct2 = new Class937.Struct392
+		ProcessManager.Struct392 struct2 = new ProcessManager.Struct392
 		{
 			@int = 0,
 			int_0 = 0
 		};
-		if (!Class937.smethod_4307(P_0, ref struct2))
+		if (!ProcessManager.smethod_4307(P_0, ref struct2))
 		{
 			return null;
 		}
@@ -458,7 +458,7 @@ public sealed class Class900 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private Task? method_2258()
+	internal Task? method_2258()
 	{
 		return method_2253(cancellationTokenSource.Token);
 	}

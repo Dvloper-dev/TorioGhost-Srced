@@ -8,11 +8,11 @@ internal static class Class544
 {
 	public static bool smethod_2430(bool P_0)
 	{
-		return Class103.smethod_234(P_0);
+		return ClientCore.smethod_234(P_0);
 	}
 
 	internal static void smethod_2431()
 	{
-		smethod_2430(Class975.smethod_4609(StringDecryptor.Decode_1316()));
+		smethod_2430(NotificationState.smethod_4609(StringDecryptor.Decode_1316()));
 	}
 }

@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class BlockESP : Class959
+internal sealed class BlockESP : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly BlockESP class562 = new BlockESP();
+	internal static readonly BlockESP class562 = new BlockESP();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class PotCounter : Class959
+internal sealed class PotCounter : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly PotCounter class812 = new PotCounter();
+	internal static readonly PotCounter class812 = new PotCounter();
 
 	[SpecialName]
 	[CompilerGenerated]

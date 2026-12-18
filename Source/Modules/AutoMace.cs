@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class AutoMace : Class959
+internal sealed class AutoMace : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoMace class439 = new AutoMace();
+	internal static readonly AutoMace class439 = new AutoMace();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class FreeLook : Class959
+internal sealed class FreeLook : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly FreeLook class732 = new FreeLook();
+	internal static readonly FreeLook class732 = new FreeLook();
 
 	[SpecialName]
 	[CompilerGenerated]

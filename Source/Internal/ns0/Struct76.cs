@@ -7,13 +7,13 @@ using ns5;
 
 namespace ns0;
 
-public readonly struct Struct76 : IEquatable<Struct76>
+public struct Struct76 : IEquatable<Struct76>
 {
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
 	public Struct76(int P_0, int P_1)
 	{
@@ -64,7 +64,7 @@ public readonly struct Struct76 : IEquatable<Struct76>
 	}
 
 	[CompilerGenerated]
-	private bool method_799(StringBuilder P_0)
+	internal bool method_799(StringBuilder P_0)
 	{
 		Class1075.smethod_4826(949190308L);
 		P_0.Append(smethod_1197(new byte[5] { 47, 3, 72, 84, 74 }, 102));
@@ -128,7 +128,7 @@ public readonly struct Struct76 : IEquatable<Struct76>
 		P_1 = method_797();
 	}
 
-	private static string smethod_1197(byte[] P_0, byte P_1)
+	internal static string smethod_1197(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

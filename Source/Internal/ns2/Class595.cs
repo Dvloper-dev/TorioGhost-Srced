@@ -8,7 +8,7 @@ namespace ns2;
 
 internal static class Class595
 {
-	private struct Struct236
+	internal struct Struct236
 	{
 		public Vector3 vector3;
 
@@ -21,13 +21,13 @@ internal static class Class595
 		public float float_1;
 	}
 
-	private sealed class Class596
+	internal sealed class Class596
 	{
-		public readonly Vector2[] array;
+		public Vector2[] array;
 
-		public readonly float[] array_0;
+		public float[] array_0;
 
-		public readonly float @float;
+		public float @float;
 
 		public Class596(Vector2[] P_0, float[] P_1)
 		{
@@ -42,7 +42,7 @@ internal static class Class595
 	}
 
 	[CompilerGenerated]
-	private sealed class Class597
+	internal sealed class Class597
 	{
 		public Class596 class596;
 
@@ -94,12 +94,12 @@ internal static class Class595
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct237
+	internal struct Struct237
 	{
 		public float @float;
 	}
 
-	private static readonly Class596 class596 = new Class596(new Vector2[12]
+	internal static readonly Class596 class596 = new Class596(new Vector2[12]
 	{
 		new Vector2(0f, 0f),
 		new Vector2(0.07f, 0.24f),
@@ -115,7 +115,7 @@ internal static class Class595
 		new Vector2(0.14f, 0.015f)
 	}, new float[6] { 0.25f, 0.36f, 0.47f, 0.57f, 0.66f, 0.76f });
 
-	private static readonly Class596 class596_0 = new Class596(new Vector2[11]
+	internal static readonly Class596 class596_0 = new Class596(new Vector2[11]
 	{
 		new Vector2(0f, 0f),
 		new Vector2(0.14f, -0.02f),
@@ -130,33 +130,33 @@ internal static class Class595
 		new Vector2(0.08f, -0.2f)
 	}, new float[5] { 0.27f, 0.38f, 0.49f, 0.63f, 0.74f });
 
-	private const int @int = 5;
+	internal const int @int = 5;
 
-	private const float @float = 1f;
+	internal const float @float = 1f;
 
-	private static readonly Vector3 vector3 = new Vector3(0.035f, -0.27f, -0.135f);
+	internal static readonly Vector3 vector3 = new Vector3(0.035f, -0.27f, -0.135f);
 
-	private static readonly Vector3 vector3_0 = new Vector3(1f, 0.8f, 0.93f);
+	internal static readonly Vector3 vector3_0 = new Vector3(1f, 0.8f, 0.93f);
 
-	private static readonly Vector3 vector3_1 = new Vector3(0.95f, 0.45f, 0.86f);
+	internal static readonly Vector3 vector3_1 = new Vector3(0.95f, 0.45f, 0.86f);
 
-	private static readonly Vector3 vector3_2 = new Vector3(0.5f, 0.55f, 1f);
+	internal static readonly Vector3 vector3_2 = new Vector3(0.5f, 0.55f, 1f);
 
-	private static readonly Vector4 vector4 = new Vector4(1f, 0.86f, 0.97f, 1f);
+	internal static readonly Vector4 vector4 = new Vector4(1f, 0.86f, 0.97f, 1f);
 
-	private static readonly List<Struct236> list_1 = new List<Struct236>(96);
+	internal static readonly List<Struct236> list_1 = new List<Struct236>(96);
 
-	private static readonly Random random = new Random();
+	internal static readonly Random random = new Random();
 
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0 = -1.0;
+	internal static double double_0 = -1.0;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static float float_0 = 1.6f;
+	internal static float float_0 = 1.6f;
 
-	private static float float_1 = 18f;
+	internal static float float_1 = 18f;
 
 	public static void smethod_2727(List<Struct316> P_0, List<Struct228> P_1, double P_2, float P_3, bool P_4, Vector3 P_5, Matrix4x4 P_6, Func<Vector3, Vector3> P_7, bool P_8 = true)
 	{
@@ -184,7 +184,7 @@ internal static class Class595
 		}
 	}
 
-	private static void smethod_2728(List<Struct316> P_0, Class596 P_1, int P_2, float P_3, float P_4, float P_5, double P_6, Vector3 P_7, Matrix4x4 P_8, Func<Vector3, Vector3> P_9, double P_10, double P_11, bool P_12)
+	internal static void smethod_2728(List<Struct316> P_0, Class596 P_1, int P_2, float P_3, float P_4, float P_5, double P_6, Vector3 P_7, Matrix4x4 P_8, Func<Vector3, Vector3> P_9, double P_10, double P_11, bool P_12)
 	{
 		Class597 CS_0024_003C_003E8__locals81 = new Class597();
 		CS_0024_003C_003E8__locals81.class596 = P_1;
@@ -282,7 +282,7 @@ internal static class Class595
 			Vector2 vector11 = smethod_2734(CS_0024_003C_003E8__locals81.array, (CS_0024_003C_003E8__locals81.class596.array_0[num7] + CS_0024_003C_003E8__locals81.class596.array_0[num7 + 1]) * 0.5f) * 0.9f;
 			float num8 = 0.009f + 0.008f * vector11.Length() / CS_0024_003C_003E8__locals81.class596.@float;
 			int count2 = P_0.Count;
-			Class627.smethod_2951(P_0, CS_0024_003C_003E8__locals81.method_1515(vector11), new Vector3(num8, num8, num8), Vector4.One, 4, 6);
+			MathHelper.smethod_2951(P_0, CS_0024_003C_003E8__locals81.method_1515(vector11), new Vector3(num8, num8, num8), Vector4.One, 4, 6);
 			smethod_2731(P_0, count2);
 		}
 		if (!P_12)
@@ -315,7 +315,7 @@ internal static class Class595
 		}
 	}
 
-	private static void smethod_2729(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, Vector3 P_4, Vector3 P_5, Vector3 P_6, float P_7)
+	internal static void smethod_2729(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, Vector3 P_4, Vector3 P_5, Vector3 P_6, float P_7)
 	{
 		Vector3 value = Vector3.Cross(P_2 - P_1, P_3 - P_1);
 		if (!(value.LengthSquared() < 1E-14f))
@@ -345,14 +345,14 @@ internal static class Class595
 		}
 	}
 
-	private static void smethod_2730(List<Struct316> P_0, Vector3[] P_1, float[] P_2)
+	internal static void smethod_2730(List<Struct316> P_0, Vector3[] P_1, float[] P_2)
 	{
 		int count = P_0.Count;
-		Class627.smethod_2966(P_0, P_1, P_2, vector4, 3);
+		MathHelper.smethod_2966(P_0, P_1, P_2, vector4, 3);
 		smethod_2731(P_0, count);
 	}
 
-	private static void smethod_2731(List<Struct316> P_0, int P_1)
+	internal static void smethod_2731(List<Struct316> P_0, int P_1)
 	{
 		Span<Struct316> span = CollectionsMarshal.AsSpan(P_0);
 		Span<Struct316> span2 = span.Slice(P_1, span.Length - P_1);
@@ -362,7 +362,7 @@ internal static class Class595
 		}
 	}
 
-	private static void smethod_2732(List<Struct316> P_0, Func<Vector2, Vector3> P_1, Vector2 P_2, Vector2 P_3, Vector2 P_4, float P_5, float P_6)
+	internal static void smethod_2732(List<Struct316> P_0, Func<Vector2, Vector3> P_1, Vector2 P_2, Vector2 P_3, Vector2 P_4, float P_5, float P_6)
 	{
 		Vector3[] array = new Vector3[6];
 		float[] array2 = new float[6];
@@ -375,19 +375,19 @@ internal static class Class595
 		smethod_2730(P_0, array, array2);
 	}
 
-	private static Vector2 smethod_2733(Vector2 P_0, Vector2 P_1, Vector2 P_2, float P_3)
+	internal static Vector2 smethod_2733(Vector2 P_0, Vector2 P_1, Vector2 P_2, float P_3)
 	{
 		return P_0 * ((1f - P_3) * (1f - P_3)) + P_1 * (2f * P_3 * (1f - P_3)) + P_2 * (P_3 * P_3);
 	}
 
-	private static Vector2 smethod_2734(Vector2[] P_0, float P_1)
+	internal static Vector2 smethod_2734(Vector2[] P_0, float P_1)
 	{
 		float num = Math.Clamp(P_1, 0f, 0.999f) * (float)P_0.Length;
 		int num2 = (int)num;
 		return Vector2.Lerp(P_0[num2], P_0[(num2 + 1) % P_0.Length], num - (float)num2);
 	}
 
-	private static Vector2 smethod_2735(Vector2[] P_0)
+	internal static Vector2 smethod_2735(Vector2[] P_0)
 	{
 		Vector2 zero = Vector2.Zero;
 		foreach (Vector2 vector in P_0)
@@ -397,7 +397,7 @@ internal static class Class595
 		return zero / P_0.Length;
 	}
 
-	private static void smethod_2736(List<Struct316> P_0, Vector2[] P_1, Func<Vector2, Vector3> P_2, double P_3, int P_4)
+	internal static void smethod_2736(List<Struct316> P_0, Vector2[] P_1, Func<Vector2, Vector3> P_2, double P_3, int P_4)
 	{
 		Struct237 @struct = default(Struct237);
 		for (int i = 0; i < 5; i++)
@@ -407,11 +407,11 @@ internal static class Class595
 			float num2 = (float)((P_3 + (double)(smethod_2743(2f, ref @struct) * num)) % (double)num);
 			float num3 = num2 / num;
 			Vector3 vector = P_2(smethod_2734(P_1, 0.15f + 0.7f * smethod_2743(3f, ref @struct))) - Vector3.UnitY * (0.25f * num2);
-			Class627.smethod_2933(P_0, vector, 0.03f * MathF.Sin(MathF.PI * num3), new Vector4(1f, 0.92f, 0.98f, 0.95f));
+			MathHelper.smethod_2933(P_0, vector, 0.03f * MathF.Sin(MathF.PI * num3), new Vector4(1f, 0.92f, 0.98f, 0.95f));
 		}
 	}
 
-	private static void smethod_2737(double P_0)
+	internal static void smethod_2737(double P_0)
 	{
 		for (int num = list_1.Count - 1; num >= 0; num--)
 		{
@@ -449,7 +449,7 @@ internal static class Class595
 		list_1.Clear();
 	}
 
-	private static Vector2[] smethod_2740(Vector2[] P_0, int P_1)
+	internal static Vector2[] smethod_2740(Vector2[] P_0, int P_1)
 	{
 		int num = P_0.Length;
 		Vector2[] array = new Vector2[num * P_1];

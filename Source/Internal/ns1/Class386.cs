@@ -13,34 +13,34 @@ namespace ns1;
 internal static class Class386
 {
 	[CompilerGenerated]
-	private static class Class387
+	internal static class Class387
 	{
 		public static Action<Struct389> action_1;
 	}
 
-	private static float @float = 1f;
+	internal static float @float = 1f;
 
-	private static float float_0 = 1f;
+	internal static float float_0 = 1f;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static float float_1 = 1.5f;
+	internal static float float_1 = 1.5f;
 
-	private static Class175? class175;
+	internal static ResourceRegistry? class175;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static float float_2 = 1f;
+	internal static float float_2 = 1f;
 
-	private static long @long;
+	internal static long @long;
 
 	public const int @int = 0;
 
@@ -48,15 +48,15 @@ internal static class Class386
 
 	public const int int_1 = 2;
 
-	private static int int_2 = 0;
+	internal static int int_2 = 0;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static int int_3 = 150;
+	internal static int int_3 = 150;
 
-	private static int int_4 = 150;
+	internal static int int_4 = 150;
 
-	private static int int_5 = 100;
+	internal static int int_5 = 100;
 
 	[SpecialName]
 	public static float smethod_1871()
@@ -77,7 +77,7 @@ internal static class Class386
 	}
 
 	[SpecialName]
-	public static Class175? smethod_1874()
+	public static ResourceRegistry? smethod_1874()
 	{
 		return class175;
 	}
@@ -88,7 +88,7 @@ internal static class Class386
 		return @bool;
 	}
 
-	public static bool smethod_1876(bool P_0, float P_1, float P_2, float P_3 = 1.5f, Class175? P_4 = null)
+	public static bool smethod_1876(bool P_0, float P_1, float P_2, float P_3 = 1.5f, ResourceRegistry? P_4 = null)
 	{
 		@bool = P_0;
 		@float = P_1;
@@ -101,7 +101,7 @@ internal static class Class386
 		}
 		if (P_0)
 		{
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_182(), smethod_1879());
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_182(), smethod_1879());
 			if (int_2 == 1)
 			{
 				smethod_1882(class175);
@@ -121,7 +121,7 @@ internal static class Class386
 			Class89.smethod_107().method_278();
 		}
 		Class89.smethod_107().method_285(flag, int_3, int_3 < int_4, int_3, int_4, int_5);
-		return Class103.smethod_1040(P_0 && int_2 == 0, P_1, P_2);
+		return ClientCore.smethod_1040(P_0 && int_2 == 0, P_1, P_2);
 	}
 
 	[SpecialName]
@@ -135,7 +135,7 @@ internal static class Class386
 		int_2 = Math.Clamp(P_0, 0, 2);
 	}
 
-	private static string smethod_1879()
+	internal static string smethod_1879()
 	{
 		switch (int_2)
 		{
@@ -169,7 +169,7 @@ internal static class Class386
 				defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_1154());
 				text = defaultInterpolatedStringHandler.ToStringAndClear();
 			}
-			string text2 = text;
+			string text2 = default!;
 			if (int_5 >= 100)
 			{
 				return text2;
@@ -217,7 +217,7 @@ internal static class Class386
 		int_4 = Math.Clamp(Math.Max(P_1, P_2), 50, 5000);
 	}
 
-	private static void smethod_1882(Class175? P_0)
+	internal static void smethod_1882(ResourceRegistry? P_0)
 	{
 		if (P_0 != null)
 		{
@@ -227,14 +227,14 @@ internal static class Class386
 		}
 	}
 
-	private static void smethod_1883()
+	internal static void smethod_1883()
 	{
 		Class902.sproperty_13.method_2261(smethod_1885);
 		Class902.sproperty_13.method_2267();
 		smethod_1884();
 	}
 
-	private static void smethod_1884()
+	internal static void smethod_1884()
 	{
 		lock (@object)
 		{
@@ -245,25 +245,25 @@ internal static class Class386
 				bool_1 = false;
 				if (bool_2)
 				{
-					Class103.smethod_1025(true, float_2);
+					ClientCore.smethod_1025(true, float_2);
 				}
 				else
 				{
-					Class103.smethod_1025(false, 1f);
+					ClientCore.smethod_1025(false, 1f);
 				}
 			}
 		}
 	}
 
-	private static void smethod_1885(Struct389 P_0)
+	internal static void smethod_1885(Struct389 P_0)
 	{
-		if (@bool && bool_0 && Class900.sproperty_12.method_2244() && !Class896.sproperty_11.method_2210())
+		if (@bool && bool_0 && WindowManager.sproperty_12.method_2244() && !ThreadWorker.sproperty_11.method_2210())
 		{
 			smethod_1886();
 		}
 	}
 
-	private static async Task smethod_1886()
+	internal static async Task smethod_1886()
 	{
 		CancellationToken token;
 		lock (@object)
@@ -277,15 +277,15 @@ internal static class Class386
 			cancellationTokenSource = new CancellationTokenSource();
 			token = cancellationTokenSource.Token;
 			bool_1 = true;
-			bool_2 = Class103.smethod_1030();
+			bool_2 = ClientCore.smethod_1030();
 			float_2 = Class382.smethod_1864();
 		}
 		try
 		{
-			Class103.smethod_1025(true, float_1);
+			ClientCore.smethod_1025(true, float_1);
 			await Task.Delay(35, token).ConfigureAwait(continueOnCapturedContext: false);
 			long num = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-			float num2 = Class103.smethod_690()?.Y ?? 0f;
+			float num2 = ClientCore.smethod_690()?.Y ?? 0f;
 			int num3 = 0;
 			bool flag = false;
 			bool flag2 = false;
@@ -315,7 +315,7 @@ internal static class Class386
 				{
 					break;
 				}
-				(float, float, float, nint)? tuple = Class103.smethod_690();
+				(float, float, float, nint)? tuple = ClientCore.smethod_690();
 				if (tuple.HasValue)
 				{
 					float item = tuple.Value.Item2;
@@ -357,7 +357,7 @@ internal static class Class386
 		}
 		catch (Exception ex2)
 		{
-			Class918.smethod_4230(ex2, StringDecryptor.Decode_3603(), 276, StringDecryptor.Decode_3604());
+			MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3603(), 276, StringDecryptor.Decode_3604());
 		}
 		finally
 		{
@@ -368,11 +368,11 @@ internal static class Class386
 					bool_1 = false;
 					if (bool_2)
 					{
-						Class103.smethod_1025(true, float_2);
+						ClientCore.smethod_1025(true, float_2);
 					}
 					else
 					{
-						Class103.smethod_1025(false, 1f);
+						ClientCore.smethod_1025(false, 1f);
 					}
 				}
 			}
@@ -384,6 +384,6 @@ internal static class Class386
 		Class388 @class = Class388.smethod_1888();
 		smethod_1878(@class.property_114);
 		smethod_1881(int_2 == 2, (int)@class.property_118.method_2637(), (int)@class.property_118.method_2639(), @class.property_119);
-		smethod_1876(Class975.smethod_4609(StringDecryptor.Decode_182()), (float)@class.property_115, (float)@class.property_116, (float)@class.property_117, Class975.smethod_4605());
+		smethod_1876(NotificationState.smethod_4609(StringDecryptor.Decode_182()), (float)@class.property_115, (float)@class.property_116, (float)@class.property_117, NotificationState.smethod_4605());
 	}
 }

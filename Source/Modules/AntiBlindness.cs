@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class AntiBlindness : Class959
+internal sealed class AntiBlindness : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AntiBlindness class543 = new AntiBlindness();
+	internal static readonly AntiBlindness class543 = new AntiBlindness();
 
 	[SpecialName]
 	[CompilerGenerated]

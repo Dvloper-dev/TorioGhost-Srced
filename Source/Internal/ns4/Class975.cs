@@ -4,24 +4,24 @@ using ns0;
 
 namespace ns4;
 
-internal static class Class975
+internal static class NotificationState
 {
 	[CompilerGenerated]
-	private static Class175? class175;
+	internal static ResourceRegistry? class175;
 
 	[CompilerGenerated]
-	private static string? @string;
+	internal static string? @string;
 
 	[SpecialName]
 	[CompilerGenerated]
-	public static Class175? smethod_4605()
+	public static ResourceRegistry? smethod_4605()
 	{
 		return class175;
 	}
 
 	[SpecialName]
 	[CompilerGenerated]
-	public static void smethod_4606(Class175? P_0)
+	public static void smethod_4606(ResourceRegistry? P_0)
 	{
 		class175 = P_0;
 	}

@@ -7,12 +7,12 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class NoJumpDelay : Class959
+internal sealed class NoJumpDelay : BaseModule
 {
-	private static string @string = StringDecryptor.Decode_3602();
+	internal static string @string = StringDecryptor.Decode_3602();
 
 	[CompilerGenerated]
-	private static readonly NoJumpDelay class366 = new NoJumpDelay();
+	internal static readonly NoJumpDelay class366 = new NoJumpDelay();
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -40,7 +40,7 @@ internal sealed class NoJumpDelay : Class959
 		smethod_1811().method_1175();
 	}
 
-	private void method_1175()
+	internal void method_1175()
 	{
 		method_2374(string.Equals(@string, StringDecryptor.Decode_3907(), StringComparison.OrdinalIgnoreCase) ? StringDecryptor.Decode_3909() : StringDecryptor.Decode_3908());
 	}
@@ -60,11 +60,11 @@ internal sealed class NoJumpDelay : Class959
 		bool flag = string.Equals(smethod_1812(), StringDecryptor.Decode_3907(), StringComparison.OrdinalIgnoreCase);
 		if (P_0 && flag)
 		{
-			Class103.smethod_762(false);
+			ClientCore.smethod_762(false);
 			Class368.smethod_1816();
 			return true;
 		}
 		Class368.smethod_1817();
-		return Class103.smethod_762(P_0);
+		return ClientCore.smethod_762(P_0);
 	}
 }

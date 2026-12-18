@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class DiscordRPC : Class959
+internal sealed class DiscordRPC : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly DiscordRPC class246 = new DiscordRPC();
+	internal static readonly DiscordRPC class246 = new DiscordRPC();
 
 	[SpecialName]
 	[CompilerGenerated]

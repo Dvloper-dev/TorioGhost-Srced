@@ -7,19 +7,19 @@ namespace ns2;
 
 internal static class Class657
 {
-	private static readonly Vector4 vector4 = new Vector4(0.45f, 0.88f, 0.38f, 0.55f);
+	internal static readonly Vector4 vector4 = new Vector4(0.45f, 0.88f, 0.38f, 0.55f);
 
-	private static readonly Vector4 vector4_0 = new Vector4(0.3f, 0.66f, 0.24f, 1f);
+	internal static readonly Vector4 vector4_0 = new Vector4(0.3f, 0.66f, 0.24f, 1f);
 
-	private static readonly Vector4 vector4_1 = new Vector4(0.05f, 0.12f, 0.05f, 1f);
+	internal static readonly Vector4 vector4_1 = new Vector4(0.05f, 0.12f, 0.05f, 1f);
 
-	private const float @float = 0.105f;
+	internal const float @float = 0.105f;
 
-	private const float float_0 = 0.062f;
+	internal const float float_0 = 0.062f;
 
-	private const double @double = 2.2;
+	internal const double @double = 2.2;
 
-	private const float float_1 = 45f / 128f;
+	internal const float float_1 = 45f / 128f;
 
 	public static Enum28 smethod_3111(string? P_0)
 	{
@@ -66,11 +66,11 @@ internal static class Class657
 			float num5 = 1f + num3 * 0.6f - num4 * 0.4f;
 			float radians = (float)(Math.Sin(P_1 * 0.7) * 0.35 + Math.Sin(P_1 * 1.9) * 0.08);
 			Matrix4x4 matrix4x = Matrix4x4.CreateTranslation(0f, 0.105f, 0f) * Matrix4x4.CreateScale(num5, yScale, num5) * Matrix4x4.CreateRotationY(radians) * Matrix4x4.CreateTranslation(new Vector3(P_5 ? (-45f / 128f) : (45f / 128f), 0.005f + num2, 0f)) * P_4 * Matrix4x4.CreateTranslation(P_3);
-			Class627.smethod_2941(P_0, count, P_0.Count, matrix4x);
+			MathHelper.smethod_2941(P_0, count, P_0.Count, matrix4x);
 		}
 	}
 
-	private static void smethod_3114(List<Struct316> P_0, Enum28 P_1)
+	internal static void smethod_3114(List<Struct316> P_0, Enum28 P_1)
 	{
 		Vector4 obj = vector4;
 		Vector4 obj2 = vector4_0;
@@ -85,7 +85,7 @@ internal static class Class657
 		smethod_3115(P_0, Vector3.Zero, 0.105f, 0.105f, 0.105f, vector3);
 	}
 
-	private static void smethod_3115(List<Struct316> P_0, Vector3 P_1, float P_2, float P_3, float P_4, Vector4 P_5, bool P_6 = true)
+	internal static void smethod_3115(List<Struct316> P_0, Vector3 P_1, float P_2, float P_3, float P_4, Vector4 P_5, bool P_6 = true)
 	{
 		int count = P_0.Count;
 		Class591.smethod_2706(P_0, P_1, Vector3.UnitX, Vector3.UnitY, Vector3.UnitZ, P_2, P_3, P_4, P_5);

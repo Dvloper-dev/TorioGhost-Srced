@@ -13,14 +13,14 @@ namespace ns4;
 internal static class Class1008
 {
 	[CompilerGenerated]
-	private static class Class1009
+	internal static class Class1009
 	{
 		public static Action<string> action_1;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class1010
+	internal sealed class Class1010
 	{
 		public static readonly Class1010 class1010 = new Class1010();
 
@@ -58,7 +58,7 @@ internal static class Class1008
 	}
 
 	[CompilerGenerated]
-	private sealed class Class1011
+	internal sealed class Class1011
 	{
 		public Dictionary<string, string> dictionary_2;
 
@@ -75,7 +75,7 @@ internal static class Class1008
 	}
 
 	[CompilerGenerated]
-	private sealed class Class1012
+	internal sealed class Class1012
 	{
 		public string @string;
 
@@ -85,9 +85,9 @@ internal static class Class1008
 		}
 	}
 
-	private const string @string = "server_profiles";
+	internal const string @string = "server_profiles";
 
-	private const string string_0 = "map";
+	internal const string CardId = "map";
 
 	public const string string_1 = "*";
 
@@ -108,26 +108,26 @@ internal static class Class1008
 		(StringDecryptor.Decode_3289(), StringDecryptor.Decode_3290(), new string[1] { StringDecryptor.Decode_824() })
 	};
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
 	[CompilerGenerated]
-	private static Action? action;
+	internal static Action? action;
 
 	[CompilerGenerated]
-	private static Action? action_0;
+	internal static Action? action_0;
 
 	[CompilerGenerated]
-	private static Action<string, string>? action_2;
+	internal static Action<string, string>? action_2;
 
-	private const long @long = 120000L;
+	internal const long @long = 120000L;
 
-	private static string? string_2;
+	internal static string? string_2;
 
-	private static string? string_3;
+	internal static string? string_3;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static bool @bool;
+	internal static bool @bool;
 
 	public static string? sproperty_19
 	{
@@ -167,7 +167,7 @@ internal static class Class1008
 		int num = text.IndexOf(StringDecryptor.Decode_782(), StringComparison.Ordinal);
 		if (num >= 0)
 		{
-			string text2 = text;
+			string text2 = default!;
 			int num2 = num + 3;
 			text = text2.Substring(num2, text2.Length - num2);
 		}
@@ -189,7 +189,7 @@ internal static class Class1008
 		return smethod_4675(text);
 	}
 
-	private static string? smethod_4677(Dictionary<string, string> P_0, string P_1)
+	internal static string? smethod_4677(Dictionary<string, string> P_0, string P_1)
 	{
 		if (P_0.ContainsKey(P_1))
 		{
@@ -228,7 +228,7 @@ internal static class Class1008
 	{
 		if (P_0 == StringDecryptor.Decode_514())
 		{
-			return Class885.smethod_4148(StringDecryptor.Decode_3271());
+			return VectorHelper.smethod_4148(StringDecryptor.Decode_3271());
 		}
 		(string, string, string[])[] array = Class1008.array;
 		for (int i = 0; i < array.Length; i++)
@@ -242,7 +242,7 @@ internal static class Class1008
 		return P_0;
 	}
 
-	private static Dictionary<string, string> smethod_4680()
+	internal static Dictionary<string, string> smethod_4680()
 	{
 		return Class7.smethod_1().method_19(StringDecryptor.Decode_3272(), StringDecryptor.Decode_3273(), new Dictionary<string, string>());
 	}
@@ -261,7 +261,7 @@ internal static class Class1008
 		return smethod_4683(smethod_4680());
 	}
 
-	private static List<string> smethod_4683(Dictionary<string, string> P_0)
+	internal static List<string> smethod_4683(Dictionary<string, string> P_0)
 	{
 		List<string> list = array.Select(((string Id, string Name, string[] Domains) k) => k.Id).ToList();
 		foreach (string item in P_0.Keys.OrderBy<string, string>((string result) => result, StringComparer.Ordinal))
@@ -307,7 +307,7 @@ internal static class Class1008
 		smethod_4686(dictionary);
 	}
 
-	private static void smethod_4686(Dictionary<string, string> P_0)
+	internal static void smethod_4686(Dictionary<string, string> P_0)
 	{
 		Class7.smethod_1().method_20(StringDecryptor.Decode_3272(), StringDecryptor.Decode_3273(), P_0);
 		lock (@object)
@@ -317,7 +317,7 @@ internal static class Class1008
 		action?.Invoke();
 	}
 
-	private static bool smethod_4687(string P_0, string P_1)
+	internal static bool smethod_4687(string P_0, string P_1)
 	{
 		return string.Equals(P_0, P_1, StringComparison.OrdinalIgnoreCase);
 	}
@@ -425,7 +425,7 @@ internal static class Class1008
 		}
 	}
 
-	private static void smethod_4695(string P_0)
+	internal static void smethod_4695(string P_0)
 	{
 		string text = null;
 		bool flag = true;
@@ -449,7 +449,7 @@ internal static class Class1008
 				flag = obj == string_3 && (string_2 != null || tickCount - long_0 < 120000);
 				string_3 = obj;
 			}
-			string_2 = text;
+			string_2 = default!;
 		}
 		if (text != text2)
 		{

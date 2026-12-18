@@ -12,7 +12,7 @@ internal static class Class382
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class383
+	internal sealed class Class383
 	{
 		public static readonly Class383 class383 = new Class383();
 
@@ -21,23 +21,23 @@ internal static class Class382
 		internal void method_1179(double P_0)
 		{
 			@float = (float)Math.Clamp(P_0, 0.10000000149011612, 3.0);
-			Class103.smethod_1025(true, @float);
+			ClientCore.smethod_1025(true, @float);
 		}
 	}
 
-	private static readonly Class943 class943 = new Class943();
+	internal static readonly Class943 class943 = new Class943();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static float @float = 1f;
+	internal static float @float = 1f;
 
-	private static float float_0 = 1f;
+	internal static float float_0 = 1f;
 
-	private static float float_1 = 1f;
+	internal static float float_1 = 1f;
 
-	private static int @int = 500;
+	internal static int @int = 500;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
 	public static bool smethod_1859(bool P_0, float P_1, bool P_2 = false, float P_3 = 1f, float P_4 = 1f, int P_5 = 500)
 	{
@@ -55,7 +55,7 @@ internal static class Class382
 			DefaultInterpolatedStringHandler defaultInterpolatedStringHandler;
 			if (P_2 && float_0 < float_1)
 			{
-				Class988 @class = Class988.smethod_4625();
+				ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
 				string text = StringDecryptor.Decode_1149();
 				defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(5, 2);
 				defaultInterpolatedStringHandler.AppendFormatted(Math.Round(float_0, 2));
@@ -67,37 +67,37 @@ internal static class Class382
 				smethod_1860();
 				return true;
 			}
-			Class988 class2 = Class988.smethod_4625();
+			ConcurrentQueue class2 = ConcurrentQueue.smethod_4625();
 			string text2 = StringDecryptor.Decode_1149();
 			defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(1, 1);
 			defaultInterpolatedStringHandler.AppendFormatted(Math.Round(@float, 2));
 			defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_503());
 			class2.method_2473(text2, defaultInterpolatedStringHandler.ToStringAndClear());
 			smethod_1861();
-			return Class103.smethod_1025(true, @float);
+			return ClientCore.smethod_1025(true, @float);
 		}
 		smethod_1861();
-		bool num = Class103.smethod_1025(false, @float);
-		if (!num || !Class103.smethod_1030())
+		bool num = ClientCore.smethod_1025(false, @float);
+		if (!num || !ClientCore.smethod_1030())
 		{
 			Class364.smethod_1808();
 		}
 		return num;
 	}
 
-	private static void smethod_1860()
+	internal static void smethod_1860()
 	{
 		if (@bool && !(float_0 >= float_1))
 		{
 			class943.method_2330(StringDecryptor.Decode_1149(), float_0, float_1, @int, delegate(double P_0)
 			{
 				@float = (float)Math.Clamp(P_0, 0.10000000149011612, 3.0);
-				Class103.smethod_1025(true, @float);
+				ClientCore.smethod_1025(true, @float);
 			});
 		}
 	}
 
-	private static void smethod_1861()
+	internal static void smethod_1861()
 	{
 		class943.method_2333();
 	}
@@ -105,7 +105,7 @@ internal static class Class382
 	[SpecialName]
 	public static bool smethod_1862()
 	{
-		return Class103.smethod_1030();
+		return ClientCore.smethod_1030();
 	}
 
 	[SpecialName]
@@ -148,10 +148,10 @@ internal static class Class382
 
 	internal static void smethod_1868()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
 			Class384 @class = Class384.smethod_1869();
-			smethod_1859(Class975.smethod_4609(StringDecryptor.Decode_1151()), (float)@class.property_112, @class.property_111, (float)@class.property_113.method_2637(), (float)@class.property_113.method_2639());
+			smethod_1859(NotificationState.smethod_4609(StringDecryptor.Decode_1151()), (float)@class.property_112, @class.property_111, (float)@class.property_113.method_2637(), (float)@class.property_113.method_2639());
 		}
 	}
 }

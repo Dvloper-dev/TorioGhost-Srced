@@ -3,7 +3,7 @@ using ns0;
 
 namespace ns3;
 
-public static class Class936
+public static class AimCalculator
 {
 	public static (float Yaw, float Pitch) smethod_4256(double P_0, double P_1, double P_2, double P_3, double P_4, double P_5, int P_6 = 0)
 	{
@@ -253,7 +253,7 @@ public static class Class936
 		}
 		double num13 = (double)P_10 * 0.5 / Math.Tan(P_8 * (Math.PI / 360.0));
 		double num14 = 1.0 / num12;
-		double num15 = (double)P_9 * 0.5 - num10 * num14 * num13 * (P_11 ?? Class103.smethod_492());
+		double num15 = (double)P_9 * 0.5 - num10 * num14 * num13 * (P_11 ?? ClientCore.smethod_492());
 		double num16 = (double)P_10 * 0.5 - num11 * num14 * num13;
 		if (!double.IsFinite(num15) || !double.IsFinite(num16))
 		{

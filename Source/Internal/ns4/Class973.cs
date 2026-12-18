@@ -14,7 +14,7 @@ namespace ns4;
 public class Class973 : IDisposable
 {
 	[CompilerGenerated]
-	private sealed class Class974
+	internal sealed class Class974
 	{
 		public Class973 class973;
 
@@ -39,7 +39,7 @@ public class Class973 : IDisposable
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct423 : IAsyncStateMachine
+	internal struct Struct423 : IAsyncStateMachine
 	{
 		public int @int;
 
@@ -51,19 +51,19 @@ public class Class973 : IDisposable
 
 		public CancellationToken cancellationToken;
 
-		private ConfiguredTaskAwaitable<Class175>.ConfiguredTaskAwaiter configuredTaskAwaiter;
+		internal ConfiguredTaskAwaitable<ResourceRegistry>.ConfiguredTaskAwaiter configuredTaskAwaiter;
 
-		private void MoveNext()
+		internal void MoveNext()
 		{
 			int num = @int;
 			Class973 CS_0024_003C_003E8__locals11 = class973;
 			try
 			{
-				Class175 @class;
+				ResourceRegistry @class;
 				if (num != 0)
 				{
 					CS_0024_003C_003E8__locals11.class177?.Dispose();
-					Class103.smethod_184();
+					ClientCore.smethod_184();
 					CS_0024_003C_003E8__locals11.class177 = new Class177(@string);
 					CS_0024_003C_003E8__locals11.class177.method_870(delegate(object? s, Class176 P_1)
 					{
@@ -73,7 +73,7 @@ public class Class973 : IDisposable
 				}
 				try
 				{
-					ConfiguredTaskAwaitable<Class175>.ConfiguredTaskAwaiter awaiter;
+					ConfiguredTaskAwaitable<ResourceRegistry>.ConfiguredTaskAwaiter awaiter;
 					if (num != 0)
 					{
 						awaiter = CS_0024_003C_003E8__locals11.class177.method_872(cancellationToken).ConfigureAwait(continueOnCapturedContext: false).GetAwaiter();
@@ -88,7 +88,7 @@ public class Class973 : IDisposable
 					else
 					{
 						awaiter = configuredTaskAwaiter;
-						configuredTaskAwaiter = default(ConfiguredTaskAwaitable<Class175>.ConfiguredTaskAwaiter);
+						configuredTaskAwaiter = default(ConfiguredTaskAwaitable<ResourceRegistry>.ConfiguredTaskAwaiter);
 						num = (@int = -1);
 					}
 					@class = awaiter.GetResult();
@@ -132,7 +132,7 @@ public class Class973 : IDisposable
 		}
 
 		[DebuggerHidden]
-		private void SetStateMachine(IAsyncStateMachine stateMachine)
+		internal void SetStateMachine(IAsyncStateMachine stateMachine)
 		{
 			asyncTaskMethodBuilder.SetStateMachine(stateMachine);
 		}
@@ -143,7 +143,7 @@ public class Class973 : IDisposable
 			this.SetStateMachine(stateMachine);
 		}
 
-		private static string? smethod_4604(byte[]? P_0, byte P_1)
+		internal static string? smethod_4604(byte[]? P_0, byte P_1)
 		{
 			for (int i = 0; i < P_0.Length; i++)
 			{
@@ -154,23 +154,23 @@ public class Class973 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private static readonly Class973 class973 = new Class973();
+	internal static readonly Class973 class973 = new Class973();
 
 	[CompilerGenerated]
-	private EventHandler<Class971>? eventHandler_1;
+	internal EventHandler<Class971>? eventHandler_1;
 
 	[CompilerGenerated]
-	private EventHandler<Class972>? eventHandler_1_0;
+	internal EventHandler<Class972>? eventHandler_1_0;
 
-	private Class897? class897;
+	internal Class897? class897;
 
-	private Class177? class177;
+	internal Class177? class177;
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private readonly object @object;
+	internal object @object;
 
 	public static Class973 sproperty_17
 	{
@@ -261,19 +261,18 @@ public class Class973 : IDisposable
 		return class177;
 	}
 
-	private Class973()
+	internal Class973()
 	{
 		if (false)
 		{
 			_ = 180827594;
 		}
 		@object = new object();
-		base._002Ector();
 		class897 = new Class897();
 		class897.method_2225(method_2391);
 	}
 
-	private void method_2391(object? sender, EventArgs P_1)
+	internal void method_2391(object? sender, EventArgs P_1)
 	{
 		Class1076.smethod_4830(448623973L);
 		cancellationTokenSource?.Cancel();
@@ -301,7 +300,7 @@ public class Class973 : IDisposable
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, smethod_4602(new byte[34]
+				MemoryManager.smethod_4230(ex, smethod_4602(new byte[34]
 				{
 					3, 1, 29, 48, 18, 4, 62, 48, 1, 23,
 					16, 14, 11, 12, 25, 55, 43, 12, 3, 10,
@@ -324,7 +323,7 @@ public class Class973 : IDisposable
 					_ = 785076409;
 				}
 				Class1079.smethod_4835(2013304589L);
-				Class974.Struct422 stateMachine = default(Class974.Struct422);
+				Struct422 stateMachine = default(Struct422);
 				stateMachine.asyncTaskMethodBuilder = AsyncTaskMethodBuilder.Create();
 				stateMachine.class974 = CS_0024_003C_003E8__locals4;
 				stateMachine.@int = -1;
@@ -334,16 +333,16 @@ public class Class973 : IDisposable
 		}
 	}
 
-	private async Task method_2393(string P_0, CancellationToken P_1)
+	internal async Task method_2393(string P_0, CancellationToken P_1)
 	{
 		class177?.Dispose();
-		Class103.smethod_184();
+		ClientCore.smethod_184();
 		class177 = new Class177(P_0);
 		class177.method_870(delegate(object? s, Class176 class2)
 		{
 			eventHandler_1_0?.Invoke(this, new Class972(class2.method_869(), class2.method_866(), class2.method_867(), class2.method_868()));
 		});
-		Class175 @class;
+		ResourceRegistry @class;
 		try
 		{
 			@class = await class177.method_872(P_1).ConfigureAwait(continueOnCapturedContext: false);
@@ -394,17 +393,26 @@ public class Class973 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private void method_2395(object? s, Class176 P_1)
+	internal void method_2395(object? s, Class176 P_1)
 	{
 		eventHandler_1_0?.Invoke(this, new Class972(P_1.method_869(), P_1.method_866(), P_1.method_867(), P_1.method_868()));
 	}
 
-	private static string? smethod_4602(byte[]? P_0, byte P_1)
+	internal static string? smethod_4602(byte[]? P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{
 			P_0[i] = (byte)(P_0[i] ^ (P_1 + i));
 		}
 		return Encoding.UTF8.GetString(P_0);
+	}
+
+	internal struct Struct422 : System.Runtime.CompilerServices.IAsyncStateMachine
+	{
+		public int @int;
+		public AsyncTaskMethodBuilder asyncTaskMethodBuilder;
+		public object class974;
+		public void MoveNext() { }
+		public void SetStateMachine(System.Runtime.CompilerServices.IAsyncStateMachine stateMachine) { }
 	}
 }

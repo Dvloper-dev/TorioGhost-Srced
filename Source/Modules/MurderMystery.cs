@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class MurderMystery : Class959
+internal sealed class MurderMystery : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly MurderMystery class785 = new MurderMystery();
+	internal static readonly MurderMystery class785 = new MurderMystery();
 
 	[SpecialName]
 	[CompilerGenerated]

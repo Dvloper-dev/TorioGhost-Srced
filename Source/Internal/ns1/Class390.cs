@@ -14,13 +14,13 @@ namespace ns1;
 internal static class Class390
 {
 	[CompilerGenerated]
-	private static class Class391
+	internal static class Class391
 	{
 		public static Class868.Delegate2 delegate2;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class392
+	internal sealed class Class392
 	{
 		public CancellationToken cancellationToken;
 
@@ -31,7 +31,7 @@ internal static class Class390
 	}
 
 	[CompilerGenerated]
-	private sealed class Class393
+	internal sealed class Class393
 	{
 		public int @int;
 
@@ -43,7 +43,7 @@ internal static class Class390
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_1156(), 196, StringDecryptor.Decode_1160());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1156(), 196, StringDecryptor.Decode_1160());
 			}
 			finally
 			{
@@ -52,33 +52,33 @@ internal static class Class390
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly object object_0 = new object();
+	internal static readonly object object_0 = new object();
 
-	private static bool @bool = false;
+	internal static bool @bool = false;
 
-	private static double @double = 55.0;
+	internal static double @double = 55.0;
 
-	private static double double_0 = 85.0;
+	internal static double double_0 = 85.0;
 
-	private static double double_1 = 100.0;
+	internal static double double_1 = 100.0;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static string @string = StringDecryptor.Decode_1146();
+	internal static string @string = StringDecryptor.Decode_1146();
 
-	private static short @short = 87;
+	internal static short @short = 87;
 
-	private static volatile bool bool_1 = false;
+	internal static volatile bool bool_1 = false;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static Task? task;
+	internal static Task? task;
 
-	private static volatile bool bool_2;
+	internal static volatile bool bool_2;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
 	[SpecialName]
 	public static bool smethod_1890()
@@ -100,7 +100,7 @@ internal static class Class390
 			bool_0 = @class.property_122;
 			string text = Struct359.smethod_3927(StringDecryptor.Decode_79());
 			@string = (string.IsNullOrWhiteSpace(text) ? StringDecryptor.Decode_1146() : text.Trim().ToLowerInvariant());
-			@short = Class848.smethod_4012(@string);
+			@short = UtilityHelper.smethod_4012(@string);
 			if (@short == 0)
 			{
 				@short = 87;
@@ -132,7 +132,7 @@ internal static class Class390
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_1156(), 95, StringDecryptor.Decode_1157());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1156(), 95, StringDecryptor.Decode_1157());
 			}
 			if (bool_0)
 			{
@@ -142,7 +142,7 @@ internal static class Class390
 				}
 				catch (Exception ex2)
 				{
-					Class918.smethod_4230(ex2, StringDecryptor.Decode_1156(), 103, StringDecryptor.Decode_1157());
+					MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_1156(), 103, StringDecryptor.Decode_1157());
 				}
 			}
 			bool_2 = Class879.smethod_4117(@string);
@@ -153,7 +153,7 @@ internal static class Class390
 			cancellationTokenSource = new CancellationTokenSource();
 			CancellationToken cancellationToken = cancellationTokenSource.Token;
 			task = Task.Run(() => smethod_1897(cancellationToken));
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1158(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1158(), true);
 		}
 	}
 
@@ -172,21 +172,21 @@ internal static class Class390
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_1156(), 130, StringDecryptor.Decode_569());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1156(), 130, StringDecryptor.Decode_569());
 				}
 				smethod_1895();
 				iDisposable?.Dispose();
 				iDisposable = null;
-				Class988.smethod_4625().method_2471(StringDecryptor.Decode_1158(), false);
+				ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1158(), false);
 			}
 		}
 	}
 
-	private static bool smethod_1894(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_1894(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0)
 		{
-			Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+			ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 			if (@struct.nint != 2882343476u && @struct.@uint == (uint)@short)
 			{
 				switch ((uint)P_1)
@@ -205,7 +205,7 @@ internal static class Class390
 		return false;
 	}
 
-	private static void smethod_1895()
+	internal static void smethod_1895()
 	{
 		lock (object_0)
 		{
@@ -217,18 +217,18 @@ internal static class Class390
 			{
 				if (bool_2)
 				{
-					Class856.smethod_4017(@short, true);
+					MemoryPool.smethod_4017(@short, true);
 				}
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_1156(), 169, StringDecryptor.Decode_1159());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1156(), 169, StringDecryptor.Decode_1159());
 			}
 			bool_1 = false;
 		}
 	}
 
-	private static void smethod_1896(int P_0)
+	internal static void smethod_1896(int P_0)
 	{
 		lock (object_0)
 		{
@@ -238,11 +238,11 @@ internal static class Class390
 			}
 			try
 			{
-				Class856.smethod_4017(@short, false);
+				MemoryPool.smethod_4017(@short, false);
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_1156(), 185, StringDecryptor.Decode_1160());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1156(), 185, StringDecryptor.Decode_1160());
 			}
 			bool_1 = true;
 		}
@@ -254,7 +254,7 @@ internal static class Class390
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_1156(), 196, StringDecryptor.Decode_1160());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_1156(), 196, StringDecryptor.Decode_1160());
 			}
 			finally
 			{
@@ -263,7 +263,7 @@ internal static class Class390
 		});
 	}
 
-	private static async Task smethod_1897(CancellationToken P_0)
+	internal static async Task smethod_1897(CancellationToken P_0)
 	{
 		bool flag = false;
 		while (!P_0.IsCancellationRequested && @bool)
@@ -275,8 +275,8 @@ internal static class Class390
 				flag = flag2;
 				if (num && !bool_1)
 				{
-					bool num2 = Class900.sproperty_12.method_2244();
-					bool flag3 = Class896.sproperty_11.method_2210();
+					bool num2 = WindowManager.sproperty_12.method_2244();
+					bool flag3 = ThreadWorker.sproperty_11.method_2210();
 					bool overlayShown = GuiOverlayManager.Instance.OverlayShown;
 					if (num2 && !flag3 && !overlayShown && bool_2)
 					{
@@ -293,7 +293,7 @@ internal static class Class390
 						}
 					}
 				}
-				if ((!Class900.sproperty_12.method_2244() || Class896.sproperty_11.method_2210()) && bool_1)
+				if ((!WindowManager.sproperty_12.method_2244() || ThreadWorker.sproperty_11.method_2210()) && bool_1)
 				{
 					smethod_1895();
 				}
@@ -319,6 +319,6 @@ internal static class Class390
 
 	internal static void smethod_1898()
 	{
-		smethod_1891(Class975.smethod_4609(StringDecryptor.Decode_1161()));
+		smethod_1891(NotificationState.smethod_4609(StringDecryptor.Decode_1161()));
 	}
 }

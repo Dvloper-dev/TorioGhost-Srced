@@ -7,40 +7,40 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("doubleclicker")]
-internal sealed class Class471 : Class1029
+[SettingCategoryAttribute("doubleclicker")]
+internal sealed class Class471 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class471 class471 = new Class471();
+	internal static readonly Class471 class471 = new Class471();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private bool bool_1 = true;
+	internal bool bool_1 = true;
 
 	[CompilerGenerated]
-	private bool bool_2 = true;
+	internal bool bool_2 = true;
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_313();
+	internal string @string = StringDecryptor.Decode_313();
 
 	[CompilerGenerated]
-	private Class1052 class1052 = new Class1052(false, new bool[9]);
+	internal Class1052 class1052 = new Class1052(false, new bool[9]);
 
 	[CompilerGenerated]
-	private Class1052 class1052_0 = new Class1052(false, new bool[9]);
+	internal Class1052 class1052_0 = new Class1052(false, new bool[9]);
 
 	[CompilerGenerated]
-	private Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3615());
+	internal Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3615());
 
 	[CompilerGenerated]
-	private Class1053 class1053_0 = new Class1053(false, StringDecryptor.Decode_2084());
+	internal Class1053 class1053_0 = new Class1053(false, StringDecryptor.Decode_2084());
 
-	[Class1038("left_enabled", "Left Click", 269)]
+	[SettingEnum("left_enabled", "Left Click", 269)]
 	public bool property_217
 	{
 		[CompilerGenerated]
@@ -51,11 +51,11 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("right_enabled", "Right Click", 272)]
+	[SettingEnum("right_enabled", "Right Click", 272)]
 	public bool property_218
 	{
 		[CompilerGenerated]
@@ -66,12 +66,12 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("right_bridge_mode", "Bridge Mode", 275)]
-	[Class1050("right_enabled", new object[] { true })]
+	[SettingEnum("right_bridge_mode", "Bridge Mode", 275)]
+	[SettingValues("right_enabled", new object[] { true })]
 	public bool property_219
 	{
 		[CompilerGenerated]
@@ -82,11 +82,11 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1038("menu_check", "Avoid Menus", 278)]
+	[SettingEnum("menu_check", "Avoid Menus", 278)]
 	public bool property_220
 	{
 		[CompilerGenerated]
@@ -97,11 +97,11 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1041("break_blocks", "Break Blocks", new string[] { "Off", "Not With Sword", "With Any Item" }, 282, Values = new string[] { "off", "no_sword", "any" })]
+	[SettingChoice("break_blocks", "Break Blocks", new string[] { "Off", "Not With Sword", "With Any Item" }, 282, Values = new string[] { "off", "no_sword", "any" })]
 	public string property_221
 	{
 		[CompilerGenerated]
@@ -112,11 +112,11 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1047("left_slot_check", "left_slots", "Left Slot Check", 285)]
+	[SettingSlots("left_slot_check", "left_slots", "Left Slot Check", 285)]
 	public Class1052 property_222
 	{
 		[CompilerGenerated]
@@ -127,11 +127,11 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1052 = @class;
+			class1052 = value;
 		}
 	}
 
-	[Class1047("right_slot_check", "right_slots", "Right Slot Check", 288)]
+	[SettingSlots("right_slot_check", "right_slots", "Right Slot Check", 288)]
 	public Class1052 property_223
 	{
 		[CompilerGenerated]
@@ -142,11 +142,11 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1052_0 = @class;
+			class1052_0 = value;
 		}
 	}
 
-	[Class1048("left_item_check", "left_allowed_items", "Left Item Check", ItemFilterPreset.Weapons, 291)]
+	[SettingFilter("left_item_check", "left_allowed_items", "Left Item Check", ItemFilterPreset.Weapons, 291)]
 	public Class1053 property_224
 	{
 		[CompilerGenerated]
@@ -157,11 +157,11 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1053 = @class;
+			class1053 = value;
 		}
 	}
 
-	[Class1048("right_item_check", "right_allowed_items", "Right Item Check", ItemFilterPreset.RightClick, 294)]
+	[SettingFilter("right_item_check", "right_allowed_items", "Right Item Check", ItemFilterPreset.RightClick, 294)]
 	public Class1053 property_225
 	{
 		[CompilerGenerated]
@@ -172,7 +172,7 @@ internal sealed class Class471 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1053_0 = @class;
+			class1053_0 = value;
 		}
 	}
 

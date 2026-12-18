@@ -42,7 +42,7 @@ public static class Class1019
 		}
 	}
 
-	private static string smethod_4723(byte[] P_0, byte P_1)
+	internal static string smethod_4723(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

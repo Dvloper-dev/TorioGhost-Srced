@@ -6,34 +6,34 @@ using ns4;
 
 namespace ns3;
 
-public class Class905 : IDisposable
+public class DisposableResource : IDisposable
 {
-	private static Class905? class905;
+	internal static DisposableResource? class905;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private readonly object object_0 = new object();
-
-	[CompilerGenerated]
-	private int @int;
+	internal object object_0 = new object();
 
 	[CompilerGenerated]
-	private Action? action;
+	internal int @int;
 
 	[CompilerGenerated]
-	private Action? action_0;
+	internal Action? action;
 
-	private bool @bool;
+	[CompilerGenerated]
+	internal Action? action_0;
 
-	private bool bool_0 = true;
+	internal bool @bool;
 
-	public static Class905 sproperty_14
+	internal bool bool_0 = true;
+
+	public static DisposableResource sproperty_14
 	{
 		get
 		{
 			lock (@object)
 			{
-				return class905 ?? (class905 = new Class905());
+				return class905 ?? (class905 = new DisposableResource());
 			}
 		}
 	}
@@ -47,7 +47,7 @@ public class Class905 : IDisposable
 
 	[SpecialName]
 	[CompilerGenerated]
-	private void method_2282(int P_0)
+	internal void method_2282(int P_0)
 	{
 		@int = P_0;
 	}
@@ -112,9 +112,9 @@ public class Class905 : IDisposable
 		while ((object)action != action2);
 	}
 
-	private Class905()
+	internal DisposableResource()
 	{
-		Class103.smethod_1073(method_2289);
+		ClientCore.smethod_1073(method_2289);
 	}
 
 	public void method_2287(int P_0)
@@ -132,7 +132,7 @@ public class Class905 : IDisposable
 		}
 	}
 
-	private void method_2289(int P_0)
+	internal void method_2289(int P_0)
 	{
 		lock (object_0)
 		{
@@ -150,9 +150,9 @@ public class Class905 : IDisposable
 				action?.Invoke();
 				bool_0 = false;
 				Class238.smethod_1360();
-				if (!Class896.sproperty_11.method_2213())
+				if (!ThreadWorker.sproperty_11.method_2213())
 				{
-					Class896.sproperty_11.method_2217(false);
+					ThreadWorker.sproperty_11.method_2217(false);
 				}
 			}
 			else
@@ -163,14 +163,14 @@ public class Class905 : IDisposable
 		}
 	}
 
-	private void method_2290(int P_0)
+	internal void method_2290(int P_0)
 	{
 		if (bool_0 && P_0 != 1)
 		{
 			bool_0 = false;
-			if (!Class896.sproperty_11.method_2213())
+			if (!ThreadWorker.sproperty_11.method_2213())
 			{
-				Class896.sproperty_11.method_2217(true);
+				ThreadWorker.sproperty_11.method_2217(true);
 			}
 		}
 	}
@@ -179,7 +179,7 @@ public class Class905 : IDisposable
 	{
 		if (!@bool)
 		{
-			Class103.smethod_1074(method_2289);
+			ClientCore.smethod_1074(method_2289);
 			@bool = true;
 			GC.SuppressFinalize(this);
 		}

@@ -10,7 +10,7 @@ internal static class Class658
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class659
+	internal sealed class Class659
 	{
 		public static readonly Class659 class659 = new Class659();
 
@@ -31,7 +31,7 @@ internal static class Class658
 	}
 
 	[CompilerGenerated]
-	private sealed class Class660
+	internal sealed class Class660
 	{
 		public int @int;
 
@@ -43,51 +43,51 @@ internal static class Class658
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct307
+	internal struct Struct307
 	{
 		public float @float;
 	}
 
-	private static readonly Vector4 vector4 = new Vector4(0.1f, 0.09f, 0.11f, 1f);
+	internal static readonly Vector4 vector4 = new Vector4(0.1f, 0.09f, 0.11f, 1f);
 
-	private static readonly Vector4 vector4_0 = new Vector4(1f, 0.62f, 0.8f, 1f);
+	internal static readonly Vector4 vector4_0 = new Vector4(1f, 0.62f, 0.8f, 1f);
 
-	private static readonly Vector4 vector4_1 = new Vector4(1f, 0.55f, 0.72f, 1f);
+	internal static readonly Vector4 vector4_1 = new Vector4(1f, 0.55f, 0.72f, 1f);
 
-	private const float @float = 0.008f;
+	internal const float @float = 0.008f;
 
-	private const float float_0 = 0.0042f;
+	internal const float float_0 = 0.0042f;
 
-	private const float float_1 = 0.1f;
+	internal const float float_1 = 0.1f;
 
-	private const float float_2 = 0.122f;
+	internal const float float_2 = 0.122f;
 
-	private const float float_3 = 0.1f;
+	internal const float float_3 = 0.1f;
 
-	private const float float_4 = 0.15f;
+	internal const float float_4 = 0.15f;
 
-	private static readonly Vector3 vector3 = new Vector3(0.44f, 0.14f, 0.03f);
+	internal static readonly Vector3 vector3 = new Vector3(0.44f, 0.14f, 0.03f);
 
-	private static List<Struct316>? list_1;
+	internal static List<Struct316>? list_1;
 
-	private static List<Struct316>? list_1_0;
+	internal static List<Struct316>? list_1_0;
 
-	private static List<Struct316>? list_1_1;
+	internal static List<Struct316>? list_1_1;
 
-	private static Vector3[]? array;
+	internal static Vector3[]? array;
 
-	private static List<Struct316>[]? array_0;
+	internal static List<Struct316>[]? array_0;
 
-	private static readonly (float X, float H, float Lean)[] array_1 = new(float, float, float)[3]
+	internal static readonly (float X, float H, float Lean)[] array_1 = new(float, float, float)[3]
 	{
 		(-0.022f, 0.05f, 0.1f),
 		(0.006f, 0.042f, -0.35f),
 		(0.03f, 0.032f, -0.8f)
 	};
 
-	private const float float_5 = 0.25f;
+	internal const float float_5 = 0.25f;
 
-	private static float smethod_3116(float P_0)
+	internal static float smethod_3116(float P_0)
 	{
 		float num = ((P_0 < 0.1f) ? ((0.1f - P_0) / 0.1f) : ((P_0 - 0.1f) / 0.15f));
 		if (!(num >= 1f))
@@ -97,7 +97,7 @@ internal static class Class658
 		return 0f;
 	}
 
-	private static Vector3 smethod_3117(float P_0, float P_1, float P_2)
+	internal static Vector3 smethod_3117(float P_0, float P_1, float P_2)
 	{
 		float num = smethod_3116(P_1);
 		float z = MathF.Sqrt(MathF.Max(0f, num * num - P_0 * P_0));
@@ -124,22 +124,22 @@ internal static class Class658
 		float num2 = (float)Math.Sin(P_1 * 3.0) * 0.15f;
 		for (int j = -1; j <= 1; j += 2)
 		{
-			Class627.smethod_2942(P_0, list_1_0, smethod_3124(j, num2));
+			MathHelper.smethod_2942(P_0, list_1_0, smethod_3124(j, num2));
 		}
 		float num3 = (float)Math.Sin(P_1 * 2.3) * 0.1f;
 		for (int k = 0; k < array_1.Length; k++)
 		{
 			Vector3 vector = new Vector3(array_1[k].X, 0.236f, -0.01f);
-			Class627.smethod_2942(P_0, array_0[k], Class627.smethod_2946(vector, Vector3.UnitZ, array_1[k].Lean + num3));
+			MathHelper.smethod_2942(P_0, array_0[k], MathHelper.smethod_2946(vector, Vector3.UnitZ, array_1[k].Lean + num3));
 		}
 		P_0.AddRange(list_1_1);
 		float num4 = (float)Math.Sin(P_1 * 2.0) * 0.03f;
 		float radians = (float)(Math.Sin(P_1 * 0.6) * 0.45 + (P_4 ? 0.25 : (-0.25)));
 		Matrix4x4 matrix4x = Matrix4x4.CreateRotationZ((float)Math.Sin(P_1 * 1.3) * 0.08f) * Matrix4x4.CreateRotationY(radians) * Matrix4x4.CreateTranslation(new Vector3(P_4 ? (0f - vector3.X) : vector3.X, vector3.Y + num4, vector3.Z)) * P_3 * Matrix4x4.CreateTranslation(P_2);
-		Class627.smethod_2941(P_0, count, P_0.Count, matrix4x);
+		MathHelper.smethod_2941(P_0, count, P_0.Count, matrix4x);
 	}
 
-	private static void smethod_3119()
+	internal static void smethod_3119()
 	{
 		if (list_1 != null)
 		{
@@ -161,9 +161,9 @@ internal static class Class658
 			array4[i] = smethod_3116(Math.Clamp(num + (num2 - num) * (float)i / 20f, num, num2)) + 0.008f;
 		}
 		array4[0] = (array4[20] = 0f);
-		Class627.smethod_2966(list, array, array2, vector4, 20);
+		MathHelper.smethod_2966(list, array, array2, vector4, 20);
 		int count = list.Count;
-		Class627.smethod_2966(list, array3, array4, vector4_0, 20);
+		MathHelper.smethod_2966(list, array3, array4, vector4_0, 20);
 		smethod_3126(list, count);
 		Vector3[] array5 = new Vector3[list.Count];
 		for (int j = 0; j < list.Count; j++)
@@ -190,7 +190,7 @@ internal static class Class658
 			float x = (P_0 + 1f) * MathF.PI;
 			return smethod_3117(MathF.Sin(x) * 0.036f, 0.104f + MathF.Cos(x) * 0.025f, 0.003f);
 		}, 24);
-		Class627.smethod_2951(list3, smethod_3117(0f, 71f / (200f * MathF.PI), 0.004f), new Vector3(0.011f, 0.0075f, 0.006f), vector4_0, 6, 10);
+		MathHelper.smethod_2951(list3, smethod_3117(0f, 71f / (200f * MathF.PI), 0.004f), new Vector3(0.011f, 0.0075f, 0.006f), vector4_0, 6, 10);
 		smethod_3120(list3, (float P_0) => smethod_3117(0f, 0.108f - 0.006f * (P_0 + 1f) * 0.5f, 0.003f), 4);
 		int @int;
 		for (@int = -1; @int <= 1; @int += 2)
@@ -201,8 +201,8 @@ internal static class Class658
 		{
 			Vector3 position = smethod_3117((float)num5 * 0.074f, 0.108f, -0.001f);
 			int count2 = list3.Count;
-			Class627.smethod_2951(list3, Vector3.Zero, new Vector3(0.018f, 0.016f, 0.006f), vector4_1, 8, 12);
-			Class627.smethod_2941(list3, count2, list3.Count, Matrix4x4.CreateRotationY(MathF.Atan2(position.X, position.Z)) * Matrix4x4.CreateTranslation(position));
+			MathHelper.smethod_2951(list3, Vector3.Zero, new Vector3(0.018f, 0.016f, 0.006f), vector4_1, 8, 12);
+			MathHelper.smethod_2941(list3, count2, list3.Count, Matrix4x4.CreateRotationY(MathF.Atan2(position.X, position.Z)) * Matrix4x4.CreateTranslation(position));
 		}
 		for (int num6 = num4; num6 < list3.Count; num6++)
 		{
@@ -217,7 +217,7 @@ internal static class Class658
 		list_1 = list;
 	}
 
-	private static void smethod_3120(List<Struct316> P_0, Func<float, Vector3> P_1, int P_2 = 10)
+	internal static void smethod_3120(List<Struct316> P_0, Func<float, Vector3> P_1, int P_2 = 10)
 	{
 		Vector3[] array = new Vector3[P_2 + 1];
 		float[] array2 = new float[P_2 + 1];
@@ -227,10 +227,10 @@ internal static class Class658
 			array[i] = P_1(arg);
 			array2[i] = 0.0042f * ((i == 0 || i == P_2) ? 0.6f : 1f);
 		}
-		Class627.smethod_2966(P_0, array, array2, vector4_0, 8);
+		MathHelper.smethod_2966(P_0, array, array2, vector4_0, 8);
 	}
 
-	private static float smethod_3121(Vector3 P_0)
+	internal static float smethod_3121(Vector3 P_0)
 	{
 		float num = MathF.Sqrt(P_0.X * P_0.X + P_0.Z * P_0.Z);
 		if (num < 1E-05f)
@@ -241,7 +241,7 @@ internal static class Class658
 		return smethod_3127(P_0.Y, 0.045f, 0.05f) * MathF.Pow(x, 6f);
 	}
 
-	private static void smethod_3122(List<Struct316> P_0, int P_1, float P_2)
+	internal static void smethod_3122(List<Struct316> P_0, int P_1, float P_2)
 	{
 		Struct307 @struct = default(Struct307);
 		@struct.@float = P_2;
@@ -255,9 +255,9 @@ internal static class Class658
 		}
 	}
 
-	private static void smethod_3123(List<Struct316> P_0)
+	internal static void smethod_3123(List<Struct316> P_0)
 	{
-		(Vector3[] Spine, float[] Radius) tuple = Class627.smethod_2929(new Vector3[3]
+		(Vector3[] Spine, float[] Radius) tuple = MathHelper.smethod_2929(new Vector3[3]
 		{
 			Vector3.Zero,
 			new Vector3(0.03f, -0.002f, 0f),
@@ -270,31 +270,31 @@ internal static class Class658
 		{
 			array[i] = item2[i] + 0.008f;
 		}
-		Class627.smethod_2930(item2, 0.3f);
-		Class627.smethod_2930(array, 0.3f);
-		Class627.smethod_2966(P_0, item, item2, vector4, 14);
+		MathHelper.smethod_2930(item2, 0.3f);
+		MathHelper.smethod_2930(array, 0.3f);
+		MathHelper.smethod_2966(P_0, item, item2, vector4, 14);
 		Vector3[] array2 = (Vector3[])item.Clone();
 		array2[^1] += Vector3.UnitX * 0.008f;
 		int count = P_0.Count;
-		Class627.smethod_2966(P_0, array2, array, vector4_0, 14);
+		MathHelper.smethod_2966(P_0, array2, array, vector4_0, 14);
 		smethod_3126(P_0, count);
 	}
 
-	private static Matrix4x4 smethod_3124(int P_0, float P_1)
+	internal static Matrix4x4 smethod_3124(int P_0, float P_1)
 	{
 		Vector3 position = new Vector3((float)P_0 * 0.08f, 0.05f, 0.025f);
 		return Matrix4x4.CreateScale(1f, 1f, 0.45f) * Matrix4x4.CreateScale(P_0, 1f, 1f) * Matrix4x4.CreateRotationZ((float)(-P_0) * (0.6f + P_1)) * Matrix4x4.CreateRotationY((float)(-P_0) * 0.35f) * Matrix4x4.CreateTranslation(position);
 	}
 
-	private static void smethod_3125(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, float P_3)
+	internal static void smethod_3125(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, float P_3)
 	{
-		Class627.smethod_2951(P_0, P_1, P_2, vector4, 8, 12);
+		MathHelper.smethod_2951(P_0, P_1, P_2, vector4, 8, 12);
 		int count = P_0.Count;
-		Class627.smethod_2951(P_0, P_1, P_2 + new Vector3(P_3), vector4_0, 8, 12);
+		MathHelper.smethod_2951(P_0, P_1, P_2 + new Vector3(P_3), vector4_0, 8, 12);
 		smethod_3126(P_0, count);
 	}
 
-	private static void smethod_3126(List<Struct316> P_0, int P_1)
+	internal static void smethod_3126(List<Struct316> P_0, int P_1)
 	{
 		for (int i = P_1; i < P_0.Count; i++)
 		{

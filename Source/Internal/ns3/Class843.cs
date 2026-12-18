@@ -3,35 +3,35 @@ using System.Runtime.CompilerServices;
 
 namespace ns3;
 
-public static class Class843
+public static class ConversionHelper
 {
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static bool bool_5;
+	internal static bool bool_5;
 
-	private static bool bool_6;
+	internal static bool bool_6;
 
-	private static bool bool_7;
+	internal static bool bool_7;
 
-	private static bool bool_8;
+	internal static bool bool_8;
 
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private static double double_1;
+	internal static double double_1;
 
 	public static void smethod_3931()
 	{
@@ -75,7 +75,7 @@ public static class Class843
 	}
 
 	[SpecialName]
-	private static bool smethod_3934()
+	internal static bool smethod_3934()
 	{
 		if (!@bool && !bool_4)
 		{
@@ -236,11 +236,11 @@ public static class Class843
 			double num = (@double = smethod_3956());
 			if (P_0)
 			{
-				double_0 = num;
+				double_0 = default!;
 			}
 			else
 			{
-				double_1 = num;
+				double_1 = default!;
 			}
 		}
 	}
@@ -285,7 +285,7 @@ public static class Class843
 		}
 	}
 
-	private static double smethod_3956()
+	internal static double smethod_3956()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}

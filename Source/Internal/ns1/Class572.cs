@@ -23,21 +23,21 @@ internal static class Class572
 
 	public const int int_4 = 5;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static int int_5 = 0;
+	internal static int int_5 = 0;
 
-	private static double @double = 0.45;
+	internal static double @double = 0.45;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static double double_0 = 1.5;
+	internal static double double_0 = 1.5;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
 	[SpecialName]
 	public static bool smethod_2624()
@@ -64,13 +64,13 @@ internal static class Class572
 		{
 			@bool = P_0;
 			Class573.smethod_2629(P_0);
-			Class532.smethod_2389(StringDecryptor.Decode_1288(), P_0);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1288(), P_0);
 		}
 	}
 
 	public static void smethod_2627(DirectRenderContext P_0)
 	{
-		if (@bool && !Class896.sproperty_11.method_2210())
+		if (@bool && !ThreadWorker.sproperty_11.method_2210())
 		{
 			System.Windows.Media.Color color = (bool_1 ? Class914.smethod_4221(0.0, 0.6) : Class720.smethod_3488());
 			Color4 color2 = new Color4((float)(int)color.R / 255f, (float)(int)color.G / 255f, (float)(int)color.B / 255f);

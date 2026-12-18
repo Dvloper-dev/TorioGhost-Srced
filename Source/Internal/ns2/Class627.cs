@@ -11,7 +11,7 @@ using ns3;
 
 namespace ns2;
 
-internal static class Class627
+internal static class MathHelper
 {
 	internal sealed class Class628
 	{
@@ -22,22 +22,22 @@ internal static class Class627
 		public int @int = 1;
 	}
 
-	private readonly struct Struct273 : IEquatable<Struct273>
+	internal struct Struct273 : IEquatable<Struct273>
 	{
 		[CompilerGenerated]
-		private readonly Vector3 vector3;
+		internal Vector3 vector3;
 
 		[CompilerGenerated]
-		private readonly Vector3 vector3_0;
+		internal Vector3 vector3_0;
 
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float;
 
 		[CompilerGenerated]
-		private readonly Vector3 vector3_1;
+		internal Vector3 vector3_1;
 
 		[CompilerGenerated]
-		private readonly Vector4 vector4;
+		internal Vector4 vector4;
 
 		public Struct273(Vector3 P_0, Vector3 P_1, float P_2, Vector3 P_3, Vector4 P_4)
 		{
@@ -133,7 +133,7 @@ internal static class Class627
 		}
 
 		[CompilerGenerated]
-		private bool method_1627(StringBuilder P_0)
+		internal bool method_1627(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3677());
 			P_0.Append(method_1617().ToString());
@@ -199,19 +199,19 @@ internal static class Class627
 
 	internal sealed class Class629
 	{
-		public readonly Vector3[] array;
+		public Vector3[] array;
 
-		public readonly float[] array_0;
+		public float[] array_0;
 
-		public readonly int @int;
+		public int @int;
 
-		private readonly Vector3[] array_1;
+		internal Vector3[] array_1;
 
-		private readonly float[] array_2;
+		internal float[] array_2;
 
-		private readonly Vector3 vector3;
+		internal Vector3 vector3;
 
-		private readonly Vector3 vector3_0;
+		internal Vector3 vector3_0;
 
 		public Class629(Vector3[] P_0, float[] P_1, int P_2, int P_3, float P_4, float P_5)
 		{
@@ -283,7 +283,7 @@ internal static class Class627
 	{
 		[StructLayout(LayoutKind.Auto)]
 		[CompilerGenerated]
-		private struct Struct274
+		internal struct Struct274
 		{
 			public List<Struct316> list_1;
 
@@ -292,16 +292,16 @@ internal static class Class627
 
 		[StructLayout(LayoutKind.Auto)]
 		[CompilerGenerated]
-		private struct Struct275
+		internal struct Struct275
 		{
 			public Vector3 vector3;
 		}
 
-		private const float @float = 0.04f;
+		internal const float @float = 0.04f;
 
-		private readonly Class629 class629;
+		internal Class629 class629;
 
-		private readonly List<Class629> list_1 = new List<Class629>();
+		internal List<Class629> list_1 = new List<Class629>();
 
 		public Class630(Class629 P_0)
 		{
@@ -313,14 +313,14 @@ internal static class Class627
 			list_1.Add(P_0);
 		}
 
-		private static float smethod_2998(float P_0, Vector3 P_1, float P_2, Vector3 P_3, out Vector3 P_4)
+		internal static float smethod_2998(float P_0, Vector3 P_1, float P_2, Vector3 P_3, out Vector3 P_4)
 		{
 			float num = Math.Clamp(0.5f + 0.5f * (P_2 - P_0) / 0.04f, 0f, 1f);
 			P_4 = smethod_2945(Vector3.Lerp(P_3, P_1, num), P_1);
 			return P_2 + (P_0 - P_2) * num - 0.04f * num * (1f - num);
 		}
 
-		private void method_1632(Class629 P_0, Vector3 P_1, ref float P_2, ref Vector3 P_3)
+		internal void method_1632(Class629 P_0, Vector3 P_1, ref float P_2, ref Vector3 P_3)
 		{
 			if (P_0 != class629)
 			{
@@ -339,7 +339,7 @@ internal static class Class627
 			}
 		}
 
-		private bool method_1633(Class629 P_0, Vector3 P_1, ref Vector3 P_2, out Vector3 P_3)
+		internal bool method_1633(Class629 P_0, Vector3 P_1, ref Vector3 P_2, out Vector3 P_3)
 		{
 			float num = 0f;
 			P_3 = P_1;
@@ -366,7 +366,7 @@ internal static class Class627
 			}
 		}
 
-		private void method_1635(List<Struct316> P_0, Class629 P_1, Vector4 P_2)
+		internal void method_1635(List<Struct316> P_0, Class629 P_1, Vector4 P_2)
 		{
 			Struct274 @struct = default(Struct274);
 			@struct.list_1 = P_0;
@@ -455,7 +455,7 @@ internal static class Class627
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class631
+	internal sealed class Class631
 	{
 		public static readonly Class631 class631 = new Class631();
 
@@ -518,20 +518,20 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct276
+	internal struct Struct276
 	{
 		public List<Struct316> list_1;
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct277
+	internal struct Struct277
 	{
 		public List<Struct316> list_1;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class632
+	internal sealed class Class632
 	{
 		public int @int;
 
@@ -542,7 +542,7 @@ internal static class Class627
 	}
 
 	[CompilerGenerated]
-	private sealed class Class633
+	internal sealed class Class633
 	{
 		public Vector3 vector3;
 
@@ -557,7 +557,7 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct278
+	internal struct Struct278
 	{
 		public int @int;
 
@@ -566,21 +566,21 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct279
+	internal struct Struct279
 	{
 		public List<Struct316> list_1;
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct280
+	internal struct Struct280
 	{
 		public int @int;
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct281
+	internal struct Struct281
 	{
 		public bool @bool;
 
@@ -589,7 +589,7 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct282
+	internal struct Struct282
 	{
 		public float @float;
 
@@ -603,7 +603,7 @@ internal static class Class627
 	}
 
 	[CompilerGenerated]
-	private sealed class Class634
+	internal sealed class Class634
 	{
 		public Vector3 vector3;
 
@@ -617,7 +617,7 @@ internal static class Class627
 			float num = MathF.Exp(-30f * (vector2.Y - 0.3f) * (vector2.Y - 0.3f));
 			float num2 = (float)Math.Cos((double)P_2 - @double * 1.5);
 			float num3 = ((num2 > 0f) ? MathF.Pow(num2, 24f) : 0f);
-			return new Vector4(Vector3.Lerp(Vector3.Lerp(Class627.vector3, vector3_0, amount), vector3_1, Math.Min(1f, 0.75f * num + 0.9f * num3)), 1f);
+			return new Vector4(Vector3.Lerp(Vector3.Lerp(MathHelper.vector3, vector3_0, amount), vector3_1, Math.Min(1f, 0.75f * num + 0.9f * num3)), 1f);
 		}
 
 		internal Vector4 method_1648(Vector3 P_0, Vector3 P_1, float P_2)
@@ -629,7 +629,7 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct283
+	internal struct Struct283
 	{
 		public Vector4[,] array;
 
@@ -644,14 +644,14 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct284
+	internal struct Struct284
 	{
 		public Vector3 vector3;
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct285
+	internal struct Struct285
 	{
 		public float @float;
 
@@ -665,7 +665,7 @@ internal static class Class627
 	}
 
 	[CompilerGenerated]
-	private sealed class Class635
+	internal sealed class Class635
 	{
 		public List<Struct316> list_1;
 
@@ -691,7 +691,7 @@ internal static class Class627
 	}
 
 	[CompilerGenerated]
-	private sealed class Class636
+	internal sealed class Class636
 	{
 		public List<Struct316> list_1;
 
@@ -723,7 +723,7 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct286
+	internal struct Struct286
 	{
 		public int @int;
 
@@ -742,7 +742,7 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct287
+	internal struct Struct287
 	{
 		public Vector3[,] array;
 
@@ -757,7 +757,7 @@ internal static class Class627
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct288
+	internal struct Struct288
 	{
 		public Vector3 vector3;
 
@@ -772,42 +772,42 @@ internal static class Class627
 
 	internal static readonly Vector4 vector4_1 = new Vector4(1f, 0.62f, 0.76f, 1f);
 
-	private static readonly Vector4 vector4_2 = new Vector4(0.8f, 0.36f, 0.5f, 1f);
+	internal static readonly Vector4 vector4_2 = new Vector4(0.8f, 0.36f, 0.5f, 1f);
 
-	private static readonly Vector4 vector4_3 = new Vector4(1f, 0.88f, 0.93f, 1f);
+	internal static readonly Vector4 vector4_3 = new Vector4(1f, 0.88f, 0.93f, 1f);
 
-	private const float @float = 0.225f;
+	internal const float @float = 0.225f;
 
-	private const float float_0 = 0.104f;
+	internal const float float_0 = 0.104f;
 
-	private const float float_1 = 0.05f;
+	internal const float float_1 = 0.05f;
 
-	private const float float_2 = 0.011f;
+	internal const float float_2 = 0.011f;
 
-	private const int @int = 15;
+	internal const int @int = 15;
 
-	private const int int_0 = 16;
+	internal const int int_0 = 16;
 
 	[ThreadStatic]
-	private static Class628? class628;
+	internal static Class628? class628;
 
-	private static readonly Struct316[]?[] array = new Struct316[2][];
+	internal static readonly Struct316[]?[] array = new Struct316[2][];
 
-	private static readonly Vector4 vector4_4 = new Vector4(1f, 0.84f, 0.15f, 1f);
+	internal static readonly Vector4 vector4_4 = new Vector4(1f, 0.84f, 0.15f, 1f);
 
-	private static readonly Vector4 vector4_5 = new Vector4(0.97f, 0.78f, 0.12f, 1f);
+	internal static readonly Vector4 vector4_5 = new Vector4(0.97f, 0.78f, 0.12f, 1f);
 
-	private static readonly Vector4 vector4_6 = new Vector4(1f, 0.52f, 0.08f, 1f);
+	internal static readonly Vector4 vector4_6 = new Vector4(1f, 0.52f, 0.08f, 1f);
 
-	private static readonly Vector4 vector4_7 = new Vector4(1f, 1f, 0.99f, 1f);
+	internal static readonly Vector4 vector4_7 = new Vector4(1f, 1f, 0.99f, 1f);
 
-	private static readonly Vector4 vector4_8 = new Vector4(1f, 0.58f, 0.64f, 1f);
+	internal static readonly Vector4 vector4_8 = new Vector4(1f, 0.58f, 0.64f, 1f);
 
-	private static readonly Vector4 vector4_9 = new Vector4(0.04f, 0.04f, 0.05f, 1f);
+	internal static readonly Vector4 vector4_9 = new Vector4(0.04f, 0.04f, 0.05f, 1f);
 
-	private const float float_3 = 0.72f;
+	internal const float float_3 = 0.72f;
 
-	private static readonly string[] array_0 = new string[4]
+	internal static readonly string[] array_0 = new string[4]
 	{
 		StringDecryptor.Decode_1509(),
 		StringDecryptor.Decode_1510(),
@@ -816,102 +816,102 @@ internal static class Class627
 	};
 
 	[ThreadStatic]
-	private static Class628? class628_0;
+	internal static Class628? class628_0;
 
-	private static readonly Vector4 vector4_10 = new Vector4(0.32f, 0.08f, 0.12f, 1f);
+	internal static readonly Vector4 vector4_10 = new Vector4(0.32f, 0.08f, 0.12f, 1f);
 
-	private static readonly Vector4 vector4_11 = new Vector4(1f, 0.5f, 0.58f, 1f);
+	internal static readonly Vector4 vector4_11 = new Vector4(1f, 0.5f, 0.58f, 1f);
 
-	private static readonly Vector3 vector3 = new Vector3(0.8f, 0.47f, 0.1f);
+	internal static readonly Vector3 vector3 = new Vector3(0.8f, 0.47f, 0.1f);
 
-	private static readonly Vector3 vector3_0 = new Vector3(1f, 0.79f, 0.3f);
+	internal static readonly Vector3 vector3_0 = new Vector3(1f, 0.79f, 0.3f);
 
-	private static readonly Vector3 vector3_1 = new Vector3(1f, 0.97f, 0.8f);
+	internal static readonly Vector3 vector3_1 = new Vector3(1f, 0.97f, 0.8f);
 
-	private static readonly Vector3 vector3_2 = new Vector3(1f, 0.9f, 0.62f);
+	internal static readonly Vector3 vector3_2 = new Vector3(1f, 0.9f, 0.62f);
 
-	private const float float_4 = 0.265f;
+	internal const float float_4 = 0.265f;
 
-	private const float float_5 = 0.034f;
+	internal const float float_5 = 0.034f;
 
-	private const float float_6 = 0.021f;
+	internal const float float_6 = 0.021f;
 
-	private const float float_7 = 0.095f;
+	internal const float float_7 = 0.095f;
 
-	private static readonly Vector4 vector4_12 = new Vector4(0.06f, 0.06f, 0.07f, 1f);
+	internal static readonly Vector4 vector4_12 = new Vector4(0.06f, 0.06f, 0.07f, 1f);
 
-	private static readonly Vector4 vector4_13 = new Vector4(0.97f, 0.97f, 0.97f, 1f);
+	internal static readonly Vector4 vector4_13 = new Vector4(0.97f, 0.97f, 0.97f, 1f);
 
-	private static readonly Stopwatch stopwatch = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch = Stopwatch.StartNew();
 
-	private static double @double = -1.0;
+	internal static double @double = -1.0;
 
-	private static Vector3 vector3_3;
+	internal static Vector3 vector3_3;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static double double_2 = -10.0;
+	internal static double double_2 = -10.0;
 
-	private static double double_3 = -10.0;
+	internal static double double_3 = -10.0;
 
-	private const double double_4 = 0.28;
+	internal const double double_4 = 0.28;
 
-	private const double double_5 = 0.34;
+	internal const double double_5 = 0.34;
 
-	private static readonly List<Struct316> list_1 = new List<Struct316>(4096);
+	internal static readonly List<Struct316> list_1 = new List<Struct316>(4096);
 
-	private const float float_8 = 1.40625f;
+	internal const float float_8 = 1.40625f;
 
-	private const int int_1 = 3000;
+	internal const int int_1 = 3000;
 
 	internal const float float_9 = 0.1f;
 
 	[ThreadStatic]
-	private static Dictionary<(int Seed, int Count, Vector3 At), Struct273[]>? dictionary_2;
+	internal static Dictionary<(int Seed, int Count, Vector3 At), Struct273[]>? dictionary_2;
 
 	[ThreadStatic]
-	private static Vector3 vector3_4;
+	internal static Vector3 vector3_4;
 
 	[ThreadStatic]
-	private static float float_10;
+	internal static float float_10;
 
-	private const float float_11 = 0.0036f;
+	internal const float float_11 = 0.0036f;
 
-	private const float float_12 = 0.55f;
+	internal const float float_12 = 0.55f;
 
-	private static readonly Vector4 vector4_14 = new Vector4(0.46f, 0.28f, 0.12f, 1f);
+	internal static readonly Vector4 vector4_14 = new Vector4(0.46f, 0.28f, 0.12f, 1f);
 
-	private static readonly Vector4 vector4_15 = new Vector4(0.53f, 0.33f, 0.15f, 1f);
+	internal static readonly Vector4 vector4_15 = new Vector4(0.53f, 0.33f, 0.15f, 1f);
 
-	private static readonly Vector4 vector4_16 = new Vector4(0.93f, 0.6f, 0.27f, 1f);
+	internal static readonly Vector4 vector4_16 = new Vector4(0.93f, 0.6f, 0.27f, 1f);
 
-	private static readonly Vector4 vector4_17 = new Vector4(0.98f, 0.7f, 0.36f, 1f);
+	internal static readonly Vector4 vector4_17 = new Vector4(0.98f, 0.7f, 0.36f, 1f);
 
-	private static readonly Vector4 vector4_18 = new Vector4(0.86f, 0.52f, 0.22f, 1f);
+	internal static readonly Vector4 vector4_18 = new Vector4(0.86f, 0.52f, 0.22f, 1f);
 
-	private static readonly Vector4 vector4_19 = new Vector4(1f, 0.99f, 0.96f, 1f);
+	internal static readonly Vector4 vector4_19 = new Vector4(1f, 0.99f, 0.96f, 1f);
 
-	private const float float_13 = 0.075f;
+	internal const float float_13 = 0.075f;
 
-	private static readonly Vector4 vector4_20 = new Vector4(0.36f, 0.24f, 0.155f, 1f);
+	internal static readonly Vector4 vector4_20 = new Vector4(0.36f, 0.24f, 0.155f, 1f);
 
-	private static readonly Vector4 vector4_21 = new Vector4(0.58f, 0.415f, 0.28f, 1f);
+	internal static readonly Vector4 vector4_21 = new Vector4(0.58f, 0.415f, 0.28f, 1f);
 
-	private static readonly Vector4 vector4_22 = new Vector4(0.27f, 0.175f, 0.11f, 1f);
+	internal static readonly Vector4 vector4_22 = new Vector4(0.27f, 0.175f, 0.11f, 1f);
 
-	private static readonly Vector4 vector4_23 = new Vector4(0.235f, 0.175f, 0.145f, 1f);
+	internal static readonly Vector4 vector4_23 = new Vector4(0.235f, 0.175f, 0.145f, 1f);
 
-	private static readonly Vector4 vector4_24 = new Vector4(0.16f, 0.115f, 0.095f, 1f);
+	internal static readonly Vector4 vector4_24 = new Vector4(0.16f, 0.115f, 0.095f, 1f);
 
-	private static readonly Vector4 vector4_25 = new Vector4(0.9f, 0.68f, 0.25f, 1f);
+	internal static readonly Vector4 vector4_25 = new Vector4(0.9f, 0.68f, 0.25f, 1f);
 
-	private static void smethod_2917(List<Struct316> P_0, double P_1)
+	internal static void smethod_2917(List<Struct316> P_0, double P_1)
 	{
 		object obj = class628;
 		if (obj == null)
@@ -941,7 +941,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2918(List<Struct316> P_0, int P_1, Matrix4x4 P_2)
+	internal static void smethod_2918(List<Struct316> P_0, int P_1, Matrix4x4 P_2)
 	{
 		Struct278 @struct = default(Struct278);
 		@struct.@int = P_1;
@@ -1004,7 +1004,7 @@ internal static class Class627
 		smethod_2941(P_0, count, P_0.Count, P_2);
 	}
 
-	private static void smethod_2919(List<Struct316> P_0, double P_1)
+	internal static void smethod_2919(List<Struct316> P_0, double P_1)
 	{
 		smethod_2951(P_0, new Vector3(0f, 0.24000001f, -0.02f), new Vector3(0.2f, 0.13f, 0.25f), vector4_4, 12, 20);
 		smethod_2951(P_0, new Vector3(0f, 0.31f, -0.24f), new Vector3(0.08f, 0.07f, 0.07f), vector4_4, 7, 12);
@@ -1026,12 +1026,12 @@ internal static class Class627
 	}
 
 	[SpecialName]
-	private static Class628 smethod_2920()
+	internal static Class628 smethod_2920()
 	{
 		return class628_0 ?? (class628_0 = new Class628());
 	}
 
-	private static void smethod_2921(List<Struct316> P_0, double P_1)
+	internal static void smethod_2921(List<Struct316> P_0, double P_1)
 	{
 		int count = P_0.Count;
 		Vector3 vector = -Vector3.UnitY;
@@ -1097,7 +1097,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2922(List<Struct316> P_0, Class628 P_1, Vector3 P_2, double P_3, float P_4, float P_5, float P_6, float P_7 = 0f)
+	internal static void smethod_2922(List<Struct316> P_0, Class628 P_1, Vector3 P_2, double P_3, float P_4, float P_5, float P_6, float P_7 = 0f)
 	{
 		int count = P_0.Count;
 		Vector3 vector = -Vector3.UnitY;
@@ -1160,7 +1160,7 @@ internal static class Class627
 		smethod_2941(P_0, count, P_0.Count, matrix4x);
 	}
 
-	private static void smethod_2923(List<Struct316> P_0, int P_1)
+	internal static void smethod_2923(List<Struct316> P_0, int P_1)
 	{
 		for (int i = P_1; i < P_0.Count; i++)
 		{
@@ -1475,7 +1475,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2931(List<Struct316> P_0, double P_1)
+	internal static void smethod_2931(List<Struct316> P_0, double P_1)
 	{
 		Matrix4x4 matrix4x = Matrix4x4.CreateFromYawPitchRoll(0f, (float)(-0.1 + 0.045 * Math.Sin(P_1 * 1.3)), (float)(0.05 * Math.Sin(P_1 * 0.9 + 1.0))) * Matrix4x4.CreateTranslation(0f, 0.3f + 0.035f * (float)Math.Sin(P_1 * 2.0), 0f);
 		Vector3 vector3 = vector3_4;
@@ -1487,7 +1487,7 @@ internal static class Class627
 			float num5 = MathF.Exp(-30f * (vector7.Y - 0.3f) * (vector7.Y - 0.3f));
 			float num6 = (float)Math.Cos((double)num7 - P_1 * 1.5);
 			float num8 = ((num6 > 0f) ? MathF.Pow(num6, 24f) : 0f);
-			return new Vector4(Vector3.Lerp(Vector3.Lerp(Class627.vector3, vector3_0, amount), vector3_1, Math.Min(1f, 0.75f * num5 + 0.9f * num8)), 1f);
+			return new Vector4(Vector3.Lerp(Vector3.Lerp(MathHelper.vector3, vector3_0, amount), vector3_1, Math.Min(1f, 0.75f * num5 + 0.9f * num8)), 1f);
 		});
 		float num = 0.55f + 0.08f * (float)Math.Sin(P_1 * 2.0);
 		smethod_2932(P_0, matrix4x, 40, 18, 0.095f, 0.095f, delegate(Vector3 vector6, Vector3 vector5, float num6)
@@ -1505,7 +1505,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2932(List<Struct316> P_0, Matrix4x4 P_1, int P_2, int P_3, float P_4, float P_5, Func<Vector3, Vector3, float, Vector4> P_6, float P_7 = 0f)
+	internal static void smethod_2932(List<Struct316> P_0, Matrix4x4 P_1, int P_2, int P_3, float P_4, float P_5, Func<Vector3, Vector3, float, Vector4> P_6, float P_7 = 0f)
 	{
 		Struct283 @struct = default(Struct283);
 		@struct.@float = P_7;
@@ -1566,8 +1566,8 @@ internal static class Class627
 		double totalSeconds = stopwatch.Elapsed.TotalSeconds;
 		Vector3 vector = new Vector3((float)f.double_3, (float)(f.double_4 + P_2), (float)f.double_5);
 		smethod_2938(vector, totalSeconds);
-		Class685.Struct318? @struct = smethod_2936(in f, P_2, (float)P_1);
-		Class685.Struct318 place = @struct ?? new Class685.Struct318(vector, f.@float, (float)P_1);
+		RenderHelper.Struct318? @struct = smethod_2936(in f, P_2, (float)P_1);
+		RenderHelper.Struct318 place = @struct ?? new RenderHelper.Struct318(vector, f.@float, (float)P_1);
 		vector3_4 = place.method_1789(new Vector3((float)f.double_0, (float)f.double_1, (float)f.double_2));
 		List<Struct316> list = list_1;
 		list.Clear();
@@ -1581,7 +1581,7 @@ internal static class Class627
 		{
 			Class578.smethod_2659(list, 0, StringDecryptor.Decode_1507() + Class637.smethod_3009(P_0));
 			bool flag = ((P_0 == Enum27.enum27_5 || P_0 == Enum27.enum27_7) ? true : false);
-			bool flag2 = flag;
+			bool flag2 = default!;
 			if (P_0 != Enum27.enum27_2 && P_0 != Enum27.enum27_6 && !flag2)
 			{
 				smethod_2940(list, totalSeconds);
@@ -1592,12 +1592,12 @@ internal static class Class627
 				smethod_2935(list, (float)P_2, (float)P_1, 0.01f);
 			}
 			long num3 = Class919.smethod_4231();
-			Class685.smethod_3278(list, in place, in f, P_4);
+			RenderHelper.smethod_3278(list, in place, in f, P_4);
 			Class919.smethod_4234(StringDecryptor.Decode_1508(), num3);
 		}
 	}
 
-	private static void smethod_2935(List<Struct316> P_0, float P_1, float P_2, float P_3)
+	internal static void smethod_2935(List<Struct316> P_0, float P_1, float P_2, float P_3)
 	{
 		if (!(P_2 <= 0.0001f))
 		{
@@ -1615,35 +1615,35 @@ internal static class Class627
 		}
 	}
 
-	private static Class685.Struct318? smethod_2936(in Struct315 f, double P_1, float P_2)
+	internal static RenderHelper.Struct318? smethod_2936(in Struct315 f, double P_1, float P_2)
 	{
 		if (f.@int == 0)
 		{
 			return null;
 		}
-		if (!Class665.smethod_3175(f.float_0, out var _, out var num2))
+		if (!StringHelper.smethod_3175(f.float_0, out var _, out var num2))
 		{
 			return null;
 		}
-		if (!Class665.smethod_3149(out var vector, out var matrix4x))
+		if (!StringHelper.smethod_3149(out var vector, out var matrix4x))
 		{
 			return null;
 		}
-		Vector3 vector2 = new Vector3((float)f.double_3, (float)f.double_4 + Class665.smethod_3157(), (float)f.double_5);
+		Vector3 vector2 = new Vector3((float)f.double_3, (float)f.double_4 + StringHelper.smethod_3157(), (float)f.double_5);
 		if (!double.IsNaN(f.@double))
 		{
 			vector2.Y = (float)f.@double;
 		}
 		else
 		{
-			vector2.Y += 0.05859375f * Class665.smethod_3153() * (1f - Class665.smethod_3156());
+			vector2.Y += 0.05859375f * StringHelper.smethod_3153() * (1f - StringHelper.smethod_3156());
 		}
 		float num3 = (float)(Math.Atan2(matrix4x.M31, matrix4x.M33) * (180.0 / Math.PI));
-		float num4 = ((Class703.sproperty_9.HeadOn && float.IsFinite(f.float_2)) ? f.float_2 : ((Class665.smethod_3156() > 0.05f || Class685.smethod_3259(num3)) ? Class685.smethod_3258(in f, num2) : Class936.smethod_4269(f.@float - num3)));
+		float num4 = ((Class703.sproperty_9.HeadOn && float.IsFinite(f.float_2)) ? f.float_2 : ((StringHelper.smethod_3156() > 0.05f || RenderHelper.smethod_3259(num3)) ? RenderHelper.smethod_3258(in f, num2) : AimCalculator.smethod_4269(f.@float - num3)));
 		Vector3 vector3 = vector + Vector3.TransformNormal(new Vector3(0f, (float)P_1 - 1.40625f, 0f), matrix4x);
 		Class678.float_2 = num4;
 		Class678.vector3_0 = vector2;
-		return new Class685.Struct318(vector2, num4, P_2, vector3, matrix4x);
+		return new RenderHelper.Struct318(vector2, num4, P_2, vector3, matrix4x);
 	}
 
 	internal static double? smethod_2937(in Struct315 f, double P_1)
@@ -1652,15 +1652,15 @@ internal static class Class627
 		{
 			return null;
 		}
-		if (!Class665.smethod_3175(f.float_0, out var _, out var _))
+		if (!StringHelper.smethod_3175(f.float_0, out var _, out var _))
 		{
 			return null;
 		}
-		if (!Class665.smethod_3149(out var vector, out var _))
+		if (!StringHelper.smethod_3149(out var vector, out var _))
 		{
 			return null;
 		}
-		double num3 = ((!double.IsNaN(f.@double)) ? f.@double : (f.double_4 + (double)Class665.smethod_3157() + (double)(0.05859375f * Class665.smethod_3153() * (1f - Class665.smethod_3156())))) + (double)vector.Y + (P_1 - 1.40625);
+		double num3 = ((!double.IsNaN(f.@double)) ? f.@double : (f.double_4 + (double)StringHelper.smethod_3157() + (double)(0.05859375f * StringHelper.smethod_3153() * (1f - StringHelper.smethod_3156())))) + (double)vector.Y + (P_1 - 1.40625);
 		if (!double.IsFinite(num3))
 		{
 			return null;
@@ -1668,7 +1668,7 @@ internal static class Class627
 		return num3;
 	}
 
-	private static void smethod_2938(Vector3 P_0, double P_1)
+	internal static void smethod_2938(Vector3 P_0, double P_1)
 	{
 		if (@double < 0.0 || P_1 - @double > 0.5)
 		{
@@ -1715,7 +1715,7 @@ internal static class Class627
 		}
 	}
 
-	private static double smethod_2939(double P_0, double P_1, double P_2)
+	internal static double smethod_2939(double P_0, double P_1, double P_2)
 	{
 		double num = (P_0 - P_1) / P_2;
 		if (!(num >= 0.0) || !(num <= 1.0))
@@ -1725,7 +1725,7 @@ internal static class Class627
 		return Math.Sin(Math.PI * num);
 	}
 
-	private static void smethod_2940(List<Struct316> P_0, double P_1)
+	internal static void smethod_2940(List<Struct316> P_0, double P_1)
 	{
 		double num = smethod_2939(P_1, double_2, 0.28);
 		double num2 = smethod_2939(P_1, double_3, 0.28);
@@ -1750,9 +1750,9 @@ internal static class Class627
 			}
 			return;
 		}
-		int num2 = Class685.smethod_3279();
+		int num2 = RenderHelper.smethod_3279();
 		int int_1 = (num + num2 - 1) / num2;
-		Class685.smethod_3280(num2, delegate(int num4)
+		RenderHelper.smethod_3280(num2, delegate(int num4)
 		{
 			Span<Struct316> span2 = CollectionsMarshal.AsSpan(P_0);
 			int num3 = Math.Min(P_2, P_1 + (num4 + 1) * int_1);
@@ -1773,9 +1773,9 @@ internal static class Class627
 		}
 		Matrix4x4 matrix4x4_0 = smethod_2943(P_2);
 		CollectionsMarshal.SetCount(P_0, int_1 + @int);
-		int num = ((@int < 3000) ? 1 : Class685.smethod_3279());
+		int num = ((@int < 3000) ? 1 : RenderHelper.smethod_3279());
 		int int_2 = (@int + num - 1) / num;
-		Class685.smethod_3280(num, delegate(int num3)
+		RenderHelper.smethod_3280(num, delegate(int num3)
 		{
 			Span<Struct316> span = CollectionsMarshal.AsSpan(P_1);
 			Span<Struct316> span2 = CollectionsMarshal.AsSpan(P_0);
@@ -1789,7 +1789,7 @@ internal static class Class627
 		});
 	}
 
-	private static Matrix4x4 smethod_2943(Matrix4x4 P_0)
+	internal static Matrix4x4 smethod_2943(Matrix4x4 P_0)
 	{
 		if (!Matrix4x4.Invert(P_0, out var result))
 		{
@@ -1798,7 +1798,7 @@ internal static class Class627
 		return Matrix4x4.Transpose(result);
 	}
 
-	private static void smethod_2944(ref Struct316 P_0, in Matrix4x4 m, in Matrix4x4 nm)
+	internal static void smethod_2944(ref Struct316 P_0, in Matrix4x4 m, in Matrix4x4 nm)
 	{
 		P_0.vector3 = Vector3.Transform(P_0.vector3, m);
 		P_0.vector3_0 = Vector3.Transform(P_0.vector3_0, m);
@@ -1820,7 +1820,7 @@ internal static class Class627
 		}
 	}
 
-	private static Vector3 smethod_2945(Vector3 P_0, Vector3 P_1)
+	internal static Vector3 smethod_2945(Vector3 P_0, Vector3 P_1)
 	{
 		if (!(P_0.LengthSquared() > 1E-12f))
 		{
@@ -1834,7 +1834,7 @@ internal static class Class627
 		return Matrix4x4.CreateTranslation(-P_0) * Matrix4x4.CreateFromAxisAngle(Vector3.Normalize(P_1), P_2) * Matrix4x4.CreateTranslation(P_0);
 	}
 
-	private static bool smethod_2947(Enum27 P_0, List<Struct316> P_1, double P_2, float P_3, float P_4)
+	internal static bool smethod_2947(Enum27 P_0, List<Struct316> P_1, double P_2, float P_3, float P_4)
 	{
 		switch (P_0)
 		{
@@ -1878,7 +1878,7 @@ internal static class Class627
 		return true;
 	}
 
-	private static void smethod_2949(Enum27 P_0, List<Struct316> P_1, int P_2 = 0)
+	internal static void smethod_2949(Enum27 P_0, List<Struct316> P_1, int P_2 = 0)
 	{
 		bool flag = ((P_0 == Enum27.enum27_5 || P_0 == Enum27.enum27_7) ? true : false);
 		if (!flag && P_1.Count > P_2)
@@ -1887,7 +1887,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2950(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, Vector3 P_4, Vector4 P_5, bool P_6 = true, Vector3 P_7 = default(Vector3))
+	internal static void smethod_2950(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, Vector3 P_4, Vector4 P_5, bool P_6 = true, Vector3 P_7 = default(Vector3))
 	{
 		P_0.Add(new Struct316
 		{
@@ -1977,7 +1977,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2953(Vector3 P_0, Vector3 P_1, Vector3 P_2, float P_3, out Vector3 P_4, out Vector3 P_5)
+	internal static void smethod_2953(Vector3 P_0, Vector3 P_1, Vector3 P_2, float P_3, out Vector3 P_4, out Vector3 P_5)
 	{
 		Vector3 vector = Vector3.Abs(P_0);
 		float num = MathF.Pow(MathF.Pow(vector.X, P_3) + MathF.Pow(vector.Y, P_3) + MathF.Pow(vector.Z, P_3), -1f / P_3);
@@ -2119,7 +2119,7 @@ internal static class Class627
 		return new Vector4(P_1.X * num, P_1.Y * num, P_1.Z * num, 0.55f);
 	}
 
-	private static Vector3 smethod_2962(Random P_0, Vector3 P_1, Vector3 P_2, float P_3)
+	internal static Vector3 smethod_2962(Random P_0, Vector3 P_1, Vector3 P_2, float P_3)
 	{
 		Vector3 value = P_2 - P_1 * Vector3.Dot(P_2, P_1);
 		return Vector3.Normalize(((value.LengthSquared() > 1E-06f) ? (Vector3.Normalize(value) + P_1 * P_3) : P_1) + smethod_2965(P_0) * 0.12f);
@@ -2177,7 +2177,7 @@ internal static class Class627
 		}
 	}
 
-	private static Vector3 smethod_2965(Random P_0)
+	internal static Vector3 smethod_2965(Random P_0)
 	{
 		return new Vector3((float)P_0.NextDouble() * 2f - 1f, (float)P_0.NextDouble() * 2f - 1f, (float)P_0.NextDouble() * 2f - 1f);
 	}
@@ -2298,7 +2298,7 @@ internal static class Class627
 		}
 	}
 
-	private static Vector3 smethod_2969(Vector3 P_0, ref Vector3 P_1, float P_2, float P_3, Vector3 P_4)
+	internal static Vector3 smethod_2969(Vector3 P_0, ref Vector3 P_1, float P_2, float P_3, Vector3 P_4)
 	{
 		Vector3 vector = P_1 - P_0;
 		float num = vector.Length();
@@ -2321,7 +2321,7 @@ internal static class Class627
 		return P_0 + vector2 * num4 + vector3 * MathF.Sqrt(MathF.Max(0f, P_2 * P_2 - num4 * num4));
 	}
 
-	private static void smethod_2970(List<Struct316> P_0, double P_1)
+	internal static void smethod_2970(List<Struct316> P_0, double P_1)
 	{
 		smethod_2951(P_0, new Vector3(0f, 0.15f, 0f), new Vector3(0.24f, 0.08f, 0.24f), vector4_14, 10, 20);
 		smethod_2951(P_0, new Vector3(0.01f, 0.25f, 0f), new Vector3(0.18f, 0.07f, 0.18f), vector4_15, 10, 18);
@@ -2340,7 +2340,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2971(List<Struct316> P_0, double P_1)
+	internal static void smethod_2971(List<Struct316> P_0, double P_1)
 	{
 		Struct276 @struct = default(Struct276);
 		@struct.list_1 = P_0;
@@ -2363,7 +2363,7 @@ internal static class Class627
 		}
 	}
 
-	private static void smethod_2972(List<Struct316> P_0, double P_1, float P_2, float P_3)
+	internal static void smethod_2972(List<Struct316> P_0, double P_1, float P_2, float P_3)
 	{
 		Struct277 @struct = default(Struct277);
 		@struct.list_1 = P_0;
@@ -2755,7 +2755,7 @@ internal static class Class627
 	}
 
 	[CompilerGenerated]
-	internal static void smethod_2996(Vector3 P_0, Vector3 P_1, float P_2, int P_3, int P_4, float P_5, Vector3 P_6, float P_7, Vector4 P_8, Func<Vector3, Vector3>? P_9 = null, Func<Vector3, bool>? P_10 = null, ref Struct277 P_11)
+	internal static void smethod_2996(Vector3 P_0, Vector3 P_1, float P_2, int P_3, int P_4, float P_5, Vector3 P_6, float P_7, Vector4 P_8, Func<Vector3, Vector3>? P_9, Func<Vector3, bool>? P_10, ref Struct277 P_11)
 	{
 		smethod_2952(P_11.list_1, P_0, P_1, P_2, P_8, 10, 24, P_9);
 		smethod_2954(P_11.list_1, P_0, P_1, P_2, P_3, P_4, P_5, P_6, P_7, P_8, vector4_21, P_9, P_10);

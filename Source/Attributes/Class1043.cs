@@ -6,13 +6,13 @@ using ns4;
 namespace ns18;
 
 [AttributeUsage(AttributeTargets.Property)]
-internal sealed class Class1043 : Class1037
+internal sealed class SettingOptions : SettingAttributeBase
 {
 	[CompilerGenerated]
-	private double @double = double.NegativeInfinity;
+	internal double @double = double.NegativeInfinity;
 
 	[CompilerGenerated]
-	private double double_0 = double.PositiveInfinity;
+	internal double double_0 = double.PositiveInfinity;
 
 	public double Min
 	{
@@ -24,7 +24,7 @@ internal sealed class Class1043 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
@@ -38,11 +38,11 @@ internal sealed class Class1043 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 
-	public Class1043(string P_0, [CallerLineNumber] int line = 0)
+	public SettingOptions(string P_0, [CallerLineNumber] int line = 0)
 		: base(P_0, StringDecryptor.Decode_0(), line)
 	{
 	}

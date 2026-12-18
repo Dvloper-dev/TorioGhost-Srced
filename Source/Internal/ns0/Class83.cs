@@ -10,27 +10,27 @@ namespace ns0;
 
 internal static class Class83
 {
-	public readonly struct Struct24 : IEquatable<Struct24>
+	public struct Struct24 : IEquatable<Struct24>
 	{
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		[CompilerGenerated]
-		private readonly string string_0;
+		internal string CardId;
 
 		[CompilerGenerated]
-		private readonly bool @bool;
+		internal bool @bool;
 
 		[CompilerGenerated]
-		private readonly nint nint;
+		internal nint nint;
 
 		[CompilerGenerated]
-		private readonly int @int;
+		internal int @int;
 
 		public Struct24(string P_0, string P_1, bool P_2 = false, nint P_3 = 0, int P_4 = 0)
 		{
 			@string = P_0;
-			string_0 = P_1;
+			CardId = P_1;
 			@bool = P_2;
 			nint = P_3;
 			@int = P_4;
@@ -54,14 +54,14 @@ internal static class Class83
 		[CompilerGenerated]
 		public string method_212()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_213(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -121,7 +121,7 @@ internal static class Class83
 		}
 
 		[CompilerGenerated]
-		private bool method_220(StringBuilder P_0)
+		internal bool method_220(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_2141());
 			P_0.Append((object?)method_210());
@@ -151,7 +151,7 @@ internal static class Class83
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return (((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<nint>.Default.GetHashCode(nint)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(@int);
+			return (((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<nint>.Default.GetHashCode(nint)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(@int);
 		}
 
 		[CompilerGenerated]
@@ -167,7 +167,7 @@ internal static class Class83
 		[CompilerGenerated]
 		public bool Equals(Struct24 P_0)
 		{
-			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool) && EqualityComparer<nint>.Default.Equals(nint, P_0.nint))
+			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool) && EqualityComparer<nint>.Default.Equals(nint, P_0.nint))
 			{
 				return EqualityComparer<int>.Default.Equals(@int, P_0.@int);
 			}
@@ -194,71 +194,71 @@ internal static class Class83
 		public long @long;
 	}
 
-	private const int @int = 48;
+	internal const int @int = 48;
 
-	private const long @long = 600000L;
+	internal const long @long = 600000L;
 
-	private const int int_0 = 2;
+	internal const int int_0 = 2;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<long, Class84> dictionary_2 = new Dictionary<long, Class84>();
+	internal static readonly Dictionary<long, Class84> dictionary_2 = new Dictionary<long, Class84>();
 
-	private static readonly Stopwatch stopwatch = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch = Stopwatch.StartNew();
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static int int_1;
+	internal static int int_1;
 
-	private static int int_2;
+	internal static int int_2;
 
-	private static int int_3;
+	internal static int int_3;
 
-	private const int int_4 = 119;
+	internal const int int_4 = 119;
 
-	private static readonly int[] array = new int[2] { 160, 163 };
+	internal static readonly int[] array = new int[2] { 160, 163 };
 
-	private const int int_5 = 32767;
+	internal const int int_5 = 32767;
 
-	private static readonly Dictionary<nint, (long Ms, Struct24? Hand)> dictionary_2_0 = new Dictionary<nint, (long, Struct24?)>();
+	internal static readonly Dictionary<nint, (long Ms, Struct24? Hand)> dictionary_2_0 = new Dictionary<nint, (long, Struct24?)>();
 
-	private const string @string = "ActorEquipmentComponent";
+	internal const string @string = "ActorEquipmentComponent";
 
-	private const int int_6 = 16;
+	internal const int int_6 = 16;
 
-	private const int int_7 = 416;
+	internal const int int_7 = 416;
 
-	private const int int_8 = 152;
+	internal const int int_8 = 152;
 
-	private const int int_9 = 24;
+	internal const int int_9 = 24;
 
-	private const int int_10 = 32;
+	internal const int int_10 = 32;
 
-	private const long long_0 = 250L;
+	internal const long long_0 = 250L;
 
-	private static readonly Dictionary<nint, (long Ms, (Struct24? Hand, Struct24?[]? Armor)? Worn)> dictionary_2_1 = new Dictionary<nint, (long, (Struct24?, Struct24?[])?)>();
+	internal static readonly Dictionary<nint, (long Ms, (Struct24? Hand, Struct24?[]? Armor)? Worn)> dictionary_2_1 = new Dictionary<nint, (long, (Struct24?, Struct24?[])?)>();
 
-	private const long long_1 = 1000L;
+	internal const long long_1 = 1000L;
 
-	private const long long_2 = 10000L;
+	internal const long long_2 = 10000L;
 
-	private static int int_11;
+	internal static int int_11;
 
-	private static long long_3;
+	internal static long long_3;
 
-	private static long long_4 = -10000L;
+	internal static long long_4 = -10000L;
 
 	public static void smethod_72()
 	{
 		Class81.smethod_70();
-		nint num = Class103.smethod_714();
+		nint num = ClientCore.smethod_714();
 		if (num == IntPtr.Zero)
 		{
 			return;
 		}
 		if (num != nint)
 		{
-			nint = num;
+			nint = default!;
 			int_1 = 0;
 			lock (@object)
 			{
@@ -269,13 +269,13 @@ internal static class Class83
 		for (int i = 0; i < 256; i++)
 		{
 			nint num2 = num + (int_1 & 0xFF) * 1520;
-			byte[] array = Class103.smethod_160(num2, 8);
+			byte[] array = ClientCore.smethod_160(num2, 8);
 			if (array == null || BitConverter.ToInt32(array, 0) != 1)
 			{
 				break;
 			}
-			byte[] array2 = Class103.smethod_160(num2, 1520);
-			Class103.smethod_164(num2, new byte[4]);
+			byte[] array2 = ClientCore.smethod_160(num2, 1520);
+			ClientCore.smethod_164(num2, new byte[4]);
 			int_1++;
 			if (array2 != null)
 			{
@@ -311,7 +311,7 @@ internal static class Class83
 		}
 	}
 
-	private static void smethod_73(int P_0, byte[] P_1, long P_2)
+	internal static void smethod_73(int P_0, byte[] P_1, long P_2)
 	{
 		long key = BitConverter.ToInt64(P_1, 64);
 		int num = Math.Min(BitConverter.ToInt32(P_1, 8), 6);
@@ -372,7 +372,7 @@ internal static class Class83
 		}
 	}
 
-	private static bool smethod_74(byte[] P_0)
+	internal static bool smethod_74(byte[] P_0)
 	{
 		int[] array = Class83.array;
 		foreach (int num in array)
@@ -395,7 +395,7 @@ internal static class Class83
 		return smethod_76(P_0, P_1);
 	}
 
-	private static Struct24? smethod_76(byte[] P_0, int P_1)
+	internal static Struct24? smethod_76(byte[] P_0, int P_1)
 	{
 		for (int i = 0; i < 64; i += 8)
 		{
@@ -407,11 +407,11 @@ internal static class Class83
 				{
 					num2 = 0;
 				}
-				if (Class103.smethod_614(num, out string text, out string text2))
+				if (ClientCore.smethod_614(num, out string text, out string text2))
 				{
 					return new Struct24(text, text2, false, 0, num2);
 				}
-				if (Class103.smethod_614(Class103.smethod_163(num), out text, out text2))
+				if (ClientCore.smethod_614(ClientCore.smethod_163(num), out text, out text2))
 				{
 					return new Struct24(text, text2, false, 0, num2);
 				}
@@ -420,7 +420,7 @@ internal static class Class83
 		return null;
 	}
 
-	private static int smethod_77(string P_0)
+	internal static int smethod_77(string P_0)
 	{
 		if (P_0.EndsWith(StringDecryptor.Decode_450()) || P_0.Contains(StringDecryptor.Decode_451()) || P_0.EndsWith(StringDecryptor.Decode_452()) || P_0 == StringDecryptor.Decode_453())
 		{
@@ -466,7 +466,7 @@ internal static class Class83
 		};
 	}
 
-	private static Struct24? smethod_79(nint P_0)
+	internal static Struct24? smethod_79(nint P_0)
 	{
 		long elapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 		lock (dictionary_2_0)
@@ -480,7 +480,7 @@ internal static class Class83
 				dictionary_2_0.Clear();
 			}
 		}
-		(string, string, int, nint)? tuple = Class103.smethod_612(P_0);
+		(string, string, int, nint)? tuple = ClientCore.smethod_612(P_0);
 		Struct24? obj;
 		if (tuple.HasValue)
 		{
@@ -499,7 +499,7 @@ internal static class Class83
 		}
 	}
 
-	private static (Struct24? Hand, Struct24?[]? Armor)? smethod_80(nint P_0)
+	internal static (Struct24? Hand, Struct24?[]? Armor)? smethod_80(nint P_0)
 	{
 		long elapsedMilliseconds = stopwatch.ElapsedMilliseconds;
 		lock (dictionary_2_1)
@@ -531,8 +531,8 @@ internal static class Class83
 		}
 		if (num != IntPtr.Zero)
 		{
-			Struct24?[] array = smethod_81(Class103.smethod_163(num + 8), 4, 6);
-			Struct24?[] array2 = smethod_81(Class103.smethod_163(num), 2, 2);
+			Struct24?[] array = smethod_81(ClientCore.smethod_163(num + 8), 4, 6);
+			Struct24?[] array2 = smethod_81(ClientCore.smethod_163(num), 2, 2);
 			Struct24?[] array3 = null;
 			if (array != null)
 			{
@@ -551,13 +551,13 @@ internal static class Class83
 		}
 	}
 
-	private static Struct24?[]? smethod_81(nint P_0, int P_1, int P_2)
+	internal static Struct24?[]? smethod_81(nint P_0, int P_1, int P_2)
 	{
 		if ((long)P_0 < 65536L || P_0 > 140737488355327L)
 		{
 			return null;
 		}
-		byte[] array = Class103.smethod_160(P_0 + 416, 16);
+		byte[] array = ClientCore.smethod_160(P_0 + 416, 16);
 		if (array == null)
 		{
 			return null;
@@ -577,15 +577,15 @@ internal static class Class83
 		for (int i = 0; i < num3; i++)
 		{
 			nint num4 = (nint)(num + i * 152);
-			nint num5 = Class103.smethod_163(num4 + 8);
-			if (num5 != IntPtr.Zero && Class103.smethod_614(Class103.smethod_163(num5), out string text, out string text2))
+			nint num5 = ClientCore.smethod_163(num4 + 8);
+			if (num5 != IntPtr.Zero && ClientCore.smethod_614(ClientCore.smethod_163(num5), out string text, out string text2))
 			{
 				int num6 = i;
-				string text3 = text;
+				string text3 = default!;
 				string text4 = text2;
-				bool num7 = Class103.smethod_609(Class103.smethod_163(num4 + 16), text);
-				nint num8 = Class103.smethod_163(num4 + 24);
-				byte[] array3 = Class103.smethod_160(num4 + 32, 2);
+				bool num7 = ClientCore.smethod_609(ClientCore.smethod_163(num4 + 16), text);
+				nint num8 = ClientCore.smethod_163(num4 + 24);
+				byte[] array3 = ClientCore.smethod_160(num4 + 32, 2);
 				array2[num6] = new Struct24(text3, text4, num7, num8, (array3 != null) ? BitConverter.ToUInt16(array3, 0) : 0);
 			}
 		}

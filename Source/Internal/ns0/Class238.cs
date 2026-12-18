@@ -20,16 +20,16 @@ namespace ns0;
 
 internal static class Class238
 {
-	private class Class239
+	internal class Class239
 	{
 		[CompilerGenerated]
-		private int @int;
+		internal int @int;
 
 		[CompilerGenerated]
-		private int int_0;
+		internal int int_0;
 
 		[CompilerGenerated]
-		private byte[] array = Array.Empty<byte>();
+		internal byte[] array = Array.Empty<byte>();
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -76,7 +76,7 @@ internal static class Class238
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class240
+	internal sealed class Class240
 	{
 		public static readonly Class240 class240 = new Class240();
 
@@ -100,7 +100,7 @@ internal static class Class238
 				for (int i = 0; i < 3; i++)
 				{
 					Thread.Sleep(1500);
-					if (Class905.sproperty_14.method_2281() != 1 || !string.IsNullOrEmpty(Class1007.smethod_4672()))
+					if (DisposableResource.sproperty_14.method_2281() != 1 || !string.IsNullOrEmpty(Class1007.smethod_4672()))
 					{
 						break;
 					}
@@ -150,45 +150,45 @@ internal static class Class238
 			try
 			{
 				List<string> list = new List<string> { @string };
-				if (!string.IsNullOrEmpty(string_0))
+				if (!string.IsNullOrEmpty(CardId))
 				{
-					list.Add(string_0);
+					list.Add(CardId);
 				}
-				smethod_1359(list, string_0);
+				smethod_1359(list, CardId);
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_791(), 881, StringDecryptor.Decode_792());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_791(), 881, StringDecryptor.Decode_792());
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class241
+	internal sealed class Class241
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		internal void method_974()
 		{
 			try
 			{
-				smethod_1359(new List<string> { @string }, string_0);
+				smethod_1359(new List<string> { @string }, CardId);
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_791(), 137, StringDecryptor.Decode_3441());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_791(), 137, StringDecryptor.Decode_3441());
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class242
+	internal sealed class Class242
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		public string string_1;
 
@@ -208,9 +208,9 @@ internal static class Class238
 				{
 					list.Add(@string);
 				}
-				if (!string.IsNullOrEmpty(string_0) && !list.Contains(string_0))
+				if (!string.IsNullOrEmpty(CardId) && !list.Contains(CardId))
 				{
-					list.Add(string_0);
+					list.Add(CardId);
 				}
 				if (!string.IsNullOrEmpty(string_1) && !list.Contains(string_1))
 				{
@@ -249,7 +249,7 @@ internal static class Class238
 	}
 
 	[CompilerGenerated]
-	private sealed class Class243
+	internal sealed class Class243
 	{
 		public byte[] array;
 
@@ -263,63 +263,63 @@ internal static class Class238
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static string @string = string.Empty;
+	internal static string @string = string.Empty;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static string? string_0;
+	internal static string? CardId;
 
-	private static string? string_1;
+	internal static string? string_1;
 
-	private static DateTime dateTime = DateTime.MinValue;
+	internal static DateTime dateTime = DateTime.MinValue;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private const uint @uint = 4096u;
+	internal const uint @uint = 4096u;
 
-	private const uint uint_0 = 4u;
+	internal const uint uint_0 = 4u;
 
-	private const uint uint_1 = 64u;
+	internal const uint uint_1 = 64u;
 
-	private static readonly ConcurrentDictionary<int, List<Class239>> concurrentDictionary_2 = new ConcurrentDictionary<int, List<Class239>>();
+	internal static readonly ConcurrentDictionary<int, List<Class239>> concurrentDictionary_2 = new ConcurrentDictionary<int, List<Class239>>();
 
 	[CompilerGenerated]
-	private static Action<string>? action_1;
+	internal static Action<string>? action_1;
 
 	[ThreadStatic]
-	private static byte[]? array;
+	internal static byte[]? array;
 
 	[ThreadStatic]
-	private static long @long;
+	internal static long @long;
 
-	private const long long_0 = 8388608L;
+	internal const long long_0 = 8388608L;
 
-	private const int @int = 4194304;
+	internal const int @int = 4194304;
 
-	private const int int_0 = 524288;
+	internal const int int_0 = 524288;
 
-	private static readonly byte[][] array_0 = new byte[3][]
+	internal static readonly byte[][] array_0 = new byte[3][]
 	{
 		Encoding.ASCII.GetBytes(StringDecryptor.Decode_793()),
 		Encoding.ASCII.GetBytes(StringDecryptor.Decode_794()),
 		Encoding.ASCII.GetBytes(StringDecryptor.Decode_795())
 	};
 
-	private static string string_2 = string.Empty;
+	internal static string string_2 = string.Empty;
 
-	private static int int_1;
+	internal static int int_1;
 
-	private const byte @byte = 21;
+	internal const byte @byte = 21;
 
-	private const byte byte_0 = 0;
+	internal const byte byte_0 = 0;
 
-	private const byte byte_1 = byte.MaxValue;
+	internal const byte byte_1 = byte.MaxValue;
 
 	[SpecialName]
 	public static bool smethod_1342()
@@ -393,17 +393,17 @@ internal static class Class238
 	public static void smethod_1348()
 	{
 		string @string;
-		string string_0;
+		string CardId;
 		lock (@object)
 		{
-			@string = Class238.string_0;
-			string_0 = Class238.@string;
-			Class238.string_0 = null;
+			@string = Class238.CardId;
+			CardId = Class238.@string;
+			Class238.CardId = null;
 			string_1 = null;
 			bool_2 = false;
 			concurrentDictionary_2.Clear();
 		}
-		if (string.IsNullOrEmpty(@string) || string.IsNullOrEmpty(string_0))
+		if (string.IsNullOrEmpty(@string) || string.IsNullOrEmpty(CardId))
 		{
 			return;
 		}
@@ -411,11 +411,11 @@ internal static class Class238
 		{
 			try
 			{
-				smethod_1359(new List<string> { @string }, string_0);
+				smethod_1359(new List<string> { @string }, CardId);
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_791(), 137, StringDecryptor.Decode_3441());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_791(), 137, StringDecryptor.Decode_3441());
 			}
 		});
 	}
@@ -499,20 +499,20 @@ internal static class Class238
 
 	public static string smethod_1354()
 	{
-		nint num = Class103.smethod_180();
+		nint num = ClientCore.smethod_180();
 		if (num == IntPtr.Zero)
 		{
 			return string.Empty;
 		}
-		nuint num2 = (nuint)Marshal.SizeOf<Class937.Struct406>();
+		nuint num2 = (nuint)Marshal.SizeOf<ProcessManager.Struct406>();
 		nint num3 = IntPtr.Zero;
 		byte[] bytes = Encoding.UTF8.GetBytes(StringDecryptor.Decode_775());
 		byte[] bytes2 = Encoding.UTF8.GetBytes(StringDecryptor.Decode_776());
 		byte[] bytes3 = Encoding.UTF8.GetBytes(StringDecryptor.Decode_777());
 		byte[] bytes4 = Encoding.Unicode.GetBytes(StringDecryptor.Decode_775());
 		Encoding.Unicode.GetBytes(StringDecryptor.Decode_777());
-		Class937.Struct406 @struct;
-		while (Class937.smethod_4374(num, num3, out @struct, num2) != 0)
+		ProcessManager.Struct406 @struct;
+		while (ProcessManager.smethod_4374(num, num3, out @struct, num2) != 0)
 		{
 			long num4 = ((IntPtr)@struct.nint).ToInt64();
 			long num5 = (long)@struct.nuint;
@@ -540,7 +540,7 @@ internal static class Class238
 								{
 									lock (@object)
 									{
-										@string = text;
+										@string = default!;
 									}
 									action_1?.Invoke(text);
 									return text;
@@ -643,21 +643,21 @@ internal static class Class238
 	public static void smethod_1355(string P_0)
 	{
 		string @string;
-		string string_0;
+		string CardId;
 		string string_1;
 		lock (@object)
 		{
 			@string = Class238.@string;
-			string_0 = Class238.string_0;
+			CardId = Class238.CardId;
 			string_1 = Class238.string_1;
 			if (DateTime.UtcNow - dateTime < TimeSpan.FromSeconds(3L))
 			{
 				return;
 			}
 			dateTime = DateTime.UtcNow;
-			Class238.string_0 = smethod_1356();
+			Class238.CardId = smethod_1356();
 		}
-		string string_2 = Class238.string_0;
+		string string_2 = Class238.CardId;
 		Task.Run(delegate
 		{
 			try
@@ -672,9 +672,9 @@ internal static class Class238
 				{
 					list.Add(@string);
 				}
-				if (!string.IsNullOrEmpty(string_0) && !list.Contains(string_0))
+				if (!string.IsNullOrEmpty(CardId) && !list.Contains(CardId))
 				{
-					list.Add(string_0);
+					list.Add(CardId);
 				}
 				if (!string.IsNullOrEmpty(string_1) && !list.Contains(string_1))
 				{
@@ -714,14 +714,14 @@ internal static class Class238
 		});
 	}
 
-	private static string smethod_1356()
+	internal static string smethod_1356()
 	{
 		byte[] array = new byte[16];
 		Random.Shared.NextBytes(array);
 		return Convert.ToHexString(array).ToLower();
 	}
 
-	private static byte[] smethod_1357(long P_0)
+	internal static byte[] smethod_1357(long P_0)
 	{
 		@long += P_0;
 		if (@long >= 8388608)
@@ -732,14 +732,14 @@ internal static class Class238
 		return array ?? (array = new byte[4718592]);
 	}
 
-	private static IEnumerable<(nint Base, byte[] Buffer, int Length)> smethod_1358(nint P_0, nint P_1, long P_2)
+	internal static IEnumerable<(nint Base, byte[] Buffer, int Length)> smethod_1358(nint P_0, nint P_1, long P_2)
 	{
 		for (long num = 0L; num < P_2; num += 4194304)
 		{
 			long num2 = Math.Min(4718592L, P_2 - num);
 			byte[] array = smethod_1357(num2);
 			nint num3 = P_1 + (nint)num;
-			if (Class937.smethod_4366(P_0, num3, array, (nuint)num2, out var num4) && num4 != 0)
+			if (ProcessManager.smethod_4366(P_0, num3, array, (nuint)num2, out var num4) && num4 != 0)
 			{
 				yield return (Base: num3, Buffer: array, Length: (int)num4);
 			}
@@ -748,7 +748,7 @@ internal static class Class238
 
 	public static int smethod_1359(List<string> P_0, string P_1)
 	{
-		nint num = Class103.smethod_180();
+		nint num = ClientCore.smethod_180();
 		if (num == IntPtr.Zero)
 		{
 			return 0;
@@ -774,9 +774,9 @@ internal static class Class238
 		byte[] array2 = new byte[array.Length];
 		int num2 = 0;
 		nint num3 = IntPtr.Zero;
-		nuint num4 = (nuint)Marshal.SizeOf<Class937.Struct406>();
-		Class937.Struct406 @struct;
-		while (Class937.smethod_4374(num, num3, out @struct, num4) != 0)
+		nuint num4 = (nuint)Marshal.SizeOf<ProcessManager.Struct406>();
+		ProcessManager.Struct406 @struct;
+		while (ProcessManager.smethod_4374(num, num3, out @struct, num4) != 0)
 		{
 			long num5 = ((IntPtr)@struct.nint).ToInt64();
 			long num6 = (long)@struct.nuint;
@@ -802,7 +802,7 @@ internal static class Class238
 							}
 							int num11 = num9 + num10;
 							nint num12 = item + num11;
-							if (Class937.smethod_4366(num, num12, array2, (nuint)num8, out var num13) && num13 == (nuint)num8 && array2.AsSpan(0, num8).SequenceEqual(array3) && Class937.smethod_4367(num, num12, array, (nuint)array.Length, out var _))
+							if (ProcessManager.smethod_4366(num, num12, array2, (nuint)num8, out var num13) && num13 == (nuint)num8 && array2.AsSpan(0, num8).SequenceEqual(array3) && ProcessManager.smethod_4367(num, num12, array, (nuint)array.Length, out var _))
 							{
 								num2++;
 							}
@@ -839,7 +839,7 @@ internal static class Class238
 				for (int i = 0; i < 3; i++)
 				{
 					Thread.Sleep(1500);
-					if (Class905.sproperty_14.method_2281() != 1 || !string.IsNullOrEmpty(Class1007.smethod_4672()))
+					if (DisposableResource.sproperty_14.method_2281() != 1 || !string.IsNullOrEmpty(Class1007.smethod_4672()))
 					{
 						break;
 					}
@@ -865,18 +865,18 @@ internal static class Class238
 		});
 	}
 
-	private static List<string> smethod_1361()
+	internal static List<string> smethod_1361()
 	{
 		List<string> list = new List<string>();
-		nint num = Class103.smethod_180();
+		nint num = ClientCore.smethod_180();
 		if (num == IntPtr.Zero)
 		{
 			return list;
 		}
 		nint num2 = IntPtr.Zero;
-		nuint num3 = (nuint)Marshal.SizeOf<Class937.Struct406>();
-		Class937.Struct406 @struct;
-		while (Class937.smethod_4374(num, num2, out @struct, num3) != 0)
+		nuint num3 = (nuint)Marshal.SizeOf<ProcessManager.Struct406>();
+		ProcessManager.Struct406 @struct;
+		while (ProcessManager.smethod_4374(num, num2, out @struct, num3) != 0)
 		{
 			long num4 = ((IntPtr)@struct.nint).ToInt64();
 			long num5 = (long)@struct.nuint;
@@ -918,7 +918,7 @@ internal static class Class238
 		return list;
 	}
 
-	private static bool smethod_1362(byte P_0)
+	internal static bool smethod_1362(byte P_0)
 	{
 		if ((P_0 < 65 || P_0 > 90) && (P_0 < 97 || P_0 > 122) && (P_0 < 48 || P_0 > 57) && P_0 != 45)
 		{
@@ -927,7 +927,7 @@ internal static class Class238
 		return true;
 	}
 
-	private static string? smethod_1363(byte[] P_0, int P_1, int P_2)
+	internal static string? smethod_1363(byte[] P_0, int P_1, int P_2)
 	{
 		int num = P_2;
 		int i = P_2;
@@ -964,7 +964,7 @@ internal static class Class238
 		}
 	}
 
-	private static string smethod_1364(string? address)
+	internal static string smethod_1364(string? address)
 	{
 		string text = (address ?? StringDecryptor.Decode_0()).Trim().Replace(StringDecryptor.Decode_73(), StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_781(), StringDecryptor.Decode_0());
 		int num = text.IndexOf(StringDecryptor.Decode_782(), StringComparison.Ordinal);
@@ -995,7 +995,7 @@ internal static class Class238
 			smethod_1355(StringDecryptor.Decode_769());
 		}
 		byte b = P_1[0];
-		if (b == 22 && P_0 == StringDecryptor.Decode_783() && @bool && bool_0 && Class905.sproperty_14.method_2281() != 1)
+		if (b == 22 && P_0 == StringDecryptor.Decode_783() && @bool && bool_0 && DisposableResource.sproperty_14.method_2281() != 1)
 		{
 			smethod_1355(StringDecryptor.Decode_784());
 		}
@@ -1014,7 +1014,7 @@ internal static class Class238
 			{
 				concurrentDictionary_2.Clear();
 				Class1007.smethod_4674(string.Empty);
-				Class905.sproperty_14.method_2287(0);
+				DisposableResource.sproperty_14.method_2287(0);
 				return;
 			}
 			break;
@@ -1025,7 +1025,7 @@ internal static class Class238
 		}
 	}
 
-	private static void smethod_1366(string P_0, byte[] P_1)
+	internal static void smethod_1366(string P_0, byte[] P_1)
 	{
 		if (P_1.Length < 5)
 		{
@@ -1110,7 +1110,7 @@ internal static class Class238
 		}
 	}
 
-	private static void smethod_1367(string P_0, byte[] P_1)
+	internal static void smethod_1367(string P_0, byte[] P_1)
 	{
 		if (P_1.Length < 3)
 		{
@@ -1132,7 +1132,7 @@ internal static class Class238
 		smethod_1371(P_0, P_1);
 	}
 
-	private static byte[]? smethod_1368(byte[] P_0)
+	internal static byte[]? smethod_1368(byte[] P_0)
 	{
 		if (P_0.Length <= 2)
 		{
@@ -1160,7 +1160,7 @@ internal static class Class238
 		}
 	}
 
-	private static IEnumerable<string> smethod_1369(byte[] P_0)
+	internal static IEnumerable<string> smethod_1369(byte[] P_0)
 	{
 		int num = 0;
 		while (num < P_0.Length)
@@ -1188,7 +1188,7 @@ internal static class Class238
 		}
 	}
 
-	private static bool smethod_1370(byte P_0)
+	internal static bool smethod_1370(byte P_0)
 	{
 		switch (P_0)
 		{
@@ -1264,7 +1264,7 @@ internal static class Class238
 		}
 	}
 
-	private static void smethod_1371(string P_0, byte[] P_1)
+	internal static void smethod_1371(string P_0, byte[] P_1)
 	{
 		try
 		{
@@ -1329,22 +1329,22 @@ internal static class Class238
 							lock (@object)
 							{
 								string_1 = text2;
-								if (@bool && !string.IsNullOrEmpty(string_0) && text2 != string_0)
+								if (@bool && !string.IsNullOrEmpty(CardId) && text2 != CardId)
 								{
 									Task.Run(delegate
 									{
 										try
 										{
 											List<string> list = new List<string> { @string };
-											if (!string.IsNullOrEmpty(string_0))
+											if (!string.IsNullOrEmpty(CardId))
 											{
-												list.Add(string_0);
+												list.Add(CardId);
 											}
-											smethod_1359(list, string_0);
+											smethod_1359(list, CardId);
 										}
 										catch (Exception ex4)
 										{
-											Class918.smethod_4230(ex4, StringDecryptor.Decode_791(), 881, StringDecryptor.Decode_792());
+											MemoryManager.smethod_4230(ex4, StringDecryptor.Decode_791(), 881, StringDecryptor.Decode_792());
 										}
 									});
 								}
@@ -1372,7 +1372,7 @@ internal static class Class238
 		}
 		catch (Exception ex3)
 		{
-			Class918.smethod_4230(ex3, StringDecryptor.Decode_791(), 912, StringDecryptor.Decode_792());
+			MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_791(), 912, StringDecryptor.Decode_792());
 		}
 	}
 }

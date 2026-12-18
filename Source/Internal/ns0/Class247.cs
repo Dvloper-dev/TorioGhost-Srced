@@ -11,7 +11,7 @@ namespace ns0;
 internal static class Class247
 {
 	[CompilerGenerated]
-	private static class Class248
+	internal static class Class248
 	{
 		public static Action action;
 
@@ -22,13 +22,13 @@ internal static class Class247
 		public static Action<bool> action_1_0;
 	}
 
-	private const string @string = "1468074806770667597";
+	internal const string @string = "1468074806770667597";
 
-	private const string string_0 = "torioicon";
+	internal const string CardId = "torioicon";
 
-	private const string string_1 = "minecraft";
+	internal const string string_1 = "minecraft";
 
-	private static readonly Dictionary<string, string> dictionary_2 = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+	internal static readonly Dictionary<string, string> dictionary_2 = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
 	{
 		[StringDecryptor.Decode_811()] = StringDecryptor.Decode_812(),
 		[StringDecryptor.Decode_813()] = StringDecryptor.Decode_812(),
@@ -44,7 +44,7 @@ internal static class Class247
 		[StringDecryptor.Decode_827()] = StringDecryptor.Decode_828()
 	};
 
-	private static readonly Dictionary<string, string> dictionary_2_0 = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+	internal static readonly Dictionary<string, string> dictionary_2_0 = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
 	{
 		[StringDecryptor.Decode_811()] = StringDecryptor.Decode_829(),
 		[StringDecryptor.Decode_813()] = StringDecryptor.Decode_829(),
@@ -60,27 +60,27 @@ internal static class Class247
 		[StringDecryptor.Decode_827()] = StringDecryptor.Decode_836()
 	};
 
-	private static DiscordRpcClient? discordRpcClient;
+	internal static DiscordRpcClient? discordRpcClient;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool bool_0 = false;
+	internal static bool bool_0 = false;
 
-	private static bool bool_1 = false;
+	internal static bool bool_1 = false;
 
-	private static string string_2 = string.Empty;
+	internal static string string_2 = string.Empty;
 
-	private static string string_3 = string.Empty;
+	internal static string string_3 = string.Empty;
 
-	private static string? string_4;
+	internal static string? string_4;
 
-	private static string? string_5;
+	internal static string? string_5;
 
-	private static string? string_6;
+	internal static string? string_6;
 
-	private static string? string_7;
+	internal static string? string_7;
 
 	public static void smethod_1373(string P_0 = "")
 	{
@@ -105,19 +105,19 @@ internal static class Class247
 			string_6 = null;
 			string_7 = null;
 		}
-		Class905.sproperty_14.method_2283(smethod_1376);
-		Class905.sproperty_14.method_2285(smethod_1377);
+		DisposableResource.sproperty_14.method_2283(smethod_1376);
+		DisposableResource.sproperty_14.method_2285(smethod_1377);
 		Class1007.smethod_4670(smethod_1379);
-		Class896.sproperty_11.method_2214(smethod_1378);
-		bool_0 = Class905.sproperty_14.method_2281() == 1;
+		ThreadWorker.sproperty_11.method_2214(smethod_1378);
+		bool_0 = DisposableResource.sproperty_14.method_2281() == 1;
 		string_2 = Class1007.smethod_4672();
-		bool_1 = bool_0 && !Class896.sproperty_11.method_2212();
+		bool_1 = bool_0 && !ThreadWorker.sproperty_11.method_2212();
 		if (bool_0)
 		{
 			Class238.smethod_1360();
 		}
 		smethod_1380();
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_797(), true);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_797(), true);
 	}
 
 	public static void smethod_1374()
@@ -129,10 +129,10 @@ internal static class Class247
 				return;
 			}
 			@bool = false;
-			Class905.sproperty_14.method_2284(smethod_1376);
-			Class905.sproperty_14.method_2286(smethod_1377);
+			DisposableResource.sproperty_14.method_2284(smethod_1376);
+			DisposableResource.sproperty_14.method_2286(smethod_1377);
 			Class1007.smethod_4671(smethod_1379);
-			Class896.sproperty_11.method_2215(smethod_1378);
+			ThreadWorker.sproperty_11.method_2215(smethod_1378);
 			if (discordRpcClient != null)
 			{
 				discordRpcClient.ClearPresence();
@@ -140,7 +140,7 @@ internal static class Class247
 				discordRpcClient = null;
 			}
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_797(), false);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_797(), false);
 	}
 
 	public static void smethod_1375()
@@ -148,13 +148,13 @@ internal static class Class247
 		smethod_1381(StringDecryptor.Decode_371(), StringDecryptor.Decode_798(), StringDecryptor.Decode_799(), StringDecryptor.Decode_371(), null, null);
 	}
 
-	private static void smethod_1376()
+	internal static void smethod_1376()
 	{
 		lock (@object)
 		{
 			bool_0 = true;
 			string_2 = Class1007.smethod_4672();
-			if (!Class896.sproperty_11.method_2212())
+			if (!ThreadWorker.sproperty_11.method_2212())
 			{
 				bool_1 = true;
 			}
@@ -162,7 +162,7 @@ internal static class Class247
 		smethod_1380();
 	}
 
-	private static void smethod_1377()
+	internal static void smethod_1377()
 	{
 		lock (@object)
 		{
@@ -173,7 +173,7 @@ internal static class Class247
 		smethod_1380();
 	}
 
-	private static void smethod_1378(bool P_0)
+	internal static void smethod_1378(bool P_0)
 	{
 		lock (@object)
 		{
@@ -185,7 +185,7 @@ internal static class Class247
 		smethod_1380();
 	}
 
-	private static void smethod_1379(string P_0)
+	internal static void smethod_1379(string P_0)
 	{
 		lock (@object)
 		{
@@ -194,7 +194,7 @@ internal static class Class247
 		smethod_1380();
 	}
 
-	private static void smethod_1380()
+	internal static void smethod_1380()
 	{
 		bool flag;
 		bool flag2;
@@ -231,7 +231,7 @@ internal static class Class247
 		}
 	}
 
-	private static void smethod_1381(string P_0, string? state, string P_2, string P_3, string? smallKey, string? smallText)
+	internal static void smethod_1381(string P_0, string? state, string P_2, string P_3, string? smallKey, string? smallText)
 	{
 		lock (@object)
 		{

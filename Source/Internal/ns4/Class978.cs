@@ -40,11 +40,11 @@ internal static class Class978
 
 	internal static Struct424? smethod_4615()
 	{
-		nint num = Class103.smethod_604();
-		Class103.Struct26? @struct = Class103.smethod_193(num);
+		nint num = ClientCore.smethod_604();
+		ClientCore.Struct26? @struct = ClientCore.smethod_193(num);
 		if (@struct.HasValue)
 		{
-			Class103.Struct26 valueOrDefault = @struct.GetValueOrDefault();
+			ClientCore.Struct26 valueOrDefault = @struct.GetValueOrDefault();
 			float num2 = valueOrDefault.method_324();
 			float num3 = valueOrDefault.method_326();
 			Struct424 value = new Struct424
@@ -61,14 +61,14 @@ internal static class Class978
 				double_8 = num2 / 2f,
 				double_9 = num3,
 				bool_0 = true,
-				nullable_1 = Class665.smethod_3168(num)
+				nullable_1 = StringHelper.smethod_3168(num)
 			};
 			if ((double)num2 > 0.2 && (double)num2 < 1.0 && (double)num3 > 0.2 && (double)num3 < 2.0 && double.IsFinite(value.@double) && double.IsFinite(value.double_0) && double.IsFinite(value.double_1))
 			{
 				return value;
 			}
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return null;
@@ -111,7 +111,7 @@ internal static class Class978
 				list.Add((i, num, j));
 			}
 		}
-		foreach (KeyValuePair<(int, int, int), (string, ulong)> item in Class103.smethod_434(list))
+		foreach (KeyValuePair<(int, int, int), (string, ulong)> item in ClientCore.smethod_434(list))
 		{
 			item.Deconstruct(out var key, out var value);
 			(int, int, int) tuple = key;

@@ -8,11 +8,11 @@ namespace ns0;
 
 public static class Class13
 {
-	private const string @string = "SOFTWARE\\Policies\\Microsoft\\WindowsStore";
+	internal const string @string = "SOFTWARE\\Policies\\Microsoft\\WindowsStore";
 
-	private const string string_0 = "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsStore\\WindowsUpdate";
+	internal const string CardId = "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\WindowsStore\\WindowsUpdate";
 
-	private const string string_1 = "AutoDownload";
+	internal const string string_1 = "AutoDownload";
 
 	public static bool smethod_51()
 	{
@@ -33,7 +33,7 @@ public static class Class13
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_333(), 36, StringDecryptor.Decode_334());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_333(), 36, StringDecryptor.Decode_334());
 		}
 		return false;
 	}

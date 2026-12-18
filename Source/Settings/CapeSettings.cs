@@ -5,61 +5,61 @@ using ns4;
 
 namespace ns12;
 
-[Class1036("cape")]
-internal sealed class Class615 : Class1029
+[SettingCategoryAttribute("cape")]
+internal sealed class Class615 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class615 class615 = new Class615();
+	internal static readonly Class615 class615 = new Class615();
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_1473();
+	internal string @string = StringDecryptor.Decode_1473();
 
 	[CompilerGenerated]
-	private new string string_0 = StringDecryptor.Decode_55();
+	internal new string CardId = StringDecryptor.Decode_55();
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private string string_1 = StringDecryptor.Decode_55();
+	internal string string_1 = StringDecryptor.Decode_55();
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private bool bool_3;
+	internal bool bool_3;
 
 	[CompilerGenerated]
-	private string string_2 = StringDecryptor.Decode_55();
+	internal string string_2 = StringDecryptor.Decode_55();
 
 	[CompilerGenerated]
-	private bool bool_4;
+	internal bool bool_4;
 
 	[CompilerGenerated]
-	private bool bool_5;
+	internal bool bool_5;
 
 	[CompilerGenerated]
-	private bool bool_6;
+	internal bool bool_6;
 
 	[CompilerGenerated]
-	private string string_3 = StringDecryptor.Decode_55();
+	internal string string_3 = StringDecryptor.Decode_55();
 
 	[CompilerGenerated]
-	private string string_4 = StringDecryptor.Decode_55();
+	internal string string_4 = StringDecryptor.Decode_55();
 
 	[CompilerGenerated]
-	private bool bool_7;
+	internal bool bool_7;
 
 	[CompilerGenerated]
-	private bool bool_8;
+	internal bool bool_8;
 
-	[Class1043("show_cape", 506)]
+	[SettingOptions("show_cape", 506)]
 	public bool property_287
 	{
 		[CompilerGenerated]
@@ -70,11 +70,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1043("design", 507)]
+	[SettingOptions("design", 507)]
 	public string property_288
 	{
 		[CompilerGenerated]
@@ -85,26 +85,26 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1043("wings", 508)]
+	[SettingOptions("wings", 508)]
 	public string property_289
 	{
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
-	[Class1043("sword", 509)]
+	[SettingOptions("sword", 509)]
 	public bool property_290
 	{
 		[CompilerGenerated]
@@ -115,11 +115,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1043("odachi", 510)]
+	[SettingOptions("odachi", 510)]
 	public string property_291
 	{
 		[CompilerGenerated]
@@ -130,11 +130,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_1 = text;
+			string_1 = value;
 		}
 	}
 
-	[Class1043("tail", 511)]
+	[SettingOptions("tail", 511)]
 	public bool property_292
 	{
 		[CompilerGenerated]
@@ -145,11 +145,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1043("jetpack", 512)]
+	[SettingOptions("jetpack", 512)]
 	public bool property_293
 	{
 		[CompilerGenerated]
@@ -160,11 +160,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1043("buddy", 513)]
+	[SettingOptions("buddy", 513)]
 	public bool property_294
 	{
 		[CompilerGenerated]
@@ -175,11 +175,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_3 = flag;
+			bool_3 = value;
 		}
 	}
 
-	[Class1043("cube", 514)]
+	[SettingOptions("cube", 514)]
 	public string property_295
 	{
 		[CompilerGenerated]
@@ -190,11 +190,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_2 = text;
+			string_2 = value;
 		}
 	}
 
-	[Class1043("torio_pet", 515)]
+	[SettingOptions("torio_pet", 515)]
 	public bool property_296
 	{
 		[CompilerGenerated]
@@ -205,11 +205,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_4 = flag;
+			bool_4 = value;
 		}
 	}
 
-	[Class1043("ground_cat", 516)]
+	[SettingOptions("ground_cat", 516)]
 	public bool property_297
 	{
 		[CompilerGenerated]
@@ -220,11 +220,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_5 = flag;
+			bool_5 = value;
 		}
 	}
 
-	[Class1043("dog", 517)]
+	[SettingOptions("dog", 517)]
 	public bool property_298
 	{
 		[CompilerGenerated]
@@ -235,11 +235,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_6 = flag;
+			bool_6 = value;
 		}
 	}
 
-	[Class1043("face", 518)]
+	[SettingOptions("face", 518)]
 	public string property_299
 	{
 		[CompilerGenerated]
@@ -250,11 +250,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_3 = text;
+			string_3 = value;
 		}
 	}
 
-	[Class1043("footprints", 519)]
+	[SettingOptions("footprints", 519)]
 	public string property_300
 	{
 		[CompilerGenerated]
@@ -265,11 +265,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_4 = text;
+			string_4 = value;
 		}
 	}
 
-	[Class1043("magic_circle", 520)]
+	[SettingOptions("magic_circle", 520)]
 	public bool property_301
 	{
 		[CompilerGenerated]
@@ -280,11 +280,11 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_7 = flag;
+			bool_7 = value;
 		}
 	}
 
-	[Class1043("emote_props", 521)]
+	[SettingOptions("emote_props", 521)]
 	public bool property_302
 	{
 		[CompilerGenerated]
@@ -295,7 +295,7 @@ internal sealed class Class615 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_8 = flag;
+			bool_8 = value;
 		}
 	}
 

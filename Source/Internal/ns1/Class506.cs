@@ -14,7 +14,7 @@ namespace ns1;
 internal static class Class506
 {
 	[CompilerGenerated]
-	private static class Class507
+	internal static class Class507
 	{
 		public static Action<bool> action_1;
 
@@ -23,7 +23,7 @@ internal static class Class506
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class508
+	internal sealed class Class508
 	{
 		public static readonly Class508 class508 = new Class508();
 
@@ -42,19 +42,19 @@ internal static class Class506
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static string[] array = Array.Empty<string>();
+	internal static string[] array = Array.Empty<string>();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static double @double = 0.075;
+	internal static double @double = 0.075;
 
-	private static double double_0 = 0.075;
+	internal static double double_0 = 0.075;
 
 	public static bool smethod_2301(bool P_0, double P_1, double P_2, bool P_3 = false, string[]? allowedItems = null)
 	{
@@ -64,7 +64,7 @@ internal static class Class506
 		array = allowedItems ?? Array.Empty<string>();
 		if (P_0)
 		{
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1258(), StringDecryptor.Decode_0());
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1258(), StringDecryptor.Decode_0());
 			return smethod_2302();
 		}
 		smethod_2303();
@@ -77,11 +77,11 @@ internal static class Class506
 		{
 			return true;
 		}
-		Class103.smethod_998();
+		ClientCore.smethod_998();
 		Class891.smethod_4185().method_2189();
-		Class896.sproperty_11.method_2219();
+		ThreadWorker.sproperty_11.method_2219();
 		Class891.smethod_4185().method_2187(smethod_2304);
-		Class896.sproperty_11.method_2214(smethod_2307);
+		ThreadWorker.sproperty_11.method_2214(smethod_2307);
 		@bool = true;
 		return true;
 	}
@@ -91,32 +91,32 @@ internal static class Class506
 		if (@bool)
 		{
 			Class891.smethod_4185().method_2188(smethod_2304);
-			Class896.sproperty_11.method_2215(smethod_2307);
+			ThreadWorker.sproperty_11.method_2215(smethod_2307);
 			smethod_2306();
-			Class103.smethod_1001();
+			ClientCore.smethod_1001();
 			Class891.smethod_4185().method_2190();
 			@bool = false;
 		}
 	}
 
-	private static void smethod_2304(bool P_0)
+	internal static void smethod_2304(bool P_0)
 	{
-		if (!@bool || Class896.sproperty_11.method_2210() || GuiOverlayManager.Instance.OverlayShown)
+		if (!@bool || ThreadWorker.sproperty_11.method_2210() || GuiOverlayManager.Instance.OverlayShown)
 		{
 			smethod_2306();
-			Class103.smethod_1001();
+			ClientCore.smethod_1001();
 		}
 		else if (bool_0 && !Class884.smethod_4135(true, array))
 		{
 			smethod_2306();
-			Class103.smethod_1001();
+			ClientCore.smethod_1001();
 		}
 		else if (P_0)
 		{
 			if (Class964.smethod_4587())
 			{
 				smethod_2306();
-				Class103.smethod_1001();
+				ClientCore.smethod_1001();
 			}
 			else
 			{
@@ -129,13 +129,13 @@ internal static class Class506
 		}
 	}
 
-	private static void smethod_2305()
+	internal static void smethod_2305()
 	{
 		lock (@object)
 		{
 			smethod_2306();
 			cancellationTokenSource = new CancellationTokenSource();
-			Class103.smethod_999(@double + Random.Shared.NextDouble() * Math.Max(0.0, double_0 - @double), cancellationTokenSource.Token).ContinueWith(delegate
+			ClientCore.smethod_999(@double + Random.Shared.NextDouble() * Math.Max(0.0, double_0 - @double), cancellationTokenSource.Token).ContinueWith(delegate
 			{
 				lock (@object)
 				{
@@ -149,7 +149,7 @@ internal static class Class506
 		}
 	}
 
-	private static void smethod_2306()
+	internal static void smethod_2306()
 	{
 		lock (@object)
 		{
@@ -162,18 +162,18 @@ internal static class Class506
 		}
 	}
 
-	private static void smethod_2307(bool P_0)
+	internal static void smethod_2307(bool P_0)
 	{
 		if (P_0)
 		{
 			smethod_2306();
-			Class103.smethod_1001();
+			ClientCore.smethod_1001();
 		}
 	}
 
 	internal static void smethod_2308()
 	{
 		Class509 @class = Class509.smethod_2309();
-		smethod_2301(Class975.smethod_4609(StringDecryptor.Decode_221()), @class.property_247.method_2637(), @class.property_247.method_2639(), @class.property_248.method_2651(), @class.property_248.method_2655());
+		smethod_2301(NotificationState.smethod_4609(StringDecryptor.Decode_221()), @class.property_247.method_2637(), @class.property_247.method_2639(), @class.property_248.method_2651(), @class.property_248.method_2655());
 	}
 }

@@ -17,7 +17,7 @@ internal static class Class283
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class284
+	internal sealed class Class284
 	{
 		public static readonly Class284 class284 = new Class284();
 
@@ -123,7 +123,7 @@ internal static class Class283
 	}
 
 	[CompilerGenerated]
-	private sealed class Class285
+	internal sealed class Class285
 	{
 		public bool @bool;
 
@@ -181,7 +181,7 @@ internal static class Class283
 	}
 
 	[CompilerGenerated]
-	private sealed class Class286
+	internal sealed class Class286
 	{
 		public bool @bool;
 
@@ -273,7 +273,7 @@ internal static class Class283
 	}
 
 	[CompilerGenerated]
-	private sealed class Class287
+	internal sealed class Class287
 	{
 		public bool @bool;
 
@@ -284,7 +284,7 @@ internal static class Class283
 	}
 
 	[CompilerGenerated]
-	private sealed class Class288
+	internal sealed class Class288
 	{
 		public bool @bool;
 
@@ -300,28 +300,28 @@ internal static class Class283
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Window? window;
+	internal static Window? window;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static nint? nullable_1;
+	internal static nint? nullable_1;
 
-	private static double? nullable_1_0;
+	internal static double? nullable_1_0;
 
-	private static double? nullable_1_1;
+	internal static double? nullable_1_1;
 
-	private static Action? action;
+	internal static Action? action;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
 	[CompilerGenerated]
-	private static Action<bool>? action_1;
+	internal static Action<bool>? action_1;
 
 	[SpecialName]
 	public static bool smethod_1514()
@@ -609,14 +609,14 @@ internal static class Class283
 		}, true);
 	}
 
-	private static bool smethod_1522()
+	internal static bool smethod_1522()
 	{
 		smethod_1523();
 		if (nint == IntPtr.Zero || window == null)
 		{
 			return true;
 		}
-		if (!Class937.smethod_4297(nint, out var @struct) || @struct.int_1 - @struct.@int < 20 || @struct.int_2 - @struct.int_0 < 20)
+		if (!ProcessManager.smethod_4297(nint, out var @struct) || @struct.int_1 - @struct.@int < 20 || @struct.int_2 - @struct.int_0 < 20)
 		{
 			return true;
 		}
@@ -638,15 +638,15 @@ internal static class Class283
 			(int, int) tuple = array[i];
 			int item = tuple.Item1;
 			int item2 = tuple.Item2;
-			nint num4 = Class937.smethod_4299(new Class937.Struct392
+			nint num4 = ProcessManager.smethod_4299(new ProcessManager.Struct392
 			{
 				@int = item,
 				int_0 = item2
 			});
-			nint num5 = ((num4 == IntPtr.Zero) ? IntPtr.Zero : Class937.smethod_4296(num4, 2u));
+			nint num5 = ((num4 == IntPtr.Zero) ? IntPtr.Zero : ProcessManager.smethod_4296(num4, 2u));
 			if (num5 != IntPtr.Zero && num5 != nint)
 			{
-				Class937.smethod_4300(num5, out var num6);
+				ProcessManager.smethod_4300(num5, out var num6);
 				if (num6 != processId)
 				{
 					num3++;
@@ -656,9 +656,9 @@ internal static class Class283
 		return num3 < 3;
 	}
 
-	private static void smethod_1523()
+	internal static void smethod_1523()
 	{
-		if (nint == IntPtr.Zero || !Class937.smethod_4305(nint))
+		if (nint == IntPtr.Zero || !ProcessManager.smethod_4305(nint))
 		{
 			if (window == null)
 			{
@@ -671,7 +671,7 @@ internal static class Class283
 		}
 	}
 
-	private static void smethod_1524(bool P_0)
+	internal static void smethod_1524(bool P_0)
 	{
 		if (nint == IntPtr.Zero)
 		{
@@ -679,14 +679,14 @@ internal static class Class283
 		}
 		try
 		{
-			Class937.smethod_4289(nint, P_0 ? Class937.nint : Class937.nint_0, 0, 0, 0, 0, 19u);
+			ProcessManager.smethod_4289(nint, P_0 ? ProcessManager.nint : ProcessManager.nint_0, 0, 0, 0, 0, 19u);
 		}
 		catch (Exception)
 		{
 		}
 	}
 
-	private static void smethod_1525()
+	internal static void smethod_1525()
 	{
 		if (nint == IntPtr.Zero)
 		{
@@ -714,26 +714,26 @@ internal static class Class283
 				}
 				window.ShowInTaskbar = false;
 			}
-			nint num = Class937.smethod_4286(nint, -20);
+			nint num = ProcessManager.smethod_4286(nint, -20);
 			nint valueOrDefault2 = nullable_1.GetValueOrDefault();
 			if (!nullable_1.HasValue)
 			{
-				valueOrDefault2 = num;
+				valueOrDefault2 = default!;
 				nullable_1 = valueOrDefault2;
 			}
 			long num2 = ((IntPtr)num).ToInt64();
 			num2 &= 0xFFFBFFFFu;
 			num2 |= 0x80;
-			Class937.smethod_4287(nint, -20, new IntPtr(num2));
+			ProcessManager.smethod_4287(nint, -20, new IntPtr(num2));
 			smethod_1527(nint);
-			Class937.smethod_4401(nint);
+			ProcessManager.smethod_4401(nint);
 		}
 		catch (Exception)
 		{
 		}
 	}
 
-	private static void smethod_1526()
+	internal static void smethod_1526()
 	{
 		if (nint == IntPtr.Zero)
 		{
@@ -748,19 +748,19 @@ internal static class Class283
 			}
 			if (App.IsDisguised)
 			{
-				long num = ((IntPtr)Class937.smethod_4286(nint, -20)).ToInt64();
+				long num = ((IntPtr)ProcessManager.smethod_4286(nint, -20)).ToInt64();
 				num |= 0x80;
 				num &= 0xFFFBFFFFu;
-				Class937.smethod_4287(nint, -20, new IntPtr(num));
+				ProcessManager.smethod_4287(nint, -20, new IntPtr(num));
 				nullable_1 = null;
 				smethod_1527(nint);
-				Class937.smethod_4401(nint);
+				ProcessManager.smethod_4401(nint);
 				return;
 			}
-			long num2 = ((IntPtr)Class937.smethod_4286(nint, -20)).ToInt64();
+			long num2 = ((IntPtr)ProcessManager.smethod_4286(nint, -20)).ToInt64();
 			num2 |= 0x40000;
 			num2 &= 0xFFFFFF7Fu;
-			Class937.smethod_4287(nint, -20, new IntPtr(num2));
+			ProcessManager.smethod_4287(nint, -20, new IntPtr(num2));
 			nullable_1 = null;
 			if (window == null)
 			{
@@ -777,9 +777,9 @@ internal static class Class283
 		}
 	}
 
-	private static void smethod_1527(nint P_0)
+	internal static void smethod_1527(nint P_0)
 	{
-		Class937.smethod_4289(P_0, IntPtr.Zero, 0, 0, 0, 0, 55u);
+		ProcessManager.smethod_4289(P_0, IntPtr.Zero, 0, 0, 0, 0, 55u);
 	}
 
 	[SpecialName]
@@ -822,7 +822,7 @@ internal static class Class283
 	}
 
 	[SpecialName]
-	private static void smethod_1531(bool P_0)
+	internal static void smethod_1531(bool P_0)
 	{
 		bool flag = false;
 		lock (@object)
@@ -844,17 +844,17 @@ internal static class Class283
 
 	public static bool smethod_1532(nint P_0, bool P_1)
 	{
-		if (P_0 == IntPtr.Zero || !Class937.smethod_4305(P_0))
+		if (P_0 == IntPtr.Zero || !ProcessManager.smethod_4305(P_0))
 		{
 			return true;
 		}
 		try
 		{
-			if (((int)((IntPtr)Class937.smethod_4286(P_0, -16)).ToInt64() & 0x40000000) != 0)
+			if (((int)((IntPtr)ProcessManager.smethod_4286(P_0, -16)).ToInt64() & 0x40000000) != 0)
 			{
 				return true;
 			}
-			bool flag = Class937.smethod_4288(P_0, P_1 ? 17u : 0u);
+			bool flag = ProcessManager.smethod_4288(P_0, P_1 ? 17u : 0u);
 			if (!flag && P_1)
 			{
 				if (Marshal.GetLastWin32Error() != 87)
@@ -893,7 +893,7 @@ internal static class Class283
 		});
 	}
 
-	private static void smethod_1534(uint P_0)
+	internal static void smethod_1534(uint P_0)
 	{
 		if (nint != IntPtr.Zero)
 		{
@@ -901,7 +901,7 @@ internal static class Class283
 		}
 	}
 
-	private static void smethod_1535(Action P_0, bool P_1 = false)
+	internal static void smethod_1535(Action P_0, bool P_1 = false)
 	{
 		Dispatcher dispatcher = window?.Dispatcher ?? Application.Current?.Dispatcher;
 		if (dispatcher != null && !dispatcher.HasShutdownStarted && !dispatcher.HasShutdownFinished)

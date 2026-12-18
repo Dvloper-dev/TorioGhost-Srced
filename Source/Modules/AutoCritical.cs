@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class AutoCritical : Class959
+internal sealed class AutoCritical : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoCritical class426 = new AutoCritical();
+	internal static readonly AutoCritical class426 = new AutoCritical();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -17,7 +17,7 @@ public class Class2
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class3
+	internal sealed class Class3
 	{
 		public static readonly Class3 class3 = new Class3();
 
@@ -36,7 +36,7 @@ public class Class2
 		}
 	}
 
-	private static readonly HttpClient httpClient = new HttpClient
+	internal static readonly HttpClient httpClient = new HttpClient
 	{
 		DefaultRequestHeaders = { 
 		{
@@ -45,9 +45,9 @@ public class Class2
 		} }
 	};
 
-	private static readonly TimeSpan timeSpan = TimeSpan.FromSeconds(4L);
+	internal static readonly TimeSpan timeSpan = TimeSpan.FromSeconds(4L);
 
-	private const string @string = "Offline";
+	internal const string @string = "Offline";
 
 	public async Task<(bool HasUpdate, string? DownloadUrl, string? LatestVersion, string? Skipped)> method_0()
 	{

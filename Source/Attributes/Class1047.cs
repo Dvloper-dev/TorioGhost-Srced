@@ -5,15 +5,14 @@ using ns4;
 namespace ns18;
 
 [AttributeUsage(AttributeTargets.Property)]
-internal sealed class Class1047 : Class1037
+internal sealed class SettingSlots : SettingAttributeBase
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
-	public Class1047(string P_0, string P_1, string P_2, [CallerLineNumber] int line = 0)
+	public SettingSlots(string P_0, string P_1, string P_2, [CallerLineNumber] int line = 0)
 	{
 		@string = P_1;
-		base._002Ector(P_0, P_2, line);
 	}
 
 	[SpecialName]

@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns7;
 
-[Class1036("media_overlay")]
-internal sealed class Class302 : Class1029
+[SettingCategoryAttribute("media_overlay")]
+internal sealed class Class302 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class302 class302 = new Class302();
+	internal static readonly Class302 class302 = new Class302();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private double @double = 24.0;
+	internal double @double = 24.0;
 
-	[Class1038("rotate_background", "Rotate Background", 498)]
+	[SettingEnum("rotate_background", "Rotate Background", 498)]
 	public bool property_82
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class302 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("corner_radius", "Corner Radius", 0.0, 68.0, 502, Unit = " px")]
+	[SettingRange("corner_radius", "Corner Radius", 0.0, 68.0, 502, Unit = " px")]
 	public double property_83
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class302 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 

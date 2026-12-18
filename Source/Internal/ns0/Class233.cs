@@ -14,13 +14,13 @@ namespace ns0;
 internal static class Class233
 {
 	[CompilerGenerated]
-	private static class Class234
+	internal static class Class234
 	{
 		public static Func<int> func_1;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class235
+	internal sealed class Class235
 	{
 		public CancellationToken cancellationToken;
 
@@ -43,31 +43,31 @@ internal static class Class233
 		(StringDecryptor.Decode_749(), StringDecryptor.Decode_740(), false)
 	};
 
-	private const int @int = 0;
+	internal const int @int = 0;
 
-	private const long @long = 2000L;
+	internal const long @long = 2000L;
 
-	private const long long_0 = 1500L;
+	internal const long long_0 = 1500L;
 
-	private const int int_0 = 176;
+	internal const int int_0 = 176;
 
-	private const int int_1 = 114;
+	internal const int int_1 = 114;
 
-	private const int int_2 = 18;
+	internal const int int_2 = 18;
 
-	private const int int_3 = 8;
+	internal const int int_3 = 8;
 
-	private const int int_4 = 18;
+	internal const int int_4 = 18;
 
-	private const int int_5 = 1000;
+	internal const int int_5 = 1000;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static HashSet<string> hashSet_1 = new HashSet<string>
+	internal static HashSet<string> hashSet_1 = new HashSet<string>
 	{
 		StringDecryptor.Decode_725(),
 		StringDecryptor.Decode_720(),
@@ -78,17 +78,17 @@ internal static class Class233
 		StringDecryptor.Decode_739()
 	};
 
-	private static (int Min, int Max) valueTuple_2 = (Min: 60, Max: 120);
+	internal static (int Min, int Max) valueTuple_2 = (Min: 60, Max: 120);
 
-	private static int int_6 = 150;
+	internal static int int_6 = 150;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static readonly Random random = new Random();
+	internal static readonly Random random = new Random();
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static readonly string[] array_0 = new string[25]
+	internal static readonly string[] array_0 = new string[25]
 	{
 		StringDecryptor.Decode_519(),
 		StringDecryptor.Decode_750(),
@@ -117,7 +117,7 @@ internal static class Class233
 		StringDecryptor.Decode_542()
 	};
 
-	private static readonly string[] array_1 = new string[12]
+	internal static readonly string[] array_1 = new string[12]
 	{
 		StringDecryptor.Decode_586(),
 		StringDecryptor.Decode_757(),
@@ -177,7 +177,7 @@ internal static class Class233
 			@bool = true;
 			Class913.smethod_4218(ref cancellationTokenSource);
 		}
-		Class896.sproperty_11.method_2219();
+		ThreadWorker.sproperty_11.method_2219();
 		CancellationToken cancellationToken = cancellationTokenSource.Token;
 		Task.Run(() => smethod_1335(cancellationToken), cancellationToken);
 	}
@@ -196,7 +196,7 @@ internal static class Class233
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_718(), 93, StringDecryptor.Decode_569());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_718(), 93, StringDecryptor.Decode_569());
 				}
 				cancellationTokenSource = null;
 			}
@@ -208,7 +208,7 @@ internal static class Class233
 		smethod_1332();
 	}
 
-	private static int smethod_1334()
+	internal static int smethod_1334()
 	{
 		lock (@object)
 		{
@@ -216,7 +216,7 @@ internal static class Class233
 		}
 	}
 
-	private static async Task smethod_1335(CancellationToken P_0)
+	internal static async Task smethod_1335(CancellationToken P_0)
 	{
 		bool flag = false;
 		long num = 0L;
@@ -228,13 +228,13 @@ internal static class Class233
 			{
 				await Task.Delay(20, P_0).ConfigureAwait(continueOnCapturedContext: false);
 				long tickCount = Environment.TickCount64;
-				bool flag2 = Class896.sproperty_11.method_2210();
+				bool flag2 = ThreadWorker.sproperty_11.method_2210();
 				if (flag2 && !flag)
 				{
 					num = tickCount;
 				}
 				flag = flag2;
-				if (!flag2 || tickCount < num3 || Class857.smethod_4024() || !Class900.sproperty_12.method_2244() || Class905.sproperty_14.method_2281() != 1)
+				if (!flag2 || tickCount < num3 || MathUtility.smethod_4024() || !WindowManager.sproperty_12.method_2244() || DisposableResource.sproperty_14.method_2281() != 1)
 				{
 					continue;
 				}
@@ -275,11 +275,11 @@ internal static class Class233
 				}
 				else
 				{
-					if (Class857.smethod_4027())
+					if (MathUtility.smethod_4027())
 					{
 						continue;
 					}
-					if (!Class857.smethod_4050())
+					if (!MathUtility.smethod_4050())
 					{
 						if (!bool_1)
 						{
@@ -290,7 +290,7 @@ internal static class Class233
 						continue;
 					}
 					bool_1 = false;
-					if (await Class857.semaphoreSlim.WaitAsync(0, P_0).ConfigureAwait(continueOnCapturedContext: false))
+					if (await MathUtility.semaphoreSlim.WaitAsync(0, P_0).ConfigureAwait(continueOnCapturedContext: false))
 					{
 						try
 						{
@@ -298,7 +298,7 @@ internal static class Class233
 						}
 						finally
 						{
-							Class857.semaphoreSlim.Release();
+							MathUtility.semaphoreSlim.Release();
 						}
 						num2 = num4;
 					}
@@ -315,7 +315,7 @@ internal static class Class233
 		}
 	}
 
-	private static async Task<int> smethod_1336(Class81.Class82 P_0, int P_1, CancellationToken P_2)
+	internal static async Task<int> smethod_1336(Class81.Class82 P_0, int P_1, CancellationToken P_2)
 	{
 		HashSet<string> hashSet;
 		bool flag;
@@ -324,7 +324,7 @@ internal static class Class233
 			hashSet = hashSet_1;
 			flag = bool_0;
 		}
-		Struct77[] array = Class103.smethod_602();
+		Struct77[] array = ClientCore.smethod_602();
 		int num = 0;
 		if (array != null)
 		{
@@ -361,41 +361,41 @@ internal static class Class233
 				num--;
 			}
 		}
-		Class937.smethod_4326(out var struct3);
+		ProcessManager.smethod_4326(out var struct3);
 		try
 		{
 			if (list.Count > 0)
 			{
-				await Class857.smethod_4041(list, Class857.Enum42.enum42, smethod_1334, smethod_1334(), P_2).ConfigureAwait(continueOnCapturedContext: false);
+				await MathUtility.smethod_4041(list, MathUtility.Enum42.enum42, smethod_1334, smethod_1334(), P_2).ConfigureAwait(continueOnCapturedContext: false);
 			}
 		}
 		finally
 		{
-			if (Class896.sproperty_11.method_2210())
+			if (ThreadWorker.sproperty_11.method_2210())
 			{
 				if (!flag)
 				{
-					await Class857.smethod_4043(struct3.@int, struct3.int_0, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
+					await MathUtility.smethod_4043(struct3.@int, struct3.int_0, CancellationToken.None).ConfigureAwait(continueOnCapturedContext: false);
 				}
 				else
 				{
 					await Task.Delay(smethod_1334(), P_2).ConfigureAwait(continueOnCapturedContext: false);
-					await Class857.smethod_4036().ConfigureAwait(continueOnCapturedContext: false);
+					await MathUtility.smethod_4036().ConfigureAwait(continueOnCapturedContext: false);
 				}
 			}
 		}
 		return list.Count;
 	}
 
-	private static bool smethod_1337(int P_0, int P_1, out int P_2, out int P_3)
+	internal static bool smethod_1337(int P_0, int P_1, out int P_2, out int P_3)
 	{
 		P_2 = (P_3 = 0);
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 100 || tuple.Value.Item4 < 100)
 		{
 			return false;
 		}
-		double num = Class857.smethod_4049(tuple.Value.Item3, tuple.Value.Item4);
+		double num = MathUtility.smethod_4049(tuple.Value.Item3, tuple.Value.Item4);
 		int num2 = 114 + P_1 * 18;
 		double num3 = (Math.Ceiling((double)tuple.Value.Item3 / num) - 176.0) / 2.0;
 		double num4 = (Math.Ceiling((double)tuple.Value.Item4 / num) - (double)num2) / 2.0;
@@ -461,7 +461,7 @@ internal static class Class233
 		{
 			return StringDecryptor.Decode_739();
 		}
-		if (Class103.smethod_342(P_0))
+		if (ClientCore.smethod_342(P_0))
 		{
 			return StringDecryptor.Decode_202();
 		}
@@ -470,6 +470,6 @@ internal static class Class233
 
 	internal static void smethod_1339()
 	{
-		smethod_1330(Class975.smethod_4609(StringDecryptor.Decode_741()));
+		smethod_1330(NotificationState.smethod_4609(StringDecryptor.Decode_741()));
 	}
 }

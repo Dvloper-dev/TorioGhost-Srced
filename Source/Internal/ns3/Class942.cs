@@ -5,21 +5,21 @@ namespace ns3;
 
 public class Class942 : IDisposable
 {
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private Task? task;
+	internal Task? task;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private volatile bool bool_0;
+	internal volatile bool bool_0;
 
-	private double @double;
+	internal double @double;
 
-	private double double_0 = 1.0;
+	internal double double_0 = 1.0;
 
-	private int @int = 500;
+	internal int @int = 500;
 
-	private Action<double>? action_1;
+	internal Action<double>? action_1;
 
 	public void method_2325(double P_0, double P_1, int P_2, Action<double> P_3)
 	{
@@ -43,7 +43,7 @@ public class Class942 : IDisposable
 		}
 	}
 
-	private void method_2327()
+	internal void method_2327()
 	{
 		bool_0 = false;
 		action_1 = null;
@@ -59,7 +59,7 @@ public class Class942 : IDisposable
 		}
 	}
 
-	private async Task method_2329()
+	internal async Task method_2329()
 	{
 		try
 		{

@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class Refill : Class959
+internal sealed class Refill : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Refill class490 = new Refill();
+	internal static readonly Refill class490 = new Refill();
 
 	[SpecialName]
 	[CompilerGenerated]

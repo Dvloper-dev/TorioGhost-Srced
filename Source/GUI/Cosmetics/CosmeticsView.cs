@@ -22,17 +22,17 @@ namespace TorioClient.GUI.Cosmetics;
 
 internal sealed class CosmeticsView : UserControl
 {
-	private sealed class Card
+	internal sealed class Card
 	{
-		public required CosmeticDef Def;
+		public CosmeticDef Def;
 
-		public required Border Root;
+		public Border Root;
 
-		public required WriteableBitmap Bitmap;
+		public WriteableBitmap Bitmap;
 
-		public required Image Star;
+		public Image Star;
 
-		public required Border Inner;
+		public Border Inner;
 
 		public bool Hover;
 
@@ -41,56 +41,56 @@ internal sealed class CosmeticsView : UserControl
 		public bool Rendered;
 	}
 
-	private const int Oversample = 1;
+	internal const int Oversample = 1;
 
-	private readonly bool _compact;
+	internal bool _compact;
 
-	private readonly double _cardPreviewW;
+	internal double _cardPreviewW;
 
-	private readonly double _cardPreviewH;
+	internal double _cardPreviewH;
 
-	private readonly List<Card> _cards = new List<Card>();
+	internal List<Card> _cards = new List<Card>();
 
-	private List<Card> _order = new List<Card>();
+	internal List<Card> _order = new List<Card>();
 
-	private readonly TextBox _search = new TextBox();
+	internal TextBox _search = new TextBox();
 
-	private readonly WrapPanel _categoryBar = new WrapPanel();
+	internal WrapPanel _categoryBar = new WrapPanel();
 
-	private readonly UniformGrid _grid = new UniformGrid
+	internal UniformGrid _grid = new UniformGrid
 	{
 		Columns = 3,
 		VerticalAlignment = VerticalAlignment.Top
 	};
 
-	private readonly ScrollViewer _scroll = new ScrollViewer();
+	internal ScrollViewer _scroll = new ScrollViewer();
 
-	private readonly DispatcherTimer _timer;
+	internal DispatcherTimer _timer;
 
-	private string _category = StringDecryptor.Decode_2643();
+	internal string _category = StringDecryptor.Decode_2643();
 
-	private CosmeticDef? _selected;
+	internal CosmeticDef? _selected;
 
-	private bool _built;
+	internal bool _built;
 
-	private int _tick;
+	internal int _tick;
 
-	private readonly ColumnDefinition _panelColumn = new ColumnDefinition
+	internal ColumnDefinition _panelColumn = new ColumnDefinition
 	{
 		Width = new GridLength(0.0)
 	};
 
-	private Border? _panel;
+	internal Border? _panel;
 
-	private Func<bool>? _prewarmWhile;
+	internal Func<bool>? _prewarmWhile;
 
-	private static readonly Brush HoverFill = Frozen(new SolidColorBrush(Color.FromArgb(22, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
+	internal static readonly Brush HoverFill = Frozen(new SolidColorBrush(Color.FromArgb(22, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
 
-	private static readonly Brush SelectedFill = Frozen(new SolidColorBrush(Color.FromArgb(38, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
+	internal static readonly Brush SelectedFill = Frozen(new SolidColorBrush(Color.FromArgb(38, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
 
-	private static readonly Brush SelectedEdge = Frozen(new SolidColorBrush(Color.FromArgb(153, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
+	internal static readonly Brush SelectedEdge = Frozen(new SolidColorBrush(Color.FromArgb(153, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
 
-	private readonly Border _streamChip = new Border
+	internal Border _streamChip = new Border
 	{
 		Height = 30.0,
 		CornerRadius = new CornerRadius(8.0),
@@ -98,65 +98,65 @@ internal sealed class CosmeticsView : UserControl
 		Cursor = Cursors.Hand
 	};
 
-	private WriteableBitmap? _bigBitmap;
+	internal WriteableBitmap? _bigBitmap;
 
-	private readonly List<Struct316> _bigTris = new List<Struct316>(8192);
+	internal List<Struct316> _bigTris = new List<Struct316>(8192);
 
-	private readonly List<Struct294> _bigPolys = new List<Struct294>(8192);
+	internal List<Struct294> _bigPolys = new List<Struct294>(8192);
 
-	private readonly Stopwatch _bigClock = Stopwatch.StartNew();
+	internal Stopwatch _bigClock = Stopwatch.StartNew();
 
-	private double? _userAngle;
+	internal double? _userAngle;
 
-	private double _spin;
+	internal double _spin;
 
-	private bool _dragging;
+	internal bool _dragging;
 
-	private double _dragX;
+	internal double _dragX;
 
-	private double _lastRenderT;
+	internal double _lastRenderT;
 
-	private double _lastMoveT;
+	internal double _lastMoveT;
 
-	private const double DragRadPerPx = 0.012;
+	internal const double DragRadPerPx = 0.012;
 
-	private readonly List<Struct316> _cardTris = new List<Struct316>(4096);
+	internal List<Struct316> _cardTris = new List<Struct316>(4096);
 
-	private readonly List<Struct294> _cardPolys = new List<Struct294>(4096);
+	internal List<Struct294> _cardPolys = new List<Struct294>(4096);
 
-	private const double StillTime = 1.3;
+	internal const double StillTime = 1.3;
 
-	private readonly Border _info = new Border
+	internal Border _info = new Border
 	{
 		Padding = new Thickness(6.0, 6.0, 6.0, 10.0)
 	};
 
-	private readonly TextBlock _infoName = new TextBlock();
+	internal TextBlock _infoName = new TextBlock();
 
-	private readonly TextBlock _infoCategory = new TextBlock();
+	internal TextBlock _infoCategory = new TextBlock();
 
-	private readonly StackPanel _infoColor = new StackPanel();
+	internal StackPanel _infoColor = new StackPanel();
 
-	private readonly ContentControl _infoSettings = new ContentControl
+	internal ContentControl _infoSettings = new ContentControl
 	{
 		Focusable = false
 	};
 
-	private readonly ScrollViewer _rightScroll = new ScrollViewer();
+	internal ScrollViewer _rightScroll = new ScrollViewer();
 
-	private readonly Border _wearButton = new Border();
+	internal Border _wearButton = new Border();
 
-	private readonly TextBlock _optionsHeader = new TextBlock();
+	internal TextBlock _optionsHeader = new TextBlock();
 
-	private static readonly ImageSource StarFilled = LoadImage(StringDecryptor.Decode_2657());
+	internal static readonly ImageSource StarFilled = LoadImage(StringDecryptor.Decode_2657());
 
-	private static readonly ImageSource StarOutline = LoadImage(StringDecryptor.Decode_2658());
+	internal static readonly ImageSource StarOutline = LoadImage(StringDecryptor.Decode_2658());
 
-	private double PanelWidth => _compact ? 260 : 215;
+	internal double PanelWidth => _compact ? 260 : 215;
 
-	private double BigPreviewH => _compact ? 225 : 185;
+	internal double BigPreviewH => _compact ? 225 : 185;
 
-	private double Fs
+	internal double Fs
 	{
 		get
 		{
@@ -205,7 +205,7 @@ internal sealed class CosmeticsView : UserControl
 		};
 	}
 
-	private void OnServiceChanged()
+	internal void OnServiceChanged()
 	{
 		base.Dispatcher.BeginInvoke((Action)delegate
 		{
@@ -213,7 +213,7 @@ internal sealed class CosmeticsView : UserControl
 		});
 	}
 
-	private void OnLooksChanged()
+	internal void OnLooksChanged()
 	{
 		base.Dispatcher.BeginInvoke((Action)delegate
 		{
@@ -258,7 +258,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void PrewarmNext()
+	internal void PrewarmNext()
 	{
 		Func<bool>? prewarmWhile = _prewarmWhile;
 		if (prewarmWhile == null || !prewarmWhile())
@@ -284,7 +284,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void Build()
+	internal void Build()
 	{
 		_built = true;
 		double fs = Fs;
@@ -458,7 +458,7 @@ internal sealed class CosmeticsView : UserControl
 				Refresh();
 			}
 		});
-		Class885.smethod_4162(_optionsHeader, StringDecryptor.Decode_2649());
+		VectorHelper.smethod_4162(_optionsHeader, StringDecryptor.Decode_2649());
 		_optionsHeader.FontSize = fs - 2.0;
 		_optionsHeader.FontWeight = FontWeights.SemiBold;
 		_optionsHeader.Margin = new Thickness(0.0, 12.0, 0.0, 0.0);
@@ -480,7 +480,7 @@ internal sealed class CosmeticsView : UserControl
 		base.Content = grid;
 	}
 
-	private Card MakeCard(CosmeticDef def, double dpi, double fs)
+	internal Card MakeCard(CosmeticDef def, double dpi, double fs)
 	{
 		WriteableBitmap writeableBitmap = new WriteableBitmap((int)(_cardPreviewW * dpi * 1.0), (int)(_cardPreviewH * dpi * 1.0), 96.0 * dpi * 1.0, 96.0 * dpi * 1.0, PixelFormats.Pbgra32, null);
 		Image image = new Image
@@ -586,7 +586,7 @@ internal sealed class CosmeticsView : UserControl
 		return card;
 	}
 
-	private void Refresh(bool full = false)
+	internal void Refresh(bool full = false)
 	{
 		if (!_built)
 		{
@@ -615,7 +615,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void StyleCard(Card c, bool? worn)
+	internal void StyleCard(Card c, bool? worn)
 	{
 		if (worn.HasValue)
 		{
@@ -634,7 +634,7 @@ internal sealed class CosmeticsView : UserControl
 		c.Inner.Background = (flag ? SelectedFill : (c.Hover ? HoverFill : Brushes.Transparent));
 	}
 
-	private void RefreshWearButton()
+	internal void RefreshWearButton()
 	{
 		if (_wearButton.Child is TextBlock textBlock)
 		{
@@ -656,7 +656,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void SortCards()
+	internal void SortCards()
 	{
 		HashSet<CosmeticDef> worn = new HashSet<CosmeticDef>(CosmeticsService.Equipped());
 		_order = (from c in _cards
@@ -665,7 +665,7 @@ internal sealed class CosmeticsView : UserControl
 		ApplyFilter();
 	}
 
-	private void RefreshChips()
+	internal void RefreshChips()
 	{
 		foreach (object child in _categoryBar.Children)
 		{
@@ -686,7 +686,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void RefreshStreamChip()
+	internal void RefreshStreamChip()
 	{
 		bool showOnStream = CosmeticsService.ShowOnStream;
 		_streamChip.SetResourceReference(Border.BackgroundProperty, showOnStream ? StringDecryptor.Decode_856() : StringDecryptor.Decode_855());
@@ -704,7 +704,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private static void SetChipBorder(Border chip, bool selected)
+	internal static void SetChipBorder(Border chip, bool selected)
 	{
 		if (selected)
 		{
@@ -716,7 +716,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private static void Clickable(FrameworkElement element, Action onClick)
+	internal static void Clickable(FrameworkElement element, Action onClick)
 	{
 		element.MouseLeftButtonDown += delegate(object _, MouseButtonEventArgs e)
 		{
@@ -729,7 +729,7 @@ internal sealed class CosmeticsView : UserControl
 		};
 	}
 
-	private void ApplyFilter()
+	internal void ApplyFilter()
 	{
 		if (!_built)
 		{
@@ -749,7 +749,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void OnTick()
+	internal void OnTick()
 	{
 		if (base.IsVisible && _built)
 		{
@@ -762,7 +762,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void HookPreviewDrag(FrameworkElement frame)
+	internal void HookPreviewDrag(FrameworkElement frame)
 	{
 		frame.Cursor = Cursors.SizeWE;
 		frame.ToolTip = StringDecryptor.Decode_2652();
@@ -836,7 +836,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void RenderBig()
+	internal void RenderBig()
 	{
 		if (_bigBitmap == null)
 		{
@@ -869,7 +869,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private bool OnScreen(Card c)
+	internal bool OnScreen(Card c)
 	{
 		if (c.Root.Visibility != Visibility.Visible || !c.Root.IsVisible)
 		{
@@ -886,7 +886,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void RenderCardStill(Card c)
+	internal void RenderCardStill(Card c)
 	{
 		try
 		{
@@ -899,7 +899,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void RenderAll(bool force)
+	internal void RenderAll(bool force)
 	{
 		int num = (force ? int.MaxValue : 3);
 		foreach (Card card in _cards)
@@ -919,7 +919,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private static double StillAngle(CosmeticDef d)
+	internal static double StillAngle(CosmeticDef d)
 	{
 		if (d.Id == StringDecryptor.Decode_1409())
 		{
@@ -929,7 +929,7 @@ internal sealed class CosmeticsView : UserControl
 		return (!(category == StringDecryptor.Decode_2635()) && !(category == StringDecryptor.Decode_2033())) ? ((!(category == StringDecryptor.Decode_2624())) ? 2.541592653589793 : Math.PI) : 0.6;
 	}
 
-	private static bool HasOptions(CosmeticDef d)
+	internal static bool HasOptions(CosmeticDef d)
 	{
 		if (d.Settings == null && !d.HasSide && !d.HasRainbow && !d.Colorable)
 		{
@@ -938,7 +938,7 @@ internal sealed class CosmeticsView : UserControl
 		return true;
 	}
 
-	private void ShowInfo(CosmeticDef? def)
+	internal void ShowInfo(CosmeticDef? def)
 	{
 		if (_selected != def)
 		{
@@ -1025,7 +1025,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void AddModuleSettings(Class1029 settings)
+	internal void AddModuleSettings(SettingBase settings)
 	{
 		FrameworkElement frameworkElement = CosmeticsService.Host?.StyleSource;
 		if (frameworkElement != null)
@@ -1046,7 +1046,7 @@ internal sealed class CosmeticsView : UserControl
 		}
 	}
 
-	private void AddVariantChips(CosmeticDef def)
+	internal void AddVariantChips(CosmeticDef def)
 	{
 		double fs = Fs;
 		WrapPanel wrapPanel = new WrapPanel
@@ -1094,7 +1094,7 @@ internal sealed class CosmeticsView : UserControl
 		_infoColor.Children.Add(wrapPanel);
 	}
 
-	private void AddSideToggle(CosmeticDef def)
+	internal void AddSideToggle(CosmeticDef def)
 	{
 		double fs = Fs;
 		StackPanel stackPanel = new StackPanel
@@ -1141,7 +1141,7 @@ internal sealed class CosmeticsView : UserControl
 		_infoColor.Children.Add(stackPanel);
 	}
 
-	private void AddRainbowToggle(CosmeticDef def)
+	internal void AddRainbowToggle(CosmeticDef def)
 	{
 		double fs = Fs;
 		StackPanel stackPanel = new StackPanel
@@ -1189,32 +1189,32 @@ internal sealed class CosmeticsView : UserControl
 		_infoColor.Children.Add(stackPanel);
 	}
 
-	private void UpdateInfoName()
+	internal void UpdateInfoName()
 	{
 		CosmeticDef selected = _selected;
 		_infoName.Text = selected?.Name ?? StringDecryptor.Decode_0();
 		_infoCategory.Text = selected?.Category.ToUpperInvariant() ?? StringDecryptor.Decode_0();
 	}
 
-	private static Brush Frozen(Brush b)
+	internal static Brush Frozen(Brush b)
 	{
 		b.Freeze();
 		return b;
 	}
 
-	private static ImageSource LoadImage(string name)
+	internal static ImageSource LoadImage(string name)
 	{
 		BitmapImage bitmapImage = new BitmapImage(new Uri(StringDecryptor.Decode_2494() + name, UriKind.Absolute));
 		bitmapImage.Freeze();
 		return bitmapImage;
 	}
 
-	private static Brush PreviewBackground()
+	internal static Brush PreviewBackground()
 	{
 		return Frozen(new SolidColorBrush(Color.FromArgb(140, 0, 0, 0)));
 	}
 
-	private static FrameworkElement Placeholder(TextBox box, string hint, double fs)
+	internal static FrameworkElement Placeholder(TextBox box, string hint, double fs)
 	{
 		box.Background = Brushes.Transparent;
 		box.BorderThickness = new Thickness(0.0);

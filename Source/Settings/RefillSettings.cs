@@ -5,25 +5,25 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("refill")]
-internal sealed class Class498 : Class1029
+[SettingCategoryAttribute("refill")]
+internal sealed class Class498 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class498 class498 = new Class498();
+	internal static readonly Class498 class498 = new Class498();
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(15.0, 30.0);
+	internal Struct444 struct444 = new Struct444(15.0, 30.0);
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1041("mode", "Mode", new string[] { "Potion", "Soup" }, 348)]
+	[SettingChoice("mode", "Mode", new string[] { "Potion", "Soup" }, 348)]
 	public int property_234
 	{
 		[CompilerGenerated]
@@ -34,11 +34,11 @@ internal sealed class Class498 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1045("delay_min", "delay_max", "Click Delay", 5.0, 150.0, 351, Unit = " ms")]
+	[SettingRange3("delay_min", "delay_max", "Click Delay", 5.0, 150.0, 351, Unit = " ms")]
 	public Struct444 property_235
 	{
 		[CompilerGenerated]
@@ -49,11 +49,11 @@ internal sealed class Class498 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1038("inventory_only", "Inventory Only", 354)]
+	[SettingEnum("inventory_only", "Inventory Only", 354)]
 	public bool property_236
 	{
 		[CompilerGenerated]
@@ -64,12 +64,12 @@ internal sealed class Class498 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("drop_bowls", "Drop Bowls", 358)]
-	[Class1050("mode", new object[] { 1 })]
+	[SettingEnum("drop_bowls", "Drop Bowls", 358)]
+	[SettingValues("mode", new object[] { 1 })]
 	public bool property_237
 	{
 		[CompilerGenerated]
@@ -80,7 +80,7 @@ internal sealed class Class498 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

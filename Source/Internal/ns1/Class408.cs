@@ -47,7 +47,7 @@ internal static class Class408
 		};
 	}
 
-	private static double smethod_1942(double P_0)
+	internal static double smethod_1942(double P_0)
 	{
 		double num = Math.Max(0.0, Math.Min(2.0, P_0));
 		double num2 = smethod_1943(0.32);
@@ -60,7 +60,7 @@ internal static class Class408
 		return Math.Max(0.01, Math.Min(256.0, num4));
 	}
 
-	private static double smethod_1943(double P_0)
+	internal static double smethod_1943(double P_0)
 	{
 		double num = P_0 * 0.6 + 0.2;
 		return num * num * num * 8.0;
@@ -69,7 +69,7 @@ internal static class Class408
 	public static (double Cx, double Cy) smethod_1944(double P_0, double P_1, double P_2, double P_3, int P_4, int P_5, double P_6, Class407 sp)
 	{
 		double num = Math.Max(1.0, P_6 / 80.0);
-		double num2 = Class936.smethod_4267(Math.Atan2(0.0 - P_0, P_1));
+		double num2 = AimCalculator.smethod_4267(Math.Atan2(0.0 - P_0, P_1));
 		if (num2 < 0.0)
 		{
 			num2 += 360.0;

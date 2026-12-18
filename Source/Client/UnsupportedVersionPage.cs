@@ -17,10 +17,10 @@ namespace TorioClient;
 public class UnsupportedVersionPage : UserControl, IComponentConnector
 {
 	[CompilerGenerated]
-	private Action? action;
+	internal Action? action;
 
 	[CompilerGenerated]
-	private Action? action_0;
+	internal Action? action_0;
 
 	internal Border border;
 
@@ -32,7 +32,7 @@ public class UnsupportedVersionPage : UserControl, IComponentConnector
 
 	internal Button button_0;
 
-	private bool @bool;
+	internal bool @bool;
 
 	public event Action? OnRetryRequested
 	{
@@ -100,7 +100,7 @@ public class UnsupportedVersionPage : UserControl, IComponentConnector
 		textBlock_0.Text = string.Join(StringDecryptor.Decode_248(), Class16.array_4);
 	}
 
-	private void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
+	internal void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		if (e.NewSize.Width > 0.0 && e.NewSize.Height > 0.0)
 		{
@@ -112,25 +112,25 @@ public class UnsupportedVersionPage : UserControl, IComponentConnector
 	{
 		if (!string.IsNullOrEmpty(installedVersion))
 		{
-			textBlock.Text = string.Format(Class885.smethod_4148(StringDecryptor.Decode_375()), installedVersion);
+			textBlock.Text = string.Format(VectorHelper.smethod_4148(StringDecryptor.Decode_375()), installedVersion);
 		}
 		else
 		{
-			textBlock.Text = Class885.smethod_4148(StringDecryptor.Decode_376());
+			textBlock.Text = VectorHelper.smethod_4148(StringDecryptor.Decode_376());
 		}
 	}
 
-	private void RetryButton_Click(object sender, RoutedEventArgs e)
+	internal void RetryButton_Click(object sender, RoutedEventArgs e)
 	{
 		action?.Invoke();
 	}
 
-	private void SwitchVersionButton_Click(object sender, RoutedEventArgs e)
+	internal void SwitchVersionButton_Click(object sender, RoutedEventArgs e)
 	{
 		action_0?.Invoke();
 	}
 
-	private void CloseButton_Click(object sender, RoutedEventArgs e)
+	internal void CloseButton_Click(object sender, RoutedEventArgs e)
 	{
 		Application.Current.MainWindow?.Close();
 	}

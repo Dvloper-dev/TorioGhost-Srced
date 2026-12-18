@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class HitParticles : Class959
+internal sealed class HitParticles : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly HitParticles class746 = new HitParticles();
+	internal static readonly HitParticles class746 = new HitParticles();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class Emote : Class959
+internal sealed class Emote : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Emote class702 = new Emote();
+	internal static readonly Emote class702 = new Emote();
 
 	[SpecialName]
 	[CompilerGenerated]

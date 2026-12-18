@@ -7,25 +7,25 @@ using ns4;
 
 namespace ns7;
 
-[Class1036("cheststealer")]
-internal sealed class Class236 : Class1029
+[SettingCategoryAttribute("cheststealer")]
+internal sealed class Class236 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class236 class236 = new Class236();
+	internal static readonly Class236 class236 = new Class236();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3440();
+	internal string @string = StringDecryptor.Decode_3440();
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(60.0, 120.0);
+	internal Struct444 struct444 = new Struct444(60.0, 120.0);
 
 	[CompilerGenerated]
-	private int @int = 150;
+	internal int @int = 150;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1049("items", "Take", ItemFilterPreset.ChestStealer, 262)]
+	[SettingItems("items", "Take", ItemFilterPreset.ChestStealer, 262)]
 	public string property_49
 	{
 		[CompilerGenerated]
@@ -36,11 +36,11 @@ internal sealed class Class236 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1045("delay_min", "delay_max", "Click Delay", 20.0, 300.0, 265, Unit = " ms")]
+	[SettingRange3("delay_min", "delay_max", "Click Delay", 20.0, 300.0, 265, Unit = " ms")]
 	public Struct444 property_50
 	{
 		[CompilerGenerated]
@@ -51,11 +51,11 @@ internal sealed class Class236 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1039("start_delay", "Start Delay", 0.0, 1000.0, 269, Step = 10.0, Unit = " ms")]
+	[SettingRange("start_delay", "Start Delay", 0.0, 1000.0, 269, Step = 10.0, Unit = " ms")]
 	public int property_51
 	{
 		[CompilerGenerated]
@@ -66,11 +66,11 @@ internal sealed class Class236 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1038("auto_close", "Auto Close", 273)]
+	[SettingEnum("auto_close", "Auto Close", 273)]
 	public bool property_52
 	{
 		[CompilerGenerated]
@@ -81,7 +81,7 @@ internal sealed class Class236 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

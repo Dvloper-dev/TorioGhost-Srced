@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class ItemESP : Class959
+internal sealed class ItemESP : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ItemESP class749 = new ItemESP();
+	internal static readonly ItemESP class749 = new ItemESP();
 
 	[SpecialName]
 	[CompilerGenerated]

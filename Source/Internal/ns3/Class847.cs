@@ -6,19 +6,19 @@ namespace ns3;
 public sealed class Class847
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private string string_0;
+	internal string CardId;
 
 	[CompilerGenerated]
-	private readonly Action action;
+	internal Action action;
 
 	[CompilerGenerated]
-	private readonly Action? action_0;
+	internal Action? action_0;
 
 	[CompilerGenerated]
-	private readonly Action? action_1;
+	internal Action? action_1;
 
 	public Action? property_434
 	{
@@ -49,14 +49,14 @@ public sealed class Class847
 	[CompilerGenerated]
 	public string method_2095()
 	{
-		return string_0;
+		return CardId;
 	}
 
 	[SpecialName]
 	[CompilerGenerated]
 	public void method_2096(string P_0)
 	{
-		string_0 = P_0;
+		CardId = P_0;
 	}
 
 	[SpecialName]

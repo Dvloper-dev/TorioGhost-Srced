@@ -26,28 +26,28 @@ namespace ns2;
 
 internal static class Class720
 {
-	internal readonly struct Struct328 : IEquatable<Struct328>
+	internal struct Struct328 : IEquatable<Struct328>
 	{
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float;
 
 		[CompilerGenerated]
-		private readonly bool @bool;
+		internal bool @bool;
 
 		[CompilerGenerated]
-		private readonly bool bool_0;
+		internal bool bool_0;
 
 		[CompilerGenerated]
-		private readonly float float_0;
+		internal float float_0;
 
 		[CompilerGenerated]
-		private readonly bool bool_1;
+		internal bool bool_1;
 
 		[CompilerGenerated]
-		private readonly float float_1;
+		internal float float_1;
 
 		[CompilerGenerated]
-		private readonly float float_2;
+		internal float float_2;
 
 		public Struct328(float P_0, bool P_1, bool P_2, float P_3, bool P_4, float P_5, float P_6)
 		{
@@ -173,7 +173,7 @@ internal static class Class720
 		}
 
 		[CompilerGenerated]
-		private bool method_1895(StringBuilder P_0)
+		internal bool method_1895(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3719());
 			P_0.Append(method_1881().ToString());
@@ -243,7 +243,7 @@ internal static class Class720
 		}
 	}
 
-	private struct Struct329
+	internal struct Struct329
 	{
 		public System.Windows.Rect rect;
 
@@ -264,7 +264,7 @@ internal static class Class720
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class721
+	internal sealed class Class721
 	{
 		public static readonly Class721 class721 = new Class721();
 
@@ -307,57 +307,57 @@ internal static class Class720
 
 	public const int int_8 = 3;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static int int_9 = 0;
+	internal static int int_9 = 0;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private static double @double = 0.35;
+	internal static double @double = 0.35;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static readonly List<Vector2> list_1 = new List<Vector2>(24);
+	internal static readonly List<Vector2> list_1 = new List<Vector2>(24);
 
-	private static double double_0 = 1.5;
+	internal static double double_0 = 1.5;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static bool bool_5 = true;
+	internal static bool bool_5 = true;
 
-	private static readonly (double X, double Y, double Z)[] array = new(double, double, double)[8];
+	internal static readonly (double X, double Y, double Z)[] array = new(double, double, double)[8];
 
-	private static readonly (double Vx, double Vy, double Vz)[] array_0 = new(double, double, double)[8];
+	internal static readonly (double Vx, double Vy, double Vz)[] array_0 = new(double, double, double)[8];
 
-	private static readonly System.Windows.Point[] array_1 = new System.Windows.Point[8];
+	internal static readonly System.Windows.Point[] array_1 = new System.Windows.Point[8];
 
-	private static readonly bool[] array_2 = new bool[8];
+	internal static readonly bool[] array_2 = new bool[8];
 
-	private static readonly List<(System.Windows.Point Start, System.Windows.Point End)> list_1_0 = new List<(System.Windows.Point, System.Windows.Point)>(12);
+	internal static readonly List<(System.Windows.Point Start, System.Windows.Point End)> list_1_0 = new List<(System.Windows.Point, System.Windows.Point)>(12);
 
-	private static volatile List<(int W, int H, byte[] Px)>? list_1_1;
+	internal static volatile List<(int W, int H, byte[] Px)>? list_1_1;
 
-	private static volatile bool bool_6;
+	internal static volatile bool bool_6;
 
-	private static int int_10;
+	internal static int int_10;
 
-	private static bool bool_7;
+	internal static bool bool_7;
 
-	private static readonly List<ID2D1Bitmap> list_1_2 = new List<ID2D1Bitmap>();
+	internal static readonly List<ID2D1Bitmap> list_1_2 = new List<ID2D1Bitmap>();
 
-	private static ID2D1DeviceContext? iD2D1DeviceContext = null;
+	internal static ID2D1DeviceContext? iD2D1DeviceContext = null;
 
-	private static int int_11 = 0;
+	internal static int int_11 = 0;
 
-	private static (double X, double Y, double Z)? nullable_1;
+	internal static (double X, double Y, double Z)? nullable_1;
 
-	private static readonly (int A, int B)[] array_3 = new(int, int)[12]
+	internal static readonly (int A, int B)[] array_3 = new(int, int)[12]
 	{
 		(0, 1),
 		(1, 2),
@@ -373,25 +373,25 @@ internal static class Class720
 		(3, 7)
 	};
 
-	private static OverlayGpu.Camera camera;
+	internal static OverlayGpu.Camera camera;
 
-	private static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
+	internal static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
 
-	private const float @float = 7f;
+	internal const float @float = 7f;
 
 	[CompilerGenerated]
-	private static float float_0 = 1f;
+	internal static float float_0 = 1f;
 
-	private static readonly List<Struct329> list_1_3 = new List<Struct329>();
+	internal static readonly List<Struct329> list_1_3 = new List<Struct329>();
 
-	private static readonly List<Vector2[]> list_1_4 = new List<Vector2[]>(6);
+	internal static readonly List<Vector2[]> list_1_4 = new List<Vector2[]>(6);
 
-	private static SolidColorBrush solidColorBrush = new SolidColorBrush(System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130));
+	internal static SolidColorBrush solidColorBrush = new SolidColorBrush(System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130));
 
-	private static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130);
+	internal static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130);
 
 	[SpecialName]
-	private static bool smethod_3464()
+	internal static bool smethod_3464()
 	{
 		int num = int_9;
 		if (num >= 3)
@@ -414,7 +414,7 @@ internal static class Class720
 	[SpecialName]
 	public static nint smethod_3466()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	[SpecialName]
@@ -489,7 +489,7 @@ internal static class Class720
 		bool_4 = P_0;
 	}
 
-	private static void smethod_3477()
+	internal static void smethod_3477()
 	{
 		if (bool_6 || bool_7 || Interlocked.Exchange(ref int_10, 1) == 1)
 		{
@@ -525,7 +525,7 @@ internal static class Class720
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3479(float P_0)
+	internal static void smethod_3479(float P_0)
 	{
 		float_0 = P_0;
 	}
@@ -544,7 +544,7 @@ internal static class Class720
 			{
 				smethod_3484();
 			}
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1289(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1289(), true);
 		}
 		else
 		{
@@ -552,7 +552,7 @@ internal static class Class720
 			{
 				smethod_3485();
 			}
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1289(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1289(), false);
 		}
 		Class572.smethod_2626(P_0 && smethod_3464() && bool_5);
 		return true;
@@ -580,8 +580,8 @@ internal static class Class720
 		if (!@bool)
 		{
 			@bool = true;
-			Class896.sproperty_11.method_2219();
-			Class532.smethod_2389(StringDecryptor.Decode_1289(), true);
+			ThreadWorker.sproperty_11.method_2219();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1289(), true);
 		}
 	}
 
@@ -590,12 +590,12 @@ internal static class Class720
 		@bool = false;
 		nullable_1 = null;
 		smethod_3494();
-		Class532.smethod_2389(StringDecryptor.Decode_1289(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1289(), false);
 	}
 
 	public static void smethod_3486()
 	{
-		Class532.smethod_2391();
+		HashHelper.smethod_2391();
 	}
 
 	public static void smethod_3487()
@@ -607,7 +607,7 @@ internal static class Class720
 		return Class259.smethod_1407(Class722.smethod_3504().property_321);
 	}
 
-	private static SolidColorBrush smethod_3489()
+	internal static SolidColorBrush smethod_3489()
 	{
 		System.Windows.Media.Color color = smethod_3488();
 		if (Class720.solidColorBrush.Color == color)
@@ -635,18 +635,18 @@ internal static class Class720
 			smethod_3477();
 			int_11++;
 		}
-		if (Class896.sproperty_11.method_2210() || !bool_5 || smethod_3464())
+		if (ThreadWorker.sproperty_11.method_2210() || !bool_5 || smethod_3464())
 		{
 			smethod_3494();
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			smethod_3494();
 			return;
 		}
-		List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4).Entities;
 		if (item == null || item.Count == 0)
 		{
 			smethod_3494();
@@ -668,7 +668,7 @@ internal static class Class720
 				double num6 = num3 - valueOrDefault2.Item3;
 				if (num4 * num4 + num5 * num5 + num6 * num6 > 10000.0)
 				{
-					Class103.smethod_835();
+					ClientCore.smethod_835();
 				}
 			}
 			nullable_1 = (num, num2, num3);
@@ -694,7 +694,7 @@ internal static class Class720
 				}
 				foreach (var item5 in item)
 				{
-					Vector3 vector = Class103.smethod_208(item5.Item4, item5.Item1, item5.Item2, item5.Item3);
+					Vector3 vector = ClientCore.smethod_208(item5.Item4, item5.Item1, item5.Item2, item5.Item3);
 					double num12 = item5.Item1 + vector.X;
 					double num13 = item5.Item2 + vector.Y;
 					double num14 = item5.Item3 + vector.Z;
@@ -855,7 +855,7 @@ internal static class Class720
 
 	public static void smethod_3491(DirectRenderContext P_0)
 	{
-		if (!@bool || Class896.sproperty_11.method_2210())
+		if (!@bool || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
@@ -1005,7 +1005,7 @@ internal static class Class720
 		}
 	}
 
-	private static void smethod_3492(DirectRenderContext P_0, Color4 P_1, Color4? P_2, float P_3)
+	internal static void smethod_3492(DirectRenderContext P_0, Color4 P_1, Color4? P_2, float P_3)
 	{
 		batch.Clear();
 		batch.Cam = camera;
@@ -1047,7 +1047,7 @@ internal static class Class720
 		}
 	}
 
-	private static Color4 smethod_3493(Color4 P_0, Color4? P_1)
+	internal static Color4 smethod_3493(Color4 P_0, Color4? P_1)
 	{
 		if (P_1.HasValue)
 		{
@@ -1057,7 +1057,7 @@ internal static class Class720
 		return P_0;
 	}
 
-	private static void smethod_3494()
+	internal static void smethod_3494()
 	{
 		lock (list_1_3)
 		{
@@ -1065,7 +1065,7 @@ internal static class Class720
 		}
 	}
 
-	private static void smethod_3495()
+	internal static void smethod_3495()
 	{
 		if (bool_6)
 		{
@@ -1118,7 +1118,7 @@ internal static class Class720
 		}
 	}
 
-	private static int smethod_3496(BitmapFrame P_0, string P_1, int P_2)
+	internal static int smethod_3496(BitmapFrame P_0, string P_1, int P_2)
 	{
 		try
 		{
@@ -1135,7 +1135,7 @@ internal static class Class720
 		}
 	}
 
-	private static BitmapSource smethod_3497(int P_0, int P_1)
+	internal static BitmapSource smethod_3497(int P_0, int P_1)
 	{
 		DrawingVisual drawingVisual = new DrawingVisual();
 		using (drawingVisual.RenderOpen())
@@ -1147,7 +1147,7 @@ internal static class Class720
 		return renderTargetBitmap;
 	}
 
-	private static BitmapSource smethod_3498(BitmapSource P_0, BitmapSource P_1, int P_2, int P_3, int P_4, int P_5)
+	internal static BitmapSource smethod_3498(BitmapSource P_0, BitmapSource P_1, int P_2, int P_3, int P_4, int P_5)
 	{
 		DrawingVisual drawingVisual = new DrawingVisual();
 		using (DrawingContext drawingContext = drawingVisual.RenderOpen())
@@ -1161,7 +1161,7 @@ internal static class Class720
 		return renderTargetBitmap;
 	}
 
-	private static BitmapSource smethod_3499(BitmapSource P_0, Int32Rect P_1)
+	internal static BitmapSource smethod_3499(BitmapSource P_0, Int32Rect P_1)
 	{
 		if (P_1.Width <= 0 || P_1.Height <= 0)
 		{
@@ -1183,7 +1183,7 @@ internal static class Class720
 		return renderTargetBitmap;
 	}
 
-	private static Int32Rect smethod_3500(BitmapFrame P_0, int P_1, int P_2, int P_3, int P_4)
+	internal static Int32Rect smethod_3500(BitmapFrame P_0, int P_1, int P_2, int P_3, int P_4)
 	{
 		int num = Math.Max(0, Math.Min(P_3, P_1));
 		int num2 = Math.Max(0, Math.Min(P_4, P_2));
@@ -1192,7 +1192,7 @@ internal static class Class720
 		return new Int32Rect(num, num2, num3 - num, num4 - num2);
 	}
 
-	private static BitmapSource smethod_3501(BitmapSource P_0)
+	internal static BitmapSource smethod_3501(BitmapSource P_0)
 	{
 		if (P_0.Format == PixelFormats.Pbgra32)
 		{
@@ -1207,7 +1207,7 @@ internal static class Class720
 		return formatConvertedBitmap;
 	}
 
-	private unsafe static void smethod_3502(ID2D1DeviceContext P_0)
+	internal unsafe static void smethod_3502(ID2D1DeviceContext P_0)
 	{
 		if (iD2D1DeviceContext != P_0)
 		{
@@ -1253,7 +1253,7 @@ internal static class Class720
 	internal static void smethod_3503()
 	{
 		Class722 @class = Class722.smethod_3504();
-		bool flag = Class975.smethod_4609(StringDecryptor.Decode_145());
+		bool flag = NotificationState.smethod_4609(StringDecryptor.Decode_145());
 		smethod_3476(@class.property_320);
 		smethod_3479((float)@class.property_322);
 		HashSet<string> hashSet = Class79.smethod_64(@class.property_327);

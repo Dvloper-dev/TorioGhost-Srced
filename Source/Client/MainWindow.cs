@@ -54,11 +54,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 {
 	internal sealed class Class35 : Adorner
 	{
-		private readonly TextBox textBox;
+		internal TextBox textBox;
 
-		private bool @bool = true;
+		internal bool @bool = true;
 
-		private DispatcherTimer? dispatcherTimer;
+		internal DispatcherTimer? dispatcherTimer;
 
 		public Class35(TextBox P_0)
 			: base(P_0)
@@ -81,12 +81,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			textBox.TextChanged += method_105;
 		}
 
-		private void method_105(object P_0, TextChangedEventArgs P_1)
+		internal void method_105(object P_0, TextChangedEventArgs P_1)
 		{
 			InvalidateVisual();
 		}
 
-		private void method_106(object P_0, DependencyPropertyChangedEventArgs P_1)
+		internal void method_106(object P_0, DependencyPropertyChangedEventArgs P_1)
 		{
 			if (!textBox.IsVisible)
 			{
@@ -94,12 +94,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 		}
 
-		private void method_107(object P_0, RoutedEventArgs P_1)
+		internal void method_107(object P_0, RoutedEventArgs P_1)
 		{
 			method_110();
 		}
 
-		private void method_108(object P_0, SizeChangedEventArgs P_1)
+		internal void method_108(object P_0, SizeChangedEventArgs P_1)
 		{
 			InvalidateVisual();
 		}
@@ -192,14 +192,14 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 
 		[CompilerGenerated]
-		private void method_111(object? s, EventArgs P_1)
+		internal void method_111(object? s, EventArgs P_1)
 		{
 			@bool = !@bool;
 			InvalidateVisual();
 		}
 	}
 
-	private enum Enum1
+	internal enum Enum1
 	{
 		enum1,
 		enum1_0,
@@ -208,7 +208,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private static class Class36
+	internal static class Class36
 	{
 		public static Action action;
 
@@ -227,7 +227,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class37
+	internal sealed class Class37
 	{
 		public static readonly Class37 class37 = new Class37();
 
@@ -284,7 +284,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 
 		internal bool method_115((string Code, string Name) l)
 		{
-			return l.Code == Class885.smethod_4142();
+			return l.Code == VectorHelper.smethod_4142();
 		}
 
 		internal bool method_116(ModuleInfo P_0)
@@ -336,7 +336,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 650, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 650, StringDecryptor.Decode_3397());
 			}
 		}
 
@@ -360,7 +360,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class38
+	internal sealed class Class38
 	{
 		public MainWindow mainWindow;
 
@@ -373,7 +373,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class39
+	internal sealed class Class39
 	{
 		public MainWindow mainWindow;
 
@@ -406,7 +406,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class40
+	internal sealed class Class40
 	{
 		public Action<MainWindow> action_1;
 
@@ -419,7 +419,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class41
+	internal sealed class Class41
 	{
 		public string @string;
 
@@ -430,11 +430,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class42
+	internal sealed class Class42
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		public string string_1;
 
@@ -452,7 +452,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		internal void method_130(object P_0, RoutedEventArgs P_1)
 		{
 			P_1.Handled = true;
-			mainWindow.PromptResetProfile(string_0);
+			mainWindow.PromptResetProfile(CardId);
 		}
 
 		internal void method_131(object P_0, RoutedEventArgs P_1)
@@ -471,7 +471,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class43
+	internal sealed class Class43
 	{
 		public string @string;
 
@@ -485,22 +485,22 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class44
+	internal sealed class Class44
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		public MainWindow mainWindow;
 
 		internal Task method_134()
 		{
-			return mainWindow.LoadServerProfileAsync(@string, string_0);
+			return mainWindow.LoadServerProfileAsync(@string, CardId);
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class45
+	internal sealed class Class45
 	{
 		public string @string;
 
@@ -511,7 +511,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class46
+	internal sealed class Class46
 	{
 		public Action<MainWindow> action_1;
 
@@ -530,7 +530,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class47
+	internal sealed class Class47
 	{
 		public MainWindow mainWindow;
 
@@ -566,7 +566,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class48
+	internal sealed class Class48
 	{
 		public Xceed.Wpf.Toolkit.ColorCanvas colorCanvas;
 
@@ -617,7 +617,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class49
+	internal sealed class Class49
 	{
 		public FrameworkElement frameworkElement;
 
@@ -648,7 +648,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class50
+	internal sealed class Class50
 	{
 		public FrameworkElement frameworkElement;
 
@@ -666,11 +666,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class51
+	internal sealed class Class51
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		public object @object;
 
@@ -680,17 +680,17 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		{
 			if (!mainWindow.bool_3)
 			{
-				mainWindow.dropdownClickGui?.UpdateSettingValue(@string, string_0, @object);
+				mainWindow.dropdownClickGui?.UpdateSettingValue(@string, CardId, @object);
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class52
+	internal sealed class Class52
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		public MainWindow mainWindow;
 
@@ -698,13 +698,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		{
 			if (!mainWindow.bool_3)
 			{
-				mainWindow.dropdownClickGui?.UpdateSettingValue(StringDecryptor.Decode_45(), @string, string_0);
+				mainWindow.dropdownClickGui?.UpdateSettingValue(StringDecryptor.Decode_45(), @string, CardId);
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class53
+	internal sealed class Class53
 	{
 		public string @string;
 
@@ -719,7 +719,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class54
+	internal sealed class Class54
 	{
 		public ComboBox comboBox;
 
@@ -741,7 +741,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class55
+	internal sealed class Class55
 	{
 		public Popup popup;
 
@@ -759,7 +759,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class56
+	internal sealed class Class56
 	{
 		public MainWindow mainWindow;
 
@@ -803,7 +803,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class57
+	internal sealed class Class57
 	{
 		public MainWindow mainWindow;
 
@@ -820,7 +820,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class58
+	internal sealed class Class58
 	{
 		public MainWindow mainWindow;
 
@@ -839,7 +839,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class59
+	internal sealed class Class59
 	{
 		public bool @bool;
 
@@ -860,7 +860,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class60
+	internal sealed class Class60
 	{
 		public bool @bool;
 
@@ -868,7 +868,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 
 		internal void method_154()
 		{
-			Class848.smethod_3985(false);
+			UtilityHelper.smethod_3985(false);
 			if (@bool)
 			{
 				mainWindow.SuppressNextOverlayShowAnimation = true;
@@ -891,7 +891,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class61
+	internal sealed class Class61
 	{
 		public DispatcherTimer dispatcherTimer;
 
@@ -905,7 +905,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class62
+	internal sealed class Class62
 	{
 		public bool @bool;
 
@@ -922,7 +922,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class63
+	internal sealed class Class63
 	{
 		public string @string;
 
@@ -937,7 +937,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class64
+	internal sealed class Class64
 	{
 		public bool @bool;
 
@@ -954,7 +954,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class65
+	internal sealed class Class65
 	{
 		public MainWindow mainWindow;
 
@@ -967,7 +967,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class66
+	internal sealed class Class66
 	{
 		public ModuleInfo moduleInfo;
 
@@ -987,7 +987,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class67
+	internal sealed class Class67
 	{
 		public MainWindow mainWindow;
 
@@ -1020,7 +1020,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class68
+	internal sealed class Class68
 	{
 		public string @string;
 
@@ -1033,7 +1033,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class69
+	internal sealed class Class69
 	{
 		public MainWindow mainWindow;
 
@@ -1050,7 +1050,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			lock (mainWindow.@object)
 			{
 				Class955.smethod_4550();
-				Class103.smethod_155();
+				ClientCore.smethod_155();
 			}
 		}
 
@@ -1125,11 +1125,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 						}
 						try
 						{
-							Class900.sproperty_12.method_2247();
+							WindowManager.sproperty_12.method_2247();
 						}
 						catch (Exception ex2)
 						{
-							Class918.smethod_4230(ex2, StringDecryptor.Decode_3867(), 145, StringDecryptor.Decode_3868());
+							MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3867(), 145, StringDecryptor.Decode_3868());
 						}
 						if (mainWindow._scanResults != null && mainWindow._detectedVersion != null)
 						{
@@ -1137,17 +1137,17 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 							{
 								try
 								{
-									Class103.smethod_154(mainWindow._detectedVersion, mainWindow._scanResults);
+									ClientCore.smethod_154(mainWindow._detectedVersion, mainWindow._scanResults);
 									Class396.smethod_1904(mainWindow._scanResults);
 									List<nint> list = mainWindow._scanResults.method_863();
 									List<byte> list2 = mainWindow._scanResults.method_864();
 									if (list.Count > 0)
 									{
-										Class103.smethod_522(list, list2);
+										ClientCore.smethod_522(list, list2);
 									}
-									if (!mainWindow._scanResults.method_862(Class197.class195_20.method_931()) && !Class103.smethod_1075())
+									if (!mainWindow._scanResults.method_862(ClassRegistry.class195_20.method_931()) && !ClientCore.smethod_1075())
 									{
-										Class905.sproperty_14.method_2287(0);
+										DisposableResource.sproperty_14.method_2287(0);
 									}
 									Class953.sproperty_16.method_2353(Class973.sproperty_17.method_2390(), mainWindow._scanResults, mainWindow._detectedVersion);
 									Class902.sproperty_13.method_2265(mainWindow._scanResults);
@@ -1193,11 +1193,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				}
 				try
 				{
-					Class900.sproperty_12.method_2247();
+					WindowManager.sproperty_12.method_2247();
 				}
 				catch (Exception ex2)
 				{
-					Class918.smethod_4230(ex2, StringDecryptor.Decode_3867(), 145, StringDecryptor.Decode_3868());
+					MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3867(), 145, StringDecryptor.Decode_3868());
 				}
 				if (mainWindow._scanResults != null && mainWindow._detectedVersion != null)
 				{
@@ -1205,17 +1205,17 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 					{
 						try
 						{
-							Class103.smethod_154(mainWindow._detectedVersion, mainWindow._scanResults);
+							ClientCore.smethod_154(mainWindow._detectedVersion, mainWindow._scanResults);
 							Class396.smethod_1904(mainWindow._scanResults);
 							List<nint> list = mainWindow._scanResults.method_863();
 							List<byte> list2 = mainWindow._scanResults.method_864();
 							if (list.Count > 0)
 							{
-								Class103.smethod_522(list, list2);
+								ClientCore.smethod_522(list, list2);
 							}
-							if (!mainWindow._scanResults.method_862(Class197.class195_20.method_931()) && !Class103.smethod_1075())
+							if (!mainWindow._scanResults.method_862(ClassRegistry.class195_20.method_931()) && !ClientCore.smethod_1075())
 							{
-								Class905.sproperty_14.method_2287(0);
+								DisposableResource.sproperty_14.method_2287(0);
 							}
 							Class953.sproperty_16.method_2353(Class973.sproperty_17.method_2390(), mainWindow._scanResults, mainWindow._detectedVersion);
 							Class902.sproperty_13.method_2265(mainWindow._scanResults);
@@ -1258,7 +1258,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class70
+	internal sealed class Class70
 	{
 		public Stopwatch stopwatch;
 
@@ -1278,13 +1278,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3867(), 312, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3867(), 312, StringDecryptor.Decode_3869());
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class71
+	internal sealed class Class71
 	{
 		public string @string;
 
@@ -1292,10 +1292,10 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 
 		internal void method_172()
 		{
-			if (!Class848.smethod_3984())
+			if (!UtilityHelper.smethod_3984())
 			{
 				ModuleInfo? moduleInfo = ModuleCatalog.Find(@string);
-				if ((object)moduleInfo == null || !moduleInfo.KeyNotInMenu || !Class896.sproperty_11.method_2210())
+				if ((object)moduleInfo == null || !moduleInfo.KeyNotInMenu || !ThreadWorker.sproperty_11.method_2210())
 				{
 					mainWindow.ToggleModuleById(@string);
 				}
@@ -1304,7 +1304,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class72
+	internal sealed class Class72
 	{
 		public MainWindow mainWindow;
 
@@ -1317,7 +1317,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class73
+	internal sealed class Class73
 	{
 		public MainWindow mainWindow;
 
@@ -1376,7 +1376,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class74
+	internal sealed class Class74
 	{
 		public MainWindow mainWindow;
 
@@ -1395,7 +1395,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	}
 
 	[CompilerGenerated]
-	private sealed class Class75
+	internal sealed class Class75
 	{
 		public TextBox textBox;
 
@@ -1517,7 +1517,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 					mainWindow.StopTextListening();
 					break;
 				}
-				string text2 = Class848.smethod_4001();
+				string text2 = UtilityHelper.smethod_4001();
 				if (text2 != null)
 				{
 					bool flag = false;
@@ -1585,7 +1585,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 							}
 							catch (Exception ex2)
 							{
-								Class918.smethod_4230(ex2, StringDecryptor.Decode_3920(), 813, StringDecryptor.Decode_3921());
+								MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3920(), 813, StringDecryptor.Decode_3921());
 							}
 						}
 						else if (flag3 && text2 == StringDecryptor.Decode_503())
@@ -1612,7 +1612,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 							}
 							catch (Exception ex3)
 							{
-								Class918.smethod_4230(ex3, StringDecryptor.Decode_3920(), 837, StringDecryptor.Decode_3921());
+								MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3920(), 837, StringDecryptor.Decode_3921());
 							}
 						}
 						else if (text2 == StringDecryptor.Decode_2845())
@@ -1719,108 +1719,108 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private bool @bool;
+	internal bool @bool;
 
-	private bool bool_0;
+	internal bool bool_0;
 
-	private bool bool_1;
+	internal bool bool_1;
 
-	private bool bool_2;
+	internal bool bool_2;
 
-	private bool bool_3;
+	internal bool bool_3;
 
-	private CosmeticsView? cosmeticsView;
+	internal CosmeticsView? cosmeticsView;
 
-	private const double @double = 0.85;
+	internal const double @double = 0.85;
 
-	private const int @int = 350;
+	internal const int @int = 350;
 
-	private bool bool_4;
+	internal bool bool_4;
 
-	private int int_0;
+	internal int int_0;
 
-	private bool bool_5;
+	internal bool bool_5;
 
-	private TextBox? textBox;
+	internal TextBox? textBox;
 
-	private Class35? class35;
+	internal Class35? class35;
 
-	private System.Windows.Media.Brush? brush;
+	internal System.Windows.Media.Brush? brush;
 
-	private bool bool_6;
+	internal bool bool_6;
 
-	private readonly Dictionary<string, ModuleCard> dictionary_2 = new Dictionary<string, ModuleCard>(StringComparer.OrdinalIgnoreCase);
+	internal Dictionary<string, ModuleCard> dictionary_2 = new Dictionary<string, ModuleCard>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly Dictionary<string, TextBox> dictionary_2_0 = new Dictionary<string, TextBox>(StringComparer.OrdinalIgnoreCase);
+	internal Dictionary<string, TextBox> dictionary_2_0 = new Dictionary<string, TextBox>(StringComparer.OrdinalIgnoreCase);
 
-	private static readonly string[] array = new string[2]
+	internal static readonly string[] array = new string[2]
 	{
 		StringDecryptor.Decode_2333(),
 		StringDecryptor.Decode_2337()
 	};
 
-	private bool bool_7;
+	internal bool bool_7;
 
-	private readonly List<string> list_1 = new List<string>();
+	internal List<string> list_1 = new List<string>();
 
-	private string? @string;
+	internal string? @string;
 
-	private HudField? hudField;
+	internal HudField? hudField;
 
-	private (bool glass, bool overlay)? nullable_1;
+	internal (bool glass, bool overlay)? nullable_1;
 
-	private bool bool_8;
+	internal bool bool_8;
 
-	private string? string_0;
+	internal string? CardId;
 
-	private (double s, double v)? nullable_1_0;
+	internal (double s, double v)? nullable_1_0;
 
-	private static nint nint = IntPtr.Zero;
+	internal static nint nint = IntPtr.Zero;
 
-	private static nint nint_0 = IntPtr.Zero;
+	internal static nint nint_0 = IntPtr.Zero;
 
 	internal static readonly ManualResetEventSlim manualResetEventSlim = new ManualResetEventSlim(initialState: false);
 
-	private const int int_1 = 30000;
+	internal const int int_1 = 30000;
 
-	private bool bool_9;
+	internal bool bool_9;
 
-	private Action? action;
+	internal Action? action;
 
-	private RadioButton? radioButton;
+	internal RadioButton? radioButton;
 
-	private Storyboard? storyboard;
+	internal Storyboard? storyboard;
 
 	[CompilerGenerated]
-	private bool bool_10;
+	internal bool bool_10;
 
-	private static Task task = Task.CompletedTask;
+	internal static Task task = Task.CompletedTask;
 
 	public static readonly Version version = Assembly.GetExecutingAssembly().GetName().Version ?? new Version(2, 0, 0);
 
-	private readonly Class7 class7 = new Class7(StringDecryptor.Decode_7());
+	internal Class7 class7 = new Class7(StringDecryptor.Decode_7());
 
-	private bool bool_11 = true;
+	internal bool bool_11 = true;
 
-	private TextBox? textBox_0;
+	internal TextBox? textBox_0;
 
-	private bool bool_12;
+	internal bool bool_12;
 
-	private string? string_1;
+	internal string? string_1;
 
-	private bool bool_13;
+	internal bool bool_13;
 
-	private Slider? slider;
+	internal Slider? slider;
 
-	private bool bool_14;
+	internal bool bool_14;
 
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private bool bool_15;
+	internal bool bool_15;
 
-	private Enum1 enum1;
+	internal Enum1 enum1;
 
-	private bool bool_16;
+	internal bool bool_16;
 
 	internal Grid grid;
 
@@ -2014,7 +2014,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 
 	internal Button button_13;
 
-	private bool bool_17;
+	internal bool bool_17;
 
 	public bool IsOverlayDropdownMode => bool_2;
 
@@ -2022,7 +2022,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 
 	FrameworkElement ICosmeticsHost.StyleSource => this;
 
-	private (TextBox? Box, string KeyName, bool Mouse)[] ExtraKeyBoxes => new(TextBox, string, bool)[3]
+	internal (TextBox? Box, string KeyName, bool Mouse)[] ExtraKeyBoxes => new(TextBox, string, bool)[3]
 	{
 		(textBox_4, StringDecryptor.Decode_1186(), true),
 		(textBox_5, StringDecryptor.Decode_1187(), true),
@@ -2061,27 +2061,27 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private Class175? _scanResults
+	internal ResourceRegistry? _scanResults
 	{
 		get
 		{
-			return Class975.smethod_4605();
+			return NotificationState.smethod_4605();
 		}
 		set
 		{
-			Class975.smethod_4606(value);
+			NotificationState.smethod_4606(value);
 		}
 	}
 
-	private string? _detectedVersion
+	internal string? _detectedVersion
 	{
 		get
 		{
-			return Class975.smethod_4607();
+			return NotificationState.smethod_4607();
 		}
 		set
 		{
-			Class975.smethod_4608(value);
+			NotificationState.smethod_4608(value);
 		}
 	}
 
@@ -2176,7 +2176,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OverlayGuiToggle_Changed(object sender, RoutedEventArgs e)
+	internal void OverlayGuiToggle_Changed(object sender, RoutedEventArgs e)
 	{
 		if (!bool_11 && !@bool)
 		{
@@ -2184,7 +2184,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SwitchGuiMode(bool enabled)
+	internal void SwitchGuiMode(bool enabled)
 	{
 		if (enabled)
 		{
@@ -2220,19 +2220,19 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void DisplayModeCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
+	internal void DisplayModeCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!bool_11 && !@bool && comboBox_0 != null && moduleCard_3 != null)
 		{
 			bool flag = comboBox_0.SelectedIndex == 1;
 			if (moduleCard_3.IsChecked != flag)
 			{
-				moduleCard_3.IsChecked = flag;
+				moduleCard_3.IsChecked = default!;
 			}
 		}
 	}
 
-	private void OverlayBackgroundCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
+	internal void OverlayBackgroundCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!bool_11 && !@bool && comboBox_1 != null && comboBox_1.SelectedIndex >= 0)
 		{
@@ -2243,7 +2243,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void VisualsTargetCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
+	internal void VisualsTargetCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!bool_11 && !@bool && comboBox_2 != null)
 		{
@@ -2257,7 +2257,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SyncVisualsTarget()
+	internal void SyncVisualsTarget()
 	{
 		if (comboBox_2 != null)
 		{
@@ -2266,7 +2266,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		InGameOverlay.Sync();
 	}
 
-	private void OverlayBlockMovementCheck_Changed(object sender, RoutedEventArgs e)
+	internal void OverlayBlockMovementCheck_Changed(object sender, RoutedEventArgs e)
 	{
 		if (!bool_11 && !@bool && checkBox_3 != null)
 		{
@@ -2277,7 +2277,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OverlayScaleSlider_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
+	internal void OverlayScaleSlider_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
 	{
 		if (!bool_11 && !@bool && textBlock_0 != null)
 		{
@@ -2293,12 +2293,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OverlayScaleSlider_DragStarted(object sender, DragStartedEventArgs e)
+	internal void OverlayScaleSlider_DragStarted(object sender, DragStartedEventArgs e)
 	{
 		bool_0 = true;
 	}
 
-	private void OverlayScaleSlider_DragCompleted(object sender, DragCompletedEventArgs e)
+	internal void OverlayScaleSlider_DragCompleted(object sender, DragCompletedEventArgs e)
 	{
 		bool_0 = false;
 		if (slider_0 != null && !bool_11 && !@bool)
@@ -2307,7 +2307,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void HookOverlayScaleSlider()
+	internal void HookOverlayScaleSlider()
 	{
 		if (bool_1 || slider_0 == null)
 		{
@@ -2349,7 +2349,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void CommitOverlayScale(double percent)
+	internal void CommitOverlayScale(double percent)
 	{
 		double num = Math.Round(percent) / 100.0;
 		if (!(Math.Abs(num - ClientSettings.Instance.OverlayScale) < 0.0001))
@@ -2394,7 +2394,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			Class51 CS_0024_003C_003E8__locals20 = new Class51();
 			CS_0024_003C_003E8__locals20.mainWindow = this;
 			CS_0024_003C_003E8__locals20.@string = sec;
-			CS_0024_003C_003E8__locals20.string_0 = key;
+			CS_0024_003C_003E8__locals20.CardId = key;
 			CS_0024_003C_003E8__locals20.@object = val;
 			if (!bool_3)
 			{
@@ -2408,7 +2408,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 					{
 						if (!CS_0024_003C_003E8__locals20.mainWindow.bool_3)
 						{
-							CS_0024_003C_003E8__locals20.mainWindow.dropdownClickGui?.UpdateSettingValue(CS_0024_003C_003E8__locals20.@string, CS_0024_003C_003E8__locals20.string_0, CS_0024_003C_003E8__locals20.@object);
+							CS_0024_003C_003E8__locals20.mainWindow.dropdownClickGui?.UpdateSettingValue(CS_0024_003C_003E8__locals20.@string, CS_0024_003C_003E8__locals20.CardId, CS_0024_003C_003E8__locals20.@object);
 						}
 					});
 				}
@@ -2419,7 +2419,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			Class52 CS_0024_003C_003E8__locals24 = new Class52();
 			CS_0024_003C_003E8__locals24.mainWindow = this;
 			CS_0024_003C_003E8__locals24.@string = keybindName;
-			CS_0024_003C_003E8__locals24.string_0 = val;
+			CS_0024_003C_003E8__locals24.CardId = val;
 			if (!bool_3)
 			{
 				if (base.Dispatcher.CheckAccess())
@@ -2432,7 +2432,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 					{
 						if (!CS_0024_003C_003E8__locals24.mainWindow.bool_3)
 						{
-							CS_0024_003C_003E8__locals24.mainWindow.dropdownClickGui?.UpdateSettingValue(StringDecryptor.Decode_45(), CS_0024_003C_003E8__locals24.@string, CS_0024_003C_003E8__locals24.string_0);
+							CS_0024_003C_003E8__locals24.mainWindow.dropdownClickGui?.UpdateSettingValue(StringDecryptor.Decode_45(), CS_0024_003C_003E8__locals24.@string, CS_0024_003C_003E8__locals24.CardId);
 						}
 					});
 				}
@@ -2461,7 +2461,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void OnClickGuiModuleKeybindChanged(string keybindName, string raw)
+	internal void OnClickGuiModuleKeybindChanged(string keybindName, string raw)
 	{
 		bool_3 = true;
 		try
@@ -2470,7 +2470,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3357(), 344, StringDecryptor.Decode_3358());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3357(), 344, StringDecryptor.Decode_3358());
 		}
 		finally
 		{
@@ -2478,7 +2478,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OnClickGuiModuleSettingChanged(string section, string key, object value)
+	internal void OnClickGuiModuleSettingChanged(string section, string key, object value)
 	{
 		bool_3 = true;
 		try
@@ -2557,7 +2557,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3357(), 374, StringDecryptor.Decode_3359());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3357(), 374, StringDecryptor.Decode_3359());
 		}
 		finally
 		{
@@ -2565,7 +2565,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SyncModernUiSetting(string section, string key, object value)
+	internal void SyncModernUiSetting(string section, string key, object value)
 	{
 		try
 		{
@@ -2576,21 +2576,21 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3357(), 392, StringDecryptor.Decode_3360());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3357(), 392, StringDecryptor.Decode_3360());
 		}
 	}
 
-	private void OverlaySwitchToClickGuiBtn_Click(object sender, RoutedEventArgs e)
+	internal void OverlaySwitchToClickGuiBtn_Click(object sender, RoutedEventArgs e)
 	{
 		SwitchOverlayGuiStyle(toDropdown: true);
 	}
 
-	private void OnClickGuiSwitchToModernRequested()
+	internal void OnClickGuiSwitchToModernRequested()
 	{
 		SwitchOverlayGuiStyle(toDropdown: false);
 	}
 
-	private void OverlayEditHudBtn_Click(object sender, RoutedEventArgs e)
+	internal void OverlayEditHudBtn_Click(object sender, RoutedEventArgs e)
 	{
 		if (GuiOverlayManager.Instance.OverlayModeEnabled)
 		{
@@ -2602,13 +2602,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OpenHudEditor()
+	internal void OpenHudEditor()
 	{
 		bool @bool = GuiOverlayManager.Instance.OverlayModeEnabled && GuiOverlayManager.Instance.OverlayShown;
-		Class848.smethod_3985(true);
+		UtilityHelper.smethod_3985(true);
 		HudEditor.Open(delegate
 		{
-			Class848.smethod_3985(false);
+			UtilityHelper.smethod_3985(false);
 			if (@bool)
 			{
 				SuppressNextOverlayShowAnimation = true;
@@ -2722,7 +2722,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		GuiOverlayManager.Instance.ApplyWindowScaling(force: true);
 		GuiOverlayManager.Instance.SyncBlurBackdropPosition();
 		UpdateLayout();
-		if (GuiOverlayManager.Instance.OverlayShown && Class900.sproperty_12.method_2238())
+		if (GuiOverlayManager.Instance.OverlayShown && WindowManager.sproperty_12.method_2238())
 		{
 			GuiOverlayManager.Instance.RefreshZOrder();
 		}
@@ -2763,7 +2763,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		UpdateLayout();
 	}
 
-	private void OnClickGuiModuleToggled(string moduleId, bool newState)
+	internal void OnClickGuiModuleToggled(string moduleId, bool newState)
 	{
 		ModuleCard moduleCardById = GetModuleCardById(moduleId);
 		if (moduleCardById != null)
@@ -2777,7 +2777,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		{
 			string text = ModuleCatalog.Normalize(moduleId);
 			class7.method_41(ModuleCatalog.StateKeyOf(text), newState);
-			Class988.smethod_4625().method_2472(text, newState);
+			ConcurrentQueue.smethod_4625().method_2472(text, newState);
 			Class946.smethod_4532(newState);
 			ApplyModule(text);
 		}
@@ -2788,7 +2788,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		dropdownClickGui?.SyncModuleState(moduleId, isActive);
 	}
 
-	private void ForceUpdateAllRangeSliders()
+	internal void ForceUpdateAllRangeSliders()
 	{
 		bool flag = bool_11;
 		bool_11 = true;
@@ -2797,11 +2797,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		finally
 		{
-			bool_11 = flag;
+			bool_11 = default!;
 		}
 	}
 
-	private void UpdateRangeSlider(MahApps.Metro.Controls.RangeSlider? slider, Run? minText, Run? maxText)
+	internal void UpdateRangeSlider(MahApps.Metro.Controls.RangeSlider? slider, Run? minText, Run? maxText)
 	{
 		if (slider != null)
 		{
@@ -2816,13 +2816,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static void SetSlider(Slider slider, double value)
+	internal static void SetSlider(Slider slider, double value)
 	{
 		double value2 = Math.Max(slider.Minimum, Math.Min(slider.Maximum, value));
 		slider.Value = value2;
 	}
 
-	private void SetRangeSlider(MahApps.Metro.Controls.RangeSlider rangeSlider, double minValue, double maxValue)
+	internal void SetRangeSlider(MahApps.Metro.Controls.RangeSlider rangeSlider, double minValue, double maxValue)
 	{
 		if (rangeSlider != null)
 		{
@@ -2831,7 +2831,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void UpdateRangeSliderDisplay(Run minText, Run maxText, double minValue, double maxValue, int decimalPlaces)
+	internal void UpdateRangeSliderDisplay(Run minText, Run maxText, double minValue, double maxValue, int decimalPlaces)
 	{
 		if (minText != null)
 		{
@@ -2861,7 +2861,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void HandleRangeSliderChange(RangeSelectionChangedEventArgs<double> e, Run? minText, Run? maxText, string section, string minKey, string maxKey, int decimalPlaces, Action applyAction, Action<double, double>? clickGuiUpdater = null)
+	internal void HandleRangeSliderChange(RangeSelectionChangedEventArgs<double> e, Run? minText, Run? maxText, string section, string minKey, string maxKey, int decimalPlaces, Action applyAction, Action<double, double>? clickGuiUpdater = null)
 	{
 		if (!bool_11)
 		{
@@ -2878,7 +2878,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void HandleSliderChange(double raw, int decimals, TextBlock? valueText, Func<double, string> label, string section, string key, Action applyAction, bool asInt = false, double clampMin = double.NegativeInfinity, double clampMax = double.PositiveInfinity, double storeScale = 1.0)
+	internal void HandleSliderChange(double raw, int decimals, TextBlock? valueText, Func<double, string> label, string section, string key, Action applyAction, bool asInt = false, double clampMin = double.NegativeInfinity, double clampMax = double.PositiveInfinity, double storeScale = 1.0)
 	{
 		double num = Math.Clamp(Math.Round(raw, decimals), clampMin, clampMax);
 		if (valueText != null)
@@ -2900,7 +2900,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void HandleToggleChange(ToggleButton? toggle, string section, string key, Action applyAction)
+	internal void HandleToggleChange(ToggleButton? toggle, string section, string key, Action applyAction)
 	{
 		if (!bool_11)
 		{
@@ -2912,7 +2912,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void CustomSlider_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void CustomSlider_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		if (sender is Slider { IsEnabled: not false } slider)
 		{
@@ -2924,7 +2924,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void CustomSlider_PreviewMouseMove(object sender, MouseEventArgs e)
+	internal void CustomSlider_PreviewMouseMove(object sender, MouseEventArgs e)
 	{
 		Slider slider = this.slider;
 		if (slider != null && e.LeftButton == MouseButtonState.Pressed)
@@ -2934,7 +2934,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void CustomSlider_PreviewMouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+	internal void CustomSlider_PreviewMouseLeftButtonUp(object sender, MouseButtonEventArgs e)
 	{
 		Slider slider = this.slider;
 		if (slider != null)
@@ -2949,7 +2949,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static void SetSliderValueFromPointer(Slider slider, MouseEventArgs e)
+	internal static void SetSliderValueFromPointer(Slider slider, MouseEventArgs e)
 	{
 		slider.ApplyTemplate();
 		FrameworkElement frameworkElement = (slider.Template.FindName(StringDecryptor.Decode_3362(), slider) as FrameworkElement) ?? slider;
@@ -2970,7 +2970,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static double SnapSliderValue(Slider slider, double value)
+	internal static double SnapSliderValue(Slider slider, double value)
 	{
 		double tickFrequency = slider.TickFrequency;
 		if (tickFrequency <= 0.0)
@@ -2981,7 +2981,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return slider.Minimum + num * tickFrequency;
 	}
 
-	private static void SelectComboByContent(ComboBox combo, string content)
+	internal static void SelectComboByContent(ComboBox combo, string content)
 	{
 		foreach (ComboBoxItem item in (IEnumerable)combo.Items)
 		{
@@ -2997,7 +2997,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static void SetSlotChecks(IReadOnlyList<bool>? values, params CheckBox?[] slots)
+	internal static void SetSlotChecks(IReadOnlyList<bool>? values, params CheckBox?[] slots)
 	{
 		for (int i = 0; i < slots.Length; i++)
 		{
@@ -3008,7 +3008,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static ModuleInfo? CosmeticModule(string module)
+	internal static ModuleInfo? CosmeticModule(string module)
 	{
 		ModuleInfo moduleInfo = ModuleCatalog.Find(module);
 		if ((object)moduleInfo == null || moduleInfo.Category != ModuleCategory.Cosmetic)
@@ -3047,7 +3047,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		if ((object)moduleInfo != null && class7.method_40(moduleInfo.StateKey) != on)
 		{
 			class7.method_41(moduleInfo.StateKey, on);
-			Class988.smethod_4625().method_2472(moduleInfo.Id, on);
+			ConcurrentQueue.smethod_4625().method_2472(moduleInfo.Id, on);
 			ApplyCosmeticModule(module);
 		}
 	}
@@ -3057,7 +3057,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		ApplyCosmeticModule(module);
 	}
 
-	private void ApplyCosmeticModule(string module)
+	internal void ApplyCosmeticModule(string module)
 	{
 		if (module == StringDecryptor.Decode_1456())
 		{
@@ -3092,7 +3092,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void EnsureCosmeticsHost()
+	internal void EnsureCosmeticsHost()
 	{
 		if (CosmeticsService.Host == null)
 		{
@@ -3101,7 +3101,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private CosmeticsView GetCosmeticsView()
+	internal CosmeticsView GetCosmeticsView()
 	{
 		EnsureCosmeticsHost();
 		if (cosmeticsView == null)
@@ -3112,16 +3112,16 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return cosmeticsView;
 	}
 
-	private void ShowCosmeticsTab()
+	internal void ShowCosmeticsTab()
 	{
 		GetCosmeticsView().Start();
 	}
 
-	private void StopCosmeticPreviews()
+	internal void StopCosmeticPreviews()
 	{
 	}
 
-	private void PreloadCosmetics()
+	internal void PreloadCosmetics()
 	{
 		EnsureCosmeticsHost();
 		Task.Run(delegate
@@ -3137,7 +3137,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void PrewarmCosmeticsWhileHidden()
+	internal void PrewarmCosmeticsWhileHidden()
 	{
 		base.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle, (Action)delegate
 		{
@@ -3155,13 +3155,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void BuildExtraSettings()
+	internal void BuildExtraSettings()
 	{
 		Class1034.smethod_4769(class7);
 		ModuleInfo[] all = ModuleCatalog.All;
 		foreach (ModuleInfo moduleInfo in all)
 		{
-			Class1029 @class = moduleInfo.Settings?.Invoke();
+			SettingBase @class = moduleInfo.Settings?.Invoke();
 			if (@class == null)
 			{
 				continue;
@@ -3182,7 +3182,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void BuildGeneratedSettings(Panel? panel, Class1029 settings, Action<string> apply)
+	internal void BuildGeneratedSettings(Panel? panel, SettingBase settings, Action<string> apply)
 	{
 		if (panel != null)
 		{
@@ -3195,7 +3195,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		settings.method_2563(delegate(string P_0)
 		{
 			Class68 @class = new Class68();
-			@class.class67 = CS_0024_003C_003E8__locals0;
+			@class.class67 = default!;
 			@class.@string = P_0;
 			if (!bool_11)
 			{
@@ -3211,7 +3211,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void ShowScreenUnlessSwitchingVersion(Enum1 screen)
+	internal void ShowScreenUnlessSwitchingVersion(Enum1 screen)
 	{
 		if (enum1 != Enum1.enum1_1)
 		{
@@ -3219,7 +3219,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OnHookStateChanged(object? sender, Class971 e)
+	internal void OnHookStateChanged(object? sender, Class971 e)
 	{
 		if (e.method_2376() == Enum49.enum49_7)
 		{
@@ -3228,17 +3228,17 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				return;
 			}
 			GuiOverlayManager.Instance.HideUntilReady = false;
-			Class848.smethod_3999();
+			UtilityHelper.smethod_3999();
 			GuiOverlayManager.Instance.ResetForGameDisconnect();
-			Class900.sproperty_12.method_2246();
-			Class905.sproperty_14.method_2288();
-			Class896.sproperty_11.method_2218();
+			WindowManager.sproperty_12.method_2246();
+			DisposableResource.sproperty_14.method_2288();
+			ThreadWorker.sproperty_11.method_2218();
 			Task.Run(delegate
 			{
 				lock (@object)
 				{
 					Class955.smethod_4550();
-					Class103.smethod_155();
+					ClientCore.smethod_155();
 				}
 			});
 			base.Dispatcher.BeginInvoke((Action)delegate
@@ -3311,11 +3311,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 							}
 							try
 							{
-								Class900.sproperty_12.method_2247();
+								WindowManager.sproperty_12.method_2247();
 							}
 							catch (Exception ex2)
 							{
-								Class918.smethod_4230(ex2, StringDecryptor.Decode_3867(), 145, StringDecryptor.Decode_3868());
+								MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3867(), 145, StringDecryptor.Decode_3868());
 							}
 							if (_scanResults != null && _detectedVersion != null)
 							{
@@ -3323,17 +3323,17 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 								{
 									try
 									{
-										Class103.smethod_154(_detectedVersion, _scanResults);
+										ClientCore.smethod_154(_detectedVersion, _scanResults);
 										Class396.smethod_1904(_scanResults);
 										List<nint> list = _scanResults.method_863();
 										List<byte> list2 = _scanResults.method_864();
 										if (list.Count > 0)
 										{
-											Class103.smethod_522(list, list2);
+											ClientCore.smethod_522(list, list2);
 										}
-										if (!_scanResults.method_862(Class197.class195_20.method_931()) && !Class103.smethod_1075())
+										if (!_scanResults.method_862(ClassRegistry.class195_20.method_931()) && !ClientCore.smethod_1075())
 										{
-											Class905.sproperty_14.method_2287(0);
+											DisposableResource.sproperty_14.method_2287(0);
 										}
 										Class953.sproperty_16.method_2353(Class973.sproperty_17.method_2390(), _scanResults, _detectedVersion);
 										Class902.sproperty_13.method_2265(_scanResults);
@@ -3368,7 +3368,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private async Task ReinitializeOnReconnectAsync()
+	internal async Task ReinitializeOnReconnectAsync()
 	{
 		Class70 CS_0024_003C_003E8__locals10 = new Class70();
 		CS_0024_003C_003E8__locals10.mainWindow = this;
@@ -3391,15 +3391,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3867(), 238, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3867(), 238, StringDecryptor.Decode_3869());
 			}
 			try
 			{
-				Class900.sproperty_12.method_2247();
+				WindowManager.sproperty_12.method_2247();
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_3867(), 244, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3867(), 244, StringDecryptor.Decode_3869());
 			}
 			if (radioButton_0 != null)
 			{
@@ -3410,7 +3410,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				}
 				catch (Exception ex3)
 				{
-					Class918.smethod_4230(ex3, StringDecryptor.Decode_3867(), 253, StringDecryptor.Decode_3869());
+					MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3867(), 253, StringDecryptor.Decode_3869());
 				}
 			}
 			try
@@ -3449,7 +3449,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex6)
 			{
-				Class918.smethod_4230(ex6, StringDecryptor.Decode_3867(), 283, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex6, StringDecryptor.Decode_3867(), 283, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3457,7 +3457,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex7)
 			{
-				Class918.smethod_4230(ex7, StringDecryptor.Decode_3867(), 284, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex7, StringDecryptor.Decode_3867(), 284, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3465,7 +3465,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex8)
 			{
-				Class918.smethod_4230(ex8, StringDecryptor.Decode_3867(), 285, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex8, StringDecryptor.Decode_3867(), 285, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3473,7 +3473,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex9)
 			{
-				Class918.smethod_4230(ex9, StringDecryptor.Decode_3867(), 286, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex9, StringDecryptor.Decode_3867(), 286, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3481,7 +3481,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex10)
 			{
-				Class918.smethod_4230(ex10, StringDecryptor.Decode_3867(), 287, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex10, StringDecryptor.Decode_3867(), 287, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3489,7 +3489,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex11)
 			{
-				Class918.smethod_4230(ex11, StringDecryptor.Decode_3867(), 288, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex11, StringDecryptor.Decode_3867(), 288, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3497,7 +3497,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex12)
 			{
-				Class918.smethod_4230(ex12, StringDecryptor.Decode_3867(), 289, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex12, StringDecryptor.Decode_3867(), 289, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3505,7 +3505,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex13)
 			{
-				Class918.smethod_4230(ex13, StringDecryptor.Decode_3867(), 290, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex13, StringDecryptor.Decode_3867(), 290, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3513,7 +3513,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex14)
 			{
-				Class918.smethod_4230(ex14, StringDecryptor.Decode_3867(), 291, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex14, StringDecryptor.Decode_3867(), 291, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3521,7 +3521,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex15)
 			{
-				Class918.smethod_4230(ex15, StringDecryptor.Decode_3867(), 294, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex15, StringDecryptor.Decode_3867(), 294, StringDecryptor.Decode_3869());
 			}
 			if (bool_14)
 			{
@@ -3543,7 +3543,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 					}
 					catch (Exception ex19)
 					{
-						Class918.smethod_4230(ex19, StringDecryptor.Decode_3867(), 312, StringDecryptor.Decode_3869());
+						MemoryManager.smethod_4230(ex19, StringDecryptor.Decode_3867(), 312, StringDecryptor.Decode_3869());
 					}
 				});
 			}
@@ -3570,7 +3570,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex16)
 			{
-				Class918.smethod_4230(ex16, StringDecryptor.Decode_3867(), 339, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex16, StringDecryptor.Decode_3867(), 339, StringDecryptor.Decode_3869());
 			}
 			try
 			{
@@ -3578,7 +3578,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex17)
 			{
-				Class918.smethod_4230(ex17, StringDecryptor.Decode_3867(), 340, StringDecryptor.Decode_3869());
+				MemoryManager.smethod_4230(ex17, StringDecryptor.Decode_3867(), 340, StringDecryptor.Decode_3869());
 			}
 		}
 		catch (Exception)
@@ -3589,25 +3589,25 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OnScanProgressChanged(object? sender, Class972 e)
+	internal void OnScanProgressChanged(object? sender, Class972 e)
 	{
 		loadingPage.UpdateProgress(e.method_2380() * 0.85, e.method_2381(), e.method_2382(), e.method_2383());
 	}
 
-	private void UpdateModuleToggleBinding(string normId, string raw)
+	internal void UpdateModuleToggleBinding(string normId, string raw)
 	{
 		string text = StringDecryptor.Decode_3363() + normId;
-		Class848.smethod_3993(text);
+		UtilityHelper.smethod_3993(text);
 		if (string.IsNullOrWhiteSpace(raw) || raw.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
 			return;
 		}
-		Class848.smethod_3990(new Class847(text, raw, delegate
+		UtilityHelper.smethod_3990(new Class847(text, raw, delegate
 		{
-			if (!Class848.smethod_3984())
+			if (!UtilityHelper.smethod_3984())
 			{
 				ModuleInfo? moduleInfo = ModuleCatalog.Find(normId);
-				if ((object)moduleInfo == null || !moduleInfo.KeyNotInMenu || !Class896.sproperty_11.method_2210())
+				if ((object)moduleInfo == null || !moduleInfo.KeyNotInMenu || !ThreadWorker.sproperty_11.method_2210())
 				{
 					ToggleModuleById(normId);
 				}
@@ -3615,7 +3615,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}));
 	}
 
-	private void SyncCardStateFromModule(string moduleName, bool enabled)
+	internal void SyncCardStateFromModule(string moduleName, bool enabled)
 	{
 		if (bool_14)
 		{
@@ -3643,7 +3643,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void HandleCardStateChanged(ModuleCard? card, Action applyAction)
+	internal void HandleCardStateChanged(ModuleCard? card, Action applyAction)
 	{
 		if (!bool_11 && !bool_4 && card != null)
 		{
@@ -3652,14 +3652,14 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			{
 				bool valueOrDefault = card.IsChecked == true;
 				class7.method_41(moduleInfo.StateKey, valueOrDefault);
-				Class988.smethod_4625().method_2472(moduleInfo.Id, valueOrDefault);
+				ConcurrentQueue.smethod_4625().method_2472(moduleInfo.Id, valueOrDefault);
 				Class946.smethod_4532(valueOrDefault);
 				applyAction();
 			}
 		}
 	}
 
-	private void ToggleModuleById(string normId)
+	internal void ToggleModuleById(string normId)
 	{
 		if (!base.Dispatcher.CheckAccess())
 		{
@@ -3679,7 +3679,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		if (moduleCardById != null && moduleCardById.ShowToggle)
 		{
 			bool flag = moduleCardById.IsChecked != true;
-			moduleCardById.IsChecked = flag;
+			moduleCardById.IsChecked = default!;
 			if ((object)moduleInfo == null || !moduleInfo.OwnSound)
 			{
 				Class946.smethod_4531(flag);
@@ -3687,7 +3687,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void RegisterKeyBox(TextBox box, string keybindName, bool allowMouse)
+	internal void RegisterKeyBox(TextBox box, string keybindName, bool allowMouse)
 	{
 		box.Cursor = Cursors.Hand;
 		box.IsReadOnly = true;
@@ -3743,7 +3743,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		};
 	}
 
-	private void MainWindow_PreviewMouseDown(object sender, MouseButtonEventArgs e)
+	internal void MainWindow_PreviewMouseDown(object sender, MouseButtonEventArgs e)
 	{
 		DependencyObject dependencyObject = e.OriginalSource as DependencyObject;
 		if (textBox_0 != null)
@@ -3809,7 +3809,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private async void StartListening(TextBox box, bool allowMouse)
+	internal async void StartListening(TextBox box, bool allowMouse)
 	{
 		if (textBox_0 != null && textBox_0 != box)
 		{
@@ -3826,8 +3826,8 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		{
 			return;
 		}
-		bool flag = Class848.smethod_3984();
-		Class848.smethod_3985(true);
+		bool flag = UtilityHelper.smethod_3984();
+		UtilityHelper.smethod_3985(true);
 		Action action = delegate
 		{
 			if (textBox_0 == box)
@@ -3842,7 +3842,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		{
 			while (textBox_0 == box)
 			{
-				string text = Class848.smethod_4002();
+				string text = UtilityHelper.smethod_4002();
 				if (text != null)
 				{
 					if (text == StringDecryptor.Decode_2843())
@@ -3862,11 +3862,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		finally
 		{
 			KeybindListeningState.StopListening(action);
-			Class848.smethod_3985(flag);
+			UtilityHelper.smethod_3985(flag);
 		}
 	}
 
-	private void ResetKeyBoxVisualState(TextBox? box)
+	internal void ResetKeyBoxVisualState(TextBox? box)
 	{
 		if (box != null)
 		{
@@ -3877,7 +3877,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void StopListening()
+	internal void StopListening()
 	{
 		KeybindListeningState.StopListening();
 		if (textBox_0 != null)
@@ -3894,7 +3894,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void StopListeningWithoutRestore()
+	internal void StopListeningWithoutRestore()
 	{
 		KeybindListeningState.StopListening();
 		if (textBox_0 != null)
@@ -3907,7 +3907,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private async void SetKeybindValue(TextBox box, string keybindName, string raw)
+	internal async void SetKeybindValue(TextBox box, string keybindName, string raw)
 	{
 		bool flag = string.IsNullOrWhiteSpace(raw) || raw.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase);
 		bool flag2 = Class864.smethod_4054(raw);
@@ -3926,7 +3926,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		box.Text = FormatKeybind(raw);
 		ResetKeyBoxVisualState(box);
-		await Class848.smethod_3992(text);
+		await UtilityHelper.smethod_3992(text);
 		if (!bool_11)
 		{
 			class7.method_32(keybindName, raw);
@@ -3940,7 +3940,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		StopListeningWithoutRestore();
 	}
 
-	private string? FindKeybindConflict(string keybindName, string raw)
+	internal string? FindKeybindConflict(string keybindName, string raw)
 	{
 		if (keybindName == StringDecryptor.Decode_83() || keybindName == StringDecryptor.Decode_1246())
 		{
@@ -3949,7 +3949,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return DropdownClickGui.FindKeyConflict(class7, keybindName, raw);
 	}
 
-	private async Task PlayConflictAnimationAsync(TextBox box)
+	internal async Task PlayConflictAnimationAsync(TextBox box)
 	{
 		int num = Interlocked.Increment(ref int_0);
 		box.BorderBrush = new SolidColorBrush(System.Windows.Media.Color.FromRgb(byte.MaxValue, 51, 51));
@@ -3969,7 +3969,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static string FormatKeybind(string raw)
+	internal static string FormatKeybind(string raw)
 	{
 		raw = Class864.smethod_4059(raw);
 		string text = Class846.smethod_3973(raw);
@@ -4104,7 +4104,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return raw.ToUpperInvariant();
 	}
 
-	private static int GetInsertionIndexFromPoint(TextBox box, System.Windows.Point clickPt)
+	internal static int GetInsertionIndexFromPoint(TextBox box, System.Windows.Point clickPt)
 	{
 		if (string.IsNullOrEmpty(box.Text))
 		{
@@ -4131,7 +4131,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return characterIndexFromPoint;
 	}
 
-	private static void InsertTextAtCaret(TextBox box, string textToInsert)
+	internal static void InsertTextAtCaret(TextBox box, string textToInsert)
 	{
 		if (string.IsNullOrEmpty(textToInsert))
 		{
@@ -4154,7 +4154,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		box.SelectionLength = 0;
 	}
 
-	private void StartTextListening(TextBox box)
+	internal void StartTextListening(TextBox box)
 	{
 		box.PreviewKeyDown += delegate(object P_0, KeyEventArgs P_1)
 		{
@@ -4269,7 +4269,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 							StopTextListening();
 							break;
 						}
-						string text2 = Class848.smethod_4001();
+						string text2 = UtilityHelper.smethod_4001();
 						if (text2 != null)
 						{
 							bool flag = false;
@@ -4337,7 +4337,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 									}
 									catch (Exception ex2)
 									{
-										Class918.smethod_4230(ex2, StringDecryptor.Decode_3920(), 813, StringDecryptor.Decode_3921());
+										MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3920(), 813, StringDecryptor.Decode_3921());
 									}
 								}
 								else if (flag3 && text2 == StringDecryptor.Decode_503())
@@ -4364,7 +4364,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 									}
 									catch (Exception ex3)
 									{
-										Class918.smethod_4230(ex3, StringDecryptor.Decode_3920(), 837, StringDecryptor.Decode_3921());
+										MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3920(), 837, StringDecryptor.Decode_3921());
 									}
 								}
 								else if (text2 == StringDecryptor.Decode_2845())
@@ -4472,7 +4472,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		};
 	}
 
-	private void StopTextListening()
+	internal void StopTextListening()
 	{
 		bool_5 = false;
 		if (class35 != null)
@@ -4512,27 +4512,27 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		OverlayTextBoxHelper.EndTyping(this);
 	}
 
-	private void InitLanguageCombo()
+	internal void InitLanguageCombo()
 	{
 		if (comboBox != null)
 		{
-			(string, string)[] array = Class885.array;
+			(string, string)[] array = VectorHelper.array;
 			for (int i = 0; i < array.Length; i++)
 			{
 				string item = array[i].Item2;
 				comboBox.Items.Add(item);
 			}
 			SyncLanguageCombo();
-			Class885.smethod_4144(delegate
+			VectorHelper.smethod_4144(delegate
 			{
 				base.Dispatcher.BeginInvoke(new Action(SyncLanguageCombo));
 			});
 		}
 	}
 
-	private void SyncLanguageCombo()
+	internal void SyncLanguageCombo()
 	{
-		int num = Array.FindIndex(Class885.array, ((string Code, string Name) l) => l.Code == Class885.smethod_4142());
+		int num = Array.FindIndex(VectorHelper.array, ((string Code, string Name) l) => l.Code == VectorHelper.smethod_4142());
 		if (comboBox.SelectedIndex == num)
 		{
 			return;
@@ -4548,15 +4548,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void LanguageCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
+	internal void LanguageCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!bool_6 && comboBox.SelectedIndex >= 0)
 		{
-			Class885.smethod_4147(Class885.array[comboBox.SelectedIndex].Code);
+			VectorHelper.smethod_4147(VectorHelper.array[comboBox.SelectedIndex].Code);
 		}
 	}
 
-	private ModuleCard? CardFor(ModuleInfo m)
+	internal ModuleCard? CardFor(ModuleInfo m)
 	{
 		if (!dictionary_2.TryGetValue(m.Id, out ModuleCard value))
 		{
@@ -4565,7 +4565,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return value;
 	}
 
-	private TextBox? KeyBoxOf(ModuleInfo m)
+	internal TextBox? KeyBoxOf(ModuleInfo m)
 	{
 		if (!dictionary_2_0.TryGetValue(m.Id, out TextBox value))
 		{
@@ -4574,7 +4574,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return value;
 	}
 
-	private ModuleCard? GetModuleCardById(string id)
+	internal ModuleCard? GetModuleCardById(string id)
 	{
 		ModuleInfo moduleInfo = ModuleCatalog.Find(id);
 		if ((object)moduleInfo == null)
@@ -4584,12 +4584,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return CardFor(moduleInfo);
 	}
 
-	private string? GetModuleIdFromCard(ModuleCard card)
+	internal string? GetModuleIdFromCard(ModuleCard card)
 	{
 		return ModuleCatalog.All.FirstOrDefault((ModuleInfo P_0) => CardFor(P_0) == card)?.Id;
 	}
 
-	private void BuildModuleCards()
+	internal void BuildModuleCards()
 	{
 		Dictionary<ModuleCategory, Panel> dictionary = new Dictionary<ModuleCategory, Panel>
 		{
@@ -4617,7 +4617,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private ModuleCard CreateCard(ModuleInfo m)
+	internal ModuleCard CreateCard(ModuleInfo m)
 	{
 		ModuleCard moduleCard = new ModuleCard
 		{
@@ -4668,7 +4668,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return moduleCard;
 	}
 
-	private TextBox? KeyBoxFor(string keybindName)
+	internal TextBox? KeyBoxFor(string keybindName)
 	{
 		TextBox textBox = ModuleCatalog.FindByKey(keybindName)?.KeyBox?.Invoke(this);
 		if (textBox != null)
@@ -4687,7 +4687,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return null;
 	}
 
-	private void ModuleCard_StateChanged(object sender, RoutedEventArgs e)
+	internal void ModuleCard_StateChanged(object sender, RoutedEventArgs e)
 	{
 		ModuleCard moduleCard = sender as ModuleCard;
 		if (moduleCard == null)
@@ -4698,7 +4698,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		HandleCardStateChanged(moduleCard, delegate
 		{
 			Class40 @class = new Class40();
-			@class.class39 = CS_0024_003C_003E8__locals0;
+			@class.class39 = default!;
 			ModuleInfo moduleInfo = ModuleCatalog.Find(GetModuleIdFromCard(moduleCard));
 			if ((object)moduleInfo != null)
 			{
@@ -4718,17 +4718,17 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void ApplyModule(string id)
+	internal void ApplyModule(string id)
 	{
 		ModuleCatalog.Find(id)?.Apply?.Invoke(this);
 	}
 
-	private string CurrentKey(ModuleInfo m)
+	internal string CurrentKey(ModuleInfo m)
 	{
 		return m.ShownKey?.Invoke() ?? class7.method_30(m.KeyName, StringDecryptor.Decode_55());
 	}
 
-	private void SetupKeybindBoxes()
+	internal void SetupKeybindBoxes()
 	{
 		FollowInputDevice();
 		ModuleInfo[] all = ModuleCatalog.All;
@@ -4737,7 +4737,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			ModuleKey key = moduleInfo.Key;
 			if ((key == ModuleKey.None || key == ModuleKey.Own) ? true : false)
 			{
-				Class848.smethod_3993(StringDecryptor.Decode_3363() + moduleInfo.Id);
+				UtilityHelper.smethod_3993(StringDecryptor.Decode_3363() + moduleInfo.Id);
 			}
 			TextBox textBox = KeyBoxOf(moduleInfo);
 			if (textBox != null)
@@ -4767,7 +4767,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void FollowInputDevice()
+	internal void FollowInputDevice()
 	{
 		if (bool_7)
 		{
@@ -4800,7 +4800,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void LoadModuleCards()
+	internal void LoadModuleCards()
 	{
 		ModuleInfo[] all = ModuleCatalog.All;
 		foreach (ModuleInfo moduleInfo in all)
@@ -4830,7 +4830,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void RegisterInitialModuleStates()
+	internal void RegisterInitialModuleStates()
 	{
 		ModuleInfo[] all = ModuleCatalog.All;
 		foreach (ModuleInfo moduleInfo in all)
@@ -4838,20 +4838,20 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			if (CardFor(moduleInfo) != null && moduleInfo.Startup != ModuleStartup.Skip)
 			{
 				bool flag = moduleInfo.Startup == ModuleStartup.Track && class7.method_40(moduleInfo.StateKey);
-				if (Class988.smethod_4625().method_2466(moduleInfo.Id) != null)
+				if (ConcurrentQueue.smethod_4625().method_2466(moduleInfo.Id) != null)
 				{
-					Class988.smethod_4625().method_2472(moduleInfo.Id, flag);
+					ConcurrentQueue.smethod_4625().method_2472(moduleInfo.Id, flag);
 				}
 				else
 				{
-					Class988.smethod_4625().method_2471(moduleInfo.Name, flag);
+					ConcurrentQueue.smethod_4625().method_2471(moduleInfo.Name, flag);
 				}
 			}
 		}
-		Class988.smethod_4625().method_2472(StringDecryptor.Decode_1227(), class7.method_40(StringDecryptor.Decode_96()) && Class463.smethod_2180().property_200 != 1);
+		ConcurrentQueue.smethod_4625().method_2472(StringDecryptor.Decode_1227(), class7.method_40(StringDecryptor.Decode_96()) && Class463.smethod_2180().property_200 != 1);
 	}
 
-	private void OnKeybindSet(string keybindName, string raw, bool fromClickGui)
+	internal void OnKeybindSet(string keybindName, string raw, bool fromClickGui)
 	{
 		ModuleInfo moduleInfo = ModuleCatalog.FindByKey(keybindName);
 		ModuleKey? moduleKey = moduleInfo?.Key;
@@ -5150,7 +5150,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void RefreshFriendsChipsUi()
+	internal void RefreshFriendsChipsUi()
 	{
 		if (contentControl_2 != null)
 		{
@@ -5178,7 +5178,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void RefreshConfigProfilesUi()
+	internal void RefreshConfigProfilesUi()
 	{
 		dropdownClickGui?.RefreshConfigUi();
 		if (stackPanel_7 == null)
@@ -5197,7 +5197,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		RenderProfileCards();
 	}
 
-	private void RenderProfileCards()
+	internal void RenderProfileCards()
 	{
 		if (stackPanel_7 == null)
 		{
@@ -5295,11 +5295,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				VerticalAlignment = VerticalAlignment.Center,
 				Tag = item
 			};
-			string string_0 = item;
+			string CardId = item;
 			button2.Click += delegate(object P_0, RoutedEventArgs P_1)
 			{
 				P_1.Handled = true;
-				PromptResetProfile(string_0);
+				PromptResetProfile(CardId);
 			};
 			Grid.SetColumn(button2, 2);
 			grid.Children.Add(button2);
@@ -5359,7 +5359,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SwitchAndApplyProfile(string profileName)
+	internal void SwitchAndApplyProfile(string profileName)
 	{
 		try
 		{
@@ -5387,12 +5387,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void CreateProfileBtn_Click(object sender, RoutedEventArgs e)
+	internal void CreateProfileBtn_Click(object sender, RoutedEventArgs e)
 	{
 		ExecuteCreateProfile();
 	}
 
-	private void NewProfileNameBox_KeyDown(object sender, KeyEventArgs e)
+	internal void NewProfileNameBox_KeyDown(object sender, KeyEventArgs e)
 	{
 		if (e.Key == Key.Return)
 		{
@@ -5400,7 +5400,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ExecuteCreateProfile()
+	internal void ExecuteCreateProfile()
 	{
 		if (textBox_8 == null)
 		{
@@ -5424,7 +5424,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ExecuteDeleteProfile(string profileName)
+	internal void ExecuteDeleteProfile(string profileName)
 	{
 		if (string.Equals(profileName, StringDecryptor.Decode_42(), StringComparison.OrdinalIgnoreCase) || class7.method_11().Count <= 1)
 		{
@@ -5446,7 +5446,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ExecuteExportProfile(string profileName)
+	internal void ExecuteExportProfile(string profileName)
 	{
 		try
 		{
@@ -5487,7 +5487,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ImportConfigBtn_Click(object sender, RoutedEventArgs e)
+	internal void ImportConfigBtn_Click(object sender, RoutedEventArgs e)
 	{
 		try
 		{
@@ -5511,7 +5511,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OpenConfigFolderBtn_Click(object sender, RoutedEventArgs e)
+	internal void OpenConfigFolderBtn_Click(object sender, RoutedEventArgs e)
 	{
 		try
 		{
@@ -5531,7 +5531,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ReloadConfigBtn_Click(object sender, RoutedEventArgs e)
+	internal void ReloadConfigBtn_Click(object sender, RoutedEventArgs e)
 	{
 		try
 		{
@@ -5547,15 +5547,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void PromptResetProfile(string profileName)
+	internal void PromptResetProfile(string profileName)
 	{
 		if (!string.IsNullOrWhiteSpace(profileName))
 		{
 			@string = profileName.Trim();
 			if (grid_5 != null && textBlock_4 != null)
 			{
-				textBlock_3.Text = string.Format(Class885.smethod_4148(StringDecryptor.Decode_3373()), @string);
-				textBlock_4.Text = string.Format(Class885.smethod_4148(StringDecryptor.Decode_3374()), @string);
+				textBlock_3.Text = string.Format(VectorHelper.smethod_4148(StringDecryptor.Decode_3373()), @string);
+				textBlock_4.Text = string.Format(VectorHelper.smethod_4148(StringDecryptor.Decode_3374()), @string);
 				grid_5.Visibility = Visibility.Visible;
 			}
 			else if (System.Windows.MessageBox.Show(StringDecryptor.Decode_3375() + @string + StringDecryptor.Decode_3376(), StringDecryptor.Decode_3377() + @string, MessageBoxButton.YesNo, MessageBoxImage.Exclamation) == MessageBoxResult.Yes)
@@ -5565,12 +5565,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ConfigResetConfirmCancel_Click(object sender, RoutedEventArgs e)
+	internal void ConfigResetConfirmCancel_Click(object sender, RoutedEventArgs e)
 	{
 		DismissConfigResetConfirmModal();
 	}
 
-	private void ConfigResetConfirmCancel_Click(object sender, MouseButtonEventArgs e)
+	internal void ConfigResetConfirmCancel_Click(object sender, MouseButtonEventArgs e)
 	{
 		DismissConfigResetConfirmModal();
 	}
@@ -5584,7 +5584,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ConfigResetConfirmAction_Click(object sender, RoutedEventArgs e)
+	internal void ConfigResetConfirmAction_Click(object sender, RoutedEventArgs e)
 	{
 		string text = @string;
 		DismissConfigResetConfirmModal();
@@ -5594,7 +5594,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ExecuteResetProfile(string profileName)
+	internal void ExecuteResetProfile(string profileName)
 	{
 		try
 		{
@@ -5615,7 +5615,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OnClickGuiProfileAction(string action, string? profileName)
+	internal void OnClickGuiProfileAction(string action, string? profileName)
 	{
 		if (!(action == StringDecryptor.Decode_2772()))
 		{
@@ -5658,7 +5658,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ModuleSearchBox_TextChanged(object sender, TextChangedEventArgs e)
+	internal void ModuleSearchBox_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		if (textBlock != null)
 		{
@@ -5671,7 +5671,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		ApplyModuleSearch(textBox_1?.Text ?? string.Empty);
 	}
 
-	private void ModuleSearchBox_KeyDown(object sender, KeyEventArgs e)
+	internal void ModuleSearchBox_KeyDown(object sender, KeyEventArgs e)
 	{
 		if (e.Key == Key.Escape)
 		{
@@ -5684,13 +5684,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ModuleSearchClearBtn_Click(object sender, RoutedEventArgs e)
+	internal void ModuleSearchClearBtn_Click(object sender, RoutedEventArgs e)
 	{
 		textBox_1.Text = string.Empty;
 		textBox_1.Focus();
 	}
 
-	private void ApplyModuleSearch(string query)
+	internal void ApplyModuleSearch(string query)
 	{
 		if (stackPanel_0 == null || stackPanel_2 == null || stackPanel_3 == null || stackPanel_4 == null)
 		{
@@ -5753,7 +5753,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private bool FilterCardsInPanel(Panel panel, string? query)
+	internal bool FilterCardsInPanel(Panel panel, string? query)
 	{
 		if (panel == null)
 		{
@@ -5784,7 +5784,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return result;
 	}
 
-	private void InitServerProfiles()
+	internal void InitServerProfiles()
 	{
 		Class1008.smethod_4688(delegate
 		{
@@ -5797,7 +5797,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		Class1008.smethod_4694();
 	}
 
-	private async Task LoadServerProfileAsync(string server, string profile)
+	internal async Task LoadServerProfileAsync(string server, string profile)
 	{
 		try
 		{
@@ -5823,7 +5823,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OpenHudField()
+	internal void OpenHudField()
 	{
 		HudField hudField = this.hudField;
 		if (hudField == null || !hudField.IsOpen)
@@ -5842,7 +5842,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void CloseHudField()
+	internal void CloseHudField()
 	{
 		HudField hudField = this.hudField;
 		if (hudField != null && hudField.IsOpen)
@@ -5856,11 +5856,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ApplyAllSettings()
+	internal void ApplyAllSettings()
 	{
 		bool flag = bool_11;
 		bool_11 = true;
-		Class532.smethod_2387();
+		HashHelper.smethod_2387();
 		try
 		{
 			foreach (var item in ApplySteps())
@@ -5870,16 +5870,16 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		finally
 		{
-			bool_11 = flag;
-			Class532.smethod_2388();
+			bool_11 = default!;
+			HashHelper.smethod_2388();
 		}
 	}
 
-	private async Task<bool> ApplyAllSettingsStepwiseAsync()
+	internal async Task<bool> ApplyAllSettingsStepwiseAsync()
 	{
 		bool flag = bool_11;
 		bool_11 = true;
-		Class532.smethod_2387();
+		HashHelper.smethod_2387();
 		try
 		{
 			Stopwatch stopwatch = Stopwatch.StartNew();
@@ -5904,18 +5904,18 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		finally
 		{
-			bool_11 = flag;
-			Class532.smethod_2388();
+			bool_11 = default!;
+			HashHelper.smethod_2388();
 		}
 	}
 
 	[Conditional("DEBUG")]
-	private static void LogSlowStep(string name, long ms)
+	internal static void LogSlowStep(string name, long ms)
 	{
 		_ = 20;
 	}
 
-	private IEnumerable<(string Name, Action Run)> ApplySteps()
+	internal IEnumerable<(string Name, Action Run)> ApplySteps()
 	{
 		yield return (Name: StringDecryptor.Decode_3871(), Run: LoadModuleCards);
 		yield return (Name: StringDecryptor.Decode_3872(), Run: delegate
@@ -5965,7 +5965,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private IEnumerable<(string Name, Action Run)> ModuleExtraSteps()
+	internal IEnumerable<(string Name, Action Run)> ModuleExtraSteps()
 	{
 		yield return (Name: StringDecryptor.Decode_3883(), Run: delegate
 		{
@@ -6004,7 +6004,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private IEnumerable<(string Name, Action Run)> ApplyModuleSteps()
+	internal IEnumerable<(string Name, Action Run)> ApplyModuleSteps()
 	{
 		if (_scanResults == null)
 		{
@@ -6033,12 +6033,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		yield return (Name: StringDecryptor.Decode_1454(), Run: Class608.smethod_2842);
 	}
 
-	private void SelfDestructButton_Click(object sender, RoutedEventArgs e)
+	internal void SelfDestructButton_Click(object sender, RoutedEventArgs e)
 	{
 		ShowSelfDestructConfirm();
 	}
 
-	private void OnModuleCardResetClicked(object sender, RoutedEventArgs e)
+	internal void OnModuleCardResetClicked(object sender, RoutedEventArgs e)
 	{
 		ModuleCard moduleCard = (e.Source as ModuleCard) ?? (e.OriginalSource as ModuleCard);
 		if (moduleCard != null)
@@ -6051,12 +6051,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OnClickGuiModuleResetRequested(string moduleId)
+	internal void OnClickGuiModuleResetRequested(string moduleId)
 	{
 		ResetModuleToDefault(moduleId);
 	}
 
-	private void ResetModuleToDefault(string moduleId)
+	internal void ResetModuleToDefault(string moduleId)
 	{
 		if (!string.IsNullOrWhiteSpace(moduleId))
 		{
@@ -6068,7 +6068,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SyncModernUiFromConfig(string section)
+	internal void SyncModernUiFromConfig(string section)
 	{
 		foreach (string item in class7.method_45(section))
 		{
@@ -6091,7 +6091,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SyncModernUiModuleSettings(string normId)
+	internal void SyncModernUiModuleSettings(string normId)
 	{
 		SyncModernUiFromConfig(normId);
 		ModuleInfo moduleInfo = ModuleCatalog.Find(normId);
@@ -6105,7 +6105,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SyncModernUiGuiSettings(string section, string key, object value)
+	internal void SyncModernUiGuiSettings(string section, string key, object value)
 	{
 		if (key == StringDecryptor.Decode_2738() && checkBox_0 != null)
 		{
@@ -6171,7 +6171,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ApplyGuiThemeFromConfig()
+	internal void ApplyGuiThemeFromConfig()
 	{
 		string text = ClientSettings.Instance.Accent;
 		string mode = ClientSettings.Instance.Mode;
@@ -6232,7 +6232,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static void CacheMaskedElements(DependencyObject parent)
+	internal static void CacheMaskedElements(DependencyObject parent)
 	{
 		if (parent is UIElement { OpacityMask: not null, CacheMode: null } uIElement)
 		{
@@ -6259,8 +6259,8 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			{
 				bool overlayModeEnabled = GuiOverlayManager.Instance.OverlayModeEnabled;
 				nullable_1 = (enabled, overlayModeEnabled);
-				Class937.Enum47 @enum = ((!overlayModeEnabled && enabled) ? Class937.Enum47.enum47_2 : Class937.Enum47.enum47);
-				Class937.Struct398 structure = new Class937.Struct398
+				ProcessManager.Enum47 @enum = ((!overlayModeEnabled && enabled) ? ProcessManager.Enum47.enum47_2 : ProcessManager.Enum47.enum47);
+				ProcessManager.Struct398 structure = new ProcessManager.Struct398
 				{
 					@int = (int)@enum,
 					int_0 = 0,
@@ -6272,13 +6272,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				try
 				{
 					Marshal.StructureToPtr(structure, num, fDeleteOld: false);
-					Class937.Struct399 @struct = new Class937.Struct399
+					ProcessManager.Struct399 @struct = new ProcessManager.Struct399
 					{
 						@int = 19,
 						int_0 = cb,
 						nint = num
 					};
-					Class937.smethod_4317(handle, ref @struct);
+					ProcessManager.smethod_4317(handle, ref @struct);
 				}
 				finally
 				{
@@ -6361,7 +6361,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			if (GuiOverlayManager.Instance.OverlayModeEnabled)
 			{
-				Class937.smethod_4404(handle, IntPtr.Zero, true);
+				ProcessManager.smethod_4404(handle, IntPtr.Zero, true);
 				return;
 			}
 			DpiScale dpi = VisualTreeHelper.GetDpi(this);
@@ -6375,10 +6375,10 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				int num6 = (int)Math.Round(num4 * num2);
 				int num7 = (int)Math.Round(6.0 * num);
 				int num8 = (int)Math.Round(6.0 * num2);
-				nint num9 = Class937.smethod_4402(0, 0, num5 + 1, num6 + 1, num7, num8);
+				nint num9 = ProcessManager.smethod_4402(0, 0, num5 + 1, num6 + 1, num7, num8);
 				if (num9 != IntPtr.Zero)
 				{
-					Class937.smethod_4404(handle, num9, true);
+					ProcessManager.smethod_4404(handle, num9, true);
 				}
 			}
 		}
@@ -6387,7 +6387,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void GlassModeCheck_Changed(object sender, RoutedEventArgs e)
+	internal void GlassModeCheck_Changed(object sender, RoutedEventArgs e)
 	{
 		if (checkBox_0 != null)
 		{
@@ -6398,7 +6398,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void AnimatedGradientCheck_Changed(object sender, RoutedEventArgs e)
+	internal void AnimatedGradientCheck_Changed(object sender, RoutedEventArgs e)
 	{
 		if (checkBox_1 != null)
 		{
@@ -6412,7 +6412,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void AllowSharedKeybindsCheck_Changed(object sender, RoutedEventArgs e)
+	internal void AllowSharedKeybindsCheck_Changed(object sender, RoutedEventArgs e)
 	{
 		if (!bool_11 && checkBox_2 != null)
 		{
@@ -6455,7 +6455,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void UpdateGitHubIconForTheme(string? mode)
+	internal void UpdateGitHubIconForTheme(string? mode)
 	{
 		bool flag = Class259.smethod_1419(mode);
 		if (image_0 != null)
@@ -6468,13 +6468,13 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void LoadThemeControls()
+	internal void LoadThemeControls()
 	{
 		string accent = ClientSettings.Instance.Accent;
 		SetThemeControls(accent, lightMode: false, save: false);
 	}
 
-	private void SetThemeControls(string accent, bool lightMode, bool save)
+	internal void SetThemeControls(string accent, bool lightMode, bool save)
 	{
 		if (!Class259.smethod_1418(accent, out string accent2))
 		{
@@ -6492,7 +6492,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		ApplyTheme(accent2, lightMode: false, save);
 	}
 
-	private void ApplyTheme(string accent, bool lightMode, bool save)
+	internal void ApplyTheme(string accent, bool lightMode, bool save)
 	{
 		string text = StringDecryptor.Decode_852();
 		Class259.smethod_1416(this, accent, text);
@@ -6510,7 +6510,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void UpdateThemeColorPicker(string accent)
+	internal void UpdateThemeColorPicker(string accent)
 	{
 		if (colorCanvas != null)
 		{
@@ -6519,7 +6519,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ThemeColorCanvas_SelectedColorChanged(object sender, RoutedPropertyChangedEventArgs<System.Windows.Media.Color?> e)
+	internal void ThemeColorCanvas_SelectedColorChanged(object sender, RoutedPropertyChangedEventArgs<System.Windows.Media.Color?> e)
 	{
 		if (base.IsInitialized && !bool_11 && !bool_13 && colorCanvas != null && e.NewValue.HasValue)
 		{
@@ -6532,30 +6532,30 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			string accent = defaultInterpolatedStringHandler.ToStringAndClear();
 			if (Mouse.LeftButton == MouseButtonState.Pressed || GamepadFocus.Editing)
 			{
-				string_0 = accent;
+				CardId = accent;
 				return;
 			}
-			string_0 = null;
+			CardId = null;
 			SetThemeControls(accent, lightMode: false, !bool_11);
 		}
 	}
 
-	private void CommitPendingThemeAccent()
+	internal void CommitPendingThemeAccent()
 	{
-		if (string_0 != null)
+		if (CardId != null)
 		{
-			string accent = string_0;
-			string_0 = null;
+			string accent = CardId;
+			CardId = null;
 			SetThemeControls(accent, lightMode: false, !bool_11);
 		}
 	}
 
-	private void ThemeColorCanvas_MouseReleased(object sender, EventArgs e)
+	internal void ThemeColorCanvas_MouseReleased(object sender, EventArgs e)
 	{
 		base.Dispatcher.BeginInvoke(new Action(CommitPendingThemeAccent), DispatcherPriority.Input);
 	}
 
-	private void HookThemeCanvasGamepad(Xceed.Wpf.Toolkit.ColorCanvas canvas, Canvas? shadingCanvas)
+	internal void HookThemeCanvasGamepad(Xceed.Wpf.Toolkit.ColorCanvas canvas, Canvas? shadingCanvas)
 	{
 		ColorSpectrumSlider colorSpectrumSlider = FindChild<ColorSpectrumSlider>(canvas, StringDecryptor.Decode_3385());
 		if (colorSpectrumSlider != null)
@@ -6597,7 +6597,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void ThemeColorCanvas_Loaded(object sender, RoutedEventArgs e)
+	internal void ThemeColorCanvas_Loaded(object sender, RoutedEventArgs e)
 	{
 		Xceed.Wpf.Toolkit.ColorCanvas colorCanvas = sender as Xceed.Wpf.Toolkit.ColorCanvas;
 		if (colorCanvas == null)
@@ -6650,7 +6650,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}, DispatcherPriority.Loaded);
 	}
 
-	private void UpdateColorSpectrumArrows()
+	internal void UpdateColorSpectrumArrows()
 	{
 		if (colorCanvas == null)
 		{
@@ -6676,7 +6676,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ApplyRoundedClip(FrameworkElement element, double radius)
+	internal void ApplyRoundedClip(FrameworkElement element, double radius)
 	{
 		Class50 CS_0024_003C_003E8__locals7 = new Class50();
 		CS_0024_003C_003E8__locals7.frameworkElement = element;
@@ -6691,7 +6691,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void MainScrollViewer_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
+	internal void MainScrollViewer_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
 	{
 		if (scrollViewer != null)
 		{
@@ -6699,7 +6699,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void ThemeResetButton_Click(object sender, RoutedEventArgs e)
+	internal void ThemeResetButton_Click(object sender, RoutedEventArgs e)
 	{
 		if (base.IsInitialized && !bool_11)
 		{
@@ -6707,7 +6707,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private async Task<bool> PerformUpdateCheckAsync()
+	internal async Task<bool> PerformUpdateCheckAsync()
 	{
 		loadingPage.SetStatus(StringDecryptor.Decode_3887());
 		try
@@ -6752,7 +6752,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private async Task<bool> DownloadNewVersionAsync(string downloadUrl, string latestVersionStr)
+	internal async Task<bool> DownloadNewVersionAsync(string downloadUrl, string latestVersionStr)
 	{
 		string text = Process.GetCurrentProcess().MainModule?.FileName;
 		if (string.IsNullOrEmpty(text))
@@ -6796,7 +6796,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 						await Task.Delay(800);
 						flag = Class80.smethod_65(text2);
 					}
-					result = flag;
+					result = default!;
 				}
 				return result;
 			}
@@ -6813,7 +6813,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return result2;
 	}
 
-	private static string FormatBytes(long bytes)
+	internal static string FormatBytes(long bytes)
 	{
 		DefaultInterpolatedStringHandler defaultInterpolatedStringHandler;
 		if (bytes >= 1024)
@@ -6846,9 +6846,9 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			{
 				InGameWindows.SetMainWindow(handle);
 				SetDwmGlassFrame(isExternalWindow: true);
-				uint num = (uint)((IntPtr)Class937.smethod_4286(handle, -16)).ToInt64();
+				uint num = (uint)((IntPtr)ProcessManager.smethod_4286(handle, -16)).ToInt64();
 				num |= 0xA0000;
-				Class937.smethod_4287(handle, -16, new IntPtr(num));
+				ProcessManager.smethod_4287(handle, -16, new IntPtr(num));
 				((HwndSource)PresentationSource.FromVisual(this))?.AddHook(WndProc);
 				bool glassMode = ClientSettings.Instance.GlassMode;
 				ApplyGlassMode(glassMode);
@@ -6856,7 +6856,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 56, StringDecryptor.Decode_3390());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 56, StringDecryptor.Decode_3390());
 		}
 		if (App.IsDisguised)
 		{
@@ -6871,7 +6871,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_3389(), 68, StringDecryptor.Decode_3390());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3389(), 68, StringDecryptor.Decode_3390());
 				return;
 			}
 		}
@@ -6885,7 +6885,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex3)
 		{
-			Class918.smethod_4230(ex3, StringDecryptor.Decode_3389(), 80, StringDecryptor.Decode_3390());
+			MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3389(), 80, StringDecryptor.Decode_3390());
 		}
 	}
 
@@ -6904,12 +6904,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 					string processPath = Environment.ProcessPath;
 					if (!string.IsNullOrEmpty(processPath) && File.Exists(processPath))
 					{
-						Class937.smethod_4399(processPath, 0, out nint_0, out nint, 1u);
+						ProcessManager.smethod_4399(processPath, 0, out nint_0, out nint, 1u);
 					}
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 105, StringDecryptor.Decode_3391());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 105, StringDecryptor.Decode_3391());
 				}
 				if (nint == IntPtr.Zero && nint_0 == IntPtr.Zero)
 				{
@@ -6921,14 +6921,14 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 							using MemoryStream memoryStream = new MemoryStream();
 							resourceStream.Stream.CopyTo(memoryStream);
 							memoryStream.Position = 0L;
-							Icon icon = new Icon(memoryStream);
-							nint_0 = icon.Handle;
-							nint = icon.Handle;
+							var icon = memoryStream;
+							nint_0 = 0;
+							nint = 0;
 						}
 					}
 					catch (Exception ex2)
 					{
-						Class918.smethod_4230(ex2, StringDecryptor.Decode_3389(), 122, StringDecryptor.Decode_3391());
+						MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3389(), 122, StringDecryptor.Decode_3391());
 					}
 				}
 			}
@@ -6936,18 +6936,18 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			nint num2 = ((nint_0 != IntPtr.Zero) ? nint_0 : nint);
 			if (num != IntPtr.Zero)
 			{
-				Class937.smethod_4397(hwnd, 128u, 0, num);
-				Class937.smethod_4396(hwnd, -34, num);
+				ProcessManager.smethod_4397(hwnd, 128u, 0, num);
+				ProcessManager.smethod_4396(hwnd, -34, num);
 			}
 			if (num2 != IntPtr.Zero)
 			{
-				Class937.smethod_4397(hwnd, 128u, 1, num2);
-				Class937.smethod_4396(hwnd, -14, num2);
+				ProcessManager.smethod_4397(hwnd, 128u, 1, num2);
+				ProcessManager.smethod_4396(hwnd, -14, num2);
 			}
 		}
 		catch (Exception ex3)
 		{
-			Class918.smethod_4230(ex3, StringDecryptor.Decode_3389(), 140, StringDecryptor.Decode_3391());
+			MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3389(), 140, StringDecryptor.Decode_3391());
 		}
 	}
 
@@ -6962,15 +6962,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			nint num = Class915.smethod_4227();
 			if (num != IntPtr.Zero)
 			{
-				Class937.smethod_4397(hwnd, 128u, 0, num);
-				Class937.smethod_4397(hwnd, 128u, 1, num);
-				Class937.smethod_4396(hwnd, -14, num);
-				Class937.smethod_4396(hwnd, -34, num);
+				ProcessManager.smethod_4397(hwnd, 128u, 0, num);
+				ProcessManager.smethod_4397(hwnd, 128u, 1, num);
+				ProcessManager.smethod_4396(hwnd, -14, num);
+				ProcessManager.smethod_4396(hwnd, -34, num);
 			}
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 157, StringDecryptor.Decode_3393());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 157, StringDecryptor.Decode_3393());
 		}
 	}
 
@@ -6989,23 +6989,23 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				return;
 			}
 			bool shouldHideTaskbar = ShouldHideTaskbar;
-			uint num = (uint)((IntPtr)Class937.smethod_4286(handle, -20)).ToInt64();
+			uint num = (uint)((IntPtr)ProcessManager.smethod_4286(handle, -20)).ToInt64();
 			if (shouldHideTaskbar)
 			{
 				num |= 0x80;
 				num &= 0xFFFBFFFFu;
-				Class937.smethod_4287(handle, -20, new IntPtr(num));
-				Class937.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 39u);
+				ProcessManager.smethod_4287(handle, -20, new IntPtr(num));
+				ProcessManager.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 39u);
 				base.ShowInTaskbar = false;
-				Class937.smethod_4401(handle);
+				ProcessManager.smethod_4401(handle);
 				return;
 			}
 			num &= 0xFFFFFF7Fu;
 			num |= 0x40000;
-			Class937.smethod_4287(handle, -20, new IntPtr(num));
-			Class937.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 39u);
+			ProcessManager.smethod_4287(handle, -20, new IntPtr(num));
+			ProcessManager.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 39u);
 			base.ShowInTaskbar = true;
-			Class937.smethod_4400(handle);
+			ProcessManager.smethod_4400(handle);
 			if (App.IsDisguised)
 			{
 				ApplyDisguisedIcon(handle);
@@ -7017,7 +7017,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 208, StringDecryptor.Decode_3394());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 208, StringDecryptor.Decode_3394());
 		}
 	}
 
@@ -7029,26 +7029,26 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			if (handle != IntPtr.Zero)
 			{
 				int num = ((!isExternalWindow) ? 1 : 2);
-				Class937.smethod_4319(handle, 33u, ref num, 4u);
+				ProcessManager.smethod_4319(handle, 33u, ref num, 4u);
 				int num2 = -2;
-				Class937.smethod_4319(handle, 34u, ref num2, 4u);
+				ProcessManager.smethod_4319(handle, 34u, ref num2, 4u);
 				if (isExternalWindow)
 				{
 					UpdateWindowRegion();
 				}
 				else
 				{
-					Class937.smethod_4404(handle, IntPtr.Zero, true);
+					ProcessManager.smethod_4404(handle, IntPtr.Zero, true);
 				}
 			}
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 233, StringDecryptor.Decode_3395());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 233, StringDecryptor.Decode_3395());
 		}
 	}
 
-	private nint WndProc(nint hwnd, int msg, nint wParam, nint lParam, ref bool handled)
+	internal nint WndProc(nint hwnd, int msg, nint wParam, nint lParam, ref bool handled)
 	{
 		if (msg == 33 && GuiOverlayManager.Instance.OverlayModeEnabled && GuiOverlayManager.Instance.OverlayShown)
 		{
@@ -7064,7 +7064,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return IntPtr.Zero;
 	}
 
-	private void ShowScreen(Enum1 screen)
+	internal void ShowScreen(Enum1 screen)
 	{
 		bool flag = !bool_16 || enum1 != screen;
 		bool_16 = true;
@@ -7104,7 +7104,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		UpdateTaskbarVisibility();
 	}
 
-	private async void MainWindow_Loaded(object sender, RoutedEventArgs e)
+	internal async void MainWindow_Loaded(object sender, RoutedEventArgs e)
 	{
 		Activate();
 		Focus();
@@ -7112,7 +7112,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		nint handle = new WindowInteropHelper(this).Handle;
 		if (handle != IntPtr.Zero)
 		{
-			Class937.smethod_4295(handle);
+			ProcessManager.smethod_4295(handle);
 		}
 		UpdateTaskbarVisibility();
 		Class15 @class = Class16.smethod_58();
@@ -7159,7 +7159,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SyncMinecraftOptionsKeybinds()
+	internal void SyncMinecraftOptionsKeybinds()
 	{
 		try
 		{
@@ -7206,7 +7206,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static CustomPopupPlacement[] PlaceComboBoxPopupBelow(System.Windows.Size popupSize, System.Windows.Size targetSize, System.Windows.Point offset)
+	internal static CustomPopupPlacement[] PlaceComboBoxPopupBelow(System.Windows.Size popupSize, System.Windows.Size targetSize, System.Windows.Point offset)
 	{
 		return new CustomPopupPlacement[1]
 		{
@@ -7214,7 +7214,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		};
 	}
 
-	private static void AdjustComboBoxPopup(ComboBox cb, Popup popup)
+	internal static void AdjustComboBoxPopup(ComboBox cb, Popup popup)
 	{
 		popup.Placement = PlacementMode.Custom;
 		popup.CustomPopupPlacementCallback = PlaceComboBoxPopupBelow;
@@ -7235,11 +7235,11 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 441, StringDecryptor.Decode_3396());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 441, StringDecryptor.Decode_3396());
 		}
 	}
 
-	private void OnComboBoxDropDownOpened(object? sender, EventArgs e)
+	internal void OnComboBoxDropDownOpened(object? sender, EventArgs e)
 	{
 		ComboBox comboBox = sender as ComboBox;
 		if (comboBox == null)
@@ -7275,7 +7275,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}, DispatcherPriority.Loaded);
 	}
 
-	private static void Popup_Opened(object? sender, EventArgs e)
+	internal static void Popup_Opened(object? sender, EventArgs e)
 	{
 		if (sender is Popup popup)
 		{
@@ -7289,7 +7289,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static void Popup_Closed(object? sender, EventArgs e)
+	internal static void Popup_Closed(object? sender, EventArgs e)
 	{
 		if (sender is Popup popup)
 		{
@@ -7297,7 +7297,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static void Popup_Unloaded(object? sender, RoutedEventArgs e)
+	internal static void Popup_Unloaded(object? sender, RoutedEventArgs e)
 	{
 		if (sender is Popup popup)
 		{
@@ -7305,7 +7305,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private static void ApplyPopupAffinity(Popup popup)
+	internal static void ApplyPopupAffinity(Popup popup)
 	{
 		Class55 CS_0024_003C_003E8__locals6 = new Class55();
 		CS_0024_003C_003E8__locals6.popup = popup;
@@ -7327,7 +7327,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}, DispatcherPriority.Loaded);
 	}
 
-	private static Popup? FindPopup(DependencyObject root)
+	internal static Popup? FindPopup(DependencyObject root)
 	{
 		if (root is Popup result)
 		{
@@ -7345,7 +7345,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return null;
 	}
 
-	private static T? FindChild<T>(DependencyObject parent, string childName) where T : DependencyObject
+	internal static T? FindChild<T>(DependencyObject parent, string childName) where T : DependencyObject
 	{
 		if (parent == null)
 		{
@@ -7368,7 +7368,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return null;
 	}
 
-	private static List<T> FindChildren<T>(DependencyObject parent) where T : DependencyObject
+	internal static List<T> FindChildren<T>(DependencyObject parent) where T : DependencyObject
 	{
 		List<T> list = new List<T>();
 		if (parent == null)
@@ -7388,7 +7388,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		return list;
 	}
 
-	private void OnWindowClosing()
+	internal void OnWindowClosing()
 	{
 		SafeExitApplication();
 	}
@@ -7401,14 +7401,14 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		bool_14 = true;
 		Stopwatch.StartNew();
-		Class103.smethod_185();
+		ClientCore.smethod_185();
 		try
 		{
 			DismissOverlayConfirmModal();
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 608, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 608, StringDecryptor.Decode_3397());
 		}
 		try
 		{
@@ -7420,21 +7420,21 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 				}
 				catch (Exception ex2)
 				{
-					Class918.smethod_4230(ex2, StringDecryptor.Decode_3389(), 612, StringDecryptor.Decode_3397());
+					MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3389(), 612, StringDecryptor.Decode_3397());
 				}
 			}
 		}
 		catch (Exception ex3)
 		{
-			Class918.smethod_4230(ex3, StringDecryptor.Decode_3389(), 614, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3389(), 614, StringDecryptor.Decode_3397());
 		}
 		try
 		{
-			Class848.smethod_3998();
+			UtilityHelper.smethod_3998();
 		}
 		catch (Exception ex4)
 		{
-			Class918.smethod_4230(ex4, StringDecryptor.Decode_3389(), 616, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex4, StringDecryptor.Decode_3389(), 616, StringDecryptor.Decode_3397());
 		}
 		try
 		{
@@ -7442,15 +7442,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex5)
 		{
-			Class918.smethod_4230(ex5, StringDecryptor.Decode_3389(), 617, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex5, StringDecryptor.Decode_3389(), 617, StringDecryptor.Decode_3397());
 		}
 		try
 		{
-			Class937.smethod_4310(IntPtr.Zero);
+			ProcessManager.smethod_4310(IntPtr.Zero);
 		}
 		catch (Exception ex6)
 		{
-			Class918.smethod_4230(ex6, StringDecryptor.Decode_3389(), 618, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex6, StringDecryptor.Decode_3389(), 618, StringDecryptor.Decode_3397());
 		}
 		try
 		{
@@ -7458,7 +7458,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex7)
 		{
-			Class918.smethod_4230(ex7, StringDecryptor.Decode_3389(), 619, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex7, StringDecryptor.Decode_3389(), 619, StringDecryptor.Decode_3397());
 		}
 		try
 		{
@@ -7466,7 +7466,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex8)
 		{
-			Class918.smethod_4230(ex8, StringDecryptor.Decode_3389(), 620, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex8, StringDecryptor.Decode_3389(), 620, StringDecryptor.Decode_3397());
 		}
 		try
 		{
@@ -7474,7 +7474,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex9)
 		{
-			Class918.smethod_4230(ex9, StringDecryptor.Decode_3389(), 621, StringDecryptor.Decode_3397());
+			MemoryManager.smethod_4230(ex9, StringDecryptor.Decode_3389(), 621, StringDecryptor.Decode_3397());
 		}
 		Task.Run(delegate
 		{
@@ -7484,7 +7484,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex10)
 			{
-				Class918.smethod_4230(ex10, StringDecryptor.Decode_3389(), 626, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex10, StringDecryptor.Decode_3389(), 626, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7492,15 +7492,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex11)
 			{
-				Class918.smethod_4230(ex11, StringDecryptor.Decode_3389(), 627, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex11, StringDecryptor.Decode_3389(), 627, StringDecryptor.Decode_3397());
 			}
 			try
 			{
-				Class103.smethod_156();
+				ClientCore.smethod_156();
 			}
 			catch (Exception ex12)
 			{
-				Class918.smethod_4230(ex12, StringDecryptor.Decode_3389(), 629, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex12, StringDecryptor.Decode_3389(), 629, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7508,7 +7508,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex13)
 			{
-				Class918.smethod_4230(ex13, StringDecryptor.Decode_3389(), 630, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex13, StringDecryptor.Decode_3389(), 630, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7516,15 +7516,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex14)
 			{
-				Class918.smethod_4230(ex14, StringDecryptor.Decode_3389(), 631, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex14, StringDecryptor.Decode_3389(), 631, StringDecryptor.Decode_3397());
 			}
 			try
 			{
-				Class988.smethod_4625().method_2475();
+				ConcurrentQueue.smethod_4625().method_2475();
 			}
 			catch (Exception ex15)
 			{
-				Class918.smethod_4230(ex15, StringDecryptor.Decode_3389(), 632, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex15, StringDecryptor.Decode_3389(), 632, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7532,7 +7532,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex16)
 			{
-				Class918.smethod_4230(ex16, StringDecryptor.Decode_3389(), 633, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex16, StringDecryptor.Decode_3389(), 633, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7540,15 +7540,15 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex17)
 			{
-				Class918.smethod_4230(ex17, StringDecryptor.Decode_3389(), 634, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex17, StringDecryptor.Decode_3389(), 634, StringDecryptor.Decode_3397());
 			}
 			try
 			{
-				Class103.smethod_155();
+				ClientCore.smethod_155();
 			}
 			catch (Exception ex18)
 			{
-				Class918.smethod_4230(ex18, StringDecryptor.Decode_3389(), 635, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex18, StringDecryptor.Decode_3389(), 635, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7556,7 +7556,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex19)
 			{
-				Class918.smethod_4230(ex19, StringDecryptor.Decode_3389(), 636, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex19, StringDecryptor.Decode_3389(), 636, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7564,7 +7564,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex20)
 			{
-				Class918.smethod_4230(ex20, StringDecryptor.Decode_3389(), 637, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex20, StringDecryptor.Decode_3389(), 637, StringDecryptor.Decode_3397());
 			}
 			try
 			{
@@ -7572,7 +7572,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex21)
 			{
-				Class918.smethod_4230(ex21, StringDecryptor.Decode_3389(), 638, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex21, StringDecryptor.Decode_3389(), 638, StringDecryptor.Decode_3397());
 			}
 			manualResetEventSlim.Set();
 			Class965.smethod_4592();
@@ -7582,7 +7582,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex22)
 			{
-				Class918.smethod_4230(ex22, StringDecryptor.Decode_3389(), 642, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex22, StringDecryptor.Decode_3389(), 642, StringDecryptor.Decode_3397());
 			}
 		});
 		Task.Run(async delegate
@@ -7595,7 +7595,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			}
 			catch (Exception ex10)
 			{
-				Class918.smethod_4230(ex10, StringDecryptor.Decode_3389(), 650, StringDecryptor.Decode_3397());
+				MemoryManager.smethod_4230(ex10, StringDecryptor.Decode_3389(), 650, StringDecryptor.Decode_3397());
 			}
 		});
 	}
@@ -7678,7 +7678,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		});
 	}
 
-	private void MainClientArea_SizeChanged(object sender, SizeChangedEventArgs e)
+	internal void MainClientArea_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		if (e.NewSize.Width > 0.0 && e.NewSize.Height > 0.0)
 		{
@@ -7686,7 +7686,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void Window_Move(object sender, MouseButtonEventArgs e)
+	internal void Window_Move(object sender, MouseButtonEventArgs e)
 	{
 		if (GuiOverlayManager.Instance.OverlayModeEnabled && GuiOverlayManager.Instance.IsMainScreenActive)
 		{
@@ -7711,7 +7711,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 750, StringDecryptor.Decode_3398());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 750, StringDecryptor.Decode_3398());
 		}
 	}
 
@@ -7841,7 +7841,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		obj.Begin();
 	}
 
-	private void MinimizeButton_Click(object sender, RoutedEventArgs e)
+	internal void MinimizeButton_Click(object sender, RoutedEventArgs e)
 	{
 		e.Handled = true;
 		if (Class283.smethod_1536() || App.IsDisguised)
@@ -7854,7 +7854,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void PowerButton_Click(object sender, RoutedEventArgs e)
+	internal void PowerButton_Click(object sender, RoutedEventArgs e)
 	{
 		if (enum1 == Enum1.enum1_2)
 		{
@@ -7862,41 +7862,41 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void OverlayConfirmCancel_Click(object sender, RoutedEventArgs e)
+	internal void OverlayConfirmCancel_Click(object sender, RoutedEventArgs e)
 	{
 		DismissOverlayConfirmModal();
 	}
 
-	private void OverlayConfirmCancel_Click(object sender, MouseButtonEventArgs e)
+	internal void OverlayConfirmCancel_Click(object sender, MouseButtonEventArgs e)
 	{
 		DismissOverlayConfirmModal();
 	}
 
-	private void ShowOverlayConfirm(string title, string description, string confirmText, Action onConfirm)
+	internal void ShowOverlayConfirm(string title, string description, string confirmText, Action onConfirm)
 	{
 		if (grid_4 == null)
 		{
 			onConfirm();
 			return;
 		}
-		Class885.smethod_4162(textBlock_1, title);
-		Class885.smethod_4162(textBlock_2, description);
-		button_11.Content = Class885.smethod_4148(confirmText);
+		VectorHelper.smethod_4162(textBlock_1, title);
+		VectorHelper.smethod_4162(textBlock_2, description);
+		button_11.Content = VectorHelper.smethod_4148(confirmText);
 		action = onConfirm;
 		grid_4.Visibility = Visibility.Visible;
 	}
 
-	private void ShowExitConfirm()
+	internal void ShowExitConfirm()
 	{
 		ShowOverlayConfirm(StringDecryptor.Decode_3403(), StringDecryptor.Decode_3404(), StringDecryptor.Decode_3405(), SafeExitApplication);
 	}
 
-	private void ShowSelfDestructConfirm()
+	internal void ShowSelfDestructConfirm()
 	{
 		ShowOverlayConfirm(StringDecryptor.Decode_3406(), StringDecryptor.Decode_3407(), StringDecryptor.Decode_3408(), Class279.smethod_1507);
 	}
 
-	private void OverlayConfirmAction_Click(object sender, RoutedEventArgs e)
+	internal void OverlayConfirmAction_Click(object sender, RoutedEventArgs e)
 	{
 		Action? obj = action ?? new Action(SafeExitApplication);
 		action = null;
@@ -7926,7 +7926,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void CloseButton_Click(object sender, RoutedEventArgs e)
+	internal void CloseButton_Click(object sender, RoutedEventArgs e)
 	{
 		if (GuiOverlayManager.Instance.OverlayModeEnabled)
 		{
@@ -7938,7 +7938,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void Tab_Changed(object sender, RoutedEventArgs e)
+	internal void Tab_Changed(object sender, RoutedEventArgs e)
 	{
 		if (stackPanel_0 != null)
 		{
@@ -7955,7 +7955,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			{
 				grid_3.Visibility = ((radioButton_6.IsChecked != true) ? Visibility.Collapsed : Visibility.Visible);
 			}
-			bool flag = (radioButton_5?.IsChecked == true) ?? false;
+			bool flag = (radioButton_5?.IsChecked == true);
 			if (grid_2 != null)
 			{
 				grid_2.Visibility = ((!flag) ? Visibility.Collapsed : Visibility.Visible);
@@ -8034,7 +8034,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void SetTabTextColor(RadioButton tab, bool active)
+	internal void SetTabTextColor(RadioButton tab, bool active)
 	{
 		if (tab.Content is TextBlock textBlock)
 		{
@@ -8042,17 +8042,17 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void GitHubImage_Click(object sender, MouseButtonEventArgs e)
+	internal void GitHubImage_Click(object sender, MouseButtonEventArgs e)
 	{
 		OpenUrl(StringDecryptor.Decode_3409());
 	}
 
-	private void DiscordImage_Click(object sender, MouseButtonEventArgs e)
+	internal void DiscordImage_Click(object sender, MouseButtonEventArgs e)
 	{
 		OpenUrl(StringDecryptor.Decode_810());
 	}
 
-	private void OpenUrl(string url)
+	internal void OpenUrl(string url)
 	{
 		try
 		{
@@ -8084,7 +8084,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 1063, StringDecryptor.Decode_3412());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 1063, StringDecryptor.Decode_3412());
 		}
 		border_0.BeginAnimation(UIElement.OpacityProperty, null);
 		border_0.RenderTransform = null;
@@ -8174,7 +8174,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3389(), 1144, StringDecryptor.Decode_3413());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3389(), 1144, StringDecryptor.Decode_3413());
 		}
 		border_0.RenderTransformOrigin = new System.Windows.Point(0.5, 0.5);
 		TransformGroup transformGroup = new TransformGroup();
@@ -8219,7 +8219,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		storyboard.Begin();
 	}
 
-	private void AppTitleIcon_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void AppTitleIcon_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		if (Random.Shared.NextDouble() < 0.01)
 		{
@@ -8227,7 +8227,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void GuiSoundToggle_Changed(object sender, RoutedEventArgs e)
+	internal void GuiSoundToggle_Changed(object sender, RoutedEventArgs e)
 	{
 		if (!bool_11)
 		{
@@ -8269,7 +8269,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}
 	}
 
-	private void RestoreMainWindowVisibility()
+	internal void RestoreMainWindowVisibility()
 	{
 		ShowScreen(enum1);
 	}
@@ -8302,7 +8302,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		}, TaskScheduler.Default);
 	}
 
-	private void SpooferModeCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
+	internal void SpooferModeCombo_SelectionChanged(object sender, SelectionChangedEventArgs e)
 	{
 		if (!bool_11 && comboBox_3.SelectedItem != null)
 		{
@@ -8315,12 +8315,12 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 	public MainWindow()
 	{
 		Class955.smethod_4548();
-		Class885.smethod_4154();
-		Class885.smethod_4144(delegate
+		VectorHelper.smethod_4154();
+		VectorHelper.smethod_4144(delegate
 		{
 			base.Dispatcher.BeginInvoke((Action)delegate
 			{
-				Class885.smethod_4163(this);
+				VectorHelper.smethod_4163(this);
 			});
 		});
 		InitializeComponent();
@@ -8351,7 +8351,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 		{
 			Class915.smethod_4225();
 		}
-		Class848.smethod_3997();
+		UtilityHelper.smethod_3997();
 		GamepadNavigator.Start();
 		Class866.smethod_4065();
 		Class283.smethod_1516(this);
@@ -8367,7 +8367,7 @@ public class MainWindow : Window, ICosmeticsHost, IComponentConnector, IStyleCon
 			});
 		});
 		Class289.smethod_1538(this);
-		Class988.smethod_4625().method_2460(delegate(string moduleName, bool enabled)
+		ConcurrentQueue.smethod_4625().method_2460(delegate(string moduleName, bool enabled)
 		{
 			if (enabled || !Class955.smethod_4549())
 			{

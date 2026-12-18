@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class NameTag : Class959
+internal sealed class NameTag : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly NameTag class798 = new NameTag();
+	internal static readonly NameTag class798 = new NameTag();
 
 	[SpecialName]
 	[CompilerGenerated]

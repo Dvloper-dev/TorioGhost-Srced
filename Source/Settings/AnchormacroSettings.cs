@@ -5,34 +5,34 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("anchormacro")]
-internal sealed class Class413 : Class1029
+[SettingCategoryAttribute("anchormacro")]
+internal sealed class Class413 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class413 class413 = new Class413();
+	internal static readonly Class413 class413 = new Class413();
 
 	[CompilerGenerated]
-	private int @int = 1;
+	internal int @int = 1;
 
 	[CompilerGenerated]
-	private int int_0 = 50;
+	internal int int_0 = 50;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private bool bool_3;
+	internal bool bool_3;
 
-	[Class1039("charges", "Charges", 1.0, 4.0, 810)]
+	[SettingRange("charges", "Charges", 1.0, 4.0, 810)]
 	public int property_138
 	{
 		[CompilerGenerated]
@@ -43,11 +43,11 @@ internal sealed class Class413 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("delay_ms", "Delay", 20.0, 250.0, 813, Unit = " ms")]
+	[SettingRange("delay_ms", "Delay", 20.0, 250.0, 813, Unit = " ms")]
 	public int property_139
 	{
 		[CompilerGenerated]
@@ -58,11 +58,11 @@ internal sealed class Class413 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1038("explode", "Explode", 816)]
+	[SettingEnum("explode", "Explode", 816)]
 	public bool property_140
 	{
 		[CompilerGenerated]
@@ -73,11 +73,11 @@ internal sealed class Class413 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("switch_back", "Switch Back", 819)]
+	[SettingEnum("switch_back", "Switch Back", 819)]
 	public bool property_141
 	{
 		[CompilerGenerated]
@@ -88,11 +88,11 @@ internal sealed class Class413 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("safe_own", "Anchor Safe (Own)", 822)]
+	[SettingEnum("safe_own", "Anchor Safe (Own)", 822)]
 	public bool property_142
 	{
 		[CompilerGenerated]
@@ -103,11 +103,11 @@ internal sealed class Class413 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1038("safe_others", "Anchor Safe (Others)", 825)]
+	[SettingEnum("safe_others", "Anchor Safe (Others)", 825)]
 	public bool property_143
 	{
 		[CompilerGenerated]
@@ -118,11 +118,11 @@ internal sealed class Class413 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1044("aim_silent", "Aim Mode", "Silent", "Camera", 830)]
+	[SettingRange2("aim_silent", "Aim Mode", "Silent", "Camera", 830)]
 	public bool property_144
 	{
 		[CompilerGenerated]
@@ -133,7 +133,7 @@ internal sealed class Class413 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_3 = flag;
+			bool_3 = value;
 		}
 	}
 

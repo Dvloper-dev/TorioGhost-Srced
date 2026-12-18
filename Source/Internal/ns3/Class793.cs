@@ -16,10 +16,10 @@ internal static class Class793
 	public sealed class Class794
 	{
 		[CompilerGenerated]
-		private string @string = StringDecryptor.Decode_0();
+		internal string @string = StringDecryptor.Decode_0();
 
 		[CompilerGenerated]
-		private string string_0 = StringDecryptor.Decode_0();
+		internal string CardId = StringDecryptor.Decode_0();
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -39,26 +39,26 @@ internal static class Class793
 		[CompilerGenerated]
 		public string method_2025()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_2026(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 	}
 
 	[CompilerGenerated]
-	private static class Class795
+	internal static class Class795
 	{
 		public static Action action;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class796
+	internal sealed class Class796
 	{
 		public static readonly Class796 class796 = new Class796();
 
@@ -89,34 +89,34 @@ internal static class Class793
 
 	public const string @string = "namespoofer_target";
 
-	private const string string_0 = "namespoofer";
+	internal const string CardId = "namespoofer";
 
-	private const string string_1 = "list";
+	internal const string string_1 = "list";
 
-	private const int @int = 250;
+	internal const int @int = 250;
 
-	private const long @long = 5000L;
+	internal const long @long = 5000L;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<string, string> dictionary_2 = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+	internal static readonly Dictionary<string, string> dictionary_2 = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static Timer? timer;
+	internal static Timer? timer;
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static readonly Dictionary<nint, long> dictionary_2_0 = new Dictionary<nint, long>();
+	internal static readonly Dictionary<nint, long> dictionary_2_0 = new Dictionary<nint, long>();
 
-	private static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+	internal static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-	private static readonly HashSet<string> hashSet_1_0 = new HashSet<string>();
+	internal static readonly HashSet<string> hashSet_1_0 = new HashSet<string>();
 
 	[CompilerGenerated]
-	private static Action? action;
+	internal static Action? action;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
 	[SpecialName]
 	public static bool smethod_3745()
@@ -215,12 +215,12 @@ internal static class Class793
 		{
 			return false;
 		}
-		foreach (var item in Class103.smethod_751())
+		foreach (var item in ClientCore.smethod_751())
 		{
 			var (num, _) = item;
 			if (string.Equals(item.Original, text, StringComparison.OrdinalIgnoreCase))
 			{
-				Class103.smethod_748(num);
+				ClientCore.smethod_748(num);
 			}
 		}
 		smethod_3757();
@@ -233,7 +233,7 @@ internal static class Class793
 		{
 			dictionary_2.Clear();
 		}
-		Class103.smethod_750();
+		ClientCore.smethod_750();
 		smethod_3757();
 	}
 
@@ -283,7 +283,7 @@ internal static class Class793
 		}
 	}
 
-	private static string smethod_3756()
+	internal static string smethod_3756()
 	{
 		lock (@object)
 		{
@@ -302,7 +302,7 @@ internal static class Class793
 		}
 	}
 
-	private static void smethod_3757()
+	internal static void smethod_3757()
 	{
 		JsonArray jsonArray = new JsonArray();
 		foreach (Class794 item in smethod_3749())
@@ -317,7 +317,7 @@ internal static class Class793
 		action?.Invoke();
 	}
 
-	private static void smethod_3758()
+	internal static void smethod_3758()
 	{
 		JsonArray jsonArray = Class7.smethod_1().method_19(StringDecryptor.Decode_175(), StringDecryptor.Decode_223(), new JsonArray()) ?? new JsonArray();
 		lock (@object)
@@ -339,7 +339,7 @@ internal static class Class793
 		action?.Invoke();
 	}
 
-	private static string smethod_3759(JsonNode? n)
+	internal static string smethod_3759(JsonNode? n)
 	{
 		if (!(n is JsonValue jsonValue) || !jsonValue.TryGetValue<string>(out string value))
 		{
@@ -369,28 +369,28 @@ internal static class Class793
 		{
 			timer?.Dispose();
 			timer = null;
-			Class103.smethod_750();
+			ClientCore.smethod_750();
 			lock (dictionary_2_0)
 			{
 				dictionary_2_0.Clear();
 			}
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1986(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1986(), P_0);
 	}
 
-	private static void smethod_3761()
+	internal static void smethod_3761()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_1987());
-		string text = Class975.smethod_4610(StringDecryptor.Decode_1988());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_1987());
+		string text = NotificationState.smethod_4610(StringDecryptor.Decode_1988());
 		if (!string.IsNullOrWhiteSpace(text) && !text.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
-			Class848.smethod_3990(new Class847(StringDecryptor.Decode_1987(), text, smethod_3762));
+			UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_1987(), text, smethod_3762));
 		}
 	}
 
-	private static void smethod_3762()
+	internal static void smethod_3762()
 	{
-		if (!@bool || !Class900.sproperty_12.method_2244() || Class896.sproperty_11.method_2210() || GuiOverlayManager.Instance.OverlayShown)
+		if (!@bool || !WindowManager.sproperty_12.method_2244() || ThreadWorker.sproperty_11.method_2210() || GuiOverlayManager.Instance.OverlayShown)
 		{
 			return;
 		}
@@ -432,7 +432,7 @@ internal static class Class793
 		}
 	}
 
-	private static void smethod_3763()
+	internal static void smethod_3763()
 	{
 		if (!@bool || Interlocked.Exchange(ref int_0, 1) == 1)
 		{
@@ -441,7 +441,7 @@ internal static class Class793
 		try
 		{
 			long tickCount = Environment.TickCount64;
-			foreach (var item in Class103.smethod_838().Entities)
+			foreach (var item in ClientCore.smethod_838().Entities)
 			{
 				if (item.Ptr == IntPtr.Zero || string.IsNullOrEmpty(item.Name))
 				{
@@ -461,7 +461,7 @@ internal static class Class793
 				{
 					dictionary_2_0[item.Ptr] = tickCount;
 				}
-				Class103.Enum4 @enum = Class103.smethod_747(item.Ptr, text, value);
+				ClientCore.Enum4 @enum = ClientCore.smethod_747(item.Ptr, text, value);
 				lock (hashSet_1_0)
 				{
 					HashSet<string> hashSet = hashSet_1_0;
@@ -473,7 +473,7 @@ internal static class Class793
 					defaultInterpolatedStringHandler.AppendFormatted(@enum);
 					hashSet.Add(defaultInterpolatedStringHandler.ToStringAndClear());
 				}
-				if (@enum == Class103.Enum4.enum4_1)
+				if (@enum == ClientCore.Enum4.enum4_1)
 				{
 					bool flag;
 					lock (@object)
@@ -492,7 +492,7 @@ internal static class Class793
 					}
 				}
 			}
-			foreach (var (num, key) in Class103.smethod_751())
+			foreach (var (num, key) in ClientCore.smethod_751())
 			{
 				bool flag2;
 				lock (@object)
@@ -506,11 +506,11 @@ internal static class Class793
 				}
 				if (!flag2)
 				{
-					Class103.smethod_748(num);
+					ClientCore.smethod_748(num);
 				}
 				else if (tickCount - num2 > 5000)
 				{
-					Class103.smethod_749(num);
+					ClientCore.smethod_749(num);
 					lock (dictionary_2_0)
 					{
 						dictionary_2_0.Remove(num);
@@ -527,23 +527,23 @@ internal static class Class793
 		}
 	}
 
-	private static string smethod_3764(Class103.Enum4 P_0)
+	internal static string smethod_3764(ClientCore.Enum4 P_0)
 	{
 		return P_0 switch
 		{
-			Class103.Enum4.enum4 => StringDecryptor.Decode_1997(), 
-			Class103.Enum4.enum4_0 => StringDecryptor.Decode_1998(), 
-			Class103.Enum4.enum4_1 => StringDecryptor.Decode_1999(), 
-			Class103.Enum4.enum4_2 => StringDecryptor.Decode_2000(), 
+			ClientCore.Enum4.enum4 => StringDecryptor.Decode_1997(), 
+			ClientCore.Enum4.enum4_0 => StringDecryptor.Decode_1998(), 
+			ClientCore.Enum4.enum4_1 => StringDecryptor.Decode_1999(), 
+			ClientCore.Enum4.enum4_2 => StringDecryptor.Decode_2000(), 
 			_ => StringDecryptor.Decode_2001(), 
 		};
 	}
 
 	internal static void smethod_3765()
 	{
-		foreach (var item in Class103.smethod_751())
+		foreach (var item in ClientCore.smethod_751())
 		{
-			Class103.smethod_749(item.Actor);
+			ClientCore.smethod_749(item.Actor);
 		}
 		lock (dictionary_2_0)
 		{
@@ -559,6 +559,6 @@ internal static class Class793
 			smethod_3758();
 		}
 		smethod_3761();
-		smethod_3760(Class975.smethod_4609(StringDecryptor.Decode_175()));
+		smethod_3760(NotificationState.smethod_4609(StringDecryptor.Decode_175()));
 	}
 }

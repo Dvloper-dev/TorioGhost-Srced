@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AirJump : Class959
+internal sealed class AirJump : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AirJump class306 = new AirJump();
+	internal static readonly AirJump class306 = new AirJump();
 
 	[SpecialName]
 	[CompilerGenerated]

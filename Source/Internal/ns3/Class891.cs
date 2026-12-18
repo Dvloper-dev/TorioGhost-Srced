@@ -12,7 +12,7 @@ public sealed class Class891
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class892
+	internal sealed class Class892
 	{
 		public static readonly Class892 class892 = new Class892();
 
@@ -23,7 +23,7 @@ public sealed class Class891
 	}
 
 	[CompilerGenerated]
-	private sealed class Class893
+	internal sealed class Class893
 	{
 		public Class891 class891;
 
@@ -35,28 +35,28 @@ public sealed class Class891
 		}
 	}
 
-	private const int @int = 1;
+	internal const int @int = 1;
 
-	private const int int_0 = 2;
+	internal const int int_0 = 2;
 
-	private const int int_1 = 8;
+	internal const int int_1 = 8;
 
-	private static readonly long @long = Stopwatch.Frequency * 55 / 1000;
+	internal static readonly long @long = Stopwatch.Frequency * 55 / 1000;
 
-	private long long_0 = -4611686018427387904L;
+	internal long long_0 = -4611686018427387904L;
 
-	private static readonly Lazy<Class891> lazy_1 = new Lazy<Class891>(() => new Class891());
+	internal static readonly Lazy<Class891> lazy_1 = new Lazy<Class891>(() => new Class891());
 
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private int int_2;
+	internal int int_2;
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private Action<bool>? action_1;
+	internal Action<bool>? action_1;
 
 	[SpecialName]
 	public static Class891 smethod_4185()
@@ -74,7 +74,7 @@ public sealed class Class891
 		return false;
 	}
 
-	private static bool smethod_4186(int? P_0)
+	internal static bool smethod_4186(int? P_0)
 	{
 		if (P_0.HasValue)
 		{
@@ -87,10 +87,10 @@ public sealed class Class891
 		return false;
 	}
 
-	private bool method_2186()
+	internal bool method_2186()
 	{
 		long timestamp = Stopwatch.GetTimestamp();
-		if (smethod_4186(Class103.smethod_585()))
+		if (smethod_4186(ClientCore.smethod_585()))
 		{
 			Interlocked.Exchange(ref long_0, timestamp);
 			return true;
@@ -128,7 +128,7 @@ public sealed class Class891
 		while ((object)action != action2);
 	}
 
-	private Class891()
+	internal Class891()
 	{
 	}
 
@@ -141,7 +141,7 @@ public sealed class Class891
 				int_2++;
 				return true;
 			}
-			if (!Class103.smethod_573())
+			if (!ClientCore.smethod_573())
 			{
 				return false;
 			}
@@ -178,7 +178,7 @@ public sealed class Class891
 		method_2188(P_0);
 	}
 
-	private async Task method_2193(CancellationToken P_0)
+	internal async Task method_2193(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested)
 		{
@@ -194,7 +194,7 @@ public sealed class Class891
 		}
 	}
 
-	private void method_2194(bool P_0)
+	internal void method_2194(bool P_0)
 	{
 		if (P_0 == @bool)
 		{
@@ -207,7 +207,7 @@ public sealed class Class891
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3050(), 93, StringDecryptor.Decode_3051());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3050(), 93, StringDecryptor.Decode_3051());
 		}
 	}
 }

@@ -4,31 +4,31 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("playertrail")]
-internal sealed class Class811 : Class1029
+[SettingCategoryAttribute("playertrail")]
+internal sealed class Class811 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class811 class811 = new Class811();
+	internal static readonly Class811 class811 = new Class811();
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private int int_0 = -1;
+	internal int int_0 = -1;
 
 	[CompilerGenerated]
-	private double @double = 3.0;
+	internal double @double = 3.0;
 
 	[CompilerGenerated]
-	private double double_0 = 2.0;
+	internal double double_0 = 2.0;
 
-	[Class1041("mode", "Mode", new string[] { "Line", "Breadcrumbs", "Poop" }, 365)]
+	[SettingChoice("mode", "Mode", new string[] { "Line", "Breadcrumbs", "Poop" }, 365)]
 	public int property_395
 	{
 		[CompilerGenerated]
@@ -39,11 +39,11 @@ internal sealed class Class811 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1038("glow", "Glow Effect", 368)]
+	[SettingEnum("glow", "Glow Effect", 368)]
 	public bool property_396
 	{
 		[CompilerGenerated]
@@ -54,11 +54,11 @@ internal sealed class Class811 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("rainbow", "Rainbow Mode", 371)]
+	[SettingEnum("rainbow", "Rainbow Mode", 371)]
 	public bool property_397
 	{
 		[CompilerGenerated]
@@ -69,13 +69,13 @@ internal sealed class Class811 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 374)]
-	[Class1050("rainbow", new object[] { false })]
-	[Class1050("mode", new object[] { 0, 1 })]
+	[SettingColor("color_hue", "Color", 374)]
+	[SettingValues("rainbow", new object[] { false })]
+	[SettingValues("mode", new object[] { 0, 1 })]
 	public int property_398
 	{
 		[CompilerGenerated]
@@ -86,11 +86,11 @@ internal sealed class Class811 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1039("length", "Trail Length", 1.0, 8.0, 377, Step = 0.1, Format = "F1", Unit = " s")]
+	[SettingRange("length", "Trail Length", 1.0, 8.0, 377, Step = 0.1, Format = "F1", Unit = " s")]
 	public double property_399
 	{
 		[CompilerGenerated]
@@ -101,11 +101,11 @@ internal sealed class Class811 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("thickness", "Line Thickness", 0.5, 5.0, 380, Step = 0.1, Format = "F1", Unit = " px")]
+	[SettingRange("thickness", "Line Thickness", 0.5, 5.0, 380, Step = 0.1, Format = "F1", Unit = " px")]
 	public double property_400
 	{
 		[CompilerGenerated]
@@ -116,7 +116,7 @@ internal sealed class Class811 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 

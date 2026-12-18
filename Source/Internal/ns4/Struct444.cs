@@ -6,13 +6,13 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns4;
 
-internal readonly struct Struct444 : IEquatable<Struct444>
+internal struct Struct444 : IEquatable<Struct444>
 {
 	[CompilerGenerated]
-	private readonly double @double;
+	internal double @double;
 
 	[CompilerGenerated]
-	private readonly double double_0;
+	internal double double_0;
 
 	public Struct444(double P_0, double P_1)
 	{
@@ -63,7 +63,7 @@ internal readonly struct Struct444 : IEquatable<Struct444>
 	}
 
 	[CompilerGenerated]
-	private bool method_2641(StringBuilder P_0)
+	internal bool method_2641(StringBuilder P_0)
 	{
 		P_0.Append(StringDecryptor.Decode_3322());
 		P_0.Append(method_2637().ToString());

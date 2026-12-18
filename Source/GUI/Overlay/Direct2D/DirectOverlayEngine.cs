@@ -17,13 +17,13 @@ internal static class DirectOverlayEngine
 
 	public static readonly DirectOverlayHost Notifications = new DirectOverlayHost(StringDecryptor.Decode_2516(), StringDecryptor.Decode_2517(), StringDecryptor.Decode_2518(), NotificationManager.ShouldRender, alwaysOnTop: true, NotificationManager.HasToasts, 5000L, 2);
 
-	private static string? _hiddenWhy;
+	internal static string? _hiddenWhy;
 
-	private static long _hiddenAt;
+	internal static long _hiddenAt;
 
-	private const long TransientHideMs = 250L;
+	internal const long TransientHideMs = 250L;
 
-	private static long _transientSince;
+	internal static long _transientSince;
 
 	public static nint WindowHandle => Main.WindowHandle;
 
@@ -61,14 +61,14 @@ internal static class DirectOverlayEngine
 		Main.SetStreamProtect(enable);
 	}
 
-	private static bool CommonShouldRender()
+	internal static bool CommonShouldRender()
 	{
 		string text = null;
 		if (GuiOverlayManager.Instance.OverlayShown)
 		{
 			text = StringDecryptor.Decode_2505();
 		}
-		else if (!Class900.sproperty_12.method_2244())
+		else if (!WindowManager.sproperty_12.method_2244())
 		{
 			text = StringDecryptor.Decode_2506();
 		}
@@ -76,14 +76,14 @@ internal static class DirectOverlayEngine
 		{
 			if (!Class703.smethod_3403() && !HudEditor.IsOpen)
 			{
-				Class896.Enum46 @enum = Class896.sproperty_11.method_2209();
-				if (@enum != Class896.Enum46.enum46)
+				ThreadWorker.Enum46 @enum = ThreadWorker.sproperty_11.method_2209();
+				if (@enum != ThreadWorker.Enum46.enum46)
 				{
 					text = StringDecryptor.Decode_2507() + @enum;
 					goto IL_0082;
 				}
 			}
-			if (!Class103.smethod_690().HasValue && Class905.sproperty_14.method_2281() != 1)
+			if (!ClientCore.smethod_690().HasValue && DisposableResource.sproperty_14.method_2281() != 1)
 			{
 				text = StringDecryptor.Decode_2508();
 			}
@@ -111,7 +111,7 @@ internal static class DirectOverlayEngine
 		return text == null;
 	}
 
-	private static void LogHidden(string? why)
+	internal static void LogHidden(string? why)
 	{
 		if (why == _hiddenWhy || !Class17.smethod_62(StringDecryptor.Decode_2509()))
 		{
@@ -127,18 +127,18 @@ internal static class DirectOverlayEngine
 		_hiddenAt = tickCount;
 	}
 
-	private static bool MainShouldRender()
+	internal static bool MainShouldRender()
 	{
-		if (Class532.smethod_2376() || Class432.smethod_2065())
+		if (HashHelper.smethod_2376() || Class432.smethod_2065())
 		{
 			return CommonShouldRender();
 		}
 		return false;
 	}
 
-	private static bool CosmeticsShouldRender()
+	internal static bool CosmeticsShouldRender()
 	{
-		if (Class532.smethod_2379())
+		if (HashHelper.smethod_2379())
 		{
 			return CommonShouldRender();
 		}

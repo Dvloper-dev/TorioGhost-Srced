@@ -7,34 +7,34 @@ using ns4;
 
 namespace ns11;
 
-[Class1036("blockesp")]
-internal sealed class Class570 : Class1029
+[SettingCategoryAttribute("blockesp")]
+internal sealed class Class570 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class570 class570 = new Class570();
+	internal static readonly Class570 class570 = new Class570();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3661();
+	internal string @string = StringDecryptor.Decode_3661();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private double @double = 40.0;
+	internal double @double = 40.0;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private bool bool_1 = true;
+	internal bool bool_1 = true;
 
 	[CompilerGenerated]
-	private bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
-	[Class1049("blocks", "Blocks", ItemFilterPreset.BlockESP, 1407)]
+	[SettingItems("blocks", "Blocks", ItemFilterPreset.BlockESP, 1407)]
 	public string property_274
 	{
 		[CompilerGenerated]
@@ -45,11 +45,11 @@ internal sealed class Class570 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1038("exposed_only", "Exposed Ores Only", 1411)]
+	[SettingEnum("exposed_only", "Exposed Ores Only", 1411)]
 	public bool property_275
 	{
 		[CompilerGenerated]
@@ -60,11 +60,11 @@ internal sealed class Class570 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("max_distance", "Max Distance", 10.0, 64.0, 1414, Unit = " m")]
+	[SettingRange("max_distance", "Max Distance", 10.0, 64.0, 1414, Unit = " m")]
 	public double property_276
 	{
 		[CompilerGenerated]
@@ -75,11 +75,11 @@ internal sealed class Class570 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("labels", "Distance Labels", 1417)]
+	[SettingEnum("labels", "Distance Labels", 1417)]
 	public bool property_277
 	{
 		[CompilerGenerated]
@@ -90,11 +90,11 @@ internal sealed class Class570 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("fill", "Fill Block", 1420)]
+	[SettingEnum("fill", "Fill Block", 1420)]
 	public bool property_278
 	{
 		[CompilerGenerated]
@@ -105,11 +105,11 @@ internal sealed class Class570 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1038("tracers", "Tracer Lines", 1423)]
+	[SettingEnum("tracers", "Tracer Lines", 1423)]
 	public bool property_279
 	{
 		[CompilerGenerated]
@@ -120,12 +120,12 @@ internal sealed class Class570 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1041("tracer_origin", "Tracer Origin", new string[] { "Bottom", "Center", "Top" }, 1426)]
-	[Class1050("tracers", new object[] { true })]
+	[SettingChoice("tracer_origin", "Tracer Origin", new string[] { "Bottom", "Center", "Top" }, 1426)]
+	[SettingValues("tracers", new object[] { true })]
 	public int property_280
 	{
 		[CompilerGenerated]
@@ -136,7 +136,7 @@ internal sealed class Class570 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

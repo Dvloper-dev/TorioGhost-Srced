@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class MediaOverlay : Class959
+internal sealed class MediaOverlay : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly MediaOverlay class293 = new MediaOverlay();
+	internal static readonly MediaOverlay class293 = new MediaOverlay();
 
 	[SpecialName]
 	[CompilerGenerated]

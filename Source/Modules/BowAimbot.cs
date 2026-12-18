@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class BowAimbot : Class959
+internal sealed class BowAimbot : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly BowAimbot class464 = new BowAimbot();
+	internal static readonly BowAimbot class464 = new BowAimbot();
 
 	[SpecialName]
 	[CompilerGenerated]

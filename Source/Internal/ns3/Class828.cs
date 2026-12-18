@@ -19,7 +19,7 @@ namespace ns3;
 
 internal static class Class828
 {
-	private struct Struct353
+	internal struct Struct353
 	{
 		public Point point;
 
@@ -30,7 +30,7 @@ internal static class Class828
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct354
+	internal struct Struct354
 	{
 		public Struct214 struct214;
 
@@ -47,31 +47,31 @@ internal static class Class828
 		public double double_3;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static int @int = 0;
+	internal static int @int = 0;
 
-	private static int int_0 = 0;
+	internal static int int_0 = 0;
 
-	private static double @double = 1.5;
+	internal static double @double = 1.5;
 
-	private static bool bool_0 = false;
+	internal static bool bool_0 = false;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private static bool[] array = new bool[Enum.GetValues<Class718.Enum33>().Length];
+	internal static bool[] array = new bool[Enum.GetValues<Class718.Enum33>().Length];
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static float @float = 1f;
+	internal static float @float = 1f;
 
-	private static readonly List<Struct353> list_1 = new List<Struct353>();
+	internal static readonly List<Struct353> list_1 = new List<Struct353>();
 
-	private static SolidColorBrush solidColorBrush = new SolidColorBrush(System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130));
+	internal static SolidColorBrush solidColorBrush = new SolidColorBrush(System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130));
 
-	private static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130);
+	internal static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 75, 130);
 
 	[SpecialName]
 	public static bool smethod_3871()
@@ -105,22 +105,22 @@ internal static class Class828
 			if (!@bool)
 			{
 				@bool = true;
-				Class532.smethod_2389(StringDecryptor.Decode_1287(), true);
+				HashHelper.smethod_2389(StringDecryptor.Decode_1287(), true);
 			}
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1287(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1287(), true);
 		}
 		else
 		{
 			if (@bool)
 			{
 				@bool = false;
-				Class532.smethod_2389(StringDecryptor.Decode_1287(), false);
+				HashHelper.smethod_2389(StringDecryptor.Decode_1287(), false);
 				lock (list_1)
 				{
 					list_1.Clear();
 				}
 			}
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1287(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1287(), false);
 		}
 		return true;
 	}
@@ -139,7 +139,7 @@ internal static class Class828
 		return Class259.smethod_1407(Class829.smethod_3884().property_423);
 	}
 
-	private static SolidColorBrush smethod_3878()
+	internal static SolidColorBrush smethod_3878()
 	{
 		System.Windows.Media.Color color = smethod_3877();
 		if (Class828.solidColorBrush.Color == color)
@@ -162,7 +162,7 @@ internal static class Class828
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (tuple.HasValue)
 		{
 			Struct214? @struct = Struct214.smethod_2375();
@@ -187,14 +187,14 @@ internal static class Class828
 					list_1.Clear();
 					if (bool_1)
 					{
-						List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4).Entities;
+						List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4).Entities;
 						if (item != null && item.Count > 0)
 						{
 							foreach (var item3 in item)
 							{
 								if (item3.Item4 != 0 && !smethod_3883(item3.Item1, item3.Item2, item3.Item3, ref struct2))
 								{
-									Vector3 vector = Class103.smethod_208(item3.Item4, item3.Item1, item3.Item2, item3.Item3);
+									Vector3 vector = ClientCore.smethod_208(item3.Item4, item3.Item1, item3.Item2, item3.Item3);
 									double num2 = (double)(item3.Item2 + vector.Y) - num;
 									int num3 = @int;
 									smethod_3882(item3.Item1 + vector.X, num3 switch
@@ -211,9 +211,9 @@ internal static class Class828
 					{
 						return;
 					}
-					foreach (Class103.Struct28 item4 in Class103.smethod_196())
+					foreach (ClientCore.Struct28 item4 in ClientCore.smethod_196())
 					{
-						Class103.Struct28 a = item4;
+						ClientCore.Struct28 a = item4;
 						Class718.Enum33 @enum = Class718.smethod_3451(a.method_340());
 						if (@enum != Class718.Enum33.enum33_6 && array[(int)@enum])
 						{
@@ -292,7 +292,7 @@ internal static class Class828
 		bool_3 = @class.property_424;
 		@float = (float)@class.property_425;
 		smethod_3874(Class79.smethod_64(@class.property_419));
-		smethod_3876(Class975.smethod_4609(StringDecryptor.Decode_157()), @class.property_420, @class.property_421, @class.property_426, @class.property_422);
+		smethod_3876(NotificationState.smethod_4609(StringDecryptor.Decode_157()), @class.property_420, @class.property_421, @class.property_426, @class.property_422);
 	}
 
 	[CompilerGenerated]

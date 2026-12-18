@@ -6,51 +6,51 @@ namespace ns1;
 
 internal sealed class Class404
 {
-	private double @double;
+	internal double @double;
 
-	private double double_0;
+	internal double double_0;
 
-	private double double_1;
+	internal double double_1;
 
-	private double double_2;
+	internal double double_2;
 
-	private double double_3;
+	internal double double_3;
 
-	private double double_4;
+	internal double double_4;
 
-	private int @int;
+	internal int @int;
 
-	private (double Sx, double Sy, double Dist)? nullable_1;
+	internal (double Sx, double Sy, double Dist)? nullable_1;
 
-	private double double_5;
+	internal double double_5;
 
-	private double? nullable_1_0;
+	internal double? nullable_1_0;
 
-	private double? nullable_1_1;
+	internal double? nullable_1_1;
 
-	private double double_6;
+	internal double double_6;
 
-	private double double_7;
+	internal double double_7;
 
-	private int int_0;
+	internal int int_0;
 
-	private int int_1;
+	internal int int_1;
 
-	private const int int_2 = 8;
+	internal const int int_2 = 8;
 
-	private Func<bool>? func_1;
+	internal Func<bool>? func_1;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private double double_8;
+	internal double double_8;
 
-	private double double_9;
+	internal double double_9;
 
-	private double double_10;
+	internal double double_10;
 
-	private double double_11;
+	internal double double_11;
 
-	private double double_12;
+	internal double double_12;
 
 	public void method_1197(Func<bool>? P_0, bool P_1)
 	{
@@ -100,7 +100,7 @@ internal sealed class Class404
 			else
 			{
 				nullable_1 = tuple;
-				double_5 = num;
+				double_5 = default!;
 			}
 			double item = tuple.Value.Item1;
 			double item2 = tuple.Value.Item2;
@@ -119,7 +119,7 @@ internal sealed class Class404
 			double num3 = (double)P_2 / 2.0;
 			double num4 = item - num2;
 			double num5 = item2 - num3;
-			if (Class103.smethod_823() == 2)
+			if (ClientCore.smethod_823() == 2)
 			{
 				num4 = 0.0 - num4;
 				num5 = 0.0 - num5;
@@ -185,7 +185,7 @@ internal sealed class Class404
 				double num17 = num10 * num16;
 				double num18 = (P_9 ? (num11 * num16) : 0.0);
 				double num19 = ((double_8 > 0.0) ? (num - double_8) : (1.0 / 240.0));
-				double_8 = num;
+				double_8 = default!;
 				if (num19 <= 0.0)
 				{
 					num19 = 1.0 / 240.0;
@@ -256,7 +256,7 @@ internal sealed class Class404
 		nullable_1 = null;
 	}
 
-	private void method_1200(double P_0, double P_1)
+	internal void method_1200(double P_0, double P_1)
 	{
 		double_1 += P_0;
 		double_2 += P_1;
@@ -270,7 +270,7 @@ internal sealed class Class404
 		}
 	}
 
-	private static double smethod_1937()
+	internal static double smethod_1937()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}

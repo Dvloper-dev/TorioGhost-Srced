@@ -15,11 +15,11 @@ namespace ns1;
 
 internal static class Class419
 {
-	private sealed class Class420
+	internal sealed class Class420
 	{
 		[Serializable]
 		[CompilerGenerated]
-		private sealed class Class421
+		internal sealed class Class421
 		{
 			public static readonly Class421 class421 = new Class421();
 
@@ -101,71 +101,71 @@ internal static class Class419
 			}
 		}
 
-		private readonly bool @bool;
+		internal bool @bool;
 
-		private readonly ManualResetEventSlim manualResetEventSlim = new ManualResetEventSlim(initialState: false);
+		internal ManualResetEventSlim manualResetEventSlim = new ManualResetEventSlim(initialState: false);
 
-		private CancellationTokenSource? cancellationTokenSource;
+		internal CancellationTokenSource? cancellationTokenSource;
 
-		private Task? task;
+		internal Task? task;
 
-		private Task? task_0;
+		internal Task? task_0;
 
-		private readonly object @object = new object();
+		internal object @object = new object();
 
-		private string @string = StringDecryptor.Decode_3613();
-
-		[CompilerGenerated]
-		private double @double = 10.0;
+		internal string @string = StringDecryptor.Decode_3613();
 
 		[CompilerGenerated]
-		private string string_0;
+		internal double @double = 10.0;
 
 		[CompilerGenerated]
-		private bool bool_0 = true;
+		internal string CardId;
 
 		[CompilerGenerated]
-		private bool bool_1;
+		internal bool bool_0 = true;
 
 		[CompilerGenerated]
-		private double double_0 = 2.0;
+		internal bool bool_1;
 
 		[CompilerGenerated]
-		private Func<bool> func_1 = () => true;
+		internal double double_0 = 2.0;
 
 		[CompilerGenerated]
-		private Func<bool> func_1_0 = () => false;
+		internal Func<bool> func_1 = () => true;
 
 		[CompilerGenerated]
-		private Func<bool> func_1_1 = () => true;
+		internal Func<bool> func_1_0 = () => false;
 
 		[CompilerGenerated]
-		private Func<bool> func_1_2 = () => false;
+		internal Func<bool> func_1_1 = () => true;
 
 		[CompilerGenerated]
-		private Func<bool> func_1_3 = () => false;
+		internal Func<bool> func_1_2 = () => false;
 
 		[CompilerGenerated]
-		private Func<bool[]> func_1_4 = () => new bool[9];
+		internal Func<bool> func_1_3 = () => false;
 
 		[CompilerGenerated]
-		private Func<bool> func_1_5 = () => false;
+		internal Func<bool[]> func_1_4 = () => new bool[9];
 
 		[CompilerGenerated]
-		private Func<string[]> func_1_6 = () => Array.Empty<string>();
+		internal Func<bool> func_1_5 = () => false;
 
 		[CompilerGenerated]
-		private Func<bool> func_1_7 = () => false;
+		internal Func<string[]> func_1_6 = () => Array.Empty<string>();
 
 		[CompilerGenerated]
-		private Func<bool> func_1_8 = () => false;
+		internal Func<bool> func_1_7 = () => false;
 
 		[CompilerGenerated]
-		private Func<bool> func_1_9 = () => false;
+		internal Func<bool> func_1_8 = () => false;
 
-		private bool bool_2;
+		[CompilerGenerated]
+		internal Func<bool> func_1_9 = () => false;
 
-		private volatile bool bool_3;
+		internal bool bool_2;
+
+		internal volatile bool bool_3;
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -185,14 +185,14 @@ internal static class Class419
 		[CompilerGenerated]
 		public string method_1206()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_1207(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -438,7 +438,7 @@ internal static class Class419
 			if (bool_2)
 			{
 				bool_2 = false;
-				Class856.smethod_4015(4);
+				MemoryPool.smethod_4015(4);
 			}
 			Class843.smethod_3933(false);
 			Class843.smethod_3940(@bool, false);
@@ -476,7 +476,7 @@ internal static class Class419
 			}
 		}
 
-		private async Task method_1241(CancellationToken P_0)
+		internal async Task method_1241(CancellationToken P_0)
 		{
 			while (!P_0.IsCancellationRequested)
 			{
@@ -503,12 +503,12 @@ internal static class Class419
 			}
 		}
 
-		private void method_1242()
+		internal void method_1242()
 		{
 			bool flag = method_1208() && method_1214()() && !method_1216()() && smethod_2024(method_1206());
 			if (flag)
 			{
-				string text = Class103.smethod_656() ?? StringDecryptor.Decode_839();
+				string text = ClientCore.smethod_656() ?? StringDecryptor.Decode_839();
 				if (Class884.smethod_4138(text))
 				{
 					flag = false;
@@ -521,7 +521,7 @@ internal static class Class419
 			}
 			if (flag && method_1222()())
 			{
-				int num = Class103.smethod_969();
+				int num = ClientCore.smethod_969();
 				bool[] array = method_1224()();
 				if (num >= 0 && num < array.Length && !array[num])
 				{
@@ -548,12 +548,12 @@ internal static class Class419
 			}
 		}
 
-		private void method_1243()
+		internal void method_1243()
 		{
 			bool flag = method_1208() && method_1214()() && !method_1216()() && smethod_2024(method_1206());
 			if (flag && method_1222()())
 			{
-				int num = Class103.smethod_969();
+				int num = ClientCore.smethod_969();
 				bool[] array = method_1224()();
 				if (num >= 0 && num < array.Length && !array[num])
 				{
@@ -566,7 +566,7 @@ internal static class Class419
 			}
 			if (flag)
 			{
-				if (@bool && method_1232()() && (Class874.smethod_4079() || smethod_2024(Class419.string_0)))
+				if (@bool && method_1232()() && (Class874.smethod_4079() || smethod_2024(Class419.CardId)))
 				{
 					manualResetEventSlim.Reset();
 					Class843.smethod_3940(@bool, false);
@@ -581,14 +581,14 @@ internal static class Class419
 					if (!bool_2 && !bool_3)
 					{
 						bool_2 = true;
-						Class856.smethod_4015(2);
+						MemoryPool.smethod_4015(2);
 					}
 					return;
 				}
 				if (bool_2)
 				{
 					bool_2 = false;
-					Class856.smethod_4015(4);
+					MemoryPool.smethod_4015(4);
 				}
 				method_1245();
 				if (!manualResetEventSlim.IsSet && !Class843.smethod_3935() && Class843.smethod_3932())
@@ -602,7 +602,7 @@ internal static class Class419
 				if (bool_2)
 				{
 					bool_2 = false;
-					Class856.smethod_4015(4);
+					MemoryPool.smethod_4015(4);
 				}
 				string text;
 				lock (@object)
@@ -611,7 +611,7 @@ internal static class Class419
 				}
 				if ((text == StringDecryptor.Decode_3611() || text == StringDecryptor.Decode_3612()) ? true : false)
 				{
-					Class856.smethod_4015(4);
+					MemoryPool.smethod_4015(4);
 				}
 				method_1245();
 				manualResetEventSlim.Reset();
@@ -620,7 +620,7 @@ internal static class Class419
 			}
 		}
 
-		private async Task method_1244(CancellationToken P_0)
+		internal async Task method_1244(CancellationToken P_0)
 		{
 			int num = (@bool ? 2 : 8);
 			int num2 = (@bool ? 4 : 16);
@@ -636,15 +636,15 @@ internal static class Class419
 						num3 = smethod_2027();
 						continue;
 					}
-					bool flag = @bool && method_1232()() && (Class874.smethod_4079() || smethod_2024(Class419.string_0));
+					bool flag = @bool && method_1232()() && (Class874.smethod_4079() || smethod_2024(Class419.CardId));
 					bool flag2 = Class874.smethod_4077() || smethod_2024(Class419.@string);
-					bool flag3 = !@bool && method_1232()() && flag2 && Class884.smethod_4137(Class103.smethod_656());
+					bool flag3 = !@bool && method_1232()() && flag2 && Class884.smethod_4137(ClientCore.smethod_656());
 					if (Class843.smethod_3935() || method_1216()() || !method_1214()() || (@bool && method_1220()()) || flag || flag3 || (@bool && method_1234()()))
 					{
 						if (@bool && method_1220()() && !bool_2 && !bool_3)
 						{
 							bool_2 = true;
-							Class856.smethod_4015(2);
+							MemoryPool.smethod_4015(2);
 						}
 						manualResetEventSlim.Reset();
 						Class843.smethod_3940(@bool, false);
@@ -668,7 +668,7 @@ internal static class Class419
 					bool_3 = true;
 					Class843.smethod_3941(@bool, true);
 					Class843.smethod_3950(@bool);
-					Class856.smethod_4015(num);
+					MemoryPool.smethod_4015(num);
 					if (method_1210() && (!@bool || (!method_1220()() && !method_1236())))
 					{
 						Class876.smethod_4090(@bool, method_1212(), num6);
@@ -687,9 +687,9 @@ internal static class Class419
 						Class843.smethod_3933(false);
 						continue;
 					}
-					if (@bool && method_1232()() && (Class874.smethod_4079() || smethod_2024(Class419.string_0)))
+					if (@bool && method_1232()() && (Class874.smethod_4079() || smethod_2024(Class419.CardId)))
 					{
-						Class856.smethod_4015(num2);
+						MemoryPool.smethod_4015(num2);
 						Class843.smethod_3941(@bool, false);
 						bool_3 = false;
 						manualResetEventSlim.Reset();
@@ -697,7 +697,7 @@ internal static class Class419
 						Class843.smethod_3933(false);
 						continue;
 					}
-					if (!@bool && method_1232()() && (Class874.smethod_4077() || smethod_2024(Class419.@string)) && Class884.smethod_4137(Class103.smethod_656()))
+					if (!@bool && method_1232()() && (Class874.smethod_4077() || smethod_2024(Class419.@string)) && Class884.smethod_4137(ClientCore.smethod_656()))
 					{
 						Class843.smethod_3941(@bool, false);
 						bool_3 = false;
@@ -706,7 +706,7 @@ internal static class Class419
 						Class843.smethod_3933(false);
 						continue;
 					}
-					Class856.smethod_4015(num2);
+					MemoryPool.smethod_4015(num2);
 					Class843.smethod_3941(@bool, false);
 					bool_3 = false;
 					goto IL_0458;
@@ -727,7 +727,7 @@ internal static class Class419
 			Class843.smethod_3941(@bool, false);
 		}
 
-		private void method_1245()
+		internal void method_1245()
 		{
 			lock (@object)
 			{
@@ -735,26 +735,26 @@ internal static class Class419
 			}
 		}
 
-		private static void smethod_2029(double P_0)
+		internal static void smethod_2029(double P_0)
 		{
 			Class844.smethod_3959(P_0);
 		}
 
 		[CompilerGenerated]
-		private Task? method_1246()
+		internal Task? method_1246()
 		{
 			return method_1241(cancellationTokenSource.Token);
 		}
 
 		[CompilerGenerated]
-		private Task? method_1247()
+		internal Task? method_1247()
 		{
 			return method_1244(cancellationTokenSource.Token);
 		}
 	}
 
 	[CompilerGenerated]
-	private static class Class422
+	internal static class Class422
 	{
 		public static Action<bool> action_1;
 
@@ -771,7 +771,7 @@ internal static class Class419
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class423
+	internal sealed class Class423
 	{
 		public static readonly Class423 class423 = new Class423();
 
@@ -896,93 +896,93 @@ internal static class Class419
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Class420 class420 = new Class420(true);
+	internal static readonly Class420 class420 = new Class420(true);
 
-	private static readonly Class420 class420_0 = new Class420(false);
+	internal static readonly Class420 class420_0 = new Class420(false);
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static Task? task;
+	internal static Task? task;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static double @double;
+	internal static double @double;
 
 	internal const double double_0 = 50.0;
 
-	private static double double_1 = 10.0;
+	internal static double double_1 = 10.0;
 
-	private static double double_2 = 10.0;
+	internal static double double_2 = 10.0;
 
-	private static string @string = StringDecryptor.Decode_965();
+	internal static string @string = StringDecryptor.Decode_965();
 
-	private static string string_0 = StringDecryptor.Decode_503();
+	internal static string CardId = StringDecryptor.Decode_503();
 
-	private static bool bool_2 = true;
+	internal static bool bool_2 = true;
 
-	private static bool bool_3 = true;
+	internal static bool bool_3 = true;
 
-	private static bool bool_4 = true;
+	internal static bool bool_4 = true;
 
-	private static bool bool_5 = true;
+	internal static bool bool_5 = true;
 
-	private static bool bool_6 = false;
+	internal static bool bool_6 = false;
 
-	private static bool bool_7 = false;
+	internal static bool bool_7 = false;
 
-	private static readonly bool[] array = new bool[9];
+	internal static readonly bool[] array = new bool[9];
 
-	private static bool bool_8 = false;
+	internal static bool bool_8 = false;
 
-	private static readonly bool[] array_0 = new bool[9];
+	internal static readonly bool[] array_0 = new bool[9];
 
-	private static bool bool_9 = false;
+	internal static bool bool_9 = false;
 
-	private static string[] array_1 = Array.Empty<string>();
+	internal static string[] array_1 = Array.Empty<string>();
 
-	private static bool bool_10 = false;
+	internal static bool bool_10 = false;
 
-	private static string[] array_2 = Array.Empty<string>();
+	internal static string[] array_2 = Array.Empty<string>();
 
-	private static bool bool_11 = true;
+	internal static bool bool_11 = true;
 
-	private static bool bool_12 = false;
+	internal static bool bool_12 = false;
 
-	private static volatile bool bool_13;
+	internal static volatile bool bool_13;
 
-	private static bool bool_14;
+	internal static bool bool_14;
 
-	private static bool bool_15;
+	internal static bool bool_15;
 
-	private static long @long;
+	internal static long @long;
 
-	private static readonly object object_0 = new object();
+	internal static readonly object object_0 = new object();
 
-	private const double double_3 = 0.7;
+	internal const double double_3 = 0.7;
 
-	private static bool bool_16;
+	internal static bool bool_16;
 
-	private static bool bool_17;
+	internal static bool bool_17;
 
-	private static double double_4 = 2.0;
+	internal static double double_4 = 2.0;
 
-	private static readonly Class943 class943 = new Class943();
+	internal static readonly Class943 class943 = new Class943();
 
-	private static double double_5 = 10.0;
+	internal static double double_5 = 10.0;
 
-	private static double double_6 = 10.0;
+	internal static double double_6 = 10.0;
 
-	private static double double_7 = 10.0;
+	internal static double double_7 = 10.0;
 
-	private static double double_8 = 10.0;
+	internal static double double_8 = 10.0;
 
-	private static int @int = 500;
+	internal static int @int = 500;
 
 	[SpecialName]
 	public static bool smethod_2004()
@@ -1001,7 +1001,7 @@ internal static class Class419
 			double_1 = @class.property_150.method_2637();
 			double_2 = @class.property_151.method_2637();
 			@string = smethod_2025(Struct359.smethod_3927(StringDecryptor.Decode_1186()));
-			string_0 = smethod_2025(Struct359.smethod_3927(StringDecryptor.Decode_1187()));
+			CardId = smethod_2025(Struct359.smethod_3927(StringDecryptor.Decode_1187()));
 			bool_2 = @class.property_148;
 			bool_3 = @class.property_149;
 			bool_4 = @class.property_153;
@@ -1011,11 +1011,11 @@ internal static class Class419
 			double_4 = @class.property_152;
 			double num = @class.property_150.method_2637();
 			double num2 = @class.property_150.method_2639();
-			double_5 = num;
+			double_5 = default!;
 			double_6 = num2;
 			num = @class.property_151.method_2637();
 			double num3 = @class.property_151.method_2639();
-			double_7 = num;
+			double_7 = default!;
 			double_8 = num3;
 			@int = 500;
 			bool_7 = @class.property_157.method_2643();
@@ -1057,13 +1057,13 @@ internal static class Class419
 			@bool = true;
 			bool_1 = false;
 			@double = 0.0;
-			bool_0 = Class900.sproperty_12.method_2244();
+			bool_0 = WindowManager.sproperty_12.method_2244();
 		}
 		try
 		{
 			Class874.smethod_4086();
-			Class896.sproperty_11.method_2219();
-			Class900.sproperty_12.method_2240(smethod_2015);
+			ThreadWorker.sproperty_11.method_2219();
+			WindowManager.sproperty_12.method_2240(smethod_2015);
 			smethod_2014();
 			smethod_2011();
 			Class843.smethod_3933(false);
@@ -1103,11 +1103,11 @@ internal static class Class419
 			smethod_2011();
 			if (num)
 			{
-				Class856.smethod_4015(4);
+				MemoryPool.smethod_4015(4);
 			}
 			class420.method_1238();
 			class420_0.method_1238();
-			Class900.sproperty_12.method_2241(smethod_2015);
+			WindowManager.sproperty_12.method_2241(smethod_2015);
 			lock (@object)
 			{
 				bool_1 = false;
@@ -1128,7 +1128,7 @@ internal static class Class419
 		class943.Dispose();
 	}
 
-	private static void smethod_2009()
+	internal static void smethod_2009()
 	{
 		if (double_5 < double_6 || double_7 < double_8)
 		{
@@ -1178,9 +1178,9 @@ internal static class Class419
 		{
 			text3 = text2 ?? StringDecryptor.Decode_0();
 		}
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_1189(), text3);
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1189(), text3);
 		class420.method_1207(@string);
-		class420_0.method_1207(string_0);
+		class420_0.method_1207(CardId);
 		class420.method_1209(bool_2);
 		class420_0.method_1209(bool_3);
 		class420.method_1211(bool_17);
@@ -1189,7 +1189,7 @@ internal static class Class419
 		class420_0.method_1213(double_4);
 	}
 
-	private static void smethod_2010()
+	internal static void smethod_2010()
 	{
 		class420.method_1215(() => bool_0);
 		class420_0.method_1215(() => bool_0);
@@ -1213,7 +1213,7 @@ internal static class Class419
 		class420_0.method_1233(() => bool_12);
 	}
 
-	private static void smethod_2011()
+	internal static void smethod_2011()
 	{
 		bool flag;
 		lock (@object)
@@ -1246,7 +1246,7 @@ internal static class Class419
 		}
 	}
 
-	private static void smethod_2012()
+	internal static void smethod_2012()
 	{
 		lock (object_0)
 		{
@@ -1256,13 +1256,13 @@ internal static class Class419
 				if (tickCount >= @long)
 				{
 					@long = tickCount + 2000;
-					bool_15 = Class902.sproperty_13.method_2266(Class975.smethod_4605());
+					bool_15 = Class902.sproperty_13.method_2266(NotificationState.smethod_4605());
 				}
 			}
 		}
 	}
 
-	private static bool smethod_2013()
+	internal static bool smethod_2013()
 	{
 		if (!bool_13 || !bool_14)
 		{
@@ -1280,7 +1280,7 @@ internal static class Class419
 		return !Class902.sproperty_13.method_2269(0.7);
 	}
 
-	private static void smethod_2014()
+	internal static void smethod_2014()
 	{
 		bool flag;
 		lock (@object)
@@ -1337,11 +1337,11 @@ internal static class Class419
 		}
 		if (flag4)
 		{
-			Class856.smethod_4015(4);
+			MemoryPool.smethod_4015(4);
 		}
 	}
 
-	private static void smethod_2015(bool P_0)
+	internal static void smethod_2015(bool P_0)
 	{
 		lock (@object)
 		{
@@ -1349,13 +1349,13 @@ internal static class Class419
 		}
 	}
 
-	private static void smethod_2016(bool P_0)
+	internal static void smethod_2016(bool P_0)
 	{
 		if (!smethod_2019())
 		{
 			return;
 		}
-		if (smethod_2017(Class103.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_0()))
+		if (smethod_2017(ClientCore.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_0()))
 		{
 			P_0 = false;
 		}
@@ -1374,16 +1374,16 @@ internal static class Class419
 		if (P_0)
 		{
 			class420.method_1239();
-			Class856.smethod_4015(2);
+			MemoryPool.smethod_4015(2);
 		}
-		if (!P_0 && (!Class103.smethod_573() || !Class103.smethod_586() || !Class884.smethod_4139(Class103.smethod_656())))
+		if (!P_0 && (!ClientCore.smethod_573() || !ClientCore.smethod_586() || !Class884.smethod_4139(ClientCore.smethod_656())))
 		{
 			class420.method_1240();
-			Class856.smethod_4015(4);
+			MemoryPool.smethod_4015(4);
 		}
 	}
 
-	private static bool smethod_2017(string P_0)
+	internal static bool smethod_2017(string P_0)
 	{
 		if (P_0.Contains(StringDecryptor.Decode_578()))
 		{
@@ -1392,7 +1392,7 @@ internal static class Class419
 		return false;
 	}
 
-	private static bool smethod_2018()
+	internal static bool smethod_2018()
 	{
 		if (Class891.smethod_4185().method_2185())
 		{
@@ -1413,19 +1413,19 @@ internal static class Class419
 			{
 				return false;
 			}
-			string text = Class103.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
+			string text = ClientCore.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
 			if (smethod_2017(text))
 			{
 				return false;
 			}
 			Class884.smethod_4139(text);
-			if (Class103.smethod_573())
+			if (ClientCore.smethod_573())
 			{
-				if (Class103.smethod_586())
+				if (ClientCore.smethod_586())
 				{
 					return true;
 				}
-				if (Class103.smethod_587())
+				if (ClientCore.smethod_587())
 				{
 					return false;
 				}
@@ -1446,7 +1446,7 @@ internal static class Class419
 		return false;
 	}
 
-	private static bool smethod_2019()
+	internal static bool smethod_2019()
 	{
 		lock (@object)
 		{
@@ -1454,7 +1454,7 @@ internal static class Class419
 		}
 	}
 
-	private static bool smethod_2020()
+	internal static bool smethod_2020()
 	{
 		if (GuiOverlayManager.Instance.OverlayShown)
 		{
@@ -1467,14 +1467,14 @@ internal static class Class419
 				return false;
 			}
 		}
-		if (!Class896.sproperty_11.method_2210())
+		if (!ThreadWorker.sproperty_11.method_2210())
 		{
 			return Class726.smethod_3517();
 		}
 		return true;
 	}
 
-	private static void smethod_2021()
+	internal static void smethod_2021()
 	{
 		double num;
 		double num2;
@@ -1514,12 +1514,12 @@ internal static class Class419
 		});
 	}
 
-	private static void smethod_2022()
+	internal static void smethod_2022()
 	{
 		class943.method_2333();
 	}
 
-	private static async Task smethod_2023(CancellationToken P_0)
+	internal static async Task smethod_2023(CancellationToken P_0)
 	{
 		double num = 0.0;
 		double num2 = 0.0;
@@ -1552,7 +1552,7 @@ internal static class Class419
 					num6 = double_4;
 					flag2 = bool_0;
 					text = @string;
-					text2 = string_0;
+					text2 = CardId;
 					flag3 = bool_2;
 					flag4 = bool_3;
 					flag5 = bool_7;
@@ -1582,7 +1582,7 @@ internal static class Class419
 				bool flag12 = flag3 && smethod_2024(text);
 				if (flag12 && flag5)
 				{
-					int num8 = Class103.smethod_969();
+					int num8 = ClientCore.smethod_969();
 					if (num8 >= 0 && num8 < array.Length && !array[num8])
 					{
 						flag12 = false;
@@ -1593,13 +1593,13 @@ internal static class Class419
 					flag12 = false;
 				}
 				bool flag13 = flag4 && smethod_2024(text2);
-				if (flag13 && Class884.smethod_4138(Class103.smethod_656() ?? StringDecryptor.Decode_839()))
+				if (flag13 && Class884.smethod_4138(ClientCore.smethod_656() ?? StringDecryptor.Decode_839()))
 				{
 					flag13 = false;
 				}
 				if (flag13 && flag6)
 				{
-					int num9 = Class103.smethod_969();
+					int num9 = ClientCore.smethod_969();
 					if (num9 >= 0 && num9 < array2.Length && !array2[num9])
 					{
 						flag13 = false;
@@ -1628,7 +1628,7 @@ internal static class Class419
 					num5 = num11;
 					Class843.smethod_3952(true);
 					double num12 = 1.0;
-					(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+					(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 					if (tuple.HasValue && tuple.Value.Item3 > 0)
 					{
 						num12 = Math.Clamp((double)tuple.Value.Item3 / 1920.0, 0.25, 2.0);
@@ -1648,7 +1648,7 @@ internal static class Class419
 					num4 -= (double)num17;
 					if (num16 != 0 || num17 != 0)
 					{
-						Class856.smethod_4015(1, num16, num17);
+						MemoryPool.smethod_4015(1, num16, num17);
 						num += (double)num16;
 						num2 += (double)num17;
 					}
@@ -1693,7 +1693,7 @@ internal static class Class419
 		Class843.smethod_3952(false);
 	}
 
-	private static bool smethod_2024(string P_0)
+	internal static bool smethod_2024(string P_0)
 	{
 		if (P_0.Contains('|'))
 		{
@@ -1712,12 +1712,12 @@ internal static class Class419
 			{
 				return Class874.smethod_4079();
 			}
-			return Class848.smethod_4000(P_0);
+			return UtilityHelper.smethod_4000(P_0);
 		}
 		return Class874.smethod_4077();
 	}
 
-	private static string smethod_2025(string P_0)
+	internal static string smethod_2025(string P_0)
 	{
 		if (!string.IsNullOrWhiteSpace(P_0))
 		{
@@ -1726,20 +1726,20 @@ internal static class Class419
 		return string.Empty;
 	}
 
-	private static double smethod_2026(Random P_0, double P_1, double P_2)
+	internal static double smethod_2026(Random P_0, double P_1, double P_2)
 	{
 		double d = 1.0 - P_0.NextDouble();
 		double num = 1.0 - P_0.NextDouble();
 		return P_1 + P_2 * Math.Sqrt(-2.0 * Math.Log(d)) * Math.Sin(Math.PI * 2.0 * num);
 	}
 
-	private static double smethod_2027()
+	internal static double smethod_2027()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}
 
 	internal static void smethod_2028()
 	{
-		smethod_2005(Class975.smethod_4609(StringDecryptor.Decode_94()));
+		smethod_2005(NotificationState.smethod_4609(StringDecryptor.Decode_94()));
 	}
 }

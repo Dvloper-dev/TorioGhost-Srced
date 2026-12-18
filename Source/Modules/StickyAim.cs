@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class StickyAim : Class959
+internal sealed class StickyAim : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly StickyAim class505 = new StickyAim();
+	internal static readonly StickyAim class505 = new StickyAim();
 
 	[SpecialName]
 	[CompilerGenerated]

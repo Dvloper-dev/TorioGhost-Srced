@@ -8,17 +8,17 @@ namespace ns4;
 
 internal static class Class963
 {
-	private const long @long = 400L;
+	internal const long @long = 400L;
 
-	private const long long_0 = 1500L;
+	internal const long long_0 = 1500L;
 
-	private static long long_1;
+	internal static long long_1;
 
-	private static long long_2;
+	internal static long long_2;
 
-	private static long long_3;
+	internal static long long_3;
 
-	private static long long_4;
+	internal static long long_4;
 
 	public static void smethod_4577(nint P_0)
 	{
@@ -31,17 +31,17 @@ internal static class Class963
 
 	public static void smethod_4578(ref bool P_0)
 	{
-		bool flag = (Class937.smethod_4325(1) & 0x8000) != 0;
+		bool flag = (ProcessManager.smethod_4325(1) & 0x8000) != 0;
 		if (flag && !P_0)
 		{
 			smethod_4579();
 		}
-		P_0 = flag;
+		P_0 = default!;
 	}
 
 	public static void smethod_4579()
 	{
-		nint num = Class103.smethod_202();
+		nint num = ClientCore.smethod_202();
 		if (num != IntPtr.Zero)
 		{
 			smethod_4577(num);

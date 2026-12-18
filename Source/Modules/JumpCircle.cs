@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class JumpCircle : Class959
+internal sealed class JumpCircle : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly JumpCircle class757 = new JumpCircle();
+	internal static readonly JumpCircle class757 = new JumpCircle();
 
 	[SpecialName]
 	[CompilerGenerated]

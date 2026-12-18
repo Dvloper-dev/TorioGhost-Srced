@@ -7,11 +7,11 @@ namespace ns2;
 
 internal static class Class625
 {
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0 = -1.0;
+	internal static double double_0 = -1.0;
 
-	private static float @float;
+	internal static float @float;
 
 	public static void smethod_2908()
 	{

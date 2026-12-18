@@ -12,65 +12,65 @@ namespace TorioClient.GUI;
 
 internal static class OnScreenKeyboard
 {
-	private static Border? _panel;
+	internal static Border? _panel;
 
-	private static TextBox? _target;
+	internal static TextBox? _target;
 
-	private static StackPanel? _rows;
+	internal static StackPanel? _rows;
 
-	private static string _original = StringDecryptor.Decode_0();
+	internal static string _original = StringDecryptor.Decode_0();
 
-	private static int _caret;
+	internal static int _caret;
 
-	private static bool _shift;
+	internal static bool _shift;
 
-	private static bool _symbols;
+	internal static bool _symbols;
 
 	public static volatile bool IsOpen;
 
-	private static Brush BoardBg = Brushes.Black;
+	internal static Brush BoardBg = Brushes.Black;
 
-	private static Brush KeyBg = Brushes.Black;
+	internal static Brush KeyBg = Brushes.Black;
 
-	private static Brush SpecialBg = Brushes.Black;
+	internal static Brush SpecialBg = Brushes.Black;
 
-	private static Brush KeyBorder = Brushes.Gray;
+	internal static Brush KeyBorder = Brushes.Gray;
 
-	private static Brush Ink = Brushes.White;
+	internal static Brush Ink = Brushes.White;
 
-	private static Brush SubInk = Brushes.Gray;
+	internal static Brush SubInk = Brushes.Gray;
 
-	private static Brush BadgeBg = Brushes.HotPink;
+	internal static Brush BadgeBg = Brushes.HotPink;
 
-	private static Brush HoverBg = Brushes.Gray;
+	internal static Brush HoverBg = Brushes.Gray;
 
-	private static Brush PressBg = Brushes.Gray;
+	internal static Brush PressBg = Brushes.Gray;
 
-	private static readonly (string Main, string Sub)[][] LetterRows = new(string, string)[3][]
+	internal static readonly (string Main, string Sub)[][] LetterRows = new(string, string)[3][]
 	{
 		Pairs(StringDecryptor.Decode_2457(), StringDecryptor.Decode_2458()),
 		Pairs(StringDecryptor.Decode_2459(), StringDecryptor.Decode_2460()),
 		Pairs(StringDecryptor.Decode_2461(), StringDecryptor.Decode_2462())
 	};
 
-	private static readonly (string Main, string Sub)[][] SymbolRows = new(string, string)[3][]
+	internal static readonly (string Main, string Sub)[][] SymbolRows = new(string, string)[3][]
 	{
 		Pairs(StringDecryptor.Decode_2458(), StringDecryptor.Decode_2462()),
 		Pairs(StringDecryptor.Decode_2463(), StringDecryptor.Decode_2462()),
 		Pairs(StringDecryptor.Decode_2464(), StringDecryptor.Decode_2462())
 	};
 
-	private const double U = 62.0;
+	internal const double U = 62.0;
 
-	private const double H = 56.0;
+	internal const double H = 56.0;
 
-	private static ControlTemplate? _keyTemplate;
+	internal static ControlTemplate? _keyTemplate;
 
-	private const string KeyTemplateXaml = "<ControlTemplate xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation' xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml' TargetType='Button'><Border x:Name='bg' Background='{TemplateBinding Background}' BorderBrush='{TemplateBinding BorderBrush}' BorderThickness='1' CornerRadius='5'><ContentPresenter/></Border></ControlTemplate>";
+	internal const string KeyTemplateXaml = "<ControlTemplate xmlns='http://schemas.microsoft.com/winfx/2006/xaml/presentation' xmlns:x='http://schemas.microsoft.com/winfx/2006/xaml' TargetType='Button'><Border x:Name='bg' Background='{TemplateBinding Background}' BorderBrush='{TemplateBinding BorderBrush}' BorderThickness='1' CornerRadius='5'><ContentPresenter/></Border></ControlTemplate>";
 
-	private static ControlTemplate? KeyTemplate => _keyTemplate ?? (_keyTemplate = Parse(StringDecryptor.Decode_2456()));
+	internal static ControlTemplate? KeyTemplate => _keyTemplate ?? (_keyTemplate = Parse(StringDecryptor.Decode_2456()));
 
-	private static void ReadTheme(FrameworkElement res)
+	internal static void ReadTheme(FrameworkElement res)
 	{
 		Color c = C(StringDecryptor.Decode_854(), Color.FromRgb(18, 18, 26));
 		Color c2 = C(StringDecryptor.Decode_855(), Color.FromRgb(26, 26, 36));
@@ -97,12 +97,12 @@ internal static class OnScreenKeyboard
 		}
 	}
 
-	private static Color Opaque(Color c, byte minAlpha)
+	internal static Color Opaque(Color c, byte minAlpha)
 	{
 		return Color.FromArgb(Math.Max(c.A, minAlpha), c.R, c.G, c.B);
 	}
 
-	private static Color Lighten(Color c, double t)
+	internal static Color Lighten(Color c, double t)
 	{
 		return Color.FromArgb(c.A, (byte)((double)(int)c.R + (double)(255 - c.R) * t), (byte)((double)(int)c.G + (double)(255 - c.G) * t), (byte)((double)(int)c.B + (double)(255 - c.B) * t));
 	}
@@ -268,7 +268,7 @@ internal static class OnScreenKeyboard
 		Close();
 	}
 
-	private static void SyncCaret()
+	internal static void SyncCaret()
 	{
 		if (_target != null)
 		{
@@ -329,7 +329,7 @@ internal static class OnScreenKeyboard
 		}
 	}
 
-	private static void Type(string s)
+	internal static void Type(string s)
 	{
 		SyncCaret();
 		TextBox target = _target;
@@ -346,7 +346,7 @@ internal static class OnScreenKeyboard
 		}
 	}
 
-	private static void AfterEdit()
+	internal static void AfterEdit()
 	{
 		if (_target != null)
 		{
@@ -355,7 +355,7 @@ internal static class OnScreenKeyboard
 		OverlayTextBoxHelper.CaretMoved();
 	}
 
-	private static void BuildKeys()
+	internal static void BuildKeys()
 	{
 		if (_rows != null)
 		{
@@ -386,7 +386,7 @@ internal static class OnScreenKeyboard
 		}
 	}
 
-	private static void AddChars(StackPanel row, (string Main, string Sub)[] keys)
+	internal static void AddChars(StackPanel row, (string Main, string Sub)[] keys)
 	{
 		for (int i = 0; i < keys.Length; i++)
 		{
@@ -414,7 +414,7 @@ internal static class OnScreenKeyboard
 		}
 	}
 
-	private static void Rebuild()
+	internal static void Rebuild()
 	{
 		Point? at = GamepadFocus.CurrentCenterIn(_panel);
 		BuildKeys();
@@ -425,7 +425,7 @@ internal static class OnScreenKeyboard
 		}
 	}
 
-	private static StackPanel Row()
+	internal static StackPanel Row()
 	{
 		return new StackPanel
 		{
@@ -434,7 +434,7 @@ internal static class OnScreenKeyboard
 		};
 	}
 
-	private static Button KeyButton(string label, string? badge, double width, double height, Brush bg, Action press, bool flat = false, string? icon = null)
+	internal static Button KeyButton(string label, string? badge, double width, double height, Brush bg, Action press, bool flat = false, string? icon = null)
 	{
 		Grid grid = new Grid();
 		if (icon != null)
@@ -511,7 +511,7 @@ internal static class OnScreenKeyboard
 		return b;
 	}
 
-	private static ControlTemplate? Parse(string xaml)
+	internal static ControlTemplate? Parse(string xaml)
 	{
 		try
 		{
@@ -523,7 +523,7 @@ internal static class OnScreenKeyboard
 		}
 	}
 
-	private static (string, string)[] Pairs(string main, string sub)
+	internal static (string, string)[] Pairs(string main, string sub)
 	{
 		(string, string)[] array = new(string, string)[main.Length];
 		for (int i = 0; i < main.Length; i++)
@@ -533,7 +533,7 @@ internal static class OnScreenKeyboard
 		return array;
 	}
 
-	private static Brush Frozen(Color c)
+	internal static Brush Frozen(Color c)
 	{
 		SolidColorBrush solidColorBrush = new SolidColorBrush(c);
 		solidColorBrush.Freeze();

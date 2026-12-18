@@ -9,44 +9,44 @@ namespace ns4;
 internal static class Class1022
 {
 	[CompilerGenerated]
-	private static class Class1023
+	internal static class Class1023
 	{
 		public static Class868.Delegate2 delegate2;
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly short[] array = new short[4];
+	internal static readonly short[] array = new short[4];
 
-	private static readonly bool[] array_0 = new bool[4];
+	internal static readonly bool[] array_0 = new bool[4];
 
-	private static readonly bool[] array_1 = new bool[4];
+	internal static readonly bool[] array_1 = new bool[4];
 
-	private const int @int = 0;
+	internal const int @int = 0;
 
-	private const int int_0 = 1;
+	internal const int int_0 = 1;
 
-	private const int int_1 = 2;
+	internal const int int_1 = 2;
 
-	private const int int_2 = 3;
+	internal const int int_2 = 3;
 
-	private const double @double = 0.38;
+	internal const double @double = 0.38;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static float @float;
+	internal static float @float;
 
-	private static float float_0;
+	internal static float float_0;
 
-	private static volatile bool bool_1;
+	internal static volatile bool bool_1;
 
-	private static float? nullable_1;
+	internal static float? nullable_1;
 
-	private static float float_1;
+	internal static float float_1;
 
 	[SpecialName]
 	public static bool smethod_4740()
@@ -91,7 +91,7 @@ internal static class Class1022
 		float_0 = P_1;
 		nullable_1 = P_2;
 		float_1 = P_3;
-		if (!Class900.sproperty_12.method_2244())
+		if (!WindowManager.sproperty_12.method_2244())
 		{
 			return;
 		}
@@ -144,7 +144,7 @@ internal static class Class1022
 		}
 	}
 
-	private static (double F, double S) smethod_4745(double P_0, double P_1, float P_2, float P_3, float? P_4, float P_5)
+	internal static (double F, double S) smethod_4745(double P_0, double P_1, float P_2, float P_3, float? P_4, float P_5)
 	{
 		double num = (double)P_2 * (Math.PI / 180.0);
 		double num2 = (double)P_3 * (Math.PI / 180.0);
@@ -160,7 +160,7 @@ internal static class Class1022
 		if (P_4.HasValue)
 		{
 			float valueOrDefault = P_4.GetValueOrDefault();
-			if (Math.Abs(Class936.smethod_4269((float)(Math.Atan2(0.0 - num3, num4) * (180.0 / Math.PI) - (double)valueOrDefault))) <= P_5)
+			if (Math.Abs(AimCalculator.smethod_4269((float)(Math.Atan2(0.0 - num3, num4) * (180.0 / Math.PI) - (double)valueOrDefault))) <= P_5)
 			{
 				double num6 = (double)valueOrDefault * (Math.PI / 180.0);
 				num3 = 0.0 - Math.Sin(num6);
@@ -195,16 +195,16 @@ internal static class Class1022
 		}
 	}
 
-	private static void smethod_4747(int P_0, bool P_1)
+	internal static void smethod_4747(int P_0, bool P_1)
 	{
 		if (array_1[P_0] != P_1 && array[P_0] != 0)
 		{
 			array_1[P_0] = P_1;
-			Class856.smethod_4017(array[P_0], P_1);
+			MemoryPool.smethod_4017(array[P_0], P_1);
 		}
 	}
 
-	private static void smethod_4748()
+	internal static void smethod_4748()
 	{
 		array[0] = Class845.smethod_3960(StringDecryptor.Decode_1107(), 87);
 		array[1] = Class845.smethod_3960(StringDecryptor.Decode_1108(), 83);
@@ -214,7 +214,7 @@ internal static class Class1022
 		{
 			for (int i = 0; i < 4; i++)
 			{
-				array_0[i] = (Class937.smethod_4325(array[i]) & 0x8000) != 0;
+				array_0[i] = (ProcessManager.smethod_4325(array[i]) & 0x8000) != 0;
 				array_1[i] = array_0[i];
 			}
 		}
@@ -222,7 +222,7 @@ internal static class Class1022
 		smethod_4751();
 	}
 
-	private static int smethod_4749(uint P_0)
+	internal static int smethod_4749(uint P_0)
 	{
 		for (int i = 0; i < 4; i++)
 		{
@@ -234,7 +234,7 @@ internal static class Class1022
 		return -1;
 	}
 
-	private static bool smethod_4750(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_4750(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0 && @bool)
 		{
@@ -243,15 +243,15 @@ internal static class Class1022
 			bool flag2 = num == 257 || num == 261;
 			if (flag || flag2)
 			{
-				Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+				ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 				int num2 = smethod_4749(@struct.@uint);
 				if (num2 >= 0 && @struct.nint != 2882343476u)
 				{
 					lock (@object)
 					{
-						array_0[num2] = flag;
+						array_0[num2] = default!;
 					}
-					if (flag && Class900.sproperty_12.method_2244())
+					if (flag && WindowManager.sproperty_12.method_2244())
 					{
 						return true;
 					}
@@ -261,7 +261,7 @@ internal static class Class1022
 		return false;
 	}
 
-	private static void smethod_4751()
+	internal static void smethod_4751()
 	{
 		if (iDisposable == null)
 		{
@@ -269,7 +269,7 @@ internal static class Class1022
 		}
 	}
 
-	private static void smethod_4752()
+	internal static void smethod_4752()
 	{
 		iDisposable?.Dispose();
 		iDisposable = null;

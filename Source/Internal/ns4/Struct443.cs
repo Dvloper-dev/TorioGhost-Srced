@@ -5,7 +5,7 @@ namespace ns4;
 
 public struct Struct443
 {
-	private nint nint;
+	internal nint nint;
 
 	[MethodImpl(MethodImplOptions.AggressiveInlining)]
 	[SpecialName]

@@ -6,13 +6,13 @@ namespace ns3;
 
 internal static class Class845
 {
-	private const long @long = 2000L;
+	internal const long @long = 2000L;
 
-	private static readonly Dictionary<string, short> dictionary_2 = new Dictionary<string, short>();
+	internal static readonly Dictionary<string, short> dictionary_2 = new Dictionary<string, short>();
 
-	private static long long_0 = -4611686018427387904L;
+	internal static long long_0 = -4611686018427387904L;
 
-	private static readonly Dictionary<int, (string Pad, uint Flag)> dictionary_2_0 = new Dictionary<int, (string, uint)>
+	internal static readonly Dictionary<int, (string Pad, uint Flag)> dictionary_2_0 = new Dictionary<int, (string, uint)>
 	{
 		[1] = (StringDecryptor.Decode_2045(), 4u),
 		[2] = (StringDecryptor.Decode_2044(), 8u),
@@ -30,9 +30,9 @@ internal static class Class845
 		[-100] = (StringDecryptor.Decode_2049(), 0u)
 	};
 
-	private static readonly Dictionary<string, (string Pad, uint Flag)?> dictionary_2_1 = new Dictionary<string, (string, uint)?>();
+	internal static readonly Dictionary<string, (string Pad, uint Flag)?> dictionary_2_1 = new Dictionary<string, (string, uint)?>();
 
-	private static long long_1 = -4611686018427387904L;
+	internal static long long_1 = -4611686018427387904L;
 
 	public static short smethod_3960(string P_0, short P_1)
 	{
@@ -53,7 +53,7 @@ internal static class Class845
 			{
 				num = (short)result;
 			}
-			dictionary_2[P_0] = num;
+			dictionary_2[P_0] = value;
 			return num;
 		}
 	}

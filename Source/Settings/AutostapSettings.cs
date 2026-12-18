@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("autostap")]
-internal sealed class Class320 : Class1029
+[SettingCategoryAttribute("autostap")]
+internal sealed class Class320 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class320 class320 = new Class320();
+	internal static readonly Class320 class320 = new Class320();
 
 	[CompilerGenerated]
-	private double @double = 3.0;
+	internal double @double = 3.0;
 
 	[CompilerGenerated]
-	private double double_0 = 90.0;
+	internal double double_0 = 90.0;
 
-	[Class1039("distance", "Distance", 1.5, 6.0, 252, Step = 0.01, Format = "F2", Unit = " m")]
+	[SettingRange("distance", "Distance", 1.5, 6.0, 252, Step = 0.01, Format = "F2", Unit = " m")]
 	public double property_89
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class320 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("fov", "FOV", 20.0, 180.0, 255, Unit = "°")]
+	[SettingRange("fov", "FOV", 20.0, 180.0, 255, Unit = "°")]
 	public double property_90
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class320 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 

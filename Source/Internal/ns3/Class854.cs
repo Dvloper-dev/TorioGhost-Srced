@@ -6,16 +6,16 @@ namespace ns3;
 internal sealed class Class854
 {
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
 	[CompilerGenerated]
-	private readonly int int_1;
+	internal int int_1;
 
 	[CompilerGenerated]
-	private readonly Action? action;
+	internal Action? action;
 
 	[SpecialName]
 	[CompilerGenerated]

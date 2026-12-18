@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class FastItem : Class959
+internal sealed class FastItem : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly FastItem class254 = new FastItem();
+	internal static readonly FastItem class254 = new FastItem();
 
 	[SpecialName]
 	[CompilerGenerated]

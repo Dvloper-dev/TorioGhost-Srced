@@ -6,31 +6,31 @@ using ns4;
 
 namespace ns0;
 
-public readonly struct Struct77 : IEquatable<Struct77>
+public struct Struct77 : IEquatable<Struct77>
 {
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly Struct76[] array;
+	internal Struct76[] array;
 
 	[CompilerGenerated]
-	private readonly int int_1;
+	internal int int_1;
 
 	[CompilerGenerated]
-	private readonly string string_0;
+	internal string CardId;
 
 	[CompilerGenerated]
-	private readonly int int_2;
+	internal int int_2;
 
 	[CompilerGenerated]
-	private readonly nint nint;
+	internal nint nint;
 
 	public Struct77(int P_0, int P_1, string P_2, Struct76[] P_3, int P_4 = 0, string P_5 = "", int P_6 = 0, nint P_7 = 0)
 	{
@@ -43,7 +43,7 @@ public readonly struct Struct77 : IEquatable<Struct77>
 		@string = P_2;
 		array = P_3;
 		int_1 = P_4;
-		string_0 = P_5;
+		CardId = P_5;
 		int_2 = P_6;
 		nint = P_7;
 	}
@@ -122,14 +122,14 @@ public readonly struct Struct77 : IEquatable<Struct77>
 	[CompilerGenerated]
 	public string method_811()
 	{
-		return string_0;
+		return CardId;
 	}
 
 	[SpecialName]
 	[CompilerGenerated]
 	public void method_812(string P_0)
 	{
-		string_0 = P_0;
+		CardId = P_0;
 	}
 
 	[SpecialName]
@@ -175,7 +175,7 @@ public readonly struct Struct77 : IEquatable<Struct77>
 	{
 		if (method_807() == null || method_807().Length == 0)
 		{
-			return Class103.smethod_608((method_811().Length > 0) ? method_811() : method_805());
+			return ClientCore.smethod_608((method_811().Length > 0) ? method_811() : method_805());
 		}
 		return true;
 	}
@@ -221,7 +221,7 @@ public readonly struct Struct77 : IEquatable<Struct77>
 	}
 
 	[CompilerGenerated]
-	private bool method_820(StringBuilder P_0)
+	internal bool method_820(StringBuilder P_0)
 	{
 		if (false)
 		{
@@ -278,7 +278,7 @@ public readonly struct Struct77 : IEquatable<Struct77>
 	public override int GetHashCode()
 	{
 		Class1060.smethod_4791(1448872236L);
-		return ((((((EqualityComparer<int>.Default.GetHashCode(@int) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(@string)) * -1521134295 + EqualityComparer<Struct76[]>.Default.GetHashCode(array)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_1)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_2)) * -1521134295 + EqualityComparer<nint>.Default.GetHashCode(nint);
+		return ((((((EqualityComparer<int>.Default.GetHashCode(@int) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(@string)) * -1521134295 + EqualityComparer<Struct76[]>.Default.GetHashCode(array)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_1)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<int>.Default.GetHashCode(int_2)) * -1521134295 + EqualityComparer<nint>.Default.GetHashCode(nint);
 	}
 
 	[CompilerGenerated]
@@ -299,7 +299,7 @@ public readonly struct Struct77 : IEquatable<Struct77>
 	[CompilerGenerated]
 	public bool Equals(Struct77 P_0)
 	{
-		if (EqualityComparer<int>.Default.Equals(@int, P_0.@int) && EqualityComparer<int>.Default.Equals(int_0, P_0.int_0) && EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<Struct76[]>.Default.Equals(array, P_0.array) && EqualityComparer<int>.Default.Equals(int_1, P_0.int_1) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0) && EqualityComparer<int>.Default.Equals(int_2, P_0.int_2))
+		if (EqualityComparer<int>.Default.Equals(@int, P_0.@int) && EqualityComparer<int>.Default.Equals(int_0, P_0.int_0) && EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<Struct76[]>.Default.Equals(array, P_0.array) && EqualityComparer<int>.Default.Equals(int_1, P_0.int_1) && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId) && EqualityComparer<int>.Default.Equals(int_2, P_0.int_2))
 		{
 			return EqualityComparer<nint>.Default.Equals(nint, P_0.nint);
 		}
@@ -319,7 +319,7 @@ public readonly struct Struct77 : IEquatable<Struct77>
 		P_7 = method_815();
 	}
 
-	private static string smethod_1198(byte[] P_0, byte P_1)
+	internal static string smethod_1198(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

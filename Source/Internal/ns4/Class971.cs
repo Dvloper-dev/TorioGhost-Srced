@@ -7,16 +7,16 @@ namespace ns4;
 public class Class971 : EventArgs
 {
 	[CompilerGenerated]
-	private readonly Enum49 enum49;
+	internal Enum49 enum49;
 
 	[CompilerGenerated]
-	private readonly string? @string;
+	internal string? @string;
 
 	[CompilerGenerated]
-	private readonly string? string_0;
+	internal string? CardId;
 
 	[CompilerGenerated]
-	private readonly Class175? class175;
+	internal ResourceRegistry? class175;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -36,26 +36,25 @@ public class Class971 : EventArgs
 	[CompilerGenerated]
 	public string? method_2378()
 	{
-		return string_0;
+		return CardId;
 	}
 
 	[SpecialName]
 	[CompilerGenerated]
-	public Class175? method_2379()
+	public ResourceRegistry? method_2379()
 	{
 		return class175;
 	}
 
-	public Class971(Enum49 P_0, string? P_1 = null, string? P_2 = null, Class175? P_3 = null)
+	public Class971(Enum49 P_0, string? P_1 = null, string? P_2 = null, ResourceRegistry? P_3 = null)
 	{
 		if (false)
 		{
 			_ = 2029643875;
 		}
-		base._002Ector();
 		enum49 = P_0;
 		@string = P_1;
-		string_0 = P_2;
+		CardId = P_2;
 		class175 = P_3;
 	}
 }

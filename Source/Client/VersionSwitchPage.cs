@@ -30,16 +30,16 @@ namespace TorioClient;
 
 public class VersionSwitchPage : UserControl, IComponentConnector
 {
-	private class Class24
+	internal class Class24
 	{
 		[CompilerGenerated]
-		private string @string = StringDecryptor.Decode_0();
+		internal string @string = StringDecryptor.Decode_0();
 
 		[CompilerGenerated]
-		private string string_0 = StringDecryptor.Decode_0();
+		internal string CardId = StringDecryptor.Decode_0();
 
 		[CompilerGenerated]
-		private string string_1 = StringDecryptor.Decode_0();
+		internal string string_1 = StringDecryptor.Decode_0();
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -59,14 +59,14 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		[CompilerGenerated]
 		public string method_70()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_71(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -84,31 +84,31 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private class Class25
+	internal class Class25
 	{
 		[CompilerGenerated]
-		private Border border;
+		internal Border border;
 
 		[CompilerGenerated]
-		private Button button;
+		internal Button button;
 
 		[CompilerGenerated]
-		private Border border_0;
+		internal Border border_0;
 
 		[CompilerGenerated]
-		private Border border_1;
+		internal Border border_1;
 
 		[CompilerGenerated]
-		private TextBlock textBlock;
+		internal TextBlock textBlock;
 
 		[CompilerGenerated]
-		private Border border_2;
+		internal Border border_2;
 
 		[CompilerGenerated]
-		private Class24 class24;
+		internal Class24 class24;
 
 		[CompilerGenerated]
-		private bool @bool;
+		internal bool @bool;
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -223,11 +223,11 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private class Class26 : IComparer<string>
+	internal class Class26 : IComparer<string>
 	{
 		[Serializable]
 		[CompilerGenerated]
-		private sealed class Class27
+		internal sealed class Class27
 		{
 			public static readonly Class27 class27 = new Class27();
 
@@ -281,7 +281,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class28
+	internal sealed class Class28
 	{
 		public static readonly Class28 class28 = new Class28();
 
@@ -337,13 +337,13 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct3
+	internal struct Struct3
 	{
 		public List<Class24> list_1;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class29
+	internal sealed class Class29
 	{
 		public VersionSwitchPage versionSwitchPage;
 
@@ -356,7 +356,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class30
+	internal sealed class Class30
 	{
 		public Class25 class25;
 
@@ -374,13 +374,13 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class31
+	internal sealed class Class31
 	{
 		public Class25 class25;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class32
+	internal sealed class Class32
 	{
 		public int @int;
 
@@ -393,7 +393,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class33
+	internal sealed class Class33
 	{
 		public int @int;
 
@@ -406,7 +406,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private sealed class Class34
+	internal sealed class Class34
 	{
 		public CancellationTokenSource cancellationTokenSource;
 
@@ -426,7 +426,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_386(), 740, StringDecryptor.Decode_3859());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_386(), 740, StringDecryptor.Decode_3859());
 				}
 			}
 			return false;
@@ -434,29 +434,29 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 	}
 
 	[CompilerGenerated]
-	private Action? action;
+	internal Action? action;
 
-	private static readonly HttpClient httpClient = new HttpClient();
+	internal static readonly HttpClient httpClient = new HttpClient();
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private readonly List<Class25> list_1 = new List<Class25>();
+	internal List<Class25> list_1 = new List<Class25>();
 
-	private bool @bool;
+	internal bool @bool;
 
-	private bool bool_0;
+	internal bool bool_0;
 
-	private double @double;
+	internal double @double;
 
-	private bool bool_1;
+	internal bool bool_1;
 
-	private string? @string;
+	internal string? @string;
 
 	internal Border border;
 
 	internal StackPanel stackPanel;
 
-	private bool bool_2;
+	internal bool bool_2;
 
 	public event Action? OnBackRequested
 	{
@@ -488,7 +488,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
+	internal void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		if (e.NewSize.Width > 0.0 && e.NewSize.Height > 0.0)
 		{
@@ -519,7 +519,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		};
 	}
 
-	private void StartVersionMonitoring()
+	internal void StartVersionMonitoring()
 	{
 		if (!bool_1)
 		{
@@ -530,7 +530,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		@string = Class16.smethod_57();
 	}
 
-	private void StopVersionMonitoring()
+	internal void StopVersionMonitoring()
 	{
 		if (bool_1)
 		{
@@ -539,7 +539,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private void OnRenderingVersionCheck(object? sender, EventArgs e)
+	internal void OnRenderingVersionCheck(object? sender, EventArgs e)
 	{
 		if (!bool_1 || @bool)
 		{
@@ -548,17 +548,17 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		double num = (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 		if (num - @double >= 1.0)
 		{
-			@double = num;
+			@double = default!;
 			string text = Class16.smethod_57();
 			if (text != @string)
 			{
-				@string = text;
+				@string = default!;
 				RefreshAllInstalledStates();
 			}
 		}
 	}
 
-	private async Task LoadAndPopulateVersionsAsync()
+	internal async Task LoadAndPopulateVersionsAsync()
 	{
 		stackPanel.Children.Clear();
 		this.list_1.Clear();
@@ -670,7 +670,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private static string? ExtractVersionFromUrl(string url)
+	internal static string? ExtractVersionFromUrl(string url)
 	{
 		if (string.IsNullOrEmpty(url))
 		{
@@ -689,7 +689,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		return null;
 	}
 
-	private static bool IsVersionMatch(string? rawInstalled, string versionKey, string downloadUrl = "")
+	internal static bool IsVersionMatch(string? rawInstalled, string versionKey, string downloadUrl = "")
 	{
 		if (string.IsNullOrEmpty(rawInstalled))
 		{
@@ -705,7 +705,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		return MatchVersionParts(text, versionKey);
 	}
 
-	private static bool MatchVersionParts(string v1, string v2)
+	internal static bool MatchVersionParts(string v1, string v2)
 	{
 		string[] array = v1.Split('.');
 		string[] array2 = v2.Split('.');
@@ -720,7 +720,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		return false;
 	}
 
-	private static string FormatDisplayVersion(string verKey)
+	internal static string FormatDisplayVersion(string verKey)
 	{
 		string[] array = verKey.Split('.');
 		if (array.Length >= 3)
@@ -732,7 +732,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		return verKey;
 	}
 
-	private static bool IsAtLeastVersion1_26_30(string verKey)
+	internal static bool IsAtLeastVersion1_26_30(string verKey)
 	{
 		string[] array = verKey.Split('.');
 		if (array.Length >= 2 && int.TryParse(array[0], out var result) && int.TryParse(array[1], out var result2))
@@ -756,7 +756,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		return false;
 	}
 
-	private void ShowError(string msg)
+	internal void ShowError(string msg)
 	{
 		stackPanel.Children.Clear();
 		stackPanel.Children.Add(new TextBlock
@@ -770,7 +770,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		});
 	}
 
-	private Class25 CreateVersionItemUI(Class24 info, bool isInstalled)
+	internal Class25 CreateVersionItemUI(Class24 info, bool isInstalled)
 	{
 		Border border = new Border
 		{
@@ -855,7 +855,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_386(), 425, StringDecryptor.Decode_387());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_386(), 425, StringDecryptor.Decode_387());
 		}
 		stackPanel.Children.Add(border4);
 		grid2.Children.Add(stackPanel);
@@ -884,7 +884,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		@class.method_85(border4);
 		@class.method_87(info);
 		@class.method_89(isInstalled);
-		Class25 class25 = @class;
+		Class25 class25 = default!;
 		button.Click += async delegate
 		{
 			await OnDownloadItemClicked(class25);
@@ -892,7 +892,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		return class25;
 	}
 
-	private async Task OnDownloadItemClicked(Class25 targetUI)
+	internal async Task OnDownloadItemClicked(Class25 targetUI)
 	{
 		if (@bool)
 		{
@@ -942,7 +942,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_386(), 505, StringDecryptor.Decode_3354());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_386(), 505, StringDecryptor.Decode_3354());
 			}
 		}
 		catch (OperationCanceledException)
@@ -968,7 +968,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private void RefreshAllInstalledStates()
+	internal void RefreshAllInstalledStates()
 	{
 		string rawInstalled = (@string = Class16.smethod_57());
 		foreach (Class25 item in list_1)
@@ -986,7 +986,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private static void SetButtonStateDownloading(Class25 ui, int percentage)
+	internal static void SetButtonStateDownloading(Class25 ui, int percentage)
 	{
 		ui.method_76().IsEnabled = false;
 		ui.method_78().Background = new SolidColorBrush(Color.FromRgb(26, 26, 36));
@@ -1010,7 +1010,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		ui.method_82().Foreground = Brushes.White;
 	}
 
-	private static void SetButtonStateInstalling(Class25 ui)
+	internal static void SetButtonStateInstalling(Class25 ui)
 	{
 		ui.method_76().IsEnabled = false;
 		ui.method_78().Background = new SolidColorBrush(Color.FromRgb(26, 26, 36));
@@ -1025,7 +1025,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		ui.method_82().Foreground = Brushes.White;
 	}
 
-	private void SetButtonStateInstalled(Class25 ui)
+	internal void SetButtonStateInstalled(Class25 ui)
 	{
 		ui.method_89(true);
 		ui.method_76().IsEnabled = false;
@@ -1037,13 +1037,13 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		ui.method_82().Foreground = (Brush)FindResource(StringDecryptor.Decode_384());
 	}
 
-	private static void SetButtonStateError(Class25 ui, string error)
+	internal static void SetButtonStateError(Class25 ui, string error)
 	{
 		ui.method_78().Background = new SolidColorBrush(Color.FromRgb(byte.MaxValue, 82, 82));
 		ui.method_82().Text = StringDecryptor.Decode_390();
 	}
 
-	private static void ResetButtonToDownload(Class25 ui)
+	internal static void ResetButtonToDownload(Class25 ui)
 	{
 		ui.method_89(false);
 		ui.method_76().IsEnabled = true;
@@ -1056,7 +1056,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		ui.method_82().Foreground = Brushes.White;
 	}
 
-	private async Task DownloadFileWithButtonProgress(Class25 ui, string url, string filePath, CancellationToken ct)
+	internal async Task DownloadFileWithButtonProgress(Class25 ui, string url, string filePath, CancellationToken ct)
 	{
 		using HttpResponseMessage httpResponseMessage = await httpClient.GetAsync(url, HttpCompletionOption.ResponseHeadersRead, ct);
 		httpResponseMessage.EnsureSuccessStatusCode();
@@ -1103,7 +1103,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private static bool IsGamingServicesInstalled()
+	internal static bool IsGamingServicesInstalled()
 	{
 		try
 		{
@@ -1116,12 +1116,12 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_386(), 676, StringDecryptor.Decode_392());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_386(), 676, StringDecryptor.Decode_392());
 		}
 		return false;
 	}
 
-	private static async Task CloseMinecraftAsync()
+	internal static async Task CloseMinecraftAsync()
 	{
 		Process[] processesByName = Process.GetProcessesByName(StringDecryptor.Decode_3112());
 		foreach (Process process in processesByName)
@@ -1148,7 +1148,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 				}
 				catch (Exception ex2)
 				{
-					Class918.smethod_4230(ex2, StringDecryptor.Decode_386(), 697, StringDecryptor.Decode_3339());
+					MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_386(), 697, StringDecryptor.Decode_3339());
 					goto end_IL_003c;
 				}
 				end_IL_003c:;
@@ -1157,7 +1157,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		_ = Process.GetProcessesByName(StringDecryptor.Decode_3112()).LongLength;
 	}
 
-	private static async Task InstallAppxPackage(string appxPath, Class25 targetUI)
+	internal static async Task InstallAppxPackage(string appxPath, Class25 targetUI)
 	{
 		await CloseMinecraftAsync();
 		new TaskCompletionSource<bool>();
@@ -1190,7 +1190,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 					}
 					catch (Exception ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_386(), 740, StringDecryptor.Decode_3859());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_386(), 740, StringDecryptor.Decode_3859());
 					}
 				}
 				return false;
@@ -1216,7 +1216,7 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private static void ReplaceGameLaunchHelper()
+	internal static void ReplaceGameLaunchHelper()
 	{
 		try
 		{
@@ -1239,17 +1239,17 @@ public class VersionSwitchPage : UserControl, IComponentConnector
 		}
 	}
 
-	private void BackButton_Click(object sender, RoutedEventArgs e)
+	internal void BackButton_Click(object sender, RoutedEventArgs e)
 	{
 		action?.Invoke();
 	}
 
-	private void CloseButton_Click(object sender, RoutedEventArgs e)
+	internal void CloseButton_Click(object sender, RoutedEventArgs e)
 	{
 		Application.Current.MainWindow?.Close();
 	}
 
-	private void MinimizeButton_Click(object sender, RoutedEventArgs e)
+	internal void MinimizeButton_Click(object sender, RoutedEventArgs e)
 	{
 		if (Class283.smethod_1536() || App.IsDisguised)
 		{

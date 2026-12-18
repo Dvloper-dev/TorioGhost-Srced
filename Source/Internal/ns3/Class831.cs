@@ -16,19 +16,19 @@ namespace ns3;
 
 internal static class Class831
 {
-	private readonly struct Struct355 : IEquatable<Struct355>
+	internal struct Struct355 : IEquatable<Struct355>
 	{
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float;
 
 		[CompilerGenerated]
-		private readonly float float_0;
+		internal float float_0;
 
 		[CompilerGenerated]
-		private readonly Color4 color4;
+		internal Color4 color4;
 
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		public Struct355(float P_0, float P_1, Color4 P_2, string P_3)
 		{
@@ -109,7 +109,7 @@ internal static class Class831
 		}
 
 		[CompilerGenerated]
-		private bool method_2049(StringBuilder P_0)
+		internal bool method_2049(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3754());
 			P_0.Append(method_2041().ToString());
@@ -170,7 +170,7 @@ internal static class Class831
 		}
 	}
 
-	private sealed class Class832
+	internal sealed class Class832
 	{
 		public nint nint;
 
@@ -187,7 +187,7 @@ internal static class Class831
 		public int @int;
 	}
 
-	private struct Struct356
+	internal struct Struct356
 	{
 		public float @float;
 
@@ -202,7 +202,7 @@ internal static class Class831
 		public Color4 color4;
 	}
 
-	private struct Struct357
+	internal struct Struct357
 	{
 		public float @float;
 
@@ -215,29 +215,29 @@ internal static class Class831
 		public string @string;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private static bool bool_2 = true;
+	internal static bool bool_2 = true;
 
-	private static bool bool_3 = true;
+	internal static bool bool_3 = true;
 
-	private static bool bool_4 = true;
+	internal static bool bool_4 = true;
 
-	private static double @double = 96.0;
+	internal static double @double = 96.0;
 
-	private const int @int = 200;
+	internal const int @int = 200;
 
-	private const float @float = 1f;
+	internal const float @float = 1f;
 
-	private const long @long = 50L;
+	internal const long @long = 50L;
 
-	private const float float_0 = 0.05f;
+	internal const float float_0 = 0.05f;
 
-	private static readonly Dictionary<string, Struct355> dictionary_2 = new Dictionary<string, Struct355>(StringComparer.Ordinal)
+	internal static readonly Dictionary<string, Struct355> dictionary_2 = new Dictionary<string, Struct355>(StringComparer.Ordinal)
 	{
 		[StringDecryptor.Decode_730()] = smethod_3887(StringDecryptor.Decode_730(), new Color4(0.75f, 0.35f, 1f), StringDecryptor.Decode_1218()),
 		[StringDecryptor.Decode_729()] = smethod_3887(StringDecryptor.Decode_729(), new Color4(1f, 0.85f, 0.3f), StringDecryptor.Decode_2022()),
@@ -251,39 +251,39 @@ internal static class Class831
 		[StringDecryptor.Decode_1815()] = smethod_3887(StringDecryptor.Decode_1815(), new Color4(0.85f, 0.85f, 0.85f), StringDecryptor.Decode_2024())
 	};
 
-	private static long long_0 = -1L;
+	internal static long long_0 = -1L;
 
-	private static List<Class832> list_1 = new List<Class832>();
+	internal static List<Class832> list_1 = new List<Class832>();
 
-	private static long long_1;
+	internal static long long_1;
 
-	private const float float_1 = 0.4f;
+	internal const float float_1 = 0.4f;
 
-	private const int int_0 = 20;
+	internal const int int_0 = 20;
 
-	private const float float_2 = 13f;
+	internal const float float_2 = 13f;
 
-	private const float float_3 = 9f;
+	internal const float float_3 = 9f;
 
-	private const float float_4 = 5f;
+	internal const float float_4 = 5f;
 
-	private const float float_5 = 60f;
+	internal const float float_5 = 60f;
 
-	private static readonly List<Struct356> list_1_0 = new List<Struct356>();
+	internal static readonly List<Struct356> list_1_0 = new List<Struct356>();
 
-	private static readonly List<Struct357> list_1_1 = new List<Struct357>();
+	internal static readonly List<Struct357> list_1_1 = new List<Struct357>();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static string @string = StringDecryptor.Decode_0();
+	internal static string @string = StringDecryptor.Decode_0();
 
-	private static long long_2;
+	internal static long long_2;
 
-	private static readonly Dictionary<(int, int, int), (bool Solid, long Ms)> dictionary_2_0 = new Dictionary<(int, int, int), (bool, long)>();
+	internal static readonly Dictionary<(int, int, int), (bool Solid, long Ms)> dictionary_2_0 = new Dictionary<(int, int, int), (bool, long)>();
 
-	private const long long_3 = 1000L;
+	internal const long long_3 = 1000L;
 
-	private static long long_4;
+	internal static long long_4;
 
 	[SpecialName]
 	public static bool smethod_3886()
@@ -291,19 +291,19 @@ internal static class Class831
 		return @bool;
 	}
 
-	private static Struct355 smethod_3887(string P_0, Color4 P_1, string P_2)
+	internal static Struct355 smethod_3887(string P_0, Color4 P_1, string P_2)
 	{
 		Class1001.Struct439 @struct = Class1001.dictionary_2[P_0];
 		return new Struct355(@struct.method_2501(), @struct.method_2503(), P_1, P_2);
 	}
 
-	private static float smethod_3888(double P_0)
+	internal static float smethod_3888(double P_0)
 	{
 		float num = Math.Clamp((float)((P_0 - 5.0) / 55.0), 0f, 1f);
 		return 13f + -4f * num;
 	}
 
-	private static void smethod_3889(Struct214 P_0, Class832 P_1)
+	internal static void smethod_3889(Struct214 P_0, Class832 P_1)
 	{
 		Vector3 vector3_ = P_1.vector3_0;
 		Vector3 vector = vector3_;
@@ -342,8 +342,8 @@ internal static class Class831
 		if (P_0 && !@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1293(), true);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1293(), true);
+			HashHelper.smethod_2391();
 		}
 		else if (!P_0 && @bool)
 		{
@@ -354,10 +354,10 @@ internal static class Class831
 				list_1_0.Clear();
 				list_1_1.Clear();
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1293(), false);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1293(), false);
+			HashHelper.smethod_2391();
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1293(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1293(), P_0);
 		return true;
 	}
 
@@ -372,7 +372,7 @@ internal static class Class831
 		return smethod_3890(P_0);
 	}
 
-	private static bool smethod_3892(string P_0)
+	internal static bool smethod_3892(string P_0)
 	{
 		if (!(P_0 == StringDecryptor.Decode_730()))
 		{
@@ -489,7 +489,6 @@ internal static class Class831
 						defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_510());
 						text = defaultInterpolatedStringHandler.ToStringAndClear();
 					}
-					string value = text;
 					List<Struct357> list = list_1_1;
 					Struct357 item = new Struct357
 					{
@@ -503,7 +502,7 @@ internal static class Class831
 					defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_73());
 					defaultInterpolatedStringHandler.AppendFormatted(num8, StringDecryptor.Decode_1093());
 					defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_2020());
-					defaultInterpolatedStringHandler.AppendFormatted(value);
+					defaultInterpolatedStringHandler.AppendFormatted(0);
 					item.@string = defaultInterpolatedStringHandler.ToStringAndClear();
 					list.Add(item);
 				}
@@ -511,12 +510,12 @@ internal static class Class831
 		}
 	}
 
-	private static List<Class832> smethod_3894(Struct214 P_0)
+	internal static List<Class832> smethod_3894(Struct214 P_0)
 	{
 		List<Class832> list = new List<Class832>();
-		List<Class103.Struct28> list2 = Class103.smethod_196();
+		List<ClientCore.Struct28> list2 = ClientCore.smethod_196();
 		Class1002.smethod_4664(list2);
-		foreach (Class103.Struct28 item in list2)
+		foreach (ClientCore.Struct28 item in list2)
 		{
 			if (dictionary_2.TryGetValue(item.method_340(), out var value) && smethod_3892(item.method_340()) && Class1002.smethod_4667(item.method_338()))
 			{
@@ -530,7 +529,7 @@ internal static class Class831
 		return list;
 	}
 
-	private static (Struct355 Kind, Vector3 Pos, Vector3 Vel)? smethod_3895(Struct214 P_0)
+	internal static (Struct355 Kind, Vector3 Pos, Vector3 Vel)? smethod_3895(Struct214 P_0)
 	{
 		long tickCount = Environment.TickCount64;
 		bool flag = Class879.smethod_4116(2);
@@ -577,8 +576,8 @@ internal static class Class831
 						num *= num2;
 					}
 				}
-				(float, float, float, nint)? tuple = Class103.smethod_690();
-				(float, float)? tuple2 = Class103.smethod_691();
+				(float, float, float, nint)? tuple = ClientCore.smethod_690();
+				(float, float)? tuple2 = ClientCore.smethod_691();
 				if (!tuple.HasValue || !tuple2.HasValue)
 				{
 					return null;
@@ -593,7 +592,7 @@ internal static class Class831
 		return null;
 	}
 
-	private static Class832 smethod_3896(nint P_0, Struct355 P_1, Vector3 P_2, Vector3 P_3)
+	internal static Class832 smethod_3896(nint P_0, Struct355 P_1, Vector3 P_2, Vector3 P_3)
 	{
 		Class832 @class = new Class832
 		{
@@ -638,7 +637,7 @@ internal static class Class831
 		return @class;
 	}
 
-	private static (Vector3 Point, Vector3 Normal) smethod_3897(Vector3 P_0, Vector3 P_1)
+	internal static (Vector3 Point, Vector3 Normal) smethod_3897(Vector3 P_0, Vector3 P_1)
 	{
 		Vector3 vector = P_1 - P_0;
 		float num = -1f;
@@ -687,7 +686,7 @@ internal static class Class831
 		return (Point: P_0 + vector * num + vector2 * 0.02f, Normal: vector2);
 	}
 
-	private static bool smethod_3898(Vector3 P_0)
+	internal static bool smethod_3898(Vector3 P_0)
 	{
 		(int, int, int) key = ((int)MathF.Floor(P_0.X), (int)MathF.Floor(P_0.Y), (int)MathF.Floor(P_0.Z));
 		long tickCount = Environment.TickCount64;
@@ -695,12 +694,12 @@ internal static class Class831
 		{
 			return value.Item1;
 		}
-		bool flag = !Class103.smethod_447(Class103.smethod_430(key.Item1, key.Item2, key.Item3));
+		bool flag = !ClientCore.smethod_447(ClientCore.smethod_430(key.Item1, key.Item2, key.Item3));
 		dictionary_2_0[key] = (flag, tickCount);
 		return flag;
 	}
 
-	private static void smethod_3899(long P_0)
+	internal static void smethod_3899(long P_0)
 	{
 		if (P_0 - long_4 < 2000)
 		{
@@ -753,7 +752,7 @@ internal static class Class831
 	internal static void smethod_3901()
 	{
 		Class833 @class = Class833.smethod_3903();
-		smethod_3891(Class975.smethod_4609(StringDecryptor.Decode_2021()), @class.property_429, @class.property_430, @class.property_431, @class.property_432, @class.property_427, @class.property_428);
+		smethod_3891(NotificationState.smethod_4609(StringDecryptor.Decode_2021()), @class.property_429, @class.property_430, @class.property_431, @class.property_432, @class.property_427, @class.property_428);
 	}
 
 	[CompilerGenerated]

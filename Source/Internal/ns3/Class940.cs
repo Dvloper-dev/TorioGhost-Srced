@@ -12,25 +12,25 @@ namespace ns3;
 
 internal static class Class940
 {
-	private readonly struct Struct415
+	internal struct Struct415
 	{
-		public readonly Vector3 vector3;
+		public Vector3 vector3;
 
-		public readonly Vector3 vector3_0;
+		public Vector3 vector3_0;
 
-		public readonly Vector3 vector3_1;
+		public Vector3 vector3_1;
 
-		public readonly Vector3 vector3_2;
+		public Vector3 vector3_2;
 
-		public readonly double @double;
+		public double @double;
 
-		public readonly double double_0;
+		public double double_0;
 
-		public readonly double double_1;
+		public double double_1;
 
-		public readonly float @float;
+		public float @float;
 
-		public readonly float float_0;
+		public float float_0;
 
 		public Struct415(Vector3 P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, double P_4, double P_5, double P_6, float P_7, float P_8)
 		{
@@ -57,7 +57,7 @@ internal static class Class940
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct416
+	internal struct Struct416
 	{
 		public byte[] array;
 	}
@@ -65,15 +65,15 @@ internal static class Class940
 	public const double @double = 4.0;
 
 	[ThreadStatic]
-	private static Struct415? nullable_1;
+	internal static Struct415? nullable_1;
 
-	private static long @long;
-
-	[ThreadStatic]
-	private static Vector3 vector3;
+	internal static long @long;
 
 	[ThreadStatic]
-	private static long long_0;
+	internal static Vector3 vector3;
+
+	[ThreadStatic]
+	internal static long long_0;
 
 	public static (double X, double Y, double Z, float Yaw, float Pitch) smethod_4489(double P_0, double P_1, double P_2, float P_3, float P_4, int P_5)
 	{
@@ -96,11 +96,11 @@ internal static class Class940
 			num3 += num8 * num9;
 			if (P_5 == 2)
 			{
-				P_3 = Class936.smethod_4269(P_3 + 180f);
+				P_3 = AimCalculator.smethod_4269(P_3 + 180f);
 				P_4 = 0f - P_4;
 			}
 		}
-		Class103.smethod_504(ref num, ref num2, ref num3);
+		ClientCore.smethod_504(ref num, ref num2, ref num3);
 		Vector3 vector;
 		Vector3 vector2;
 		Vector3 vector3;
@@ -114,7 +114,7 @@ internal static class Class940
 		return (X: num, Y: num2, Z: num3, Yaw: P_3, Pitch: P_4);
 	}
 
-	private static void smethod_4490(Vector3 P_0, Vector3 P_1, int P_2)
+	internal static void smethod_4490(Vector3 P_0, Vector3 P_1, int P_2)
 	{
 		if (Class726.smethod_3517())
 		{
@@ -129,11 +129,11 @@ internal static class Class940
 		nint num = Class953.sproperty_16.method_2350();
 		if (num != IntPtr.Zero)
 		{
-			Class103.Struct26? @struct = Class103.smethod_193(num);
+			ClientCore.Struct26? @struct = ClientCore.smethod_193(num);
 			if (@struct.HasValue)
 			{
-				Class103.Struct26 valueOrDefault = @struct.GetValueOrDefault();
-				Class103.Class104.smethod_1158(P_0, valueOrDefault.method_316(), valueOrDefault.method_318(), P_1, P_2 == 0);
+				ClientCore.Struct26 valueOrDefault = @struct.GetValueOrDefault();
+				ClientCore.Class104.smethod_1158(P_0, valueOrDefault.method_316(), valueOrDefault.method_318(), P_1, P_2 == 0);
 			}
 		}
 	}
@@ -184,7 +184,7 @@ internal static class Class940
 			return null;
 		}
 		double num4 = (double)P_10 * 0.5 / Math.Tan(P_8 * (Math.PI / 360.0));
-		double num5 = (double)P_9 * 0.5 - num / num3 * num4 * Class103.smethod_492();
+		double num5 = (double)P_9 * 0.5 - num / num3 * num4 * ClientCore.smethod_492();
 		double num6 = (double)P_10 * 0.5 - num2 / num3 * num4;
 		if (!double.IsFinite(num5) || !double.IsFinite(num6))
 		{
@@ -195,22 +195,22 @@ internal static class Class940
 
 	public static (float Yaw, float Pitch) smethod_4495(float P_0, float P_1)
 	{
-		if (!Class103.smethod_387() || !Class103.smethod_388())
+		if (!ClientCore.smethod_387() || !ClientCore.smethod_388())
 		{
 			return (Yaw: P_0, Pitch: P_1);
 		}
-		(float, float)? tuple = Class103.smethod_411();
+		(float, float)? tuple = ClientCore.smethod_411();
 		if (!tuple.HasValue || !float.IsFinite(tuple.Value.Item1) || !float.IsFinite(tuple.Value.Item2))
 		{
 			return (Yaw: P_0, Pitch: P_1);
 		}
 		float num = tuple.Value.Item1 * (180f / MathF.PI);
 		float num2 = tuple.Value.Item2 * (180f / MathF.PI);
-		float num3 = Class936.smethod_4269(num - 180f);
-		float num4 = Class936.smethod_4269(180f - num);
-		float num5 = ((Math.Abs(Class936.smethod_4269(num3 - P_0)) <= Math.Abs(Class936.smethod_4269(num4 - P_0))) ? num3 : num4);
+		float num3 = AimCalculator.smethod_4269(num - 180f);
+		float num4 = AimCalculator.smethod_4269(180f - num);
+		float num5 = ((Math.Abs(AimCalculator.smethod_4269(num3 - P_0)) <= Math.Abs(AimCalculator.smethod_4269(num4 - P_0))) ? num3 : num4);
 		float num6 = ((Math.Abs(0f - num2 - P_1) <= Math.Abs(num2 - P_1)) ? (0f - num2) : num2);
-		if (Math.Abs(Class936.smethod_4269(num5 - P_0)) > 45f || Math.Abs(num6 - P_1) > 45f)
+		if (Math.Abs(AimCalculator.smethod_4269(num5 - P_0)) > 45f || Math.Abs(num6 - P_1) > 45f)
 		{
 			return (Yaw: P_0, Pitch: P_1);
 		}
@@ -219,9 +219,9 @@ internal static class Class940
 
 	public static int smethod_4496()
 	{
-		(float, float, float)? tuple = Class103.smethod_503();
-		(float, float, float, nint)? tuple2 = Class103.smethod_690();
-		(float, float)? tuple3 = Class103.smethod_691();
+		(float, float, float)? tuple = ClientCore.smethod_503();
+		(float, float, float, nint)? tuple2 = ClientCore.smethod_690();
+		(float, float)? tuple3 = ClientCore.smethod_691();
 		if (!tuple.HasValue || !tuple2.HasValue || !tuple3.HasValue)
 		{
 			return -1;
@@ -252,16 +252,16 @@ internal static class Class940
 	public static bool smethod_4497(Vector3 P_0, out Vector3 P_1, out Vector3 P_2, out Vector3 P_3, out Vector3 P_4)
 	{
 		P_1 = (P_2 = (P_3 = (P_4 = default(Vector3))));
-		nint num = Class103.smethod_502();
+		nint num = ClientCore.smethod_502();
 		Struct416 @struct = default(Struct416);
-		@struct.array = ((num == IntPtr.Zero) ? null : Class103.smethod_160(num + 416, 64));
+		@struct.array = ((num == IntPtr.Zero) ? null : ClientCore.smethod_160(num + 416, 64));
 		for (int i = 0; i < 3; i++)
 		{
 			if (@struct.array == null)
 			{
 				break;
 			}
-			byte[] array = Class103.smethod_160(num + 416, 64);
+			byte[] array = ClientCore.smethod_160(num + 416, 64);
 			if (array == null)
 			{
 				@struct.array = null;
@@ -290,7 +290,7 @@ internal static class Class940
 		P_3 = -vector3;
 		if (Class726.smethod_3517())
 		{
-			(float, float, float)? tuple = Class103.smethod_503();
+			(float, float, float)? tuple = ClientCore.smethod_503();
 			if (tuple.HasValue)
 			{
 				(float, float, float) valueOrDefault = tuple.GetValueOrDefault();

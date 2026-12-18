@@ -8,5 +8,5 @@ namespace ns4;
 internal struct Struct465<T0>
 {
 	[CompilerGenerated]
-	private T0 generic;
+	internal T0 generic;
 }

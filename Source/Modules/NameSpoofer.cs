@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class NameSpoofer : Class959
+internal sealed class NameSpoofer : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly NameSpoofer class792 = new NameSpoofer();
+	internal static readonly NameSpoofer class792 = new NameSpoofer();
 
 	[SpecialName]
 	[CompilerGenerated]

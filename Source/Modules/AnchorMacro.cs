@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AnchorMacro : Class959
+internal sealed class AnchorMacro : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AnchorMacro class409 = new AnchorMacro();
+	internal static readonly AnchorMacro class409 = new AnchorMacro();
 
 	[SpecialName]
 	[CompilerGenerated]

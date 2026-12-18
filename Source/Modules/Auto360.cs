@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class Auto360 : Class959
+internal sealed class Auto360 : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Auto360 class206 = new Auto360();
+	internal static readonly Auto360 class206 = new Auto360();
 
 	[SpecialName]
 	[CompilerGenerated]

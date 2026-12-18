@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoBlockReset : Class959
+internal sealed class AutoBlockReset : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoBlockReset class313 = new AutoBlockReset();
+	internal static readonly AutoBlockReset class313 = new AutoBlockReset();
 
 	[SpecialName]
 	[CompilerGenerated]

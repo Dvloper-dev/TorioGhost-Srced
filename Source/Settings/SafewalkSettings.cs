@@ -4,16 +4,16 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("safewalk")]
-internal sealed class Class376 : Class1029
+[SettingCategoryAttribute("safewalk")]
+internal sealed class Class376 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class376 class376 = new Class376();
+	internal static readonly Class376 class376 = new Class376();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
-	[Class1038("sneak", "Sneak", 314)]
+	[SettingEnum("sneak", "Sneak", 314)]
 	public bool property_110
 	{
 		[CompilerGenerated]
@@ -24,7 +24,7 @@ internal sealed class Class376 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

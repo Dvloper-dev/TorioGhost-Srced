@@ -25,7 +25,7 @@ namespace ns3;
 
 internal static class Class820
 {
-	private sealed class Class821
+	internal sealed class Class821
 	{
 		public nint nint;
 
@@ -33,12 +33,12 @@ internal static class Class820
 
 		public double @double;
 
-		public Class103.Struct43? nullable_1;
+		public ClientCore.Struct43? nullable_1;
 
 		public long @long;
 	}
 
-	private enum Enum39
+	internal enum Enum39
 	{
 		enum39,
 		enum39_0,
@@ -46,14 +46,14 @@ internal static class Class820
 	}
 
 	[CompilerGenerated]
-	private static class Class822
+	internal static class Class822
 	{
 		public static Action<nint> action_1;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class823
+	internal sealed class Class823
 	{
 		public static readonly Class823 class823 = new Class823();
 
@@ -70,8 +70,8 @@ internal static class Class820
 
 		internal System.Windows.Size method_2038()
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_179());
 			System.Windows.Size size = ((Class820.size.Width > 0.0) ? Class820.size : new System.Windows.Size(150.0, 56.0));
 			return new System.Windows.Size(size.Width * num, size.Height * num);
@@ -83,79 +83,79 @@ internal static class Class820
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private const long @long = 250L;
+	internal const long @long = 250L;
 
-	private const string @string = "targethud";
+	internal const string @string = "targethud";
 
-	private static System.Windows.Size size;
+	internal static System.Windows.Size size;
 
-	private static Class821? class821;
+	internal static Class821? class821;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private const long long_0 = 350L;
+	internal const long long_0 = 350L;
 
-	private const long long_1 = 3000L;
+	internal const long long_1 = 3000L;
 
-	private static readonly ConcurrentDictionary<nint, long> concurrentDictionary_2 = new ConcurrentDictionary<nint, long>();
+	internal static readonly ConcurrentDictionary<nint, long> concurrentDictionary_2 = new ConcurrentDictionary<nint, long>();
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static nint nint_0;
+	internal static nint nint_0;
 
-	private static int @int;
+	internal static int @int;
 
-	private static long long_2;
+	internal static long long_2;
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static long long_3;
+	internal static long long_3;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool bool_2 = true;
+	internal static bool bool_2 = true;
 
-	private static bool bool_3 = true;
+	internal static bool bool_3 = true;
 
-	private static bool bool_4 = true;
+	internal static bool bool_4 = true;
 
-	private static bool bool_5 = true;
+	internal static bool bool_5 = true;
 
-	private static Class259.Enum11 enum11;
+	internal static Class259.Enum11 enum11;
 
-	private static bool bool_6 = true;
+	internal static bool bool_6 = true;
 
-	private static float @float = 0.86f;
+	internal static float @float = 0.86f;
 
-	private static float float_0 = 7f;
+	internal static float float_0 = 7f;
 
-	private static Enum39 enum39 = Enum39.enum39;
+	internal static Enum39 enum39 = Enum39.enum39;
 
-	private const long long_4 = 350L;
+	internal const long long_4 = 350L;
 
-	private const float float_1 = 0.15f;
+	internal const float float_1 = 0.15f;
 
-	private const float float_2 = 8f;
+	internal const float float_2 = 8f;
 
-	private static readonly Dictionary<nint, ID2D1Bitmap> dictionary_2 = new Dictionary<nint, ID2D1Bitmap>();
+	internal static readonly Dictionary<nint, ID2D1Bitmap> dictionary_2 = new Dictionary<nint, ID2D1Bitmap>();
 
-	private static ID2D1DeviceContext? iD2D1DeviceContext;
+	internal static ID2D1DeviceContext? iD2D1DeviceContext;
 
-	private static float float_3;
+	internal static float float_3;
 
-	private static long long_5;
+	internal static long long_5;
 
-	private const float float_4 = 9f;
+	internal const float float_4 = 9f;
 
-	private const float float_5 = 6f;
+	internal const float float_5 = 6f;
 
-	private const double @double = 3.5;
+	internal const double @double = 3.5;
 
-	private const double double_0 = 6.0;
+	internal const double double_0 = 6.0;
 
 	[SpecialName]
 	public static bool smethod_3851()
@@ -172,8 +172,8 @@ internal static class Class820
 			IsEnabled = () => @bool,
 			GetSize = delegate
 			{
-				(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-				(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+				(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+				(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 				double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_179());
 				System.Windows.Size size = ((Class820.size.Width > 0.0) ? Class820.size : new System.Windows.Size(150.0, 56.0));
 				return new System.Windows.Size(size.Width * num, size.Height * num);
@@ -182,7 +182,7 @@ internal static class Class820
 		});
 	}
 
-	private static void smethod_3853(nint P_0)
+	internal static void smethod_3853(nint P_0)
 	{
 		long tickCount = Environment.TickCount64;
 		concurrentDictionary_2[P_0] = tickCount;
@@ -206,7 +206,7 @@ internal static class Class820
 		}
 	}
 
-	private static void smethod_3854()
+	internal static void smethod_3854()
 	{
 		if (bool_1)
 		{
@@ -224,7 +224,7 @@ internal static class Class820
 		}
 	}
 
-	private static void smethod_3855()
+	internal static void smethod_3855()
 	{
 		if (bool_1)
 		{
@@ -250,13 +250,13 @@ internal static class Class820
 		return smethod_3859(P_0);
 	}
 
-	private static Color4 smethod_3857(float P_0)
+	internal static Color4 smethod_3857(float P_0)
 	{
 		System.Windows.Media.Color color = Class259.smethod_1406(enum11, 0.0, 0.0, Class824.smethod_3865().property_414);
 		return new Color4((float)(int)color.R / 255f, (float)(int)color.G / 255f, (float)(int)color.B / 255f, P_0);
 	}
 
-	private static Color4 smethod_3858(float P_0)
+	internal static Color4 smethod_3858(float P_0)
 	{
 		int property_ = Class824.smethod_3865().property_416;
 		if (property_ < 0)
@@ -272,8 +272,8 @@ internal static class Class820
 		if (P_0 && !@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1307(), true);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1307(), true);
+			HashHelper.smethod_2391();
 		}
 		else if (!P_0 && @bool)
 		{
@@ -283,10 +283,10 @@ internal static class Class820
 			{
 				class821 = null;
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1307(), false);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1307(), false);
+			HashHelper.smethod_2391();
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1307(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1307(), P_0);
 		return true;
 	}
 
@@ -302,16 +302,16 @@ internal static class Class820
 		long tickCount = Environment.TickCount64;
 		if (num != IntPtr.Zero && num != nint_0)
 		{
-			nint_0 = num;
+			nint_0 = default!;
 			@int = 0;
 		}
 		if (num == IntPtr.Zero)
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
-		Class103.Struct28? @struct = null;
-		foreach (Class103.Struct28 item in Class103.smethod_196())
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
+		ClientCore.Struct28? @struct = null;
+		foreach (ClientCore.Struct28 item in ClientCore.smethod_196())
 		{
 			if (item.method_338() == num)
 			{
@@ -323,9 +323,9 @@ internal static class Class820
 		{
 			return;
 		}
-		Class103.Struct28 valueOrDefault = @struct.GetValueOrDefault();
+		ClientCore.Struct28 valueOrDefault = @struct.GetValueOrDefault();
 		string text = null;
-		foreach (var item2 in Class103.smethod_838(tuple.Value.Item4).Entities)
+		foreach (var item2 in ClientCore.smethod_838(tuple.Value.Item4).Entities)
 		{
 			if (item2.Ptr == num)
 			{
@@ -345,21 +345,21 @@ internal static class Class820
 			nint = num,
 			@string = Class793.smethod_3748(text),
 			@double = Math.Sqrt(num2 * num2 + num3 * num3 + num4 * num4),
-			nullable_1 = Class103.smethod_950(num),
+			nullable_1 = ClientCore.smethod_950(num),
 			@long = tickCount
 		};
 		if (num != nint)
 		{
-			nint = num;
+			nint = default!;
 			_ = @class.nullable_1.HasValue;
 		}
 		lock (@object)
 		{
-			class821 = @class;
+			class821 = default!;
 		}
 	}
 
-	private static ID2D1Bitmap? smethod_3861(ID2D1DeviceContext P_0, nint P_1, Class103.Struct43 P_2)
+	internal static ID2D1Bitmap? smethod_3861(ID2D1DeviceContext P_0, nint P_1, ClientCore.Struct43 P_2)
 	{
 		if ((object)P_0 != iD2D1DeviceContext)
 		{
@@ -401,7 +401,7 @@ internal static class Class820
 		return iD2D1Bitmap2;
 	}
 
-	private static Color4 smethod_3862(float P_0, float P_1, float P_2, float P_3)
+	internal static Color4 smethod_3862(float P_0, float P_1, float P_2, float P_3)
 	{
 		return new Color4(P_0, P_1, P_2, P_3);
 	}
@@ -427,12 +427,12 @@ internal static class Class820
 			return;
 		}
 		float num2 = float_3 * float_3 * (3f - 2f * float_3);
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		float num3 = (float)((double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0));
 		float num4 = (float)((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0));
 		float num5 = (float)(HudLayout.ResScale(num4) * HudLayout.GetScale(StringDecryptor.Decode_179()));
@@ -517,11 +517,11 @@ internal static class Class820
 			}
 			try
 			{
-				Class103.Struct43? nullable_ = @class.nullable_1;
+				ClientCore.Struct43? nullable_ = @class.nullable_1;
 				object obj;
 				if (nullable_.HasValue)
 				{
-					Class103.Struct43 valueOrDefault = nullable_.GetValueOrDefault();
+					ClientCore.Struct43 valueOrDefault = nullable_.GetValueOrDefault();
 					obj = smethod_3861(deviceContext, @class.nint, valueOrDefault);
 				}
 				else
@@ -570,6 +570,6 @@ internal static class Class820
 
 	internal static void smethod_3864()
 	{
-		smethod_3856(Class975.smethod_4609(StringDecryptor.Decode_179()), Class824.smethod_3865());
+		smethod_3856(NotificationState.smethod_4609(StringDecryptor.Decode_179()), Class824.smethod_3865());
 	}
 }

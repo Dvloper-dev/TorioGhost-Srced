@@ -11,10 +11,10 @@ using ns4;
 
 namespace ns20;
 
-internal sealed class ThirdPersonNametag : Class959
+internal sealed class ThirdPersonNametag : BaseModule
 {
 	[CompilerGenerated]
-	private sealed class Class826
+	internal sealed class Class826
 	{
 		public CancellationTokenSource cancellationTokenSource;
 
@@ -24,16 +24,16 @@ internal sealed class ThirdPersonNametag : Class959
 		}
 	}
 
-	private const int @int = 30;
+	internal const int @int = 30;
 
 	[CompilerGenerated]
-	private static readonly ThirdPersonNametag class825 = new ThirdPersonNametag();
+	internal static readonly ThirdPersonNametag class825 = new ThirdPersonNametag();
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private static bool @bool = true;
+	internal static bool @bool = true;
 
-	private static long @long;
+	internal static long @long;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -42,14 +42,14 @@ internal sealed class ThirdPersonNametag : Class959
 		return class825;
 	}
 
-	private ThirdPersonNametag()
+	internal ThirdPersonNametag()
 		: base(StringDecryptor.Decode_2179())
 	{
 	}
 
 	protected override void method_939()
 	{
-		if (!Class103.smethod_777())
+		if (!ClientCore.smethod_777())
 		{
 			NotificationManager.ShowNotification(StringDecryptor.Decode_3915());
 			return;
@@ -63,7 +63,7 @@ internal sealed class ThirdPersonNametag : Class959
 	{
 		cancellationTokenSource?.Cancel();
 		cancellationTokenSource = null;
-		Class103.smethod_780(Class103.Enum5.enum5);
+		ClientCore.smethod_780(ClientCore.Enum5.enum5);
 	}
 
 	internal static bool smethod_3867()
@@ -78,15 +78,15 @@ internal sealed class ThirdPersonNametag : Class959
 		return @bool = !Class887.smethod_4177().TryGetValue(StringDecryptor.Decode_3916(), out value) || value != StringDecryptor.Decode_4();
 	}
 
-	private static async Task smethod_3868(CancellationToken P_0)
+	internal static async Task smethod_3868(CancellationToken P_0)
 	{
 		try
 		{
 			while (!P_0.IsCancellationRequested)
 			{
-				int num = Class103.smethod_823();
+				int num = ClientCore.smethod_823();
 				bool flag = (uint)(num - 1) <= 1u;
-				Class103.smethod_780(flag ? (smethod_3867() ? Class103.Enum5.enum5_0 : Class103.Enum5.enum5_1) : Class103.Enum5.enum5);
+				ClientCore.smethod_780(flag ? (smethod_3867() ? ClientCore.Enum5.enum5_0 : ClientCore.Enum5.enum5_1) : ClientCore.Enum5.enum5);
 				await Task.Delay(30, P_0).ConfigureAwait(continueOnCapturedContext: false);
 			}
 		}
@@ -95,15 +95,15 @@ internal sealed class ThirdPersonNametag : Class959
 		}
 		finally
 		{
-			Class103.smethod_780(Class103.Enum5.enum5);
+			ClientCore.smethod_780(ClientCore.Enum5.enum5);
 		}
 	}
 
 	internal static void smethod_3869()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
-			bool flag = Class975.smethod_4609(StringDecryptor.Decode_2178());
+			bool flag = NotificationState.smethod_4609(StringDecryptor.Decode_2178());
 			if (flag && smethod_3866().method_2364() && smethod_3866().cancellationTokenSource == null)
 			{
 				smethod_3866().method_939();

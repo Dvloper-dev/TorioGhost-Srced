@@ -4,7 +4,7 @@ public static class Class14
 {
 	public const Enum0 enum0 = Enum0.enum0_4;
 
-	private const int @int = 26;
+	internal const int @int = 26;
 
 	public static Enum0 smethod_54(string? P_0)
 	{

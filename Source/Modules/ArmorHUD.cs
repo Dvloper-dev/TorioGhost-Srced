@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class ArmorHUD : Class959
+internal sealed class ArmorHUD : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ArmorHUD class545 = new ArmorHUD();
+	internal static readonly ArmorHUD class545 = new ArmorHUD();
 
 	[SpecialName]
 	[CompilerGenerated]

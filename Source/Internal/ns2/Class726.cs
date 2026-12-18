@@ -17,34 +17,34 @@ namespace ns2;
 
 internal static class Class726
 {
-	private sealed class Class727(uint[], uint[], uint[], uint[], uint[], uint[], uint[], HashSet<uint>) : IEquatable<Class727>
+	internal sealed class Class727(uint[] P_0, uint[] P_1, uint[] P_2, uint[] P_3, uint[] P_4, uint[] P_5, uint[] P_6, HashSet<uint> P_7) : IEquatable<Class727>
 	{
 		[CompilerGenerated]
-		private readonly uint[] array;
+		internal uint[] array = P_0;
 
 		[CompilerGenerated]
-		private readonly uint[] array_0;
+		internal uint[] array_0 = P_1;
 
 		[CompilerGenerated]
-		private readonly uint[] array_1;
+		internal uint[] array_1 = P_2;
 
 		[CompilerGenerated]
-		private readonly uint[] array_2;
+		internal uint[] array_2 = P_3;
 
 		[CompilerGenerated]
-		private readonly uint[] array_3;
+		internal uint[] array_3 = P_4;
 
 		[CompilerGenerated]
-		private readonly uint[] array_4;
+		internal uint[] array_4 = P_5;
 
 		[CompilerGenerated]
-		private readonly uint[] array_5;
+		internal uint[] array_5 = P_6;
 
 		[CompilerGenerated]
-		private readonly HashSet<uint> hashSet_1;
+		internal HashSet<uint> hashSet_1 = P_7;
 
 		[CompilerGenerated]
-		private Type property_328
+		internal Type property_328
 		{
 			[CompilerGenerated]
 			get
@@ -53,18 +53,6 @@ internal static class Class726
 			}
 		}
 
-		public Class727(uint[] P_0, uint[] P_1, uint[] P_2, uint[] P_3, uint[] P_4, uint[] P_5, uint[] P_6, HashSet<uint> P_7)
-		{
-			array = P_0;
-			array_0 = P_1;
-			array_1 = P_2;
-			array_2 = P_3;
-			array_3 = P_4;
-			array_4 = P_5;
-			array_5 = P_6;
-			hashSet_1 = P_7;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -193,7 +181,7 @@ internal static class Class726
 		}
 
 		[CompilerGenerated]
-		private bool method_1916(StringBuilder P_0)
+		internal bool method_1916(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_3727());
@@ -248,7 +236,7 @@ internal static class Class726
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_328 == P_0.property_328 && EqualityComparer<uint[]>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<uint[]>.Default.Equals(array_0, P_0.array_0) && EqualityComparer<uint[]>.Default.Equals(array_1, P_0.array_1) && EqualityComparer<uint[]>.Default.Equals(array_2, P_0.array_2) && EqualityComparer<uint[]>.Default.Equals(array_3, P_0.array_3) && EqualityComparer<uint[]>.Default.Equals(array_4, P_0.array_4) && EqualityComparer<uint[]>.Default.Equals(array_5, P_0.array_5))
+				if ((object)P_0 != null && property_328 == P_0.property_328 && EqualityComparer<uint[]>.Default.Equals(array_0, P_0.array_0) && EqualityComparer<uint[]>.Default.Equals(array_1, P_0.array_1) && EqualityComparer<uint[]>.Default.Equals(array_2, P_0.array_2) && EqualityComparer<uint[]>.Default.Equals(array_3, P_0.array_3) && EqualityComparer<uint[]>.Default.Equals(array_4, P_0.array_4) && EqualityComparer<uint[]>.Default.Equals(array_5, P_0.array_5))
 				{
 					return EqualityComparer<HashSet<uint>>.Default.Equals(hashSet_1, P_0.hashSet_1);
 				}
@@ -260,21 +248,9 @@ internal static class Class726
 		[CompilerGenerated]
 		public Class727 method_1917()
 		{
-			return new Class727(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class727(Class727 P_0)
-		{
-			array = P_0.array;
-			array_0 = P_0.array_0;
-			array_1 = P_0.array_1;
-			array_2 = P_0.array_2;
-			array_3 = P_0.array_3;
-			array_4 = P_0.array_4;
-			array_5 = P_0.array_5;
-			hashSet_1 = P_0.hashSet_1;
-		}
 
 		[CompilerGenerated]
 		public void method_1918(out uint[] P_0, out uint[] P_1, out uint[] P_2, out uint[] P_3, out uint[] P_4, out uint[] P_5, out uint[] P_6, out HashSet<uint> P_7)
@@ -291,7 +267,7 @@ internal static class Class726
 	}
 
 	[CompilerGenerated]
-	private static class Class728
+	internal static class Class728
 	{
 		public static ThreadStart threadStart;
 
@@ -300,7 +276,7 @@ internal static class Class726
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class729
+	internal sealed class Class729
 	{
 		public static readonly Class729 class729 = new Class729();
 
@@ -316,7 +292,7 @@ internal static class Class726
 	}
 
 	[CompilerGenerated]
-	private sealed class Class730
+	internal sealed class Class730
 	{
 		public (float Yaw, float Pitch)? nullable_1;
 
@@ -330,7 +306,7 @@ internal static class Class726
 					long num = Environment.TickCount64 + 150;
 					while (Environment.TickCount64 < num && !@bool)
 					{
-						Class103.smethod_412(valueOrDefault.Yaw, valueOrDefault.Pitch);
+						ClientCore.smethod_412(valueOrDefault.Yaw, valueOrDefault.Pitch);
 						await Task.Delay(5).ConfigureAwait(continueOnCapturedContext: false);
 					}
 				}
@@ -340,39 +316,39 @@ internal static class Class726
 			}
 			finally
 			{
-				if (!@bool && !Class733.smethod_3538() && !Class907.smethod_4209())
+				if (!@bool && !Class733.smethod_3538() && !TimerHelper.smethod_4209())
 				{
-					Class103.smethod_919(false);
+					ClientCore.smethod_919(false);
 				}
 			}
 		}
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static double @double = 10.0;
+	internal static double @double = 10.0;
 
-	private const double double_0 = 3.0;
+	internal const double double_0 = 3.0;
 
-	private static Thread? thread;
+	internal static Thread? thread;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static volatile Class727 class727 = smethod_3518();
+	internal static volatile Class727 class727 = smethod_3518();
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static readonly bool[] array = new bool[256];
+	internal static readonly bool[] array = new bool[256];
 
-	private static volatile int @int = -1;
+	internal static volatile int @int = -1;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static (float Yaw, float Pitch)? nullable_1;
+	internal static (float Yaw, float Pitch)? nullable_1;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static float @float;
+	internal static float @float;
 
 	[SpecialName]
 	public static bool smethod_3517()
@@ -380,7 +356,7 @@ internal static class Class726
 		return @bool;
 	}
 
-	private static Class727 smethod_3518()
+	internal static Class727 smethod_3518()
 	{
 		Class887.Class888 @class = Class887.smethod_4182();
 		HashSet<uint> hashSet = new HashSet<uint>();
@@ -408,7 +384,7 @@ internal static class Class726
 		return new Class727(@class.method_2166(), @class.method_2168(), @class.method_2170(), @class.method_2172(), @class.method_2174(), @class.method_2176(), new List<uint>(hashSet2).ToArray(), hashSet3);
 	}
 
-	private static void smethod_3519()
+	internal static void smethod_3519()
 	{
 		try
 		{
@@ -416,22 +392,22 @@ internal static class Class726
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1876(), 66, StringDecryptor.Decode_1877());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1876(), 66, StringDecryptor.Decode_1877());
 		}
 	}
 
-	private static void smethod_3520()
+	internal static void smethod_3520()
 	{
 		bool flag = smethod_3529();
 		foreach (uint item in class727.method_1914())
 		{
 			bool flag2 = item - 16 <= 2;
-			if (!flag2 && item <= 254 && (Class937.smethod_4325((short)item) & 0x8000) != 0)
+			if (!flag2 && item <= 254 && (ProcessManager.smethod_4325((short)item) & 0x8000) != 0)
 			{
 				array[item] = true;
 				if (flag && !smethod_3530(item))
 				{
-					Class856.smethod_4017((short)item, false);
+					MemoryPool.smethod_4017((short)item, false);
 				}
 			}
 		}
@@ -447,9 +423,9 @@ internal static class Class726
 	{
 		if (P_0 && !@bool)
 		{
-			if (!Class103.smethod_513())
+			if (!ClientCore.smethod_513())
 			{
-				Class988.smethod_4625().method_2471(StringDecryptor.Decode_1878(), false);
+				ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1878(), false);
 				return false;
 			}
 			@bool = true;
@@ -482,20 +458,20 @@ internal static class Class726
 			thread?.Join(500);
 			thread = null;
 			smethod_3532();
-			Class103.smethod_518(null);
-			Class103.smethod_827(StringDecryptor.Decode_1880());
-			if (@int >= 0 && !Class103.smethod_828())
+			ClientCore.smethod_518(null);
+			ClientCore.smethod_827(StringDecryptor.Decode_1880());
+			if (@int >= 0 && !ClientCore.smethod_828())
 			{
-				Class103.smethod_825((byte)@int);
+				ClientCore.smethod_825((byte)@int);
 			}
 			@int = -1;
 			smethod_3526();
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1878(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1878(), P_0);
 		return true;
 	}
 
-	private static void smethod_3523()
+	internal static void smethod_3523()
 	{
 		(float, float, float)? tuple = null;
 		for (int i = 0; i < 50; i++)
@@ -508,7 +484,7 @@ internal static class Class726
 			{
 				break;
 			}
-			tuple = Class103.smethod_519();
+			tuple = ClientCore.smethod_519();
 			if (!tuple.HasValue)
 			{
 				Thread.Sleep(20);
@@ -522,12 +498,12 @@ internal static class Class726
 		double num = valueOrDefault.Item1;
 		double num2 = valueOrDefault.Item2;
 		double num3 = valueOrDefault.Item3;
-		Class103.smethod_518(valueOrDefault);
+		ClientCore.smethod_518(valueOrDefault);
 		if (@bool)
 		{
-			int num4 = Class103.smethod_823();
+			int num4 = ClientCore.smethod_823();
 			@int = ((num4 >= 0 && num4 <= 2) ? num4 : (-1));
-			Class103.smethod_826(StringDecryptor.Decode_1880(), 1);
+			ClientCore.smethod_826(StringDecryptor.Decode_1880(), 1);
 		}
 		if (@bool)
 		{
@@ -546,7 +522,7 @@ internal static class Class726
 			}
 			double num7 = Math.Min(totalSeconds - num5, 0.1);
 			num5 = totalSeconds;
-			(float, float)? tuple2 = Class103.smethod_691();
+			(float, float)? tuple2 = ClientCore.smethod_691();
 			if (tuple2.HasValue)
 			{
 				(float, float) valueOrDefault2 = tuple2.GetValueOrDefault();
@@ -576,19 +552,19 @@ internal static class Class726
 					}
 				}
 			}
-			Class103.smethod_518(((float)num, (float)num2, (float)num3));
+			ClientCore.smethod_518(((float)num, (float)num2, (float)num3));
 			Thread.Sleep(2);
 		}
 	}
 
-	private static void smethod_3524()
+	internal static void smethod_3524()
 	{
 		nint num = Class953.sproperty_16.method_2350();
 		if (num == IntPtr.Zero)
 		{
 			return;
 		}
-		(float, float)? tuple = Class103.smethod_411();
+		(float, float)? tuple = ClientCore.smethod_411();
 		(float, float)? obj;
 		if (tuple.HasValue)
 		{
@@ -603,11 +579,11 @@ internal static class Class726
 		goto IL_0052;
 		IL_0052:
 		nullable_1 = obj;
-		bool_1 = Class103.smethod_919(true, num);
+		bool_1 = ClientCore.smethod_919(true, num);
 		_ = bool_1;
 		nint = Class99.smethod_133(num, StringDecryptor.Decode_1881(), 8, false);
-		float? num2 = ((nint == IntPtr.Zero) ? ((float?)null) : Class103.smethod_161(nint));
-		float? num3 = Class103.smethod_692()?.Yaw;
+		float? num2 = ((nint == IntPtr.Zero) ? ((float?)null) : ClientCore.smethod_161(nint));
+		float? num3 = ClientCore.smethod_692()?.Yaw;
 		if (num2.HasValue)
 		{
 			float valueOrDefault2 = num2.GetValueOrDefault();
@@ -616,7 +592,7 @@ internal static class Class726
 				if (num3.HasValue)
 				{
 					float valueOrDefault3 = num3.GetValueOrDefault();
-					if (Math.Abs(Class936.smethod_4269(valueOrDefault2 - valueOrDefault3)) > 60f)
+					if (Math.Abs(AimCalculator.smethod_4269(valueOrDefault2 - valueOrDefault3)) > 60f)
 					{
 						goto IL_0110;
 					}
@@ -630,16 +606,16 @@ internal static class Class726
 		nint = IntPtr.Zero;
 	}
 
-	private static void smethod_3525()
+	internal static void smethod_3525()
 	{
-		if (nint != IntPtr.Zero && !Class907.smethod_4209())
+		if (nint != IntPtr.Zero && !TimerHelper.smethod_4209())
 		{
-			Class103.smethod_167(nint, @float);
-			Class103.smethod_167(nint + 4, @float);
+			ClientCore.smethod_167(nint, @float);
+			ClientCore.smethod_167(nint + 4, @float);
 		}
 	}
 
-	private static void smethod_3526()
+	internal static void smethod_3526()
 	{
 		(float Yaw, float Pitch)? nullable_1 = Class726.nullable_1;
 		Class726.nullable_1 = null;
@@ -659,7 +635,7 @@ internal static class Class726
 					long num = Environment.TickCount64 + 150;
 					while (Environment.TickCount64 < num && !@bool)
 					{
-						Class103.smethod_412(valueOrDefault.Yaw, valueOrDefault.Pitch);
+						ClientCore.smethod_412(valueOrDefault.Yaw, valueOrDefault.Pitch);
 						await Task.Delay(5).ConfigureAwait(continueOnCapturedContext: false);
 					}
 				}
@@ -669,15 +645,15 @@ internal static class Class726
 			}
 			finally
 			{
-				if (!@bool && !Class733.smethod_3538() && !Class907.smethod_4209())
+				if (!@bool && !Class733.smethod_3538() && !TimerHelper.smethod_4209())
 				{
-					Class103.smethod_919(false);
+					ClientCore.smethod_919(false);
 				}
 			}
 		});
 	}
 
-	private static bool smethod_3527(uint[] P_0)
+	internal static bool smethod_3527(uint[] P_0)
 	{
 		foreach (uint num in P_0)
 		{
@@ -689,7 +665,7 @@ internal static class Class726
 		return false;
 	}
 
-	private static bool smethod_3528(params uint[] vks)
+	internal static bool smethod_3528(params uint[] vks)
 	{
 		foreach (uint num in vks)
 		{
@@ -701,9 +677,9 @@ internal static class Class726
 		return false;
 	}
 
-	private static bool smethod_3529()
+	internal static bool smethod_3529()
 	{
-		if (Class900.sproperty_12.method_2244() && !Class103.smethod_698())
+		if (WindowManager.sproperty_12.method_2244() && !ClientCore.smethod_698())
 		{
 			if (GuiOverlayManager.Instance.OverlayModeEnabled)
 			{
@@ -714,14 +690,14 @@ internal static class Class726
 		return false;
 	}
 
-	private static bool smethod_3530(uint P_0)
+	internal static bool smethod_3530(uint P_0)
 	{
 		string hotkey = GuiOverlayManager.Instance.Hotkey;
 		if (string.IsNullOrWhiteSpace(hotkey) || hotkey.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
 			return false;
 		}
-		short num = Class848.smethod_4012(hotkey);
+		short num = UtilityHelper.smethod_4012(hotkey);
 		switch (num)
 		{
 		case 0:
@@ -749,7 +725,7 @@ internal static class Class726
 		}
 	}
 
-	private static void smethod_3531()
+	internal static void smethod_3531()
 	{
 		if (iDisposable == null)
 		{
@@ -757,7 +733,7 @@ internal static class Class726
 		}
 	}
 
-	private static void smethod_3532()
+	internal static void smethod_3532()
 	{
 		if (iDisposable != null)
 		{
@@ -767,28 +743,28 @@ internal static class Class726
 		}
 	}
 
-	private static bool smethod_3533(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_3533(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0)
 		{
 			uint num = (uint)P_1;
 			bool flag = num == 256 || num == 260;
 			bool flag2 = num == 257 || num == 261;
-			Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+			ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 			uint num2 = @struct.@uint & 0xFF;
 			if (@struct.nint != 2882343476u)
 			{
 				if (flag2)
 				{
 					array[num2] = false;
-					Class848.smethod_3987(num2);
+					UtilityHelper.smethod_3987(num2);
 				}
 				else if (flag)
 				{
 					array[num2] = true;
 					if (@bool && smethod_3529() && class727.method_1914().Contains(num2) && !smethod_3530(num2))
 					{
-						Class848.smethod_3986(num2);
+						UtilityHelper.smethod_3986(num2);
 						return true;
 					}
 				}
@@ -799,6 +775,6 @@ internal static class Class726
 
 	internal static void smethod_3534()
 	{
-		smethod_3521(Class975.smethod_4609(StringDecryptor.Decode_1880()), Class731.smethod_3535().property_329);
+		smethod_3521(NotificationState.smethod_4609(StringDecryptor.Decode_1880()), Class731.smethod_3535().property_329);
 	}
 }

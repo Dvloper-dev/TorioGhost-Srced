@@ -7,7 +7,7 @@ namespace ns0;
 
 internal static class Class278
 {
-	private static float @float = 3f;
+	internal static float @float = 3f;
 
 	[SpecialName]
 	public static float smethod_1504()
@@ -20,14 +20,14 @@ internal static class Class278
 		@float = Math.Clamp(P_1, 1f, 7f);
 		if (P_0)
 		{
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_979(), $"{Math.Round(@float, 1)}");
-			return Class103.smethod_883(true, @float);
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_979(), $"{Math.Round(@float, 1)}");
+			return ClientCore.smethod_883(true, @float);
 		}
-		return Class103.smethod_883(false, @float);
+		return ClientCore.smethod_883(false, @float);
 	}
 
 	internal static void smethod_1506()
 	{
-		smethod_1505(Class975.smethod_4609(StringDecryptor.Decode_980()));
+		smethod_1505(NotificationState.smethod_4609(StringDecryptor.Decode_980()));
 	}
 }

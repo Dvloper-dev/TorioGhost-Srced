@@ -3,38 +3,38 @@ using System.Runtime.CompilerServices;
 
 namespace ns2;
 
-internal readonly struct Struct294
+internal struct Struct294
 {
-	public readonly Vector2 vector2;
+	public Vector2 vector2;
 
-	public readonly Vector2 vector2_0;
+	public Vector2 vector2_0;
 
-	public readonly Vector2 vector2_1;
+	public Vector2 vector2_1;
 
-	public readonly Vector4 vector4;
+	public Vector4 vector4;
 
-	public readonly Class691? class691;
+	public Class691? class691;
 
-	public readonly Vector2 vector2_2;
+	public Vector2 vector2_2;
 
-	public readonly Vector2 vector2_3;
+	public Vector2 vector2_3;
 
-	public readonly Vector2 vector2_4;
-
-	[CompilerGenerated]
-	private readonly Vector3 vector3;
+	public Vector2 vector2_4;
 
 	[CompilerGenerated]
-	private readonly Vector3 vector3_0;
+	internal Vector3 vector3;
 
 	[CompilerGenerated]
-	private readonly bool @bool;
+	internal Vector3 vector3_0;
 
 	[CompilerGenerated]
-	private readonly bool bool_0;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private readonly Vector3 vector3_1;
+	internal bool bool_0;
+
+	[CompilerGenerated]
+	internal Vector3 vector3_1;
 
 	[SpecialName]
 	[CompilerGenerated]

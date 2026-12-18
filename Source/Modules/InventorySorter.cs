@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class InventorySorter : Class959
+internal sealed class InventorySorter : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly InventorySorter class262 = new InventorySorter();
+	internal static readonly InventorySorter class262 = new InventorySorter();
 
 	[SpecialName]
 	[CompilerGenerated]

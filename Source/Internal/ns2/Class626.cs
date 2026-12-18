@@ -9,33 +9,33 @@ namespace ns2;
 
 internal static class Class626
 {
-	private const int @int = 512;
+	internal const int @int = 512;
 
-	private const int int_0 = 144;
+	internal const int int_0 = 144;
 
-	private static readonly Class691?[] array = new Class691[2];
+	internal static readonly Class691?[] array = new Class691[2];
 
-	private static readonly bool[] array_0 = new bool[2];
+	internal static readonly bool[] array_0 = new bool[2];
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Vector4 vector4 = new Vector4(0.06f, 0.06f, 0.07f, 1f);
+	internal static readonly Vector4 vector4 = new Vector4(0.06f, 0.06f, 0.07f, 1f);
 
-	private static readonly Vector4 vector4_0 = new Vector4(0.92f, 0.45f, 0.65f, 1f);
+	internal static readonly Vector4 vector4_0 = new Vector4(0.92f, 0.45f, 0.65f, 1f);
 
-	private const float @float = 0.05859375f;
+	internal const float @float = 0.05859375f;
 
-	private const float float_0 = 15f / 64f;
+	internal const float float_0 = 15f / 64f;
 
-	private const float float_1 = 0.246375f;
+	internal const float float_1 = 0.246375f;
 
 	internal const float float_2 = 0.36914062f;
 
 	internal const float float_3 = 0.06929297f;
 
-	private const float float_4 = 1.7751406f;
+	internal const float float_4 = 1.7751406f;
 
-	private const float float_5 = 0.006f;
+	internal const float float_5 = 0.006f;
 
 	public static Enum24 smethod_2912(Enum27 P_0)
 	{
@@ -95,7 +95,7 @@ internal static class Class626
 		Class591.smethod_2706(P_0, new Vector3(0.246375f, num, 0f), Vector3.UnitX, Vector3.UnitY, Vector3.UnitZ, 0.006f, 0.06929297f, 0.246375f, vector);
 		Class591.smethod_2706(P_0, new Vector3(-0.246375f, num, 0f), Vector3.UnitX, Vector3.UnitY, Vector3.UnitZ, 0.006f, 0.06929297f, 0.246375f, vector);
 		Vector3 vector5 = new Vector3(0.02f, num, -0.266375f);
-		Class627.smethod_2951(P_0, vector5, new Vector3(0.032f, 0.028f, 0.022f), vector, 8, 12);
+		MathHelper.smethod_2951(P_0, vector5, new Vector3(0.032f, 0.028f, 0.022f), vector, 8, 12);
 		for (int i = -1; i <= 1; i += 2)
 		{
 			Vector3 vector6 = vector5 + new Vector3((float)i * 0.012f, -0.008f, -0.006f);
@@ -116,7 +116,7 @@ internal static class Class626
 		}
 		if (P_4 > 0.0001f && Math.Abs(P_4 - 1f) > 0.0001f)
 		{
-			Class627.smethod_2941(P_0, count, P_0.Count, Matrix4x4.CreateScale(1f / P_4));
+			MathHelper.smethod_2941(P_0, count, P_0.Count, Matrix4x4.CreateScale(1f / P_4));
 		}
 	}
 
@@ -144,7 +144,7 @@ internal static class Class626
 		}
 	}
 
-	private static Class691 smethod_2915()
+	internal static Class691 smethod_2915()
 	{
 		byte[] array = new byte[294912];
 		for (int i = 0; i < 144; i++)
@@ -189,7 +189,7 @@ internal static class Class626
 		return new Class691(512, 144, array);
 	}
 
-	private static void smethod_2916(byte[] P_0, int P_1, int P_2, Vector4 P_3)
+	internal static void smethod_2916(byte[] P_0, int P_1, int P_2, Vector4 P_3)
 	{
 		int num = (P_2 * 512 + P_1) * 4;
 		P_0[num] = (byte)(Math.Clamp(P_3.Z, 0f, 1f) * 255f);

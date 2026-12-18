@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class TrueSight : Class959
+internal sealed class TrueSight : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly TrueSight class524 = new TrueSight();
+	internal static readonly TrueSight class524 = new TrueSight();
 
 	[SpecialName]
 	[CompilerGenerated]

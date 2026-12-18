@@ -9,11 +9,11 @@ using TorioClient.GUI;
 
 namespace ns4;
 
-internal class Class988
+internal class ConcurrentQueue
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class989
+	internal sealed class Class989
 	{
 		public static readonly Class989 class989 = new Class989();
 
@@ -24,14 +24,14 @@ internal class Class988
 			return P_0.method_2364();
 		}
 
-		internal Class988 method_2479()
+		internal ConcurrentQueue method_2479()
 		{
-			return new Class988();
+			return new ConcurrentQueue();
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class990
+	internal sealed class Class990
 	{
 		public bool @bool;
 
@@ -48,7 +48,7 @@ internal class Class988
 	}
 
 	[CompilerGenerated]
-	private sealed class Class991
+	internal sealed class Class991
 	{
 		public string @string;
 
@@ -58,34 +58,34 @@ internal class Class988
 		}
 	}
 
-	private static readonly Lazy<Class988> lazy_1 = new Lazy<Class988>(() => new Class988());
+	internal static readonly Lazy<ConcurrentQueue> lazy_1 = new Lazy<ConcurrentQueue>(() => new ConcurrentQueue());
 
-	private readonly ConcurrentDictionary<Type, Interface16> concurrentDictionary_2 = new ConcurrentDictionary<Type, Interface16>();
+	internal ConcurrentDictionary<Type, Interface16> concurrentDictionary_2 = new ConcurrentDictionary<Type, Interface16>();
 
-	private readonly ConcurrentDictionary<string, Interface16> concurrentDictionary_2_0 = new ConcurrentDictionary<string, Interface16>(StringComparer.OrdinalIgnoreCase);
+	internal ConcurrentDictionary<string, Interface16> concurrentDictionary_2_0 = new ConcurrentDictionary<string, Interface16>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly ConcurrentDictionary<string, bool> concurrentDictionary_2_1 = new ConcurrentDictionary<string, bool>(StringComparer.OrdinalIgnoreCase);
+	internal ConcurrentDictionary<string, bool> concurrentDictionary_2_1 = new ConcurrentDictionary<string, bool>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly ConcurrentDictionary<string, string> concurrentDictionary_2_2 = new ConcurrentDictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+	internal ConcurrentDictionary<string, string> concurrentDictionary_2_2 = new ConcurrentDictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly ConcurrentDictionary<string, Interface16> concurrentDictionary_2_3 = new ConcurrentDictionary<string, Interface16>(StringComparer.OrdinalIgnoreCase);
+	internal ConcurrentDictionary<string, Interface16> concurrentDictionary_2_3 = new ConcurrentDictionary<string, Interface16>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly ConcurrentDictionary<string, byte> concurrentDictionary_2_4 = new ConcurrentDictionary<string, byte>(StringComparer.OrdinalIgnoreCase);
-
-	[CompilerGenerated]
-	private Action<Interface16, bool>? action_2;
+	internal ConcurrentDictionary<string, byte> concurrentDictionary_2_4 = new ConcurrentDictionary<string, byte>(StringComparer.OrdinalIgnoreCase);
 
 	[CompilerGenerated]
-	private Action<Interface16, string>? action_2_0;
+	internal Action<Interface16, bool>? action_2;
 
 	[CompilerGenerated]
-	private Action<string, bool>? action_2_1;
+	internal Action<Interface16, string>? action_2_0;
 
 	[CompilerGenerated]
-	private Action<string, string>? action_2_2;
+	internal Action<string, bool>? action_2_1;
+
+	[CompilerGenerated]
+	internal Action<string, string>? action_2_2;
 
 	[SpecialName]
-	public static Class988 smethod_4625()
+	public static ConcurrentQueue smethod_4625()
 	{
 		return lazy_1.Value;
 	}
@@ -384,14 +384,14 @@ internal class Class988
 	}
 
 	[CompilerGenerated]
-	private void method_2476(Interface16 P_0, bool P_1)
+	internal void method_2476(Interface16 P_0, bool P_1)
 	{
 		action_2?.Invoke(P_0, P_1);
 		method_2471(P_0.method_2361(), P_1);
 	}
 
 	[CompilerGenerated]
-	private void method_2477(Interface16 P_0, string P_1)
+	internal void method_2477(Interface16 P_0, string P_1)
 	{
 		action_2_0?.Invoke(P_0, P_1);
 		action_2_2?.Invoke(P_0.method_2361(), P_1);

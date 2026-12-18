@@ -22,7 +22,7 @@ namespace ns2;
 internal static class Class699
 {
 	[CompilerGenerated]
-	private static class Class700
+	internal static class Class700
 	{
 		public static EventHandler eventHandler;
 
@@ -37,7 +37,7 @@ internal static class Class699
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class701
+	internal sealed class Class701
 	{
 		public static readonly Class701 class701 = new Class701();
 
@@ -86,43 +86,43 @@ internal static class Class699
 		}
 	}
 
-	private static Window? window;
+	internal static Window? window;
 
-	private static Image? image;
+	internal static Image? image;
 
-	private static readonly List<BitmapSource> list_1 = new List<BitmapSource>();
+	internal static readonly List<BitmapSource> list_1 = new List<BitmapSource>();
 
-	private static readonly List<double> list_1_0 = new List<double>();
+	internal static readonly List<double> list_1_0 = new List<double>();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static int @int;
+	internal static int @int;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private static double double_1 = 100.0;
+	internal static double double_1 = 100.0;
 
-	private static double double_2 = 62.5;
+	internal static double double_2 = 62.5;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static long @long;
+	internal static long @long;
 
-	private static double double_3;
+	internal static double double_3;
 
-	private static readonly TranslateTransform translateTransform = new TranslateTransform();
+	internal static readonly TranslateTransform translateTransform = new TranslateTransform();
 
 	[SpecialName]
 	public static nint smethod_3352()
@@ -184,7 +184,7 @@ internal static class Class699
 				image.Source = list_1[0];
 			}
 			smethod_3363();
-			Class896.sproperty_11.method_2219();
+			ThreadWorker.sproperty_11.method_2219();
 			smethod_3365();
 			smethod_3376();
 		}, DispatcherPriority.Send);
@@ -230,7 +230,7 @@ internal static class Class699
 		});
 	}
 
-	private static void smethod_3359()
+	internal static void smethod_3359()
 	{
 		if (!bool_4)
 		{
@@ -240,7 +240,7 @@ internal static class Class699
 		}
 	}
 
-	private static void smethod_3360()
+	internal static void smethod_3360()
 	{
 		if (bool_4)
 		{
@@ -250,7 +250,7 @@ internal static class Class699
 		}
 	}
 
-	private static void smethod_3361(object? sender, EventArgs P_1)
+	internal static void smethod_3361(object? sender, EventArgs P_1)
 	{
 		if (!bool_4 || !@bool || window == null || image == null || !window.IsVisible)
 		{
@@ -271,7 +271,7 @@ internal static class Class699
 		smethod_3374(num);
 	}
 
-	private static void smethod_3362()
+	internal static void smethod_3362()
 	{
 		if (window == null)
 		{
@@ -296,8 +296,8 @@ internal static class Class699
 			Canvas.SetLeft(image, 0.0);
 			Canvas.SetTop(image, 0.0);
 			canvas.Children.Add(image);
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = (double)tuple2.DpiX / 96.0;
 			double num2 = (double)tuple2.DpiY / 96.0;
 			double left = 0.0;
@@ -342,44 +342,44 @@ internal static class Class699
 		}
 	}
 
-	private static void smethod_3363()
+	internal static void smethod_3363()
 	{
 		lock (@object)
 		{
 			if (!bool_0)
 			{
-				Class905.sproperty_14.method_2283(smethod_3380);
-				Class905.sproperty_14.method_2285(smethod_3381);
-				Class896.sproperty_11.method_2214(smethod_3382);
-				Class900.sproperty_12.method_2240(smethod_3383);
+				DisposableResource.sproperty_14.method_2283(smethod_3380);
+				DisposableResource.sproperty_14.method_2285(smethod_3381);
+				ThreadWorker.sproperty_11.method_2214(smethod_3382);
+				WindowManager.sproperty_12.method_2240(smethod_3383);
 				bool_0 = true;
 			}
 		}
 	}
 
-	private static void smethod_3364()
+	internal static void smethod_3364()
 	{
 		lock (@object)
 		{
 			if (bool_0)
 			{
-				Class905.sproperty_14.method_2284(smethod_3380);
-				Class905.sproperty_14.method_2286(smethod_3381);
-				Class896.sproperty_11.method_2215(smethod_3382);
-				Class900.sproperty_12.method_2241(smethod_3383);
+				DisposableResource.sproperty_14.method_2284(smethod_3380);
+				DisposableResource.sproperty_14.method_2286(smethod_3381);
+				ThreadWorker.sproperty_11.method_2215(smethod_3382);
+				WindowManager.sproperty_12.method_2241(smethod_3383);
 				bool_0 = false;
 			}
 		}
 	}
 
-	private static void smethod_3365()
+	internal static void smethod_3365()
 	{
-		bool_1 = Class905.sproperty_14.method_2281() == 1;
-		bool_2 = Class896.sproperty_11.method_2212();
-		bool_3 = Class900.sproperty_12.method_2244();
+		bool_1 = DisposableResource.sproperty_14.method_2281() == 1;
+		bool_2 = ThreadWorker.sproperty_11.method_2212();
+		bool_3 = WindowManager.sproperty_12.method_2244();
 	}
 
-	private static void smethod_3366()
+	internal static void smethod_3366()
 	{
 		if (list_1.Count > 0)
 		{
@@ -427,7 +427,7 @@ internal static class Class699
 		}
 	}
 
-	private static int smethod_3367(BitmapFrame P_0, string P_1, int P_2)
+	internal static int smethod_3367(BitmapFrame P_0, string P_1, int P_2)
 	{
 		try
 		{
@@ -444,7 +444,7 @@ internal static class Class699
 		}
 	}
 
-	private static BitmapSource smethod_3368(int P_0, int P_1)
+	internal static BitmapSource smethod_3368(int P_0, int P_1)
 	{
 		DrawingVisual drawingVisual = new DrawingVisual();
 		using (drawingVisual.RenderOpen())
@@ -456,7 +456,7 @@ internal static class Class699
 		return renderTargetBitmap;
 	}
 
-	private static BitmapSource smethod_3369(BitmapSource P_0, BitmapSource P_1, int P_2, int P_3, int P_4, int P_5)
+	internal static BitmapSource smethod_3369(BitmapSource P_0, BitmapSource P_1, int P_2, int P_3, int P_4, int P_5)
 	{
 		DrawingVisual drawingVisual = new DrawingVisual();
 		using (DrawingContext drawingContext = drawingVisual.RenderOpen())
@@ -470,7 +470,7 @@ internal static class Class699
 		return renderTargetBitmap;
 	}
 
-	private static BitmapSource smethod_3370(BitmapSource P_0, Int32Rect P_1)
+	internal static BitmapSource smethod_3370(BitmapSource P_0, Int32Rect P_1)
 	{
 		if (P_1.Width <= 0 || P_1.Height <= 0)
 		{
@@ -492,7 +492,7 @@ internal static class Class699
 		return renderTargetBitmap;
 	}
 
-	private static Int32Rect smethod_3371(BitmapFrame P_0, int P_1, int P_2, int P_3, int P_4)
+	internal static Int32Rect smethod_3371(BitmapFrame P_0, int P_1, int P_2, int P_3, int P_4)
 	{
 		int num = Math.Max(0, Math.Min(P_3, P_1));
 		int num2 = Math.Max(0, Math.Min(P_4, P_2));
@@ -501,7 +501,7 @@ internal static class Class699
 		return new Int32Rect(num, num2, num3 - num, num4 - num2);
 	}
 
-	private static BitmapSource smethod_3372(BitmapSource P_0)
+	internal static BitmapSource smethod_3372(BitmapSource P_0)
 	{
 		if (P_0.Format == PixelFormats.Pbgra32)
 		{
@@ -516,7 +516,7 @@ internal static class Class699
 		return formatConvertedBitmap;
 	}
 
-	private static void smethod_3373()
+	internal static void smethod_3373()
 	{
 		if (window != null)
 		{
@@ -524,18 +524,18 @@ internal static class Class699
 		}
 	}
 
-	private static void smethod_3374(double P_0)
+	internal static void smethod_3374(double P_0)
 	{
 		if (!@bool || window == null || image == null || !window.IsVisible)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			return;
 		}
-		(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+		(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = (double)tuple2.DpiX / 96.0;
 		double num2 = (double)tuple2.DpiY / 96.0;
 		double num3 = (double)tuple.Value.Item3 / num;
@@ -607,7 +607,7 @@ internal static class Class699
 		translateTransform.Y = double_0;
 	}
 
-	private static double smethod_3375()
+	internal static double smethod_3375()
 	{
 		if (list_1.Count > 0 && list_1[0].PixelWidth > 0)
 		{
@@ -616,7 +616,7 @@ internal static class Class699
 		return 1.7722419928825623;
 	}
 
-	private static void smethod_3376()
+	internal static void smethod_3376()
 	{
 		if (window == null)
 		{
@@ -625,10 +625,10 @@ internal static class Class699
 		smethod_3365();
 		if (@bool && bool_1 && !bool_2 && bool_3)
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue)
 			{
-				(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+				(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 				double num = (double)tuple2.DpiX / 96.0;
 				double num2 = (double)tuple2.DpiY / 96.0;
 				window.Left = (double)tuple.Value.Item1 / num;
@@ -674,7 +674,7 @@ internal static class Class699
 		});
 	}
 
-	private static void smethod_3378()
+	internal static void smethod_3378()
 	{
 		if (window == null || !window.IsVisible)
 		{
@@ -686,7 +686,7 @@ internal static class Class699
 			nint num = OverlayZOrder.FindLowestVisibleHud(handle);
 			if (num != IntPtr.Zero)
 			{
-				Class937.smethod_4289(handle, num, 0, 0, 0, 0, 19u);
+				ProcessManager.smethod_4289(handle, num, 0, 0, 0, 0, 19u);
 			}
 		}
 	}
@@ -699,25 +699,25 @@ internal static class Class699
 		}
 	}
 
-	private static void smethod_3380()
+	internal static void smethod_3380()
 	{
 		bool_1 = true;
 		Application.Current?.Dispatcher.BeginInvoke(new Action(smethod_3376));
 	}
 
-	private static void smethod_3381()
+	internal static void smethod_3381()
 	{
 		bool_1 = false;
 		Application.Current?.Dispatcher.BeginInvoke(new Action(smethod_3376));
 	}
 
-	private static void smethod_3382(bool P_0)
+	internal static void smethod_3382(bool P_0)
 	{
 		bool_2 = P_0;
 		Application.Current?.Dispatcher.BeginInvoke(new Action(smethod_3376));
 	}
 
-	private static void smethod_3383(bool P_0)
+	internal static void smethod_3383(bool P_0)
 	{
 		bool_3 = P_0;
 		Application.Current?.Dispatcher.BeginInvoke(new Action(smethod_3376));
@@ -725,7 +725,7 @@ internal static class Class699
 
 	internal static void smethod_3384()
 	{
-		smethod_3354(Class975.smethod_4609(StringDecryptor.Decode_111()));
+		smethod_3354(NotificationState.smethod_4609(StringDecryptor.Decode_111()));
 	}
 
 	[CompilerGenerated]
@@ -738,7 +738,7 @@ internal static class Class699
 			image.Source = list_1[0];
 		}
 		smethod_3363();
-		Class896.sproperty_11.method_2219();
+		ThreadWorker.sproperty_11.method_2219();
 		smethod_3365();
 		smethod_3376();
 	}

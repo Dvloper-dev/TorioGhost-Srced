@@ -5,73 +5,73 @@ using ns4;
 
 namespace ns6;
 
-[Class1036("viewmodel")]
-internal sealed class Class205 : Class1029
+[SettingCategoryAttribute("viewmodel")]
+internal sealed class Class205 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class205 class205 = new Class205();
+	internal static readonly Class205 class205 = new Class205();
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private float @float = -0.1f;
+	internal float @float = -0.1f;
 
 	[CompilerGenerated]
-	private float float_0 = 0.08f;
+	internal float float_0 = 0.08f;
 
 	[CompilerGenerated]
-	private float float_1;
+	internal float float_1;
 
 	[CompilerGenerated]
-	private float float_2 = 10f;
+	internal float float_2 = 10f;
 
 	[CompilerGenerated]
-	private float float_3 = -80f;
+	internal float float_3 = -80f;
 
 	[CompilerGenerated]
-	private float float_4 = 45f;
+	internal float float_4 = 45f;
 
 	[CompilerGenerated]
-	private float float_5;
+	internal float float_5;
 
 	[CompilerGenerated]
-	private float float_6 = 1f;
+	internal float float_6 = 1f;
 
 	[CompilerGenerated]
-	private float float_7;
+	internal float float_7;
 
 	[CompilerGenerated]
-	private float float_8;
+	internal float float_8;
 
 	[CompilerGenerated]
-	private float float_9;
+	internal float float_9;
 
 	[CompilerGenerated]
-	private float float_10 = -65f;
+	internal float float_10 = -65f;
 
 	[CompilerGenerated]
-	private float float_11 = 100f;
+	internal float float_11 = 100f;
 
 	[CompilerGenerated]
-	private float float_12 = -15f;
+	internal float float_12 = -15f;
 
 	[CompilerGenerated]
-	private float float_13 = -40f;
+	internal float float_13 = -40f;
 
 	[CompilerGenerated]
-	private float float_14 = 1f;
+	internal float float_14 = 1f;
 
 	[CompilerGenerated]
-	private int int_0 = 72;
+	internal int int_0 = 72;
 
 	[CompilerGenerated]
-	private int int_1;
+	internal int int_1;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
-	[Class1041("swing_style", "Swing", new string[] { }, 249, Source = "viewmodel_swing")]
+	[SettingChoice("swing_style", "Swing", new string[] { }, 249, Source = "viewmodel_swing")]
 	public int property_13
 	{
 		[CompilerGenerated]
@@ -82,11 +82,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1043("block_x", 253)]
+	[SettingOptions("block_x", 253)]
 	public float property_14
 	{
 		[CompilerGenerated]
@@ -97,11 +97,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@float = num;
+			@float = value;
 		}
 	}
 
-	[Class1043("block_y", 254)]
+	[SettingOptions("block_y", 254)]
 	public float property_15
 	{
 		[CompilerGenerated]
@@ -112,11 +112,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_0 = num;
+			float_0 = value;
 		}
 	}
 
-	[Class1043("block_z", 255)]
+	[SettingOptions("block_z", 255)]
 	public float property_16
 	{
 		[CompilerGenerated]
@@ -127,11 +127,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_1 = num;
+			float_1 = value;
 		}
 	}
 
-	[Class1043("block_yaw1", 256)]
+	[SettingOptions("block_yaw1", 256)]
 	public float property_17
 	{
 		[CompilerGenerated]
@@ -142,11 +142,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_2 = num;
+			float_2 = value;
 		}
 	}
 
-	[Class1043("block_pitch", 257)]
+	[SettingOptions("block_pitch", 257)]
 	public float property_18
 	{
 		[CompilerGenerated]
@@ -157,11 +157,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_3 = num;
+			float_3 = value;
 		}
 	}
 
-	[Class1043("block_yaw2", 258)]
+	[SettingOptions("block_yaw2", 258)]
 	public float property_19
 	{
 		[CompilerGenerated]
@@ -172,11 +172,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_4 = num;
+			float_4 = value;
 		}
 	}
 
-	[Class1043("block_roll", 259)]
+	[SettingOptions("block_roll", 259)]
 	public float property_20
 	{
 		[CompilerGenerated]
@@ -187,11 +187,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_5 = num;
+			float_5 = value;
 		}
 	}
 
-	[Class1043("block_scale", 260)]
+	[SettingOptions("block_scale", 260)]
 	public float property_21
 	{
 		[CompilerGenerated]
@@ -202,11 +202,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_6 = num;
+			float_6 = value;
 		}
 	}
 
-	[Class1043("tp_block_x", 261)]
+	[SettingOptions("tp_block_x", 261)]
 	public float property_22
 	{
 		[CompilerGenerated]
@@ -217,11 +217,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_7 = num;
+			float_7 = value;
 		}
 	}
 
-	[Class1043("tp_block_y", 262)]
+	[SettingOptions("tp_block_y", 262)]
 	public float property_23
 	{
 		[CompilerGenerated]
@@ -232,11 +232,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_8 = num;
+			float_8 = value;
 		}
 	}
 
-	[Class1043("tp_block_z", 263)]
+	[SettingOptions("tp_block_z", 263)]
 	public float property_24
 	{
 		[CompilerGenerated]
@@ -247,11 +247,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_9 = num;
+			float_9 = value;
 		}
 	}
 
-	[Class1043("tp_block_yaw1", 264)]
+	[SettingOptions("tp_block_yaw1", 264)]
 	public float property_25
 	{
 		[CompilerGenerated]
@@ -262,11 +262,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_10 = num;
+			float_10 = value;
 		}
 	}
 
-	[Class1043("tp_block_pitch", 265)]
+	[SettingOptions("tp_block_pitch", 265)]
 	public float property_26
 	{
 		[CompilerGenerated]
@@ -277,11 +277,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_11 = num;
+			float_11 = value;
 		}
 	}
 
-	[Class1043("tp_block_yaw2", 266)]
+	[SettingOptions("tp_block_yaw2", 266)]
 	public float property_27
 	{
 		[CompilerGenerated]
@@ -292,11 +292,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_12 = num;
+			float_12 = value;
 		}
 	}
 
-	[Class1043("tp_block_roll", 267)]
+	[SettingOptions("tp_block_roll", 267)]
 	public float property_28
 	{
 		[CompilerGenerated]
@@ -307,11 +307,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_13 = num;
+			float_13 = value;
 		}
 	}
 
-	[Class1043("tp_block_scale", 268)]
+	[SettingOptions("tp_block_scale", 268)]
 	public float property_29
 	{
 		[CompilerGenerated]
@@ -322,11 +322,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			float_14 = num;
+			float_14 = value;
 		}
 	}
 
-	[Class1043("stack_offset", 271)]
+	[SettingOptions("stack_offset", 271)]
 	public int property_30
 	{
 		[CompilerGenerated]
@@ -337,11 +337,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1043("actor_arg", 272)]
+	[SettingOptions("actor_arg", 272)]
 	public int property_31
 	{
 		[CompilerGenerated]
@@ -352,11 +352,11 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_1 = num;
+			int_1 = value;
 		}
 	}
 
-	[Class1043("debug_force", 273)]
+	[SettingOptions("debug_force", 273)]
 	public bool property_32
 	{
 		[CompilerGenerated]
@@ -367,7 +367,7 @@ internal sealed class Class205 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class IcyBridge : Class959
+internal sealed class IcyBridge : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly IcyBridge class350 = new IcyBridge();
+	internal static readonly IcyBridge class350 = new IcyBridge();
 
 	[SpecialName]
 	[CompilerGenerated]

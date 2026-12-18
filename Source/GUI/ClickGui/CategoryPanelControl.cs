@@ -26,7 +26,7 @@ namespace TorioClient.GUI.ClickGui;
 
 public class CategoryPanelControl : UserControl, IComponentConnector
 {
-	private class ModuleItemData
+	internal class ModuleItemData
 	{
 		public string ModuleId { get; set; } = StringDecryptor.Decode_0();
 
@@ -39,31 +39,31 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		public TextBlock NameText { get; set; }
 	}
 
-	private static readonly Brush ChipIdleBg = (Brush)new SolidColorBrush(Color.FromArgb(40, 37, 37, 53)).GetAsFrozen();
+	internal static readonly Brush ChipIdleBg = (Brush)new SolidColorBrush(Color.FromArgb(40, 37, 37, 53)).GetAsFrozen();
 
-	private static readonly Brush ChipIdleBorder = (Brush)new SolidColorBrush(Color.FromArgb(53, byte.MaxValue, byte.MaxValue, byte.MaxValue)).GetAsFrozen();
+	internal static readonly Brush ChipIdleBorder = (Brush)new SolidColorBrush(Color.FromArgb(53, byte.MaxValue, byte.MaxValue, byte.MaxValue)).GetAsFrozen();
 
-	private bool _isCollapsed;
+	internal bool _isCollapsed;
 
-	private bool _isDragging;
+	internal bool _isDragging;
 
-	private Point _dragStartPos;
+	internal Point _dragStartPos;
 
-	private readonly Dictionary<string, (Border border, Border activeOverlay, TextBlock text, SolidColorBrush activeBrush, SolidColorBrush textBrush)> _moduleViews = new Dictionary<string, (Border, Border, TextBlock, SolidColorBrush, SolidColorBrush)>();
+	internal Dictionary<string, (Border border, Border activeOverlay, TextBlock text, SolidColorBrush activeBrush, SolidColorBrush textBrush)> _moduleViews = new Dictionary<string, (Border, Border, TextBlock, SolidColorBrush, SolidColorBrush)>();
 
-	private readonly List<ModuleItemData> _moduleItems = new List<ModuleItemData>();
+	internal List<ModuleItemData> _moduleItems = new List<ModuleItemData>();
 
-	private bool _wasCollapsedBeforeSearch;
+	internal bool _wasCollapsedBeforeSearch;
 
-	private readonly List<Border> _actionBorders = new List<Border>();
+	internal List<Border> _actionBorders = new List<Border>();
 
-	private readonly HashSet<string> _activeModuleIds = new HashSet<string>();
+	internal HashSet<string> _activeModuleIds = new HashSet<string>();
 
-	private readonly Dictionary<string, Action<object>> _settingUpdaters = new Dictionary<string, Action<object>>(StringComparer.OrdinalIgnoreCase);
+	internal Dictionary<string, Action<object>> _settingUpdaters = new Dictionary<string, Action<object>>(StringComparer.OrdinalIgnoreCase);
 
-	private readonly List<Action> _themeUpdaters = new List<Action>();
+	internal List<Action> _themeUpdaters = new List<Action>();
 
-	private Brush? _gradientFill;
+	internal Brush? _gradientFill;
 
 	internal Border RootBorder;
 
@@ -91,7 +91,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 
 	internal StackPanel ModulesContainer;
 
-	private bool _contentLoaded;
+	internal bool _contentLoaded;
 
 	public Func<string, string, string?>? KeyConflictFinder { get; set; }
 
@@ -402,7 +402,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		return raw.ToUpperInvariant();
 	}
 
-	private static bool IsGuiToggleKey(string pressed)
+	internal static bool IsGuiToggleKey(string pressed)
 	{
 		foreach (string item in Class864.smethod_4055(Class7.smethod_1()?.method_30(StringDecryptor.Decode_2053(), StringDecryptor.Decode_55()) ?? StringDecryptor.Decode_2058()))
 		{
@@ -417,7 +417,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 	public UIElement CreateKeybindSetting(string label, string initialKey, Action<string> onKeyChanged, bool allowMouse = true, string? section = null, string? key = null, bool boxed = false)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		double bleed = (boxed ? 8 : 16);
 		Border rowBorder = new Border
 		{
@@ -604,11 +604,11 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3804(), 379, StringDecryptor.Decode_3805());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3804(), 379, StringDecryptor.Decode_3805());
 				}
 			});
 		}
-		Class885.smethod_4161(rowBorder, text, label);
+		VectorHelper.smethod_4161(rowBorder, text, label);
 		return rowBorder;
 		async void ApplyKey(string pressed)
 		{
@@ -638,17 +638,17 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			StopListening();
 			try
 			{
-				await Class848.smethod_3992(currentKey);
+				await UtilityHelper.smethod_3992(currentKey);
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3804(), 217, StringDecryptor.Decode_3805());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3804(), 217, StringDecryptor.Decode_3805());
 			}
 			onKeyChanged(currentKey);
 		}
 		async Task FlashConflictAsync()
 		{
-			chipText.Text = Class885.smethod_4148(StringDecryptor.Decode_3919());
+			chipText.Text = VectorHelper.smethod_4148(StringDecryptor.Decode_3919());
 			chipText.Foreground = new SolidColorBrush(Color.FromRgb(byte.MaxValue, 85, 85));
 			if (boxed)
 			{
@@ -710,8 +710,8 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			chipText.SetResourceReference(TextBlock.ForegroundProperty, idleFgKey);
 			rowBorder.Focus();
 			HookWindowClicks(on: true);
-			bool prevBlock = Class848.smethod_3984();
-			Class848.smethod_3985(true);
+			bool prevBlock = UtilityHelper.smethod_3984();
+			UtilityHelper.smethod_3985(true);
 			unbindAction = delegate
 			{
 				if (isListening)
@@ -726,7 +726,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				await Task.Delay(100, ct);
 				while (isListening && !ct.IsCancellationRequested)
 				{
-					string text2 = Class848.smethod_4002();
+					string text2 = UtilityHelper.smethod_4002();
 					if (text2 != null && key != StringDecryptor.Decode_2053() && IsGuiToggleKey(text2))
 					{
 						StopListening();
@@ -758,7 +758,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					KeybindListeningState.StopListening(unbindAction);
 					unbindAction = null;
 				}
-				Class848.smethod_3985(prevBlock);
+				UtilityHelper.smethod_3985(prevBlock);
 				if (isListening && !ct.IsCancellationRequested)
 				{
 					StopListening();
@@ -809,7 +809,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			HorizontalAlignment = HorizontalAlignment.Center,
 			VerticalAlignment = VerticalAlignment.Center
 		};
-		btnBorder.Child = text;
+		btnBorder.Child = default!;
 		btnBorder.MouseEnter += delegate
 		{
 			btnBorder.Background = new SolidColorBrush(Color.FromArgb(64, byte.MaxValue, 85, 119));
@@ -833,7 +833,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 	public UIElement CreateSliderSetting(string label, double min, double max, double initialValue, string format, Action<double> onValueChanged, string? section = null, string? key = null, Func<double, double>? valueMapper = null, Func<double, string?>? valueText = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		StackPanel obj = new StackPanel
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 5.0)
@@ -905,7 +905,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					isUpdating = true;
 					try
 					{
-						slider.Value = num;
+						slider.Value = default!;
 						valText.Text = Shown(num);
 					}
 					finally
@@ -915,11 +915,11 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 138, StringDecryptor.Decode_3806());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 138, StringDecryptor.Decode_3806());
 				}
 			});
 		}
-		Class885.smethod_4161(obj, text, label);
+		VectorHelper.smethod_4161(obj, text, label);
 		return obj;
 		string Shown(double v)
 		{
@@ -928,14 +928,14 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			{
 				return v.ToString(format);
 			}
-			return Class885.smethod_4148(text2);
+			return VectorHelper.smethod_4148(text2);
 		}
 	}
 
 	public UIElement CreateRangeSliderSetting(string label, double min, double max, double lowerValue, double upperValue, string format, Action<double, double> onRangeChanged, string? section = null, string? keyMin = null, string? keyMax = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		StackPanel obj = new StackPanel
 		{
 			Margin = new Thickness(0.0, 2.0, 0.0, 4.0)
@@ -1021,7 +1021,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					}
 					catch (Exception ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 236, StringDecryptor.Decode_3807());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 236, StringDecryptor.Decode_3807());
 					}
 				});
 			}
@@ -1045,19 +1045,19 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					}
 					catch (Exception ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 257, StringDecryptor.Decode_3807());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 257, StringDecryptor.Decode_3807());
 					}
 				});
 			}
 		}
-		Class885.smethod_4161(obj, text, label);
+		VectorHelper.smethod_4161(obj, text, label);
 		return obj;
 	}
 
 	public UIElement CreateToggleSetting(string label, bool initialValue, Action<bool> onToggleChanged, string? section = null, string? key = null, Action<bool>? onExternalUpdate = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		Grid obj = new Grid
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 4.0),
@@ -1115,7 +1115,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					try
 					{
 						bool flag = Convert.ToBoolean(v);
-						cb.IsChecked = flag;
+						cb.IsChecked = default!;
 						onExternalUpdate?.Invoke(flag);
 					}
 					finally
@@ -1125,18 +1125,18 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 324, StringDecryptor.Decode_3797());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 324, StringDecryptor.Decode_3797());
 				}
 			});
 		}
-		Class885.smethod_4161(obj, text, label);
+		VectorHelper.smethod_4161(obj, text, label);
 		return obj;
 	}
 
 	public UIElement CreateTextSetting(string label, string initialValue, Action<string> onCommitted, string? section = null, string? key = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		StackPanel obj = new StackPanel
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 4.0),
@@ -1185,7 +1185,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				box.Text = committed;
 			});
 		}
-		Class885.smethod_4161(obj, text, label);
+		VectorHelper.smethod_4161(obj, text, label);
 		return obj;
 		void Commit()
 		{
@@ -1200,7 +1200,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 	public UIElement CreateStepperSetting(string label, double min, double max, double step, double initialValue, Func<double, string> format, Action<double> onValueChanged, string? section = null, string? key = null, Func<double, double>? valueMapper = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		Grid obj = new Grid
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 4.0),
@@ -1266,11 +1266,11 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 475, StringDecryptor.Decode_3798());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 475, StringDecryptor.Decode_3798());
 				}
 			});
 		}
-		Class885.smethod_4161(obj, text, label);
+		VectorHelper.smethod_4161(obj, text, label);
 		return obj;
 		Border StepButton(string glyph, double delta)
 		{
@@ -1297,7 +1297,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				double num = Math.Clamp(Math.Round((value + delta) / step) * step, min, max);
 				if (!(Math.Abs(num - value) < 1E-09))
 				{
-					value = num;
+					value = value;
 					valueText.Text = format(value);
 					onValueChanged(value);
 				}
@@ -1309,7 +1309,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 	public UIElement CreateComboSetting(string label, string[] options, int initialIndex, Action<int> onSelectionChanged, string? section = null, string? key = null, Func<object, int>? valueToIndex = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		Grid obj = new Grid
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 4.0),
@@ -1335,7 +1335,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		Grid.SetColumn(element, 0);
 		obj.Children.Add(element);
 		int currentIndex = Math.Clamp(initialIndex, 0, Math.Max(0, options.Length - 1));
-		string text2 = ((options.Length != 0) ? Class885.smethod_4148(options[currentIndex]) : StringDecryptor.Decode_0());
+		string text2 = ((options.Length != 0) ? VectorHelper.smethod_4148(options[currentIndex]) : StringDecryptor.Decode_0());
 		Border border = new Border
 		{
 			Background = new SolidColorBrush(Color.FromArgb(40, byte.MaxValue, byte.MaxValue, byte.MaxValue)),
@@ -1354,7 +1354,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		};
 		if (options.Length != 0)
 		{
-			Class885.smethod_4153(btnText, options[currentIndex]);
+			VectorHelper.smethod_4153(btnText, options[currentIndex]);
 		}
 		btnText.SetResourceReference(TextBlock.ForegroundProperty, StringDecryptor.Decode_856());
 		_themeUpdaters.Add(delegate
@@ -1368,7 +1368,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			if (options.Length != 0)
 			{
 				currentIndex = (currentIndex + 1) % options.Length;
-				Class885.smethod_4162(btnText, options[currentIndex]);
+				VectorHelper.smethod_4162(btnText, options[currentIndex]);
 				onSelectionChanged(currentIndex);
 			}
 		};
@@ -1407,24 +1407,24 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					}
 					if (num >= 0 && num < options.Length)
 					{
-						currentIndex = num;
-						Class885.smethod_4162(btnText, options[currentIndex]);
+						currentIndex = default!;
+						VectorHelper.smethod_4162(btnText, options[currentIndex]);
 					}
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 572, StringDecryptor.Decode_3799());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 572, StringDecryptor.Decode_3799());
 				}
 			});
 		}
-		Class885.smethod_4161(obj, text, label);
+		VectorHelper.smethod_4161(obj, text, label);
 		return obj;
 	}
 
 	public UIElement CreateSingleSlotPickerSetting(string label, int initialSlot, Action<int> onSlotSelected, string? section = null, string? key = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		StackPanel stackPanel = new StackPanel
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 5.0)
@@ -1478,7 +1478,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		TextBlock[] slotTexts = new TextBlock[9];
 		for (int num = 0; num < 9; num++)
 		{
-			int slotIdx = num;
+			int slotIdx = default!;
 			TextBlock textBlock2 = new TextBlock
 			{
 				Text = slotIdx.ToString(),
@@ -1527,11 +1527,11 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 688, StringDecryptor.Decode_3800());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 688, StringDecryptor.Decode_3800());
 				}
 			});
 		}
-		Class885.smethod_4161(stackPanel, text, label);
+		VectorHelper.smethod_4161(stackPanel, text, label);
 		return stackPanel;
 		void UpdateSlotVisuals(int selected)
 		{
@@ -1547,7 +1547,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private void SetChipState(Border chip, TextBlock text, bool on, double padX)
+	internal void SetChipState(Border chip, TextBlock text, bool on, double padX)
 	{
 		double num = (on ? 1 : 0);
 		chip.BorderThickness = new Thickness((!on) ? 1 : 0);
@@ -1561,7 +1561,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 	public UIElement CreateItemFilterSetting(string label, bool initialCheck, (string Name, string Keyword)[] options, string initialKeywords, Action<bool> onCheckChanged, Action<string> onItemsChanged, string? section = null, string? checkKey = null, string? itemsKey = null, bool alwaysOpen = false)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		StackPanel stackPanel = new StackPanel
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 4.0)
@@ -1617,21 +1617,21 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			string item2 = tuple.Item2;
 			TextBlock textBlock = new TextBlock
 			{
-				Text = Class885.smethod_4148(item),
+				Text = VectorHelper.smethod_4148(item),
 				FontSize = 11.0,
 				VerticalAlignment = VerticalAlignment.Center,
 				HorizontalAlignment = HorizontalAlignment.Center
 			};
 			TextBlock textBlock2 = new TextBlock
 			{
-				Text = Class885.smethod_4148(item),
+				Text = VectorHelper.smethod_4148(item),
 				FontSize = 11.0,
 				FontWeight = FontWeights.Bold,
 				Visibility = Visibility.Hidden,
 				VerticalAlignment = VerticalAlignment.Center
 			};
-			Class885.smethod_4153(textBlock, item);
-			Class885.smethod_4153(textBlock2, item);
+			VectorHelper.smethod_4153(textBlock, item);
+			VectorHelper.smethod_4153(textBlock2, item);
 			Grid grid2 = new Grid();
 			grid2.Children.Add(textBlock2);
 			grid2.Children.Add(textBlock);
@@ -1690,7 +1690,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					}
 					catch (Exception ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 833, StringDecryptor.Decode_3801());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 833, StringDecryptor.Decode_3801());
 					}
 					finally
 					{
@@ -1707,7 +1707,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				});
 			}
 		}
-		Class885.smethod_4161(stackPanel, text, label);
+		VectorHelper.smethod_4161(stackPanel, text, label);
 		return stackPanel;
 		void LoadSelection(string? csv)
 		{
@@ -1736,7 +1736,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 	public UIElement CreateMultiSlotPickerSetting(string label, bool initialCheck, List<bool>? initialSlots, Action<bool, List<bool>> onSlotsChanged, string? section = null, string? checkKey = null, string? slotsKey = null)
 	{
 		string text = label;
-		label = Class885.smethod_4148(label);
+		label = VectorHelper.smethod_4148(label);
 		StackPanel stackPanel = new StackPanel
 		{
 			Margin = new Thickness(0.0, 3.0, 0.0, 4.0)
@@ -1834,12 +1834,12 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					try
 					{
 						bool flag = Convert.ToBoolean(v);
-						cb.IsChecked = flag;
+						cb.IsChecked = default!;
 						slotsRow.Visibility = ((!flag) ? Visibility.Collapsed : Visibility.Visible);
 					}
 					catch (Exception ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 974, StringDecryptor.Decode_3802());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 974, StringDecryptor.Decode_3802());
 					}
 				});
 			}
@@ -1886,12 +1886,12 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 					}
 					catch (Exception ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_3796(), 1015, StringDecryptor.Decode_3802());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3796(), 1015, StringDecryptor.Decode_3802());
 					}
 				});
 			}
 		}
-		Class885.smethod_4161(stackPanel, text, label);
+		VectorHelper.smethod_4161(stackPanel, text, label);
 		return stackPanel;
 		void UpdateSlotVisuals()
 		{
@@ -1947,7 +1947,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_2701(), 76, StringDecryptor.Decode_3803());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2701(), 76, StringDecryptor.Decode_3803());
 				}
 			}
 		}
@@ -1973,7 +1973,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_2701(), 104, StringDecryptor.Decode_2702());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2701(), 104, StringDecryptor.Decode_2702());
 				}
 			}
 		}
@@ -2004,7 +2004,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		};
 	}
 
-	private void OnCanvasSizeChanged(object sender, SizeChangedEventArgs e)
+	internal void OnCanvasSizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		UpdateMaxScrollHeight();
 	}
@@ -2066,7 +2066,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			VerticalAlignment = VerticalAlignment.Center,
 			HorizontalAlignment = HorizontalAlignment.Left
 		};
-		Class885.smethod_4159(nameText);
+		VectorHelper.smethod_4159(nameText);
 		contentGrid.Children.Add(nameText);
 		grid.Children.Add(border2);
 		grid.Children.Add(contentGrid);
@@ -2303,13 +2303,13 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 		TextBlock textBlock = new TextBlock
 		{
-			Text = Class885.smethod_4148(text),
+			Text = VectorHelper.smethod_4148(text),
 			Foreground = solidColorBrush,
 			FontWeight = FontWeights.Bold,
 			FontSize = 15.0,
 			VerticalAlignment = VerticalAlignment.Center
 		};
-		Class885.smethod_4153(textBlock, text);
+		VectorHelper.smethod_4153(textBlock, text);
 		contentStack.Children.Add(textBlock);
 		Grid contentGrid = new Grid();
 		contentGrid.Children.Add(contentStack);
@@ -2390,7 +2390,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private void SetBrushColor(string key, Color color)
+	internal void SetBrushColor(string key, Color color)
 	{
 		SolidColorBrush solidColorBrush = base.Resources[key] as SolidColorBrush;
 		if (solidColorBrush != null)
@@ -2404,7 +2404,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private Color GetAccentColor()
+	internal Color GetAccentColor()
 	{
 		if (base.Resources[StringDecryptor.Decode_856()] is SolidColorBrush solidColorBrush)
 		{
@@ -2413,7 +2413,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		return Color.FromArgb(204, 233, 30, 99);
 	}
 
-	private Color GetOffColor()
+	internal Color GetOffColor()
 	{
 		if (base.Resources[StringDecryptor.Decode_2706()] is SolidColorBrush solidColorBrush)
 		{
@@ -2422,7 +2422,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		return Color.FromArgb(32, 14, 14, 24);
 	}
 
-	private Color GetSecondaryTextColor()
+	internal Color GetSecondaryTextColor()
 	{
 		if (base.Resources[StringDecryptor.Decode_384()] is SolidColorBrush solidColorBrush)
 		{
@@ -2439,7 +2439,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private void UpdateVisualState(string moduleId, bool isActive, bool animate = true)
+	internal void UpdateVisualState(string moduleId, bool isActive, bool animate = true)
 	{
 		if (isActive)
 		{
@@ -2478,7 +2478,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			else
 			{
 				value.Item2.BeginAnimation(UIElement.OpacityProperty, null);
-				value.Item2.Opacity = num;
+				value.Item2.Opacity = default!;
 				value.Item5.BeginAnimation(SolidColorBrush.ColorProperty, null);
 				value.Item5.Color = color;
 			}
@@ -2558,7 +2558,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
+	internal void RootBorder_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		if (e.NewSize.Width > 0.0 && e.NewSize.Height > 0.0)
 		{
@@ -2594,7 +2594,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2701(), 742, StringDecryptor.Decode_2709());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2701(), 742, StringDecryptor.Decode_2709());
 			}
 		}
 	}
@@ -2660,13 +2660,13 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		this.PanelBoundsChanged?.Invoke();
 	}
 
-	private void CollapseBtn_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void CollapseBtn_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		e.Handled = true;
 		SetCollapsed(!_isCollapsed);
 	}
 
-	private void Header_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void Header_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		if (e.ChangedButton == MouseButton.Left && base.Parent is Canvas)
 		{
@@ -2682,7 +2682,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private void Header_MouseMove(object sender, MouseEventArgs e)
+	internal void Header_MouseMove(object sender, MouseEventArgs e)
 	{
 		if (_isDragging && base.Parent is Canvas canvas)
 		{
@@ -2707,7 +2707,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private void Header_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
+	internal void Header_MouseLeftButtonUp(object sender, MouseButtonEventArgs e)
 	{
 		if (_isDragging)
 		{
@@ -2719,7 +2719,7 @@ public class CategoryPanelControl : UserControl, IComponentConnector
 		}
 	}
 
-	private void RootBorder_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
+	internal void RootBorder_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
 	{
 		if (ContentScrollViewer != null && ContentScrollViewer.ScrollableHeight > 0.0)
 		{

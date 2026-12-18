@@ -5,22 +5,22 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("autostrafe")]
-internal sealed class Class325 : Class1029
+[SettingCategoryAttribute("autostrafe")]
+internal sealed class Class325 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class325 class325 = new Class325();
+	internal static readonly Class325 class325 = new Class325();
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(250.0, 550.0);
+	internal Struct444 struct444 = new Struct444(250.0, 550.0);
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1045("interval_min", "interval_max", "Switch Interval", 50.0, 1500.0, 289, Unit = " ms")]
+	[SettingRange3("interval_min", "interval_max", "Switch Interval", 50.0, 1500.0, 289, Unit = " ms")]
 	public Struct444 property_91
 	{
 		[CompilerGenerated]
@@ -31,11 +31,11 @@ internal sealed class Class325 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1038("only_target", "Only on Target", 292)]
+	[SettingEnum("only_target", "Only on Target", 292)]
 	public bool property_92
 	{
 		[CompilerGenerated]
@@ -46,11 +46,11 @@ internal sealed class Class325 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("only_clicking", "Only While Clicking", 295)]
+	[SettingEnum("only_clicking", "Only While Clicking", 295)]
 	public bool property_93
 	{
 		[CompilerGenerated]
@@ -61,7 +61,7 @@ internal sealed class Class325 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

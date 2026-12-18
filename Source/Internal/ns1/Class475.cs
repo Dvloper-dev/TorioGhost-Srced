@@ -9,9 +9,9 @@ namespace ns1;
 
 internal static class Class475
 {
-	private static float @float = 1f;
+	internal static float @float = 1f;
 
-	private static bool @bool = false;
+	internal static bool @bool = false;
 
 	[SpecialName]
 	public static float smethod_2212()
@@ -31,19 +31,19 @@ internal static class Class475
 		@bool = P_2;
 		if (P_0)
 		{
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1242(), $"{Math.Round(@float, 2)}");
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1242(), $"{Math.Round(@float, 2)}");
 		}
-		return Class103.smethod_566(P_0, @float, @bool);
+		return ClientCore.smethod_566(P_0, @float, @bool);
 	}
 
 	public static nint smethod_2215()
 	{
-		return Class103.smethod_568();
+		return ClientCore.smethod_568();
 	}
 
 	internal static void smethod_2216()
 	{
 		Class476 @class = Class476.smethod_2217();
-		smethod_2214(Class975.smethod_4609(StringDecryptor.Decode_1243()), (float)@class.property_226, @class.property_227);
+		smethod_2214(NotificationState.smethod_4609(StringDecryptor.Decode_1243()), (float)@class.property_226, @class.property_227);
 	}
 }

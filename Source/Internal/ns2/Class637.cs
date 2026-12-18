@@ -20,31 +20,31 @@ namespace ns2;
 
 internal static class Class637
 {
-	private enum Enum25
+	internal enum Enum25
 	{
 		enum25,
 		enum25_0
 	}
 
-	private readonly struct Struct289 : IEquatable<Struct289>
+	internal struct Struct289 : IEquatable<Struct289>
 	{
 		[CompilerGenerated]
-		private readonly Enum25 enum25;
+		internal Enum25 enum25;
 
 		[CompilerGenerated]
-		private readonly Vector2 vector2;
+		internal Vector2 vector2;
 
 		[CompilerGenerated]
-		private readonly Vector2 vector2_0;
+		internal Vector2 vector2_0;
 
 		[CompilerGenerated]
-		private readonly Vector2 vector2_1;
+		internal Vector2 vector2_1;
 
 		[CompilerGenerated]
-		private readonly System.Windows.Media.Color color;
+		internal System.Windows.Media.Color color;
 
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float;
 
 		public Struct289(Enum25 P_0, Vector2 P_1, Vector2 P_2, Vector2 P_3, System.Windows.Media.Color P_4, float P_5)
 		{
@@ -155,7 +155,7 @@ internal static class Class637
 		}
 
 		[CompilerGenerated]
-		private bool method_1663(StringBuilder P_0)
+		internal bool method_1663(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3682());
 			P_0.Append(method_1651().ToString());
@@ -224,7 +224,7 @@ internal static class Class637
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class638
+	internal sealed class Class638
 	{
 		public static readonly Class638 class638 = new Class638();
 
@@ -238,7 +238,7 @@ internal static class Class637
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct290
+	internal struct Struct290
 	{
 		public Struct315 struct315;
 
@@ -247,66 +247,66 @@ internal static class Class637
 		public System.Windows.Media.Color color;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0 = false;
+	internal static bool bool_0 = false;
 
-	private static double @double = 0.65;
+	internal static double @double = 0.65;
 
-	private static double double_0 = 0.3;
+	internal static double double_0 = 0.3;
 
-	private static double double_1 = 0.4;
+	internal static double double_1 = 0.4;
 
-	private static double double_2 = 1.8;
+	internal static double double_2 = 1.8;
 
-	private static double double_3 = 1.88;
+	internal static double double_3 = 1.88;
 
-	private static Enum27 enum27 = Enum27.enum27;
+	internal static Enum27 enum27 = Enum27.enum27;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private const double double_4 = 0.65;
+	internal const double double_4 = 0.65;
 
-	private static readonly List<Struct294> list_1 = new List<Struct294>(512);
+	internal static readonly List<Struct294> list_1 = new List<Struct294>(512);
 
-	private static readonly List<Struct295> list_1_0 = new List<Struct295>(128);
+	internal static readonly List<Struct295> list_1_0 = new List<Struct295>(128);
 
-	private const int @int = 16;
+	internal const int @int = 16;
 
-	private const int int_0 = 9;
+	internal const int int_0 = 9;
 
-	private const float @float = 0.4f;
+	internal const float @float = 0.4f;
 
-	private const float float_0 = 0.7f;
+	internal const float float_0 = 0.7f;
 
-	private const float float_1 = 0.42f;
+	internal const float float_1 = 0.42f;
 
-	private const float float_2 = 28f;
+	internal const float float_2 = 28f;
 
-	private const float float_3 = 0.86f;
+	internal const float float_3 = 0.86f;
 
-	private const float float_4 = -12f;
+	internal const float float_4 = -12f;
 
-	private const float float_5 = 0.5f;
+	internal const float float_5 = 0.5f;
 
-	private const float float_6 = 0.5f;
+	internal const float float_6 = 0.5f;
 
-	private const float float_7 = 28f;
+	internal const float float_7 = 28f;
 
-	private const float float_8 = 0.45f;
+	internal const float float_8 = 0.45f;
 
-	private const float float_9 = 0.55f;
+	internal const float float_9 = 0.55f;
 
-	private const float float_10 = 0.85f;
+	internal const float float_10 = 0.85f;
 
-	private const float float_11 = 1.1f;
+	internal const float float_11 = 1.1f;
 
-	private static readonly List<Struct289> list_1_1 = new List<Struct289>(512);
+	internal static readonly List<Struct289> list_1_1 = new List<Struct289>(512);
 
 	[SpecialName]
 	public static nint smethod_3000()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	public static bool smethod_3001(Enum27 P_0)
@@ -319,7 +319,7 @@ internal static class Class637
 	}
 
 	[SpecialName]
-	private static bool smethod_3002()
+	internal static bool smethod_3002()
 	{
 		if (enum27 != Enum27.enum27)
 		{
@@ -496,19 +496,19 @@ internal static class Class637
 		if (!@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1522(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1522(), true);
 		}
 	}
 
 	public static void smethod_3012()
 	{
 		@bool = false;
-		Class532.smethod_2389(StringDecryptor.Decode_1522(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1522(), false);
 	}
 
 	public static void smethod_3013()
 	{
-		Class532.smethod_2391();
+		HashHelper.smethod_2391();
 	}
 
 	public static System.Windows.Media.Color smethod_3014()
@@ -516,19 +516,19 @@ internal static class Class637
 		return Class259.smethod_1404();
 	}
 
-	private static bool smethod_3015(out Struct315 P_0)
+	internal static bool smethod_3015(out Struct315 P_0)
 	{
 		P_0 = default(Struct315);
 		if (@bool)
 		{
-			return Class685.smethod_3269(out P_0);
+			return RenderHelper.smethod_3269(out P_0);
 		}
 		return false;
 	}
 
-	private static void smethod_3016(in Struct315 f)
+	internal static void smethod_3016(in Struct315 f)
 	{
-		Class627.smethod_2934(enum27, @double / 0.65, double_3, in f, list_1, list_1_0);
+		MathHelper.smethod_2934(enum27, @double / 0.65, double_3, in f, list_1, list_1_0);
 	}
 
 	internal static bool smethod_3017(out List<Struct294> P_0, out List<Struct295> P_1)
@@ -551,7 +551,7 @@ internal static class Class637
 		}
 	}
 
-	private static System.Windows.Media.Color smethod_3019()
+	internal static System.Windows.Media.Color smethod_3019()
 	{
 		System.Windows.Media.Color result = smethod_3014();
 		float num = Class578.smethod_2655(StringDecryptor.Decode_1523());
@@ -563,33 +563,33 @@ internal static class Class637
 		return System.Windows.Media.Color.FromRgb((byte)(vector.X * 255f), (byte)(vector.Y * 255f), (byte)(vector.Z * 255f));
 	}
 
-	private static System.Windows.Media.Color smethod_3020(System.Windows.Media.Color P_0, float P_1)
+	internal static System.Windows.Media.Color smethod_3020(System.Windows.Media.Color P_0, float P_1)
 	{
 		return System.Windows.Media.Color.FromArgb((byte)Math.Clamp(P_1 * 255f, 0f, 255f), P_0.R, P_0.G, P_0.B);
 	}
 
-	private static System.Windows.Media.Color smethod_3021(System.Windows.Media.Color P_0, float P_1)
+	internal static System.Windows.Media.Color smethod_3021(System.Windows.Media.Color P_0, float P_1)
 	{
 		return System.Windows.Media.Color.FromRgb((byte)Math.Clamp((float)(int)P_0.R * P_1, 0f, 255f), (byte)Math.Clamp((float)(int)P_0.G * P_1, 0f, 255f), (byte)Math.Clamp((float)(int)P_0.B * P_1, 0f, 255f));
 	}
 
-	private static System.Windows.Media.Color smethod_3022(System.Windows.Media.Color P_0, float P_1)
+	internal static System.Windows.Media.Color smethod_3022(System.Windows.Media.Color P_0, float P_1)
 	{
 		Vector4 vector = Class578.smethod_2663(new Vector4((float)(int)P_0.R / 255f, (float)(int)P_0.G / 255f, (float)(int)P_0.B / 255f, 1f), P_1);
 		return System.Windows.Media.Color.FromRgb((byte)Math.Clamp(vector.X * 255f, 0f, 255f), (byte)Math.Clamp(vector.Y * 255f, 0f, 255f), (byte)Math.Clamp(vector.Z * 255f, 0f, 255f));
 	}
 
-	private static System.Windows.Media.Color smethod_3023(System.Windows.Media.Color P_0, System.Windows.Media.Color P_1, float P_2)
+	internal static System.Windows.Media.Color smethod_3023(System.Windows.Media.Color P_0, System.Windows.Media.Color P_1, float P_2)
 	{
 		return System.Windows.Media.Color.FromRgb((byte)((float)(int)P_0.R + (float)(P_1.R - P_0.R) * P_2), (byte)((float)(int)P_0.G + (float)(P_1.G - P_0.G) * P_2), (byte)((float)(int)P_0.B + (float)(P_1.B - P_0.B) * P_2));
 	}
 
-	private static System.Windows.Media.Color smethod_3024(System.Windows.Media.Color P_0, float P_1)
+	internal static System.Windows.Media.Color smethod_3024(System.Windows.Media.Color P_0, float P_1)
 	{
 		return System.Windows.Media.Color.FromRgb((byte)((float)(int)P_0.R + (float)(255 - P_0.R) * P_1), (byte)((float)(int)P_0.G + (float)(255 - P_0.G) * P_1), (byte)((float)(int)P_0.B + (float)(255 - P_0.B) * P_1));
 	}
 
-	private static bool smethod_3025(in Struct315 f)
+	internal static bool smethod_3025(in Struct315 f)
 	{
 		list_1_1.Clear();
 		if (f.@int == 0)
@@ -606,7 +606,7 @@ internal static class Class637
 		int num7 = f.@int;
 		Struct290 @struct = default(Struct290);
 		@struct.struct315 = f;
-		double num8 = (Class627.smethod_2937(in f, double_3) ?? (num2 + double_3)) + 0.10000000149011612;
+		double num8 = (MathHelper.smethod_2937(in f, double_3) ?? (num2 + double_3)) + 0.10000000149011612;
 		double num9 = num8 + double_0;
 		double num10 = num - num3;
 		double num11 = num8 - num4;
@@ -692,7 +692,7 @@ internal static class Class637
 		return true;
 	}
 
-	private static void smethod_3026(DirectRenderContext P_0, in Struct315 f)
+	internal static void smethod_3026(DirectRenderContext P_0, in Struct315 f)
 	{
 		if (!smethod_3025(in f))
 		{
@@ -738,7 +738,7 @@ internal static class Class637
 		if (enum27 != Enum27.enum27)
 		{
 			smethod_3016(in f);
-			Class685.smethod_3298(P_0, list_1, list_1_0);
+			RenderHelper.smethod_3298(P_0, list_1, list_1_0);
 			if (smethod_3002())
 			{
 				smethod_3026(P_0, in f);
@@ -752,18 +752,18 @@ internal static class Class637
 
 	internal static void smethod_3028()
 	{
-		Class532.smethod_2380(CosmeticsSettings.Instance.ShowOnStream);
+		HashHelper.smethod_2380(CosmeticsSettings.Instance.ShowOnStream);
 		Class639 @class = Class639.smethod_3032();
 		double num = ((@class.property_306 > 1.0) ? (@class.property_306 / 100.0) : @class.property_306);
 		smethod_3005(@class.property_308);
-		smethod_3007(Class975.smethod_4609(StringDecryptor.Decode_1456()), @class.property_304, @class.property_305, num, 1.8, @class.property_307, @class.property_308, smethod_3008(@class.property_303), @class.property_309);
+		smethod_3007(NotificationState.smethod_4609(StringDecryptor.Decode_1456()), @class.property_304, @class.property_305, num, 1.8, @class.property_307, @class.property_308, smethod_3008(@class.property_303), @class.property_309);
 		Class608.smethod_2843();
 	}
 
 	[CompilerGenerated]
 	internal static Vector2? smethod_3029(double P_0, double P_1, double P_2, ref Struct290 P_3)
 	{
-		(double, double)? tuple = Class685.smethod_3276(in P_3.struct315, new Vector3((float)P_0, (float)P_1, (float)P_2));
+		(double, double)? tuple = RenderHelper.smethod_3276(in P_3.struct315, new Vector3((float)P_0, (float)P_1, (float)P_2));
 		if (tuple.HasValue)
 		{
 			return new Vector2((float)tuple.Value.Item1, (float)tuple.Value.Item2);

@@ -16,7 +16,7 @@ namespace ns4;
 
 internal static class Class997
 {
-	private sealed class Class998
+	internal sealed class Class998
 	{
 		public string @string = StringDecryptor.Decode_0();
 
@@ -32,7 +32,7 @@ internal static class Class997
 	}
 
 	[CompilerGenerated]
-	private static class Class999
+	internal static class Class999
 	{
 		public static Action action;
 
@@ -41,7 +41,7 @@ internal static class Class997
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class1000
+	internal sealed class Class1000
 	{
 		public static readonly Class1000 class1000 = new Class1000();
 
@@ -57,7 +57,7 @@ internal static class Class997
 		{
 			if (P_0.Value.@long > 0)
 			{
-				return !Class103.smethod_837(P_0.Key);
+				return !ClientCore.smethod_837(P_0.Key);
 			}
 			return false;
 		}
@@ -80,16 +80,16 @@ internal static class Class997
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<string, Class998> dictionary_2 = new Dictionary<string, Class998>(StringComparer.OrdinalIgnoreCase);
+	internal static readonly Dictionary<string, Class998> dictionary_2 = new Dictionary<string, Class998>(StringComparer.OrdinalIgnoreCase);
 
 	[CompilerGenerated]
-	private static Action<string>? action_1;
+	internal static Action<string>? action_1;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static int @int;
+	internal static int @int;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -162,14 +162,14 @@ internal static class Class997
 		lock (@object)
 		{
 			return (from keyValuePair in (from keyValuePair in dictionary_2
-					where keyValuePair.Value.@long > 0 && !Class103.smethod_837(keyValuePair.Key)
+					where keyValuePair.Value.@long > 0 && !ClientCore.smethod_837(keyValuePair.Key)
 					orderby keyValuePair.Value.@long descending
 					select keyValuePair).Take(P_0)
 				select (Key: keyValuePair.Key, Raw: keyValuePair.Value.@string, DateTimeOffset.FromUnixTimeMilliseconds(keyValuePair.Value.@long))).ToList();
 		}
 	}
 
-	internal static void smethod_4645(string P_0, string P_1, Class103.Struct43? P_2)
+	internal static void smethod_4645(string P_0, string P_1, ClientCore.Struct43? P_2)
 	{
 		long num = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
 		Class998 value;
@@ -182,7 +182,7 @@ internal static class Class997
 			}
 			flag = value.@string != P_1;
 			value.@string = P_1;
-			value.@long = num;
+			value.@long = default!;
 		}
 		if (flag && Class841.smethod_3928().method_2069(P_0))
 		{
@@ -192,7 +192,7 @@ internal static class Class997
 		{
 			return;
 		}
-		Class103.Struct43 valueOrDefault = P_2.GetValueOrDefault();
+		ClientCore.Struct43 valueOrDefault = P_2.GetValueOrDefault();
 		if (valueOrDefault.method_639() <= 0 || valueOrDefault.method_641().Length < valueOrDefault.method_639() * valueOrDefault.method_639() * 4)
 		{
 			return;
@@ -251,7 +251,7 @@ internal static class Class997
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3269(), 127, StringDecryptor.Decode_3270());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3269(), 127, StringDecryptor.Decode_3270());
 				}
 				lock (@object)
 				{
@@ -284,7 +284,7 @@ internal static class Class997
 		Class841.smethod_3928().method_2065(smethod_4647);
 	}
 
-	private static void smethod_4647()
+	internal static void smethod_4647()
 	{
 		if (@bool && Interlocked.Exchange(ref @int, 1) != 1)
 		{
@@ -297,7 +297,7 @@ internal static class Class997
 		}
 	}
 
-	private static void smethod_4648()
+	internal static void smethod_4648()
 	{
 		JsonObject jsonObject = new JsonObject();
 		foreach (string item in Class841.smethod_3928().method_2078())
@@ -318,7 +318,7 @@ internal static class Class997
 					string text = smethod_4649(value.array, value.int_0);
 					if (text != null)
 					{
-						jsonObject2[StringDecryptor.Decode_2637()] = text;
+						jsonObject2[StringDecryptor.Decode_2637()] = default!;
 					}
 					else
 					{
@@ -337,7 +337,7 @@ internal static class Class997
 		}
 	}
 
-	private static string? smethod_4649(byte[] P_0, int P_1)
+	internal static string? smethod_4649(byte[] P_0, int P_1)
 	{
 		int num = P_1 * P_1;
 		if (P_1 <= 0 || P_0.Length < num * 4)
@@ -377,7 +377,7 @@ internal static class Class997
 		return Convert.ToBase64String(array2);
 	}
 
-	private static byte[]? smethod_4650(string P_0, int P_1)
+	internal static byte[]? smethod_4650(string P_0, int P_1)
 	{
 		if (P_1 <= 0)
 		{
@@ -411,7 +411,7 @@ internal static class Class997
 		return array2;
 	}
 
-	private static int smethod_4651(int P_0)
+	internal static int smethod_4651(int P_0)
 	{
 		if (P_0 > 2)
 		{
@@ -428,7 +428,7 @@ internal static class Class997
 		return 1;
 	}
 
-	private static string smethod_4652(JsonNode? n)
+	internal static string smethod_4652(JsonNode? n)
 	{
 		if (!(n is JsonValue jsonValue) || !jsonValue.TryGetValue<string>(out string value))
 		{
@@ -437,7 +437,7 @@ internal static class Class997
 		return value;
 	}
 
-	private static int smethod_4653(byte[] P_0)
+	internal static int smethod_4653(byte[] P_0)
 	{
 		HashCode hashCode = default(HashCode);
 		hashCode.AddBytes(P_0);

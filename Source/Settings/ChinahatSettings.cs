@@ -5,34 +5,34 @@ using ns4;
 
 namespace ns12;
 
-[Class1036("chinahat")]
-internal sealed class Class639 : Class1029
+[SettingCategoryAttribute("chinahat")]
+internal sealed class Class639 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class639 class639 = new Class639();
+	internal static readonly Class639 class639 = new Class639();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_1521();
+	internal string @string = StringDecryptor.Decode_1521();
 
 	[CompilerGenerated]
-	private double @double = 0.65;
+	internal double @double = 0.65;
 
 	[CompilerGenerated]
-	private double double_0 = 0.3;
+	internal double double_0 = 0.3;
 
 	[CompilerGenerated]
-	private double double_1 = 0.4;
+	internal double double_1 = 0.4;
 
 	[CompilerGenerated]
-	private double double_2 = 1.7;
+	internal double double_2 = 1.7;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
-	[Class1043("type", 355)]
+	[SettingOptions("type", 355)]
 	public string property_303
 	{
 		[CompilerGenerated]
@@ -43,11 +43,11 @@ internal sealed class Class639 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1043("radius", 356, Min = 0.1, Max = 3.0)]
+	[SettingOptions("radius", 356, Min = 0.1, Max = 3.0)]
 	public double property_304
 	{
 		[CompilerGenerated]
@@ -58,11 +58,11 @@ internal sealed class Class639 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1043("height", 357, Min = 0.0, Max = 3.0)]
+	[SettingOptions("height", 357, Min = 0.0, Max = 3.0)]
 	public double property_305
 	{
 		[CompilerGenerated]
@@ -73,11 +73,11 @@ internal sealed class Class639 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 
-	[Class1043("opacity", 359, Min = 0.0, Max = 100.0)]
+	[SettingOptions("opacity", 359, Min = 0.0, Max = 100.0)]
 	public double property_306
 	{
 		[CompilerGenerated]
@@ -88,11 +88,11 @@ internal sealed class Class639 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
-	[Class1043("y_offset", 360, Min = -5.0, Max = 5.0)]
+	[SettingOptions("y_offset", 360, Min = -5.0, Max = 5.0)]
 	public double property_307
 	{
 		[CompilerGenerated]
@@ -103,11 +103,11 @@ internal sealed class Class639 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_2 = num;
+			double_2 = value;
 		}
 	}
 
-	[Class1043("rainbow", 361)]
+	[SettingOptions("rainbow", 361)]
 	public bool property_308
 	{
 		[CompilerGenerated]
@@ -118,11 +118,11 @@ internal sealed class Class639 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1043("with_china", 363)]
+	[SettingOptions("with_china", 363)]
 	public bool property_309
 	{
 		[CompilerGenerated]
@@ -133,7 +133,7 @@ internal sealed class Class639 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

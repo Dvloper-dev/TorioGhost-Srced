@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class AutoTotem : Class959
+internal sealed class AutoTotem : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoTotem class453 = new AutoTotem();
+	internal static readonly AutoTotem class453 = new AutoTotem();
 
 	[SpecialName]
 	[CompilerGenerated]

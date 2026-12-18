@@ -11,13 +11,13 @@ namespace TorioClient.GUI;
 
 internal sealed class OverlayCaretAdorner : Adorner
 {
-	private readonly TextBox _textBox;
+	internal TextBox _textBox;
 
-	private bool _caretVisible = true;
+	internal bool _caretVisible = true;
 
-	private bool _stopped;
+	internal bool _stopped;
 
-	private DispatcherTimer? _blinkTimer;
+	internal DispatcherTimer? _blinkTimer;
 
 	public OverlayCaretAdorner(TextBox textBox)
 		: base(textBox)
@@ -40,12 +40,12 @@ internal sealed class OverlayCaretAdorner : Adorner
 		_textBox.TextChanged += TextBox_TextChanged;
 	}
 
-	private void TextBox_TextChanged(object sender, TextChangedEventArgs e)
+	internal void TextBox_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		InvalidateVisual();
 	}
 
-	private void TextBox_IsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
+	internal void TextBox_IsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
 	{
 		if (!_textBox.IsVisible)
 		{
@@ -53,12 +53,12 @@ internal sealed class OverlayCaretAdorner : Adorner
 		}
 	}
 
-	private void TextBox_Unloaded(object sender, RoutedEventArgs e)
+	internal void TextBox_Unloaded(object sender, RoutedEventArgs e)
 	{
 		Stop();
 	}
 
-	private void TextBox_SizeChanged(object sender, SizeChangedEventArgs e)
+	internal void TextBox_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		InvalidateVisual();
 	}

@@ -6,46 +6,46 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("AutoThrow")]
-internal sealed class Class452 : Class1029
+[SettingCategoryAttribute("AutoThrow")]
+internal sealed class Class452 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class452 class452 = new Class452();
+	internal static readonly Class452 class452 = new Class452();
 
 	public const string @string = "pearl_wind";
 
 	[CompilerGenerated]
-	private new string string_0 = StringDecryptor.Decode_1205();
+	internal new string CardId = StringDecryptor.Decode_1205();
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(150.0, 150.0);
+	internal Struct444 struct444 = new Struct444(150.0, 150.0);
 
 	[CompilerGenerated]
-	private int @int = 120;
+	internal int @int = 120;
 
 	[CompilerGenerated]
-	private int int_0;
+	internal int int_0;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1041("allowed_items", "Item", new string[] { "Ender Pearls", "Wind Charges", "Ender Pearl + Wind Charge", "Splash Potions", "Snowballs", "Eggs", "Experience Bottles" }, 353, Values = new string[] { "pearl", "wind_charge", "pearl_wind", "potion", "snowball", "egg", "bottle" })]
+	[SettingChoice("allowed_items", "Item", new string[] { "Ender Pearls", "Wind Charges", "Ender Pearl + Wind Charge", "Splash Potions", "Snowballs", "Eggs", "Experience Bottles" }, 353, Values = new string[] { "pearl", "wind_charge", "pearl_wind", "potion", "snowball", "egg", "bottle" })]
 	public string property_191
 	{
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
-	[Class1045("min", "max", "Use Delay", 50.0, 500.0, 357, Unit = " ms")]
-	[Class1050("allowed_items", new object[] { "pearl", "wind_charge", "potion", "snowball", "egg", "bottle" })]
+	[SettingRange3("min", "max", "Use Delay", 50.0, 500.0, 357, Unit = " ms")]
+	[SettingValues("allowed_items", new object[] { "pearl", "wind_charge", "potion", "snowball", "egg", "bottle" })]
 	public Struct444 property_192
 	{
 		[CompilerGenerated]
@@ -56,12 +56,12 @@ internal sealed class Class452 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1039("combo_delay_ms", "Pearl -> Wind Delay", 50.0, 500.0, 361, Unit = " ms")]
-	[Class1050("allowed_items", new object[] { "pearl_wind" })]
+	[SettingRange("combo_delay_ms", "Pearl -> Wind Delay", 50.0, 500.0, 361, Unit = " ms")]
+	[SettingValues("allowed_items", new object[] { "pearl_wind" })]
 	public int property_193
 	{
 		[CompilerGenerated]
@@ -72,12 +72,12 @@ internal sealed class Class452 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1041("look_up_mode", "Look Up", new string[] { "None", "Silent", "Camera" }, 364)]
-	[Class1050("allowed_items", new object[] { "pearl_wind" })]
+	[SettingChoice("look_up_mode", "Look Up", new string[] { "None", "Silent", "Camera" }, 364)]
+	[SettingValues("allowed_items", new object[] { "pearl_wind" })]
 	public int property_194
 	{
 		[CompilerGenerated]
@@ -88,11 +88,11 @@ internal sealed class Class452 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1038("switch_back", "Switch Back", 367)]
+	[SettingEnum("switch_back", "Switch Back", 367)]
 	public bool property_195
 	{
 		[CompilerGenerated]
@@ -103,7 +103,7 @@ internal sealed class Class452 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

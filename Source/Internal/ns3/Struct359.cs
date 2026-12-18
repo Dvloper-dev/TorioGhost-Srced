@@ -6,9 +6,9 @@ using ns0;
 
 namespace ns3;
 
-internal readonly struct Struct359
+internal struct Struct359
 {
-	private readonly string @string;
+	internal string @string;
 
 	public Struct359(string P_0)
 	{
@@ -16,7 +16,7 @@ internal readonly struct Struct359
 	}
 
 	[SpecialName]
-	private static Class7 smethod_3926()
+	internal static Class7 smethod_3926()
 	{
 		return Class7.smethod_1();
 	}

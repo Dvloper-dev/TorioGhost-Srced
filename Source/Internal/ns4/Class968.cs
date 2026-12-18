@@ -11,31 +11,31 @@ namespace ns4;
 internal static class Class968
 {
 	[CompilerGenerated]
-	private static class Class969
+	internal static class Class969
 	{
 		public static Action action;
 	}
 
-	private const long @long = 60000L;
+	internal const long @long = 60000L;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+	internal static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-	private static readonly Dictionary<string, long> dictionary_2 = new Dictionary<string, long>(StringComparer.OrdinalIgnoreCase);
+	internal static readonly Dictionary<string, long> dictionary_2 = new Dictionary<string, long>(StringComparer.OrdinalIgnoreCase);
 
 	internal static void smethod_4599()
 	{
-		bool flag = Class975.smethod_4609(StringDecryptor.Decode_222()) && Class970.smethod_4601().property_443;
+		bool flag = NotificationState.smethod_4609(StringDecryptor.Decode_222()) && Class970.smethod_4601().property_443;
 		lock (@object)
 		{
 			if (flag == @bool)
 			{
 				return;
 			}
-			@bool = flag;
+			@bool = default!;
 			hashSet_1.Clear();
 		}
 		if (flag)
@@ -50,7 +50,7 @@ internal static class Class968
 		}
 	}
 
-	private static void smethod_4600()
+	internal static void smethod_4600()
 	{
 		List<string> list = new List<string>();
 		long tickCount = Environment.TickCount64;

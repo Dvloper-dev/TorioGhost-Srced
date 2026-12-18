@@ -27,7 +27,7 @@ namespace ns1;
 internal static class Class549
 {
 	[CompilerGenerated]
-	private static class Class550
+	internal static class Class550
 	{
 		public static Func<string, string> func_2;
 
@@ -56,7 +56,7 @@ internal static class Class549
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class551
+	internal sealed class Class551
 	{
 		public static readonly Class551 class551 = new Class551();
 
@@ -141,7 +141,7 @@ internal static class Class549
 
 		internal IReadOnlyList<(string Name, bool Shown)> method_1457()
 		{
-			return (from P_0 in Class988.smethod_4625().method_2470().Select(smethod_2486)
+			return (from P_0 in ConcurrentQueue.smethod_4625().method_2470().Select(smethod_2486)
 					.Distinct<string>(StringComparer.OrdinalIgnoreCase)
 					.OrderBy<string, string>((string P_0) => P_0, StringComparer.OrdinalIgnoreCase)
 				select (n: P_0, !smethod_2491(P_0))).ToList();
@@ -280,7 +280,7 @@ internal static class Class549
 	}
 
 	[CompilerGenerated]
-	private sealed class Class552
+	internal sealed class Class552
 	{
 		public string @string;
 
@@ -294,7 +294,7 @@ internal static class Class549
 	}
 
 	[CompilerGenerated]
-	private sealed class Class553
+	internal sealed class Class553
 	{
 		public HashSet<string> hashSet_1;
 
@@ -305,25 +305,25 @@ internal static class Class549
 	}
 
 	[CompilerGenerated]
-	private sealed class Class554
+	internal sealed class Class554
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		internal void method_1478()
 		{
 			if (dictionary_2.TryGetValue(@string, out FrameworkElement value) && value is Border { Child: Grid child } && child.Children.Count > 0 && child.Children[0] is TextBlock textBlock && textBlock.Inlines.Count == 2 && textBlock.Inlines.LastInline is Run run)
 			{
-				run.Text = (string.IsNullOrEmpty(string_0) ? StringDecryptor.Decode_0() : (StringDecryptor.Decode_73() + string_0));
-				run.Foreground = smethod_2455(@string, string_0?.Trim() ?? StringDecryptor.Decode_0());
+				run.Text = (string.IsNullOrEmpty(CardId) ? StringDecryptor.Decode_0() : (StringDecryptor.Decode_73() + CardId));
+				run.Foreground = smethod_2455(@string, CardId?.Trim() ?? StringDecryptor.Decode_0());
 			}
 			smethod_2498();
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class555
+	internal sealed class Class555
 	{
 		public string @string;
 
@@ -334,7 +334,7 @@ internal static class Class549
 	}
 
 	[CompilerGenerated]
-	private sealed class Class556
+	internal sealed class Class556
 	{
 		public bool @bool;
 
@@ -355,7 +355,7 @@ internal static class Class549
 	}
 
 	[CompilerGenerated]
-	private sealed class Class557
+	internal sealed class Class557
 	{
 		public FrameworkElement frameworkElement;
 
@@ -366,59 +366,59 @@ internal static class Class549
 		}
 	}
 
-	private static Window? window;
+	internal static Window? window;
 
-	private static StackPanel? stackPanel;
+	internal static StackPanel? stackPanel;
 
-	private static Canvas? canvas;
+	internal static Canvas? canvas;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static DispatcherTimer? dispatcherTimer;
+	internal static DispatcherTimer? dispatcherTimer;
 
-	private static string @string;
+	internal static string @string;
 
-	private const double @double = 18.0;
+	internal const double @double = 18.0;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static bool bool_5;
+	internal static bool bool_5;
 
-	public const string string_0 = "arraylist";
+	public const string CardId = "arraylist";
 
-	private static Size size;
+	internal static Size size;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private static int @int;
+	internal static int @int;
 
-	private static bool bool_6;
+	internal static bool bool_6;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static double double_2;
+	internal static double double_2;
 
-	private const double double_3 = 16.0;
+	internal const double double_3 = 16.0;
 
-	private static readonly Dictionary<string, FrameworkElement> dictionary_2;
+	internal static readonly Dictionary<string, FrameworkElement> dictionary_2;
 
-	private static readonly ConcurrentDictionary<string, Color> concurrentDictionary_2;
+	internal static readonly ConcurrentDictionary<string, Color> concurrentDictionary_2;
 
-	private static bool bool_7;
+	internal static bool bool_7;
 
-	private static readonly Dictionary<string, string> dictionary_2_0;
+	internal static readonly Dictionary<string, string> dictionary_2_0;
 
-	private static readonly HashSet<string> hashSet_1;
+	internal static readonly HashSet<string> hashSet_1;
 
-	private static bool bool_8;
+	internal static bool bool_8;
 
 	[SpecialName]
 	public static bool smethod_2444()
@@ -468,7 +468,7 @@ internal static class Class549
 		};
 	}
 
-	private static void smethod_2445()
+	internal static void smethod_2445()
 	{
 		smethod_2470();
 		if (stackPanel != null)
@@ -493,7 +493,7 @@ internal static class Class549
 			GetDefault = () => (Anchor: HudAnchor.TopRight, X: 10.0, Y: 10.0),
 			EdgeRowsOnly = true,
 			DrawsInEditor = true,
-			GetItems = () => (from P_0 in Class988.smethod_4625().method_2470().Select(smethod_2486)
+			GetItems = () => (from P_0 in ConcurrentQueue.smethod_4625().method_2470().Select(smethod_2486)
 					.Distinct<string>(StringComparer.OrdinalIgnoreCase)
 					.OrderBy<string, string>((string P_0) => P_0, StringComparer.OrdinalIgnoreCase)
 				select (n: P_0, !smethod_2491(P_0))).ToList(),
@@ -506,7 +506,7 @@ internal static class Class549
 		});
 	}
 
-	private static IReadOnlyDictionary<string, Rect> smethod_2447()
+	internal static IReadOnlyDictionary<string, Rect> smethod_2447()
 	{
 		Dictionary<string, Rect> dictionary = new Dictionary<string, Rect>(StringComparer.OrdinalIgnoreCase);
 		Window? obj = window;
@@ -527,12 +527,12 @@ internal static class Class549
 	}
 
 	[SpecialName]
-	private static double smethod_2448()
+	internal static double smethod_2448()
 	{
 		return (@int == 0) ? (-200) : 200;
 	}
 
-	private static void smethod_2449(Border P_0)
+	internal static void smethod_2449(Border P_0)
 	{
 		HorizontalAlignment horizontalAlignment = (P_0.HorizontalAlignment = @int switch
 		{
@@ -558,7 +558,7 @@ internal static class Class549
 		}
 	}
 
-	private static Point smethod_2451(double P_0, double P_1)
+	internal static Point smethod_2451(double P_0, double P_1)
 	{
 		if (stackPanel == null)
 		{
@@ -569,8 +569,8 @@ internal static class Class549
 		bool flag = (int)item / 3 == 2;
 		if (num != @int || flag != bool_6)
 		{
-			@int = num;
-			bool_6 = flag;
+			@int = default!;
+			bool_6 = default!;
 			foreach (object child in stackPanel.Children)
 			{
 				if (child is Border border)
@@ -627,7 +627,7 @@ internal static class Class549
 		});
 	}
 
-	private static Brush smethod_2455(string P_0, string P_1)
+	internal static Brush smethod_2455(string P_0, string P_1)
 	{
 		if (concurrentDictionary_2.TryGetValue(P_0, out var value))
 		{
@@ -774,16 +774,16 @@ internal static class Class549
 		return new WindowInteropHelper(window).Handle;
 	}
 
-	private static double smethod_2463()
+	internal static double smethod_2463()
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-		double num = (double)Class900.sproperty_12.method_2252().DpiY / 96.0;
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+		double num = (double)WindowManager.sproperty_12.method_2252().DpiY / 96.0;
 		double screenH = ((!tuple.HasValue || tuple.Value.Item4 < 200) ? SystemParameters.PrimaryScreenHeight : ((double)tuple.Value.Item4 / num));
 		double num2 = HudLayout.ResScale(screenH);
 		return 18.0 * num2;
 	}
 
-	private static void smethod_2464()
+	internal static void smethod_2464()
 	{
 		Dispatcher dispatcher = Application.Current?.Dispatcher;
 		if (dispatcher == null || stackPanel == null)
@@ -813,7 +813,7 @@ internal static class Class549
 		});
 	}
 
-	private static void smethod_2465(TextBlock P_0)
+	internal static void smethod_2465(TextBlock P_0)
 	{
 		string uriString = StringDecryptor.Decode_380();
 		string text = StringDecryptor.Decode_1335();
@@ -838,7 +838,7 @@ internal static class Class549
 		P_0.FontSize = smethod_2463();
 	}
 
-	private static void smethod_2466(Border P_0, int P_1 = 0)
+	internal static void smethod_2466(Border P_0, int P_1 = 0)
 	{
 		Color color = (bool_3 ? Class914.smethod_4222((double)((Environment.TickCount64 + P_1 * 150) % 4000) / 4000.0, 0.9, 0.6) : ((!bool_4) ? Class259.smethod_1407(Class558.smethod_2502().property_272) : Class259.smethod_1409((double)P_1 * 0.07, Class558.smethod_2502().property_272)));
 		SolidColorBrush solidColorBrush = new SolidColorBrush(color);
@@ -887,7 +887,7 @@ internal static class Class549
 		});
 	}
 
-	private static void smethod_2468()
+	internal static void smethod_2468()
 	{
 		if (dispatcherTimer != null)
 		{
@@ -904,20 +904,20 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2469()
+	internal static void smethod_2469()
 	{
 		dispatcherTimer?.Stop();
 		dispatcherTimer = null;
 	}
 
-	private static void smethod_2470()
+	internal static void smethod_2470()
 	{
 		if (window == null)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-		(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+		(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = (double)tuple2.DpiX / 96.0;
 		double num2 = (double)tuple2.DpiY / 96.0;
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
@@ -965,7 +965,7 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2471()
+	internal static void smethod_2471()
 	{
 		if (window == null)
 		{
@@ -988,8 +988,8 @@ internal static class Class549
 			};
 			CompositionTarget.Rendering += smethod_2475;
 			grid.Children.Add(canvas);
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = (double)tuple2.DpiX / 96.0;
 			double num2 = (double)tuple2.DpiY / 96.0;
 			double left = 0.0;
@@ -1035,7 +1035,7 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2472()
+	internal static void smethod_2472()
 	{
 		if (window != null)
 		{
@@ -1043,13 +1043,13 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2473()
+	internal static void smethod_2473()
 	{
 		if (!@bool || window == null || stackPanel == null || !window.IsVisible)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			return;
@@ -1061,7 +1061,7 @@ internal static class Class549
 		{
 			if (child2 is Border { Child: Grid child } && child.Children.Count > 0 && child.Children[0] is TextBlock textBlock && Math.Abs(textBlock.FontSize - num) > 0.5)
 			{
-				textBlock.FontSize = num;
+				textBlock.FontSize = default!;
 				flag = true;
 			}
 		}
@@ -1083,7 +1083,7 @@ internal static class Class549
 		smethod_2474();
 	}
 
-	private static void smethod_2474()
+	internal static void smethod_2474()
 	{
 		if (canvas == null || stackPanel == null)
 		{
@@ -1122,7 +1122,7 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2475(object? sender, EventArgs P_1)
+	internal static void smethod_2475(object? sender, EventArgs P_1)
 	{
 		if (!@bool || !bool_5 || stackPanel == null)
 		{
@@ -1146,10 +1146,10 @@ internal static class Class549
 		{
 			smethod_2474();
 		}
-		bool_7 = flag;
+		bool_7 = default!;
 	}
 
-	private static void smethod_2476(double P_0, double P_1, double P_2, double P_3, Brush? P_4)
+	internal static void smethod_2476(double P_0, double P_1, double P_2, double P_3, Brush? P_4)
 	{
 		if (canvas != null && !(P_1 - P_0 < 1.0) && P_3 > 0.0)
 		{
@@ -1165,7 +1165,7 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2477()
+	internal static void smethod_2477()
 	{
 		if (window == null)
 		{
@@ -1175,7 +1175,7 @@ internal static class Class549
 		bool isVisible = window.IsVisible;
 		if (num)
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue && tuple.Value.Item3 >= 200 && tuple.Value.Item4 >= 200)
 			{
 				smethod_2470();
@@ -1199,33 +1199,33 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2478()
+	internal static void smethod_2478()
 	{
 		if (!bool_0)
 		{
-			Class900.sproperty_12.method_2240(smethod_2482);
-			Class988.smethod_4625().method_2460(smethod_2494);
-			Class988.smethod_4625().method_2462(smethod_2480);
+			WindowManager.sproperty_12.method_2240(smethod_2482);
+			ConcurrentQueue.smethod_4625().method_2460(smethod_2494);
+			ConcurrentQueue.smethod_4625().method_2462(smethod_2480);
 			GuiOverlayManager.Instance.MainScreenStateChanged += smethod_2481;
 			HudEditor.OpenChanged += smethod_2481;
 			bool_0 = true;
 		}
 	}
 
-	private static void smethod_2479()
+	internal static void smethod_2479()
 	{
 		if (bool_0)
 		{
-			Class900.sproperty_12.method_2241(smethod_2482);
-			Class988.smethod_4625().method_2461(smethod_2494);
-			Class988.smethod_4625().method_2463(smethod_2480);
+			WindowManager.sproperty_12.method_2241(smethod_2482);
+			ConcurrentQueue.smethod_4625().method_2461(smethod_2494);
+			ConcurrentQueue.smethod_4625().method_2463(smethod_2480);
 			GuiOverlayManager.Instance.MainScreenStateChanged -= smethod_2481;
 			HudEditor.OpenChanged -= smethod_2481;
 			bool_0 = false;
 		}
 	}
 
-	private static void smethod_2480(string P_0, string P_1)
+	internal static void smethod_2480(string P_0, string P_1)
 	{
 		if (!@bool)
 		{
@@ -1243,7 +1243,7 @@ internal static class Class549
 		});
 	}
 
-	private static void smethod_2481(bool P_0)
+	internal static void smethod_2481(bool P_0)
 	{
 		Dispatcher dispatcher = Application.Current?.Dispatcher;
 		if (dispatcher != null)
@@ -1259,7 +1259,7 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2482(bool P_0)
+	internal static void smethod_2482(bool P_0)
 	{
 		bool_1 = P_0;
 		Dispatcher dispatcher = Application.Current?.Dispatcher;
@@ -1276,17 +1276,17 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2483()
+	internal static void smethod_2483()
 	{
-		bool_1 = Class900.sproperty_12.method_2244();
+		bool_1 = WindowManager.sproperty_12.method_2244();
 	}
 
-	private static string smethod_2484(string P_0)
+	internal static string smethod_2484(string P_0)
 	{
 		return new string(P_0.Where(char.IsLetterOrDigit).Select(char.ToLowerInvariant).ToArray());
 	}
 
-	private static bool smethod_2485(string P_0)
+	internal static bool smethod_2485(string P_0)
 	{
 		if (!P_0.Contains('_'))
 		{
@@ -1295,14 +1295,14 @@ internal static class Class549
 		return false;
 	}
 
-	private static string smethod_2486(string P_0)
+	internal static string smethod_2486(string P_0)
 	{
 		string text = smethod_2484(P_0);
 		if (dictionary_2_0.TryGetValue(text, out string value))
 		{
 			return value;
 		}
-		foreach (Interface16 item in Class988.smethod_4625().method_2467())
+		foreach (Interface16 item in ConcurrentQueue.smethod_4625().method_2467())
 		{
 			if (smethod_2485(item.method_2361()) && smethod_2484(item.method_2361()) == text)
 			{
@@ -1313,7 +1313,7 @@ internal static class Class549
 		{
 			return P_0;
 		}
-		foreach (string item2 in Class988.smethod_4625().method_2469())
+		foreach (string item2 in ConcurrentQueue.smethod_4625().method_2469())
 		{
 			if (smethod_2485(item2) && smethod_2484(item2) == text)
 			{
@@ -1324,23 +1324,23 @@ internal static class Class549
 			select char.ToUpperInvariant(text2[0]) + text2.Substring(1));
 	}
 
-	private static bool smethod_2487(string P_0)
+	internal static bool smethod_2487(string P_0)
 	{
-		return Class988.smethod_4625().method_2470().Any((string text) => string.Equals(smethod_2486(text), P_0, StringComparison.OrdinalIgnoreCase));
+		return ConcurrentQueue.smethod_4625().method_2470().Any((string text) => string.Equals(smethod_2486(text), P_0, StringComparison.OrdinalIgnoreCase));
 	}
 
-	private static string smethod_2488(string P_0)
+	internal static string smethod_2488(string P_0)
 	{
-		string text = Class988.smethod_4625().method_2474(P_0);
+		string text = ConcurrentQueue.smethod_4625().method_2474(P_0);
 		if (!string.IsNullOrEmpty(text))
 		{
 			return text;
 		}
-		foreach (string item in Class988.smethod_4625().method_2470())
+		foreach (string item in ConcurrentQueue.smethod_4625().method_2470())
 		{
 			if (string.Equals(smethod_2486(item), P_0, StringComparison.OrdinalIgnoreCase))
 			{
-				text = Class988.smethod_4625().method_2474(item);
+				text = ConcurrentQueue.smethod_4625().method_2474(item);
 				if (!string.IsNullOrEmpty(text))
 				{
 					return text;
@@ -1350,14 +1350,14 @@ internal static class Class549
 		return string.Empty;
 	}
 
-	private static IEnumerable<string> smethod_2489()
+	internal static IEnumerable<string> smethod_2489()
 	{
-		return (from P_0 in Class988.smethod_4625().method_2470().Select(smethod_2486)
+		return (from P_0 in ConcurrentQueue.smethod_4625().method_2470().Select(smethod_2486)
 			where !smethod_2491(P_0)
 			select P_0).Distinct<string>(StringComparer.OrdinalIgnoreCase);
 	}
 
-	private static void smethod_2490()
+	internal static void smethod_2490()
 	{
 		if (!bool_8)
 		{
@@ -1393,7 +1393,7 @@ internal static class Class549
 		smethod_2457();
 	}
 
-	private static void smethod_2494(string P_0, bool P_1)
+	internal static void smethod_2494(string P_0, bool P_1)
 	{
 		if (!@bool)
 		{
@@ -1415,7 +1415,7 @@ internal static class Class549
 		});
 	}
 
-	private static void smethod_2495(string P_0, bool P_1 = true)
+	internal static void smethod_2495(string P_0, bool P_1 = true)
 	{
 		if (stackPanel != null && !dictionary_2.ContainsKey(P_0))
 		{
@@ -1439,7 +1439,7 @@ internal static class Class549
 		}
 	}
 
-	private static Border smethod_2496(string P_0, double P_1)
+	internal static Border smethod_2496(string P_0, double P_1)
 	{
 		TextBlock textBlock = new TextBlock
 		{
@@ -1474,7 +1474,7 @@ internal static class Class549
 		return obj;
 	}
 
-	private static void smethod_2497(string P_0)
+	internal static void smethod_2497(string P_0)
 	{
 		if (stackPanel != null && dictionary_2.TryGetValue(P_0, out FrameworkElement frameworkElement))
 		{
@@ -1503,7 +1503,7 @@ internal static class Class549
 		}
 	}
 
-	private static void smethod_2498()
+	internal static void smethod_2498()
 	{
 		if (stackPanel == null)
 		{
@@ -1532,7 +1532,7 @@ internal static class Class549
 		stackPanel.Dispatcher.BeginInvoke(new Action(smethod_2474), DispatcherPriority.Loaded);
 	}
 
-	private static double smethod_2499(string P_0)
+	internal static double smethod_2499(string P_0)
 	{
 		if (dictionary_2.TryGetValue(P_0, out FrameworkElement value) && value is Border { Child: Grid child } && child.Children.Count > 0 && child.Children[0] is TextBlock textBlock)
 		{
@@ -1557,7 +1557,7 @@ internal static class Class549
 		smethod_2493();
 		Class558 @class = Class558.smethod_2502();
 		smethod_2453(@class.property_270);
-		smethod_2456(Class975.smethod_4609(StringDecryptor.Decode_113()), @class.property_268, @class.property_269, @class.property_270, @class.property_273, @class.property_271);
+		smethod_2456(NotificationState.smethod_4609(StringDecryptor.Decode_113()), @class.property_268, @class.property_269, @class.property_270, @class.property_273, @class.property_271);
 	}
 
 	[CompilerGenerated]

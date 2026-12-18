@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class LookingBlocks : Class959
+internal sealed class LookingBlocks : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly LookingBlocks class773 = new LookingBlocks();
+	internal static readonly LookingBlocks class773 = new LookingBlocks();
 
 	[SpecialName]
 	[CompilerGenerated]

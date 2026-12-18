@@ -20,7 +20,7 @@ namespace ns2;
 internal static class Class694
 {
 	[CompilerGenerated]
-	private static class Class695
+	internal static class Class695
 	{
 		public static Action<bool> action_1;
 
@@ -31,7 +31,7 @@ internal static class Class694
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class696
+	internal sealed class Class696
 	{
 		public static readonly Class696 class696 = new Class696();
 
@@ -135,57 +135,57 @@ internal static class Class694
 				nint handle = new WindowInteropHelper(window).Handle;
 				if (handle != IntPtr.Zero)
 				{
-					Class937.smethod_4289(handle, Class937.nint, 0, 0, 0, 0, 19u);
+					ProcessManager.smethod_4289(handle, ProcessManager.nint, 0, 0, 0, 0, 19u);
 				}
 			}
 		}
 	}
 
-	private static Window? window;
+	internal static Window? window;
 
-	private static TextBlock? textBlock;
+	internal static TextBlock? textBlock;
 
-	private static DropShadowEffect? dropShadowEffect;
+	internal static DropShadowEffect? dropShadowEffect;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static DispatcherTimer? dispatcherTimer;
+	internal static DispatcherTimer? dispatcherTimer;
 
-	private static string @string;
+	internal static string @string;
 
-	private static string string_0;
+	internal static string CardId;
 
-	private static double @double;
+	internal static double @double;
 
-	private static string? string_1;
+	internal static string? string_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private const int @int = 5;
+	internal const int @int = 5;
 
-	private const double double_0 = 16.0;
+	internal const double double_0 = 16.0;
 
 	public const string string_2 = "watermark";
 
-	private static Size size;
+	internal static Size size;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static double double_2;
+	internal static double double_2;
 
-	private const double double_3 = 8000.0;
+	internal const double double_3 = 8000.0;
 
-	private const double double_4 = 0.25;
+	internal const double double_4 = 0.25;
 
-	private const double double_5 = 0.65;
+	internal const double double_5 = 0.65;
 
-	private const double double_6 = 0.68;
+	internal const double double_6 = 0.68;
 
 	[SpecialName]
 	public static nint smethod_3320()
@@ -220,7 +220,7 @@ internal static class Class694
 	{
 		smethod_3334();
 		@string = P_1;
-		string_0 = P_2;
+		CardId = P_2;
 		@double = P_3;
 		bool_2 = P_5;
 		bool_3 = P_6;
@@ -277,12 +277,12 @@ internal static class Class694
 	public static void smethod_3328(string P_0, string P_1, double P_2)
 	{
 		@string = P_0;
-		string_0 = P_1;
+		CardId = P_1;
 		@double = P_2;
 		smethod_3329();
 	}
 
-	private static void smethod_3329()
+	internal static void smethod_3329()
 	{
 		Dispatcher dispatcher = Application.Current?.Dispatcher;
 		if (dispatcher == null || textBlock == null)
@@ -338,7 +338,7 @@ internal static class Class694
 				string uriString = StringDecryptor.Decode_380();
 				string text = StringDecryptor.Decode_1335();
 				string text2 = StringDecryptor.Decode_1336();
-				string text3 = (string_0 ?? StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_73(), StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_74(), StringDecryptor.Decode_0());
+				string text3 = (CardId ?? StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_73(), StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_74(), StringDecryptor.Decode_0());
 				if (text3.Contains(StringDecryptor.Decode_1337(), StringComparison.OrdinalIgnoreCase) || text3.Equals(StringDecryptor.Decode_1338(), StringComparison.OrdinalIgnoreCase))
 				{
 					text = StringDecryptor.Decode_1338();
@@ -370,7 +370,7 @@ internal static class Class694
 		});
 	}
 
-	private static void smethod_3331()
+	internal static void smethod_3331()
 	{
 		if (dispatcherTimer != null)
 		{
@@ -387,20 +387,20 @@ internal static class Class694
 		}
 	}
 
-	private static void smethod_3332()
+	internal static void smethod_3332()
 	{
 		dispatcherTimer?.Stop();
 		dispatcherTimer = null;
 	}
 
-	private static void smethod_3333()
+	internal static void smethod_3333()
 	{
 		if (window == null)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-		(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+		(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = (double)tuple2.DpiX / 96.0;
 		double num2 = (double)tuple2.DpiY / 96.0;
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
@@ -446,7 +446,7 @@ internal static class Class694
 	static Class694()
 	{
 		@string = StringDecryptor.Decode_371();
-		string_0 = StringDecryptor.Decode_1336();
+		CardId = StringDecryptor.Decode_1336();
 		@double = 72.0;
 		bool_2 = false;
 		bool_3 = false;
@@ -474,7 +474,7 @@ internal static class Class694
 		});
 	}
 
-	private static void smethod_3335()
+	internal static void smethod_3335()
 	{
 		if (window == null)
 		{
@@ -482,7 +482,7 @@ internal static class Class694
 			{
 				IsHitTestVisible = false
 			};
-			Class885.smethod_4159(textBlock);
+			VectorHelper.smethod_4159(textBlock);
 			TextOptions.SetTextFormattingMode(textBlock, TextFormattingMode.Display);
 			TextOptions.SetTextRenderingMode(textBlock, TextRenderingMode.ClearType);
 			dropShadowEffect = new DropShadowEffect
@@ -497,8 +497,8 @@ internal static class Class694
 				IsHitTestVisible = false
 			};
 			canvas.Children.Add(textBlock);
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = (double)tuple2.DpiX / 96.0;
 			double num2 = (double)tuple2.DpiY / 96.0;
 			double left = 0.0;
@@ -544,7 +544,7 @@ internal static class Class694
 		}
 	}
 
-	private static void smethod_3336()
+	internal static void smethod_3336()
 	{
 		if (window != null)
 		{
@@ -552,13 +552,13 @@ internal static class Class694
 		}
 	}
 
-	private static void smethod_3337()
+	internal static void smethod_3337()
 	{
 		if (!@bool || window == null || textBlock == null || !window.IsVisible)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			return;
@@ -586,12 +586,12 @@ internal static class Class694
 		}
 	}
 
-	private static Color smethod_3338(double P_0)
+	internal static Color smethod_3338(double P_0)
 	{
 		return Class914.smethod_4222(((double)(Environment.TickCount64 % 8000) / 8000.0 + P_0 * 0.25) % 1.0, 0.65, 0.68);
 	}
 
-	private static LinearGradientBrush smethod_3339(LinearGradientBrush? brush)
+	internal static LinearGradientBrush smethod_3339(LinearGradientBrush? brush)
 	{
 		if (brush == null || brush.IsFrozen || brush.GradientStops.Count != 5)
 		{
@@ -612,7 +612,7 @@ internal static class Class694
 		return brush;
 	}
 
-	private static LinearGradientBrush smethod_3340(LinearGradientBrush? brush)
+	internal static LinearGradientBrush smethod_3340(LinearGradientBrush? brush)
 	{
 		if (brush == null || brush.IsFrozen || brush.GradientStops.Count != 5)
 		{
@@ -633,7 +633,7 @@ internal static class Class694
 		return brush;
 	}
 
-	private static void smethod_3341()
+	internal static void smethod_3341()
 	{
 		if (window == null)
 		{
@@ -643,7 +643,7 @@ internal static class Class694
 		bool isVisible = window.IsVisible;
 		if (num)
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue && tuple.Value.Item3 >= 200 && tuple.Value.Item4 >= 200)
 			{
 				smethod_3333();
@@ -681,35 +681,35 @@ internal static class Class694
 				nint handle = new WindowInteropHelper(window).Handle;
 				if (handle != IntPtr.Zero)
 				{
-					Class937.smethod_4289(handle, Class937.nint, 0, 0, 0, 0, 19u);
+					ProcessManager.smethod_4289(handle, ProcessManager.nint, 0, 0, 0, 0, 19u);
 				}
 			}
 		});
 	}
 
-	private static void smethod_3343()
+	internal static void smethod_3343()
 	{
 		if (!bool_0)
 		{
-			Class900.sproperty_12.method_2240(smethod_3346);
+			WindowManager.sproperty_12.method_2240(smethod_3346);
 			GuiOverlayManager.Instance.MainScreenStateChanged += smethod_3345;
 			HudEditor.OpenChanged += smethod_3345;
 			bool_0 = true;
 		}
 	}
 
-	private static void smethod_3344()
+	internal static void smethod_3344()
 	{
 		if (bool_0)
 		{
-			Class900.sproperty_12.method_2241(smethod_3346);
+			WindowManager.sproperty_12.method_2241(smethod_3346);
 			GuiOverlayManager.Instance.MainScreenStateChanged -= smethod_3345;
 			HudEditor.OpenChanged -= smethod_3345;
 			bool_0 = false;
 		}
 	}
 
-	private static void smethod_3345(bool P_0)
+	internal static void smethod_3345(bool P_0)
 	{
 		Dispatcher dispatcher = Application.Current?.Dispatcher;
 		if (dispatcher != null)
@@ -725,7 +725,7 @@ internal static class Class694
 		}
 	}
 
-	private static void smethod_3346(bool P_0)
+	internal static void smethod_3346(bool P_0)
 	{
 		bool_1 = P_0;
 		Dispatcher dispatcher = Application.Current?.Dispatcher;
@@ -742,16 +742,16 @@ internal static class Class694
 		}
 	}
 
-	private static void smethod_3347()
+	internal static void smethod_3347()
 	{
-		bool_1 = Class900.sproperty_12.method_2244();
+		bool_1 = WindowManager.sproperty_12.method_2244();
 	}
 
 	internal static void smethod_3348()
 	{
 		Class697 @class = Class697.smethod_3350();
 		smethod_3323(@class.property_313);
-		smethod_3324(Class975.smethod_4609(StringDecryptor.Decode_1704()), @class.property_310, @class.property_311, @class.property_312, ClientSettings.Instance.Accent, @class.property_313, @class.property_314);
+		smethod_3324(NotificationState.smethod_4609(StringDecryptor.Decode_1704()), @class.property_310, @class.property_311, @class.property_312, ClientSettings.Instance.Accent, @class.property_313, @class.property_314);
 	}
 
 	[CompilerGenerated]
@@ -801,7 +801,7 @@ internal static class Class694
 		string uriString = StringDecryptor.Decode_380();
 		string text = StringDecryptor.Decode_1335();
 		string text2 = StringDecryptor.Decode_1336();
-		string text3 = (string_0 ?? StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_73(), StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_74(), StringDecryptor.Decode_0());
+		string text3 = (CardId ?? StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_73(), StringDecryptor.Decode_0()).Replace(StringDecryptor.Decode_74(), StringDecryptor.Decode_0());
 		if (text3.Contains(StringDecryptor.Decode_1337(), StringComparison.OrdinalIgnoreCase) || text3.Equals(StringDecryptor.Decode_1338(), StringComparison.OrdinalIgnoreCase))
 		{
 			text = StringDecryptor.Decode_1338();

@@ -12,13 +12,13 @@ using ns3;
 
 namespace ns1;
 
-internal static class Class532
+internal static class HashHelper
 {
-	private sealed class Class533
+	internal sealed class Class533
 	{
-		public required string @string;
+		public string @string;
 
-		public required Func<bool> func_1;
+		public Func<bool> func_1;
 
 		public Action? action;
 
@@ -26,14 +26,14 @@ internal static class Class532
 
 		public bool @bool;
 
-		private string? string_0;
+		internal string? CardId;
 
-		private string? string_1;
+		internal string? string_1;
 
 		[SpecialName]
 		public string method_1389()
 		{
-			return string_0 ?? (string_0 = @string + StringDecryptor.Decode_3651());
+			return CardId ?? (CardId = @string + StringDecryptor.Decode_3651());
 		}
 
 		[SpecialName]
@@ -45,7 +45,7 @@ internal static class Class532
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class534
+	internal sealed class Class534
 	{
 		public static readonly Class534 class534 = new Class534();
 
@@ -210,7 +210,7 @@ internal static class Class532
 	}
 
 	[CompilerGenerated]
-	private sealed class Class535
+	internal sealed class Class535
 	{
 		public bool @bool;
 
@@ -224,15 +224,15 @@ internal static class Class532
 		}
 	}
 
-	private static readonly HashSet<string> hashSet_1;
+	internal static readonly HashSet<string> hashSet_1;
 
-	private static int @int;
+	internal static int @int;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static readonly HashSet<string> hashSet_1_0;
+	internal static readonly HashSet<string> hashSet_1_0;
 
-	private static readonly Class533[] array;
+	internal static readonly Class533[] array;
 
 	[SpecialName]
 	public static bool smethod_2376()
@@ -249,7 +249,7 @@ internal static class Class532
 		return DirectOverlayEngine.WindowHandle;
 	}
 
-	static Class532()
+	static HashHelper()
 	{
 		hashSet_1 = new HashSet<string>();
 		hashSet_1_0 = new HashSet<string>();
@@ -314,7 +314,7 @@ internal static class Class532
 			{
 				@string = StringDecryptor.Decode_1295(),
 				func_1 = () => !smethod_2379() && (Class608.smethod_2825() || Class637.smethod_3003() || Class616.smethod_2877()),
-				action_1 = Class685.smethod_3297
+				action_1 = RenderHelper.smethod_3297
 			},
 			new Class533
 			{
@@ -490,22 +490,22 @@ internal static class Class532
 		}
 	}
 
-	private static void smethod_2382(DirectRenderContext P_0)
+	internal static void smethod_2382(DirectRenderContext P_0)
 	{
-		if (smethod_2379() && GuiOverlayManager.Instance.IsMainScreenActive && (!Class896.sproperty_11.method_2210() || Class703.smethod_3403()) && !GuiOverlayManager.Instance.OverlayShown)
+		if (smethod_2379() && GuiOverlayManager.Instance.IsMainScreenActive && (!ThreadWorker.sproperty_11.method_2210() || Class703.smethod_3403()) && !GuiOverlayManager.Instance.OverlayShown)
 		{
-			Class685.smethod_3297(P_0);
+			RenderHelper.smethod_3297(P_0);
 		}
 	}
 
-	private static void smethod_2383(DirectRenderContext P_0)
+	internal static void smethod_2383(DirectRenderContext P_0)
 	{
-		if (!GuiOverlayManager.Instance.IsMainScreenActive || (Class896.sproperty_11.method_2210() && !Class703.smethod_3403() && !HudEditor.IsOpen) || GuiOverlayManager.Instance.OverlayShown)
+		if (!GuiOverlayManager.Instance.IsMainScreenActive || (ThreadWorker.sproperty_11.method_2210() && !Class703.smethod_3403() && !HudEditor.IsOpen) || GuiOverlayManager.Instance.OverlayShown)
 		{
 			return;
 		}
 		bool isOpen = HudEditor.IsOpen;
-		Class533[] array = Class532.array;
+		Class533[] array = HashHelper.array;
 		foreach (Class533 @class in array)
 		{
 			if (@class.action != null && (@class.@bool || !isOpen) && @class.func_1())
@@ -513,7 +513,7 @@ internal static class Class532
 				smethod_2384(@class.method_1389(), @class.action);
 			}
 		}
-		array = Class532.array;
+		array = HashHelper.array;
 		foreach (Class533 class2 in array)
 		{
 			if (class2.action_1 != null && (class2.@bool || !isOpen) && class2.func_1())
@@ -523,7 +523,7 @@ internal static class Class532
 		}
 	}
 
-	private static void smethod_2384(string P_0, Action P_1)
+	internal static void smethod_2384(string P_0, Action P_1)
 	{
 		long num = Class919.smethod_4231();
 		try
@@ -546,7 +546,7 @@ internal static class Class532
 		}
 	}
 
-	private static void smethod_2385(string P_0, Action<DirectRenderContext> P_1, DirectRenderContext P_2)
+	internal static void smethod_2385(string P_0, Action<DirectRenderContext> P_1, DirectRenderContext P_2)
 	{
 		long num = Class919.smethod_4231();
 		try
@@ -571,7 +571,7 @@ internal static class Class532
 
 	internal static IEnumerable<Type> smethod_2386()
 	{
-		Class533[] array = Class532.array;
+		Class533[] array = HashHelper.array;
 		foreach (Class533 @class in array)
 		{
 			Delegate?[] array2 = new Delegate[2] { @class.action, @class.action_1 };
@@ -628,7 +628,7 @@ internal static class Class532
 		}
 	}
 
-	private static void smethod_2390()
+	internal static void smethod_2390()
 	{
 		bool @bool = hashSet_1.Count > 0;
 		Application.Current?.Dispatcher.BeginInvoke((Action)delegate

@@ -17,19 +17,19 @@ namespace ns4;
 
 internal static class Class1013
 {
-	private sealed class Class1014(string, string, float) : IEquatable<Class1014>
+	internal sealed class Class1014(string P_0, string P_1, float P_2) : IEquatable<Class1014>
 	{
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string = P_0;
 
 		[CompilerGenerated]
-		private readonly string string_0;
+		internal string CardId = P_1;
 
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float = P_2;
 
 		[CompilerGenerated]
-		private Type property_446
+		internal Type property_446
 		{
 			[CompilerGenerated]
 			get
@@ -38,13 +38,6 @@ internal static class Class1013
 			}
 		}
 
-		public Class1014(string P_0, string P_1, float P_2)
-		{
-			@string = P_0;
-			string_0 = P_1;
-			@float = P_2;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -64,14 +57,14 @@ internal static class Class1013
 		[CompilerGenerated]
 		public string method_2529()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_2530(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -103,7 +96,7 @@ internal static class Class1013
 		}
 
 		[CompilerGenerated]
-		private bool method_2533(StringBuilder P_0)
+		internal bool method_2533(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_1721());
@@ -134,7 +127,7 @@ internal static class Class1013
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return ((EqualityComparer<Type>.Default.GetHashCode(property_446) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(P_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<float>.Default.GetHashCode(@float);
+			return ((EqualityComparer<Type>.Default.GetHashCode(property_446) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(P_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<float>.Default.GetHashCode(@float);
 		}
 
 		[CompilerGenerated]
@@ -148,7 +141,7 @@ internal static class Class1013
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_446 == P_0.property_446 && EqualityComparer<string>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0))
+				if ((object)P_0 != null && property_446 == P_0.property_446 && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId))
 				{
 					return EqualityComparer<float>.Default.Equals(@float, P_0.@float);
 				}
@@ -160,16 +153,9 @@ internal static class Class1013
 		[CompilerGenerated]
 		public Class1014 method_2534()
 		{
-			return new Class1014(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class1014(Class1014 P_0)
-		{
-			@string = P_0.@string;
-			string_0 = P_0.string_0;
-			@float = P_0.@float;
-		}
 
 		[CompilerGenerated]
 		public void method_2535(out string P_0, out string P_1, out float P_2)
@@ -181,14 +167,14 @@ internal static class Class1013
 	}
 
 	[CompilerGenerated]
-	private static class Class1015
+	internal static class Class1015
 	{
 		public static ThreadStart threadStart;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class1016
+	internal sealed class Class1016
 	{
 		public static readonly Class1016 class1016 = new Class1016();
 
@@ -198,7 +184,7 @@ internal static class Class1013
 
 		public static Func<Class1014, float> func_2;
 
-		public static Func<Class103.Struct44, string> func_2_0;
+		public static Func<ClientCore.Struct44, string> func_2_0;
 
 		internal void method_2536()
 		{
@@ -215,7 +201,7 @@ internal static class Class1013
 			return P_0.method_2531();
 		}
 
-		internal string method_2539(Class103.Struct44 P_0)
+		internal string method_2539(ClientCore.Struct44 P_0)
 		{
 			if (P_0.method_647().Length != 0)
 			{
@@ -225,31 +211,31 @@ internal static class Class1013
 		}
 	}
 
-	private const string @string = "teams_debug.txt";
+	internal const string @string = "teams_debug.txt";
 
-	private const string string_0 = "teams_log.txt";
+	internal const string CardId = "teams_log.txt";
 
-	private const int @int = 121;
+	internal const int @int = 121;
 
-	private const int int_0 = 1000;
+	internal const int int_0 = 1000;
 
-	private const int int_1 = 30;
+	internal const int int_1 = 30;
 
-	private const long @long = 20971520L;
+	internal const long @long = 20971520L;
 
-	private static readonly Stopwatch stopwatch = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch = Stopwatch.StartNew();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static int int_2;
+	internal static int int_2;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static StreamWriter? streamWriter;
+	internal static StreamWriter? streamWriter;
 
-	private static readonly Regex regex = new Regex(StringDecryptor.Decode_3312());
+	internal static readonly Regex regex = new Regex(StringDecryptor.Decode_3312());
 
 	public static void smethod_4696()
 	{
@@ -267,11 +253,11 @@ internal static class Class1013
 				return;
 			}
 			@bool = true;
-			Class905.sproperty_14.method_2283(delegate
+			DisposableResource.sproperty_14.method_2283(delegate
 			{
 				smethod_4703(StringDecryptor.Decode_3857());
 			});
-			Class905.sproperty_14.method_2285(delegate
+			DisposableResource.sproperty_14.method_2285(delegate
 			{
 				smethod_4703(StringDecryptor.Decode_3858());
 			});
@@ -291,7 +277,7 @@ internal static class Class1013
 		}
 	}
 
-	private static void smethod_4698()
+	internal static void smethod_4698()
 	{
 		Dictionary<nint, string> dictionary = new Dictionary<nint, string>();
 		bool flag = false;
@@ -302,10 +288,10 @@ internal static class Class1013
 			Thread.Sleep(30);
 			try
 			{
-				bool num3 = (Class937.smethod_4325(121) & 0x8000) != 0;
+				bool num3 = (ProcessManager.smethod_4325(121) & 0x8000) != 0;
 				bool flag2 = num3 && !flag;
 				flag = num3;
-				if (Class905.sproperty_14.method_2281() != 1)
+				if (DisposableResource.sproperty_14.method_2281() != 1)
 				{
 					dictionary.Clear();
 					continue;
@@ -372,12 +358,12 @@ internal static class Class1013
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3303(), 100, StringDecryptor.Decode_1277());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3303(), 100, StringDecryptor.Decode_1277());
 			}
 		}
 	}
 
-	private static Dictionary<nint, Class1014> smethod_4699()
+	internal static Dictionary<nint, Class1014> smethod_4699()
 	{
 		Dictionary<nint, Class1014> dictionary = new Dictionary<nint, Class1014>();
 		nint num = Class953.sproperty_16.method_2350();
@@ -386,8 +372,8 @@ internal static class Class1013
 			return dictionary;
 		}
 		dictionary[num] = smethod_4700(num, StringDecryptor.Decode_3304(), 0f);
-		Vector3? vector = Class103.smethod_193(num)?.method_316();
-		foreach (Class103.Struct28 item in Class103.smethod_196())
+		Vector3? vector = ClientCore.smethod_193(num)?.method_316();
+		foreach (ClientCore.Struct28 item in ClientCore.smethod_196())
 		{
 			if (!(item.method_340() != StringDecryptor.Decode_237()) && item.method_338() != num)
 			{
@@ -410,9 +396,9 @@ internal static class Class1013
 		return dictionary;
 	}
 
-	private static Class1014 smethod_4700(nint P_0, string P_1, float P_2)
+	internal static Class1014 smethod_4700(nint P_0, string P_1, float P_2)
 	{
-		(string Synced, string Copy, string Plain) tuple = Class103.smethod_1008(P_0);
+		(string Synced, string Copy, string Plain) tuple = ClientCore.smethod_1008(P_0);
 		string item = tuple.Synced;
 		string item2 = tuple.Copy;
 		string item3 = tuple.Plain;
@@ -423,7 +409,7 @@ internal static class Class1013
 			stringBuilder.Append(StringDecryptor.Decode_3306()).Append(smethod_4702(item2)).Append('"');
 		}
 		stringBuilder.Append(StringDecryptor.Decode_3307()).Append(smethod_4702(item3)).Append('"');
-		foreach (var (value, text) in Class103.smethod_1009(P_0))
+		foreach (var (value, text) in ClientCore.smethod_1009(P_0))
 		{
 			if (text.Length <= 200)
 			{
@@ -437,7 +423,7 @@ internal static class Class1013
 				stringBuilder2.Append(ref handler);
 			}
 		}
-		Class103.Struct44[] array = Class103.smethod_1013(P_0);
+		ClientCore.Struct44[] array = ClientCore.smethod_1013(P_0);
 		stringBuilder.Append(StringDecryptor.Decode_3310());
 		if (array == null)
 		{
@@ -445,12 +431,12 @@ internal static class Class1013
 		}
 		else
 		{
-			stringBuilder.Append('[').Append(string.Join(StringDecryptor.Decode_1050(), array.Select((Class103.Struct44 @struct) => (@struct.method_647().Length != 0) ? (@struct.method_647() + smethod_4702(regex.Replace(@struct.method_649(), StringDecryptor.Decode_0()))) : StringDecryptor.Decode_449()))).Append(']');
+			stringBuilder.Append('[').Append(string.Join(StringDecryptor.Decode_1050(), array.Select((ClientCore.Struct44 @struct) => (@struct.method_647().Length != 0) ? (@struct.method_647() + smethod_4702(regex.Replace(@struct.method_649(), StringDecryptor.Decode_0()))) : StringDecryptor.Decode_449()))).Append(']');
 		}
 		return new Class1014(P_1, stringBuilder.ToString(), P_2);
 	}
 
-	private static string smethod_4701(string P_0, Class1014 P_1)
+	internal static string smethod_4701(string P_0, Class1014 P_1)
 	{
 		DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(4, 4);
 		defaultInterpolatedStringHandler.AppendFormatted<string>(P_0, -6);
@@ -463,7 +449,7 @@ internal static class Class1013
 		return defaultInterpolatedStringHandler.ToStringAndClear();
 	}
 
-	private static string smethod_4702(string P_0)
+	internal static string smethod_4702(string P_0)
 	{
 		StringBuilder stringBuilder = new StringBuilder(P_0.Length);
 		foreach (char c in P_0)
@@ -484,7 +470,7 @@ internal static class Class1013
 		return stringBuilder.ToString();
 	}
 
-	private static void smethod_4703(string P_0)
+	internal static void smethod_4703(string P_0)
 	{
 		lock (@object)
 		{
@@ -504,7 +490,7 @@ internal static class Class1013
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3303(), 157, StringDecryptor.Decode_3311());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3303(), 157, StringDecryptor.Decode_3311());
 			}
 		}
 	}

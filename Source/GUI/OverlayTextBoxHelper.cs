@@ -46,39 +46,39 @@ public static class OverlayTextBoxHelper
 		}
 	}
 
-	private static bool _isListening = false;
+	internal static bool _isListening = false;
 
-	private static TextBox? _activeBox = null;
+	internal static TextBox? _activeBox = null;
 
-	private static OverlayCaretAdorner? _activeAdorner = null;
+	internal static OverlayCaretAdorner? _activeAdorner = null;
 
-	private static Brush? _savedCaretBrush = null;
+	internal static Brush? _savedCaretBrush = null;
 
-	private static Action? _onEnter = null;
+	internal static Action? _onEnter = null;
 
-	private static Action? _onEscape = null;
+	internal static Action? _onEscape = null;
 
-	private static bool _prevBlockHotkeys = false;
+	internal static bool _prevBlockHotkeys = false;
 
-	private static bool _currentBlockHotkeysSetting = true;
+	internal static bool _currentBlockHotkeysSetting = true;
 
-	private static readonly ConditionalWeakTable<TextBox, object> _caretOffsets = new ConditionalWeakTable<TextBox, object>();
+	internal static readonly ConditionalWeakTable<TextBox, object> _caretOffsets = new ConditionalWeakTable<TextBox, object>();
 
-	private static readonly ConditionalWeakTable<Window, object> _hookedWindows = new ConditionalWeakTable<Window, object>();
+	internal static readonly ConditionalWeakTable<Window, object> _hookedWindows = new ConditionalWeakTable<Window, object>();
 
-	private static volatile bool _lShift;
+	internal static volatile bool _lShift;
 
-	private static volatile bool _rShift;
+	internal static volatile bool _rShift;
 
-	private static volatile bool _lCtrl;
+	internal static volatile bool _lCtrl;
 
-	private static volatile bool _rCtrl;
+	internal static volatile bool _rCtrl;
 
-	private static volatile bool _lAlt;
+	internal static volatile bool _lAlt;
 
-	private static volatile bool _rAlt;
+	internal static volatile bool _rAlt;
 
-	private static volatile bool _caps;
+	internal static volatile bool _caps;
 
 	public static bool IsListening => _isListening;
 
@@ -171,7 +171,7 @@ public static class OverlayTextBoxHelper
 		};
 	}
 
-	private static void HookWindowClicks(Window? window)
+	internal static void HookWindowClicks(Window? window)
 	{
 		if (window != null && !_hookedWindows.TryGetValue(window, out object _))
 		{
@@ -180,7 +180,7 @@ public static class OverlayTextBoxHelper
 		}
 	}
 
-	private static void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
+	internal static void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
 	{
 		TextBox activeBox = _activeBox;
 		if (!_isListening || activeBox == null || Window.GetWindow(activeBox) != sender || (e.OriginalSource is DependencyObject d && OnScreenKeyboard.Owns(d)))
@@ -208,10 +208,10 @@ public static class OverlayTextBoxHelper
 			_onEnter = onEnter;
 			_onEscape = onEscape;
 			_currentBlockHotkeysSetting = blockHotkeys;
-			_prevBlockHotkeys = Class848.smethod_3984();
+			_prevBlockHotkeys = UtilityHelper.smethod_3984();
 			if (blockHotkeys)
 			{
-				Class848.smethod_3985(true);
+				UtilityHelper.smethod_3985(true);
 			}
 			_savedCaretBrush = box.CaretBrush;
 			box.CaretBrush = Brushes.Transparent;
@@ -228,13 +228,13 @@ public static class OverlayTextBoxHelper
 	}
 
 	[DllImport("user32.dll")]
-	private static extern int ToUnicode(uint virtualKeyCode, uint scanCode, byte[] keyboardState, [Out][MarshalAs(UnmanagedType.LPWStr)] StringBuilder receivingBuffer, int bufferSize, uint flags);
+	internal static extern int ToUnicode(uint virtualKeyCode, uint scanCode, byte[] keyboardState, [Out][MarshalAs(UnmanagedType.LPWStr)] StringBuilder receivingBuffer, int bufferSize, uint flags);
 
 	[DllImport("user32.dll")]
-	private static extern bool GetKeyboardState(byte[] lpKeyState);
+	internal static extern bool GetKeyboardState(byte[] lpKeyState);
 
 	[DllImport("user32.dll")]
-	private static extern short GetKeyState(int nVirtKey);
+	internal static extern short GetKeyState(int nVirtKey);
 
 	public static void TrackModifier(uint vk, bool down)
 	{
@@ -325,7 +325,7 @@ public static class OverlayTextBoxHelper
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2465(), 381, StringDecryptor.Decode_2466());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2465(), 381, StringDecryptor.Decode_2466());
 				return;
 			}
 		}
@@ -347,7 +347,7 @@ public static class OverlayTextBoxHelper
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_2465(), 394, StringDecryptor.Decode_2466());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_2465(), 394, StringDecryptor.Decode_2466());
 				return;
 			}
 		}
@@ -376,7 +376,7 @@ public static class OverlayTextBoxHelper
 			}
 			catch (Exception ex3)
 			{
-				Class918.smethod_4230(ex3, StringDecryptor.Decode_2465(), 418, StringDecryptor.Decode_2466());
+				MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_2465(), 418, StringDecryptor.Decode_2466());
 				return;
 			}
 		}
@@ -529,7 +529,7 @@ public static class OverlayTextBoxHelper
 		}
 		if (_activeBox != null && _currentBlockHotkeysSetting)
 		{
-			Class848.smethod_3985(_prevBlockHotkeys && GuiOverlayManager.Instance.OverlayShown);
+			UtilityHelper.smethod_3985(_prevBlockHotkeys && GuiOverlayManager.Instance.OverlayShown);
 		}
 		_activeBox = null;
 		_onEnter = null;
@@ -541,7 +541,7 @@ public static class OverlayTextBoxHelper
 		}
 	}
 
-	private static int GetInsertionIndexFromPoint(TextBox box, Point clickPt)
+	internal static int GetInsertionIndexFromPoint(TextBox box, Point clickPt)
 	{
 		if (string.IsNullOrEmpty(box.Text))
 		{
@@ -568,7 +568,7 @@ public static class OverlayTextBoxHelper
 		return characterIndexFromPoint;
 	}
 
-	private static void InsertTextAtCaret(TextBox box, string textToInsert)
+	internal static void InsertTextAtCaret(TextBox box, string textToInsert)
 	{
 		if (string.IsNullOrEmpty(textToInsert))
 		{

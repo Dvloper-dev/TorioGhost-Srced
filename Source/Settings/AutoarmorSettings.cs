@@ -5,25 +5,25 @@ using ns4;
 
 namespace ns6;
 
-[Class1036("autoarmor")]
-internal sealed class Class218 : Class1029
+[SettingCategoryAttribute("autoarmor")]
+internal sealed class Class218 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class218 class218 = new Class218();
+	internal static readonly Class218 class218 = new Class218();
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(10.0, 30.0);
+	internal Struct444 struct444 = new Struct444(10.0, 30.0);
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private bool bool_1 = true;
+	internal bool bool_1 = true;
 
-	[Class1045("delay_min", "delay_max", "Delay", 0.0, 300.0, 318, Unit = " ms")]
+	[SettingRange3("delay_min", "delay_max", "Delay", 0.0, 300.0, 318, Unit = " ms")]
 	public Struct444 property_36
 	{
 		[CompilerGenerated]
@@ -34,11 +34,11 @@ internal sealed class Class218 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1038("inventory_only", "Inventory Only", 322)]
+	[SettingEnum("inventory_only", "Inventory Only", 322)]
 	public bool property_37
 	{
 		[CompilerGenerated]
@@ -49,11 +49,11 @@ internal sealed class Class218 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("keep_elytra", "Keep Elytra", 326)]
+	[SettingEnum("keep_elytra", "Keep Elytra", 326)]
 	public bool property_38
 	{
 		[CompilerGenerated]
@@ -64,11 +64,11 @@ internal sealed class Class218 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("use_hotbar", "Use Hotbar", 330)]
+	[SettingEnum("use_hotbar", "Use Hotbar", 330)]
 	public bool property_39
 	{
 		[CompilerGenerated]
@@ -79,7 +79,7 @@ internal sealed class Class218 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 

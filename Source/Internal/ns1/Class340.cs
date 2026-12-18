@@ -12,7 +12,7 @@ namespace ns1;
 
 internal static class Class340
 {
-	private enum Enum16
+	internal enum Enum16
 	{
 		enum16,
 		enum16_0,
@@ -23,7 +23,7 @@ internal static class Class340
 		enum16_5
 	}
 
-	private sealed class Class341
+	internal sealed class Class341
 	{
 		public Enum16 enum16;
 
@@ -40,7 +40,7 @@ internal static class Class340
 		public List<Struct128> list_1 = new List<Struct128>();
 	}
 
-	private struct Struct129
+	internal struct Struct129
 	{
 		public int @int;
 
@@ -57,7 +57,7 @@ internal static class Class340
 		public double double_3;
 	}
 
-	private sealed class Class342
+	internal sealed class Class342
 	{
 		public Enum15 enum15;
 
@@ -70,16 +70,16 @@ internal static class Class340
 		public double @double;
 	}
 
-	internal readonly struct Struct130 : IEquatable<Struct130>
+	internal struct Struct130 : IEquatable<Struct130>
 	{
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float;
 
 		[CompilerGenerated]
-		private readonly float float_0;
+		internal float float_0;
 
 		[CompilerGenerated]
-		private readonly bool @bool;
+		internal bool @bool;
 
 		public Struct130(float P_0, float P_1, bool P_2)
 		{
@@ -145,7 +145,7 @@ internal static class Class340
 		}
 
 		[CompilerGenerated]
-		private bool method_1136(StringBuilder P_0)
+		internal bool method_1136(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3549());
 			P_0.Append(method_1130().ToString());
@@ -230,7 +230,7 @@ internal static class Class340
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class343
+	internal sealed class Class343
 	{
 		public static readonly Class343 class343 = new Class343();
 
@@ -244,7 +244,7 @@ internal static class Class340
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct132
+	internal struct Struct132
 	{
 		public bool @bool;
 
@@ -257,7 +257,7 @@ internal static class Class340
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct133
+	internal struct Struct133
 	{
 		public Class339 class339;
 
@@ -268,13 +268,13 @@ internal static class Class340
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct134
+	internal struct Struct134
 	{
 		public Class342 class342;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class344
+	internal sealed class Class344
 	{
 		public List<Struct128> list_1;
 
@@ -301,7 +301,7 @@ internal static class Class340
 	}
 
 	[CompilerGenerated]
-	private sealed class Class345
+	internal sealed class Class345
 	{
 		public float @float;
 
@@ -318,7 +318,7 @@ internal static class Class340
 	}
 
 	[CompilerGenerated]
-	private sealed class Class346
+	internal sealed class Class346
 	{
 		public float @float;
 
@@ -369,7 +369,7 @@ internal static class Class340
 
 	public const int int_4 = 3;
 
-	private static readonly (int Dx, int Dy, int Dz)[] array = new(int, int, int)[6]
+	internal static readonly (int Dx, int Dy, int Dz)[] array = new(int, int, int)[6]
 	{
 		(0, -1, 0),
 		(0, 1, 0),
@@ -379,15 +379,15 @@ internal static class Class340
 		(1, 0, 0)
 	};
 
-	private const int int_5 = 3;
+	internal const int int_5 = 3;
 
 	public const int int_6 = 2;
 
-	private const int int_7 = 40;
+	internal const int int_7 = 40;
 
 	public const double double_8 = 0.15;
 
-	private static readonly (int Dx, int Dz)[] array_0 = new(int, int)[4]
+	internal static readonly (int Dx, int Dz)[] array_0 = new(int, int)[4]
 	{
 		(1, 0),
 		(-1, 0),
@@ -415,14 +415,14 @@ internal static class Class340
 		return array[P_0];
 	}
 
-	private static IEnumerable<(int X, int Z, double Share)> smethod_1700(double P_0, double P_1, double P_2)
+	internal static IEnumerable<(int X, int Z, double Share)> smethod_1700(double P_0, double P_1, double P_2)
 	{
 		int num = (int)Math.Floor(P_0 - P_2);
 		int num2 = (int)Math.Floor(P_0 + P_2 - 1E-09);
 		int num3 = (int)Math.Floor(P_1 - P_2);
 		int num4 = (int)Math.Floor(P_1 + P_2 - 1E-09);
 		double num5 = 4.0 * P_2 * P_2;
-		for (int i = num; i <= num2; i++)
+		for (int i = default!; i <= num2; i++)
 		{
 			for (int j = num3; j <= num4; j++)
 			{
@@ -436,7 +436,7 @@ internal static class Class340
 		}
 	}
 
-	private static bool smethod_1701(Class338 P_0, double P_1, double P_2, double P_3, double P_4, double P_5)
+	internal static bool smethod_1701(Class338 P_0, double P_1, double P_2, double P_3, double P_4, double P_5)
 	{
 		int num = (int)Math.Floor(P_2 + 1E-06);
 		int num2 = (int)Math.Floor(P_2 + P_5 - 1E-06);
@@ -444,7 +444,7 @@ internal static class Class340
 		{
 			int item = item3.X;
 			int item2 = item3.Z;
-			for (int i = num; i <= num2; i++)
+			for (int i = default!; i <= num2; i++)
 			{
 				if ((P_0.method_1125(item, i, item2) & Enum48.enum48_3) != Enum48.enum48)
 				{
@@ -455,7 +455,7 @@ internal static class Class340
 		return false;
 	}
 
-	private static Class341 smethod_1702(Class338 P_0, Struct128 P_1, Struct129 P_2, Struct127 P_3, int P_4)
+	internal static Class341 smethod_1702(Class338 P_0, Struct128 P_1, Struct129 P_2, Struct127 P_3, int P_4)
 	{
 		Class341 @class = new Class341
 		{
@@ -674,7 +674,7 @@ internal static class Class340
 		return Class978.smethod_4616(P_0);
 	}
 
-	private static double smethod_1704(Class338 P_0, Struct128 P_1, double P_2)
+	internal static double smethod_1704(Class338 P_0, Struct128 P_1, double P_2)
 	{
 		int num = smethod_1703(P_1.double_0);
 		double num2 = 0.0;
@@ -688,7 +688,7 @@ internal static class Class340
 		return num2;
 	}
 
-	private static Struct128 smethod_1705(Struct127 P_0)
+	internal static Struct128 smethod_1705(Struct127 P_0)
 	{
 		return new Struct128
 		{
@@ -702,7 +702,7 @@ internal static class Class340
 		};
 	}
 
-	private static bool smethod_1706(Class341 P_0, Struct127 P_1, double P_2)
+	internal static bool smethod_1706(Class341 P_0, Struct127 P_1, double P_2)
 	{
 		if (P_0.enum16 == Enum16.enum16_0 && P_1.@int > 0)
 		{
@@ -711,7 +711,7 @@ internal static class Class340
 		return false;
 	}
 
-	private static bool smethod_1707(Class338 P_0, Struct127 P_1, bool P_2, double P_3)
+	internal static bool smethod_1707(Class338 P_0, Struct127 P_1, bool P_2, double P_3)
 	{
 		Struct132 @struct = default(Struct132);
 		@struct.@bool = P_2;
@@ -816,7 +816,7 @@ internal static class Class340
 				return smethod_1710(@struct.class338, P_1, @struct.class341) ?? smethod_1709(@struct.class339);
 			}
 			@struct.class339.enum14 = Enum14.enum14_0;
-			@struct.class339.@bool = flag;
+			@struct.class339.@bool = default!;
 		}
 		else
 		{
@@ -878,13 +878,13 @@ internal static class Class340
 		return @struct.class339;
 	}
 
-	private static Class339 smethod_1709(Class339 P_0)
+	internal static Class339 smethod_1709(Class339 P_0)
 	{
 		P_0.enum13 = Enum13.enum13_0;
 		return P_0;
 	}
 
-	private static Class339? smethod_1710(Class338 P_0, Struct127 P_1, Class341 P_2)
+	internal static Class339? smethod_1710(Class338 P_0, Struct127 P_1, Class341 P_2)
 	{
 		if (P_1.@bool || P_1.double_3 >= 0.0 || !P_1.nullable_1.HasValue || P_1.double_0 >= (double)(P_1.nullable_1.Value + 1) - 0.001)
 		{
@@ -908,7 +908,7 @@ internal static class Class340
 		double num4 = struct2.double_2;
 		double num5 = struct2.double_3;
 		double num6 = struct2.double_4;
-		reference = num;
+		reference = default!;
 		reference2 = num2;
 		reference3 = num3;
 		reference4 = num4;
@@ -1100,12 +1100,12 @@ internal static class Class340
 		return true;
 	}
 
-	private static Struct128 smethod_1714(List<Struct128> P_0, int P_1)
+	internal static Struct128 smethod_1714(List<Struct128> P_0, int P_1)
 	{
 		return P_0[Math.Clamp(P_1, 0, P_0.Count - 1)];
 	}
 
-	private static bool smethod_1715(Class338 P_0, Struct127 P_1, List<Struct128> P_2, Struct125 P_3, Struct125 P_4, int P_5, bool P_6, HashSet<Struct125> P_7, out Struct126 P_8, bool P_9 = false)
+	internal static bool smethod_1715(Class338 P_0, Struct127 P_1, List<Struct128> P_2, Struct125 P_3, Struct125 P_4, int P_5, bool P_6, HashSet<Struct125> P_7, out Struct126 P_8, bool P_9 = false)
 	{
 		P_8 = default(Struct126);
 		int num = smethod_1698(P_4, P_3);
@@ -1159,7 +1159,7 @@ internal static class Class340
 		return true;
 	}
 
-	private static bool smethod_1716(Struct125 P_0, Struct128 P_1, double P_2, double P_3)
+	internal static bool smethod_1716(Struct125 P_0, Struct128 P_1, double P_2, double P_3)
 	{
 		double num = 0.05;
 		bool flag = !P_1.@bool && P_1.double_3 < 0.0;
@@ -1179,7 +1179,7 @@ internal static class Class340
 		return false;
 	}
 
-	private static bool smethod_1717(Class338 P_0, double P_1, double P_2, double P_3, double P_4, double P_5, double P_6, Struct125 P_7, Struct125 P_8)
+	internal static bool smethod_1717(Class338 P_0, double P_1, double P_2, double P_3, double P_4, double P_5, double P_6, Struct125 P_7, Struct125 P_8)
 	{
 		double num = P_4 - P_1;
 		double num2 = P_5 - P_2;
@@ -1206,7 +1206,7 @@ internal static class Class340
 		return true;
 	}
 
-	private static List<Struct126>? smethod_1718(Class338 P_0, Struct127 P_1, List<Struct128> P_2, List<(Struct125 Target, Struct125 Support)> chain, int P_4, bool P_5)
+	internal static List<Struct126>? smethod_1718(Class338 P_0, Struct127 P_1, List<Struct128> P_2, List<(Struct125 Target, Struct125 Support)> chain, int P_4, bool P_5)
 	{
 		int num = ((!P_1.bool_5) ? 1 : 2);
 		List<Struct126> list = new List<Struct126>();
@@ -1242,7 +1242,7 @@ internal static class Class340
 		return list;
 	}
 
-	private static bool smethod_1719(Struct127 P_0, Struct125 P_1)
+	internal static bool smethod_1719(Struct127 P_0, Struct125 P_1)
 	{
 		if (!P_0.bool_5)
 		{
@@ -1257,7 +1257,7 @@ internal static class Class340
 		return true;
 	}
 
-	private static double smethod_1720(double P_0, List<Struct126> P_1)
+	internal static double smethod_1720(double P_0, List<Struct126> P_1)
 	{
 		double num = 0.0;
 		foreach (Struct126 item in P_1)
@@ -1267,7 +1267,7 @@ internal static class Class340
 		return P_0 + 1.5 * (double)(P_1.Count - 1) + 0.01 * num + 0.02 * (double)P_1[0].method_1112();
 	}
 
-	private static int smethod_1721(List<Struct128> P_0, double P_1, out Struct128 P_2)
+	internal static int smethod_1721(List<Struct128> P_0, double P_1, out Struct128 P_2)
 	{
 		P_2 = default(Struct128);
 		for (int i = 1; i < P_0.Count; i++)
@@ -1277,7 +1277,7 @@ internal static class Class340
 				Struct128 @struct = P_0[i - 1];
 				Struct128 struct2 = P_0[i];
 				double num = ((Math.Abs(@struct.double_0 - struct2.double_0) < 1E-09) ? 0.0 : Math.Clamp((@struct.double_0 - P_1) / (@struct.double_0 - struct2.double_0), 0.0, 1.0));
-				P_2 = @struct;
+				P_2 = default!;
 				P_2.@double = @struct.@double + (struct2.@double - @struct.@double) * num;
 				P_2.double_1 = @struct.double_1 + (struct2.double_1 - @struct.double_1) * num;
 				return i;
@@ -1286,7 +1286,7 @@ internal static class Class340
 		return -1;
 	}
 
-	private static List<(int X, int Z, double Share)> smethod_1722(double P_0, double P_1, double P_2, bool P_3)
+	internal static List<(int X, int Z, double Share)> smethod_1722(double P_0, double P_1, double P_2, bool P_3)
 	{
 		List<(int, int, double)> list = new List<(int, int, double)>(smethod_1700(P_0, P_1, P_2));
 		list.Sort(((int X, int Z, double Share) a, (int X, int Z, double Share) b) => b.Share.CompareTo(a.Share));
@@ -1305,7 +1305,7 @@ internal static class Class340
 		return list2;
 	}
 
-	private static Class342? smethod_1723(Class338 P_0, Struct127 P_1, Class341 P_2, bool P_3, bool P_4)
+	internal static Class342? smethod_1723(Class338 P_0, Struct127 P_1, Class341 P_2, bool P_3, bool P_4)
 	{
 		if (!P_1.nullable_1.HasValue)
 		{
@@ -1395,7 +1395,7 @@ internal static class Class340
 		return @class;
 	}
 
-	private static IEnumerable<Struct125> smethod_1724(Class338 P_0, Struct125 P_1)
+	internal static IEnumerable<Struct125> smethod_1724(Class338 P_0, Struct125 P_1)
 	{
 		(int Dx, int Dy, int Dz)[] array = Class340.array;
 		for (int i = 0; i < array.Length; i++)
@@ -1412,7 +1412,7 @@ internal static class Class340
 		}
 	}
 
-	private static Class342? smethod_1725(Class338 P_0, Struct127 P_1, Class341 P_2, bool P_3)
+	internal static Class342? smethod_1725(Class338 P_0, Struct127 P_1, Class341 P_2, bool P_3)
 	{
 		double num = double.NegativeInfinity;
 		double num2 = double.PositiveInfinity;
@@ -1488,7 +1488,7 @@ internal static class Class340
 		return @class;
 	}
 
-	private static IEnumerable<List<(Struct125 Target, Struct125 Support)>> smethod_1726(Class338 P_0, Struct125 P_1)
+	internal static IEnumerable<List<(Struct125 Target, Struct125 Support)>> smethod_1726(Class338 P_0, Struct125 P_1)
 	{
 		foreach (Struct125 item10 in smethod_1724(P_0, P_1))
 		{
@@ -1582,7 +1582,7 @@ internal static class Class340
 		return true;
 	}
 
-	private static bool smethod_1729(double P_0, double P_1, double P_2, double P_3, ref double P_4, ref double P_5)
+	internal static bool smethod_1729(double P_0, double P_1, double P_2, double P_3, ref double P_4, ref double P_5)
 	{
 		if (Math.Abs(P_1) < 1E-12)
 		{
@@ -1597,7 +1597,7 @@ internal static class Class340
 		if (num > num2)
 		{
 			double num3 = num2;
-			num2 = num;
+			num2 = default!;
 			num = num3;
 		}
 		P_4 = Math.Max(P_4, num);
@@ -1613,7 +1613,7 @@ internal static class Class340
 		return new ValueTuple<float, float>(item2: (float)(Math.Atan2(0.0 - num, num2) * (180.0 / Math.PI)), item1: Math.Clamp((float)((0.0 - Math.Atan2(y, Math.Sqrt(num * num + num2 * num2))) * (180.0 / Math.PI)), -89.9f, 89.9f));
 	}
 
-	private static float smethod_1731(double P_0)
+	internal static float smethod_1731(double P_0)
 	{
 		P_0 %= 360.0;
 		if (P_0 >= 180.0)
@@ -1627,7 +1627,7 @@ internal static class Class340
 		return (float)P_0;
 	}
 
-	private static (float Lo, float Hi)? smethod_1732(Func<float, bool> meets)
+	internal static (float Lo, float Hi)? smethod_1732(Func<float, bool> meets)
 	{
 		float? num = null;
 		for (float num2 = -30f; num2 <= 89.9f; num2 += 0.5f)
@@ -1649,7 +1649,7 @@ internal static class Class340
 		return null;
 	}
 
-	private static float smethod_1733((float Lo, float Hi) run, double P_1)
+	internal static float smethod_1733((float Lo, float Hi) run, double P_1)
 	{
 		if (run.Hi - run.Lo <= 4f)
 		{
@@ -1673,7 +1673,7 @@ internal static class Class340
 			Struct130 valueOrDefault = P_0.GetValueOrDefault();
 			if (!valueOrDefault.method_1134())
 			{
-				Class344 class344 = @class;
+				Class344 class344 = default!;
 				float @float = smethod_1731(P_1 + valueOrDefault.method_1130());
 				if (class344.method_1140(class344.valueTuple_3, valueOrDefault.method_1132(), @float, 0.1) && class344.method_1140(class344.valueTuple_3_0, valueOrDefault.method_1132(), @float, 0.1))
 				{
@@ -1705,7 +1705,7 @@ internal static class Class340
 			int[] array2 = array;
 			foreach (int num12 in array2)
 			{
-				Class344 class345 = @class;
+				Class344 class345 = default!;
 				float num13 = smethod_1731((double)(num6 + num12) * 45.0 + num8 * num9);
 				float float2 = smethod_1731(P_1 + num13);
 				(float, float)? tuple3 = ((num10 == 0) ? smethod_1732((float num15) => class345.method_1140(class345.valueTuple_3, num15, float2, 0.1) && class345.method_1140(class345.valueTuple_3_1, num15, float2, 0.1)) : smethod_1732((float num15) => class345.method_1140(class345.valueTuple_3, num15, float2, 0.1)));

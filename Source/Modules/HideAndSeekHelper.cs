@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class HideAndSeekHelper : Class959
+internal sealed class HideAndSeekHelper : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly HideAndSeekHelper class741 = new HideAndSeekHelper();
+	internal static readonly HideAndSeekHelper class741 = new HideAndSeekHelper();
 
 	[SpecialName]
 	[CompilerGenerated]

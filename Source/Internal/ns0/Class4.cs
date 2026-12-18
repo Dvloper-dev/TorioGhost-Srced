@@ -42,7 +42,7 @@ public sealed class Class4 : IComparer<string>
 		return item2.Value.Item2.CompareTo(item4.Value.Item2);
 	}
 
-	private static (Version Main, (string Label, int Number)? Pre) smethod_0(string P_0)
+	internal static (Version Main, (string Label, int Number)? Pre) smethod_0(string P_0)
 	{
 		P_0 = P_0.Trim().TrimStart('v', 'V');
 		int num = P_0.IndexOf('+');

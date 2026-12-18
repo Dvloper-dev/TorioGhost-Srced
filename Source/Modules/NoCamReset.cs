@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class NoCamReset : Class959
+internal sealed class NoCamReset : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly NoCamReset class802 = new NoCamReset();
+	internal static readonly NoCamReset class802 = new NoCamReset();
 
 	[SpecialName]
 	[CompilerGenerated]

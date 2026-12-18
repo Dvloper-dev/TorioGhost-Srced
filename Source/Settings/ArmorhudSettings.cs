@@ -5,22 +5,22 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("armorhud")]
-internal sealed class Class548 : Class1029
+[SettingCategoryAttribute("armorhud")]
+internal sealed class Class548 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class548 class548 = new Class548();
+	internal static readonly Class548 class548 = new Class548();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3660();
+	internal string @string = StringDecryptor.Decode_3660();
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1038("horizontal", "Horizontal", 259)]
+	[SettingEnum("horizontal", "Horizontal", 259)]
 	public bool property_265
 	{
 		[CompilerGenerated]
@@ -31,11 +31,11 @@ internal sealed class Class548 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1041("durability", "Durability", new string[] { "Number", "Percent", "Bar Only" }, 263, Values = new string[] { "number", "percent", "bar" })]
+	[SettingChoice("durability", "Durability", new string[] { "Number", "Percent", "Bar Only" }, 263, Values = new string[] { "number", "percent", "bar" })]
 	public string property_266
 	{
 		[CompilerGenerated]
@@ -46,11 +46,11 @@ internal sealed class Class548 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1038("hands", "Held Item + Offhand", 266)]
+	[SettingEnum("hands", "Held Item + Offhand", 266)]
 	public bool property_267
 	{
 		[CompilerGenerated]
@@ -61,7 +61,7 @@ internal sealed class Class548 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

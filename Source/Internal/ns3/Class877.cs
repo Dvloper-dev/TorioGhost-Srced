@@ -10,7 +10,7 @@ namespace ns3;
 
 internal static class Class877
 {
-	private struct Struct378
+	internal struct Struct378
 	{
 		public ushort @ushort;
 
@@ -22,47 +22,47 @@ internal static class Class877
 	}
 
 	[CompilerGenerated]
-	private static class Class878
+	internal static class Class878
 	{
 		public static ThreadStart threadStart;
 
 		public static HwndSourceHook hwndSourceHook;
 	}
 
-	private const int @int = 255;
+	internal const int @int = 255;
 
-	private const uint @uint = 268435459u;
+	internal const uint @uint = 268435459u;
 
-	private const uint uint_0 = 0u;
+	internal const uint uint_0 = 0u;
 
-	private const uint uint_1 = 256u;
+	internal const uint uint_1 = 256u;
 
-	private const ushort @ushort = 1;
+	internal const ushort @ushort = 1;
 
-	private const int int_0 = 24;
+	internal const int int_0 = 24;
 
-	private const int int_1 = 36;
+	internal const int int_1 = 36;
 
-	private const int int_2 = 40;
+	internal const int int_2 = 40;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static int int_3;
+	internal static int int_3;
 
-	private static long @long;
+	internal static long @long;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static long long_1;
+	internal static long long_1;
 
 	[CompilerGenerated]
-	private static bool @bool;
+	internal static bool @bool;
 
 	[DllImport("user32.dll", EntryPoint = "RegisterRawInputDevices", SetLastError = true)]
-	private static extern bool smethod_4092(Struct378[] P_0, uint P_1, uint P_2);
+	internal static extern bool smethod_4092(Struct378[] P_0, uint P_1, uint P_2);
 
 	[DllImport("user32.dll", EntryPoint = "GetRawInputData")]
-	private unsafe static extern uint smethod_4093(nint P_0, uint P_1, byte* P_2, ref uint P_3, uint P_4);
+	internal unsafe static extern uint smethod_4093(nint P_0, uint P_1, byte* P_2, ref uint P_3, uint P_4);
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -73,7 +73,7 @@ internal static class Class877
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_4095(bool P_0)
+	internal static void smethod_4095(bool P_0)
 	{
 		@bool = P_0;
 	}
@@ -106,7 +106,7 @@ internal static class Class877
 		}
 	}
 
-	private static void smethod_4099()
+	internal static void smethod_4099()
 	{
 		try
 		{
@@ -139,7 +139,7 @@ internal static class Class877
 		}
 	}
 
-	private unsafe static nint smethod_4100(nint P_0, int P_1, nint P_2, nint P_3, ref bool P_4)
+	internal unsafe static nint smethod_4100(nint P_0, int P_1, nint P_2, nint P_3, ref bool P_4)
 	{
 		if (P_1 != 255)
 		{

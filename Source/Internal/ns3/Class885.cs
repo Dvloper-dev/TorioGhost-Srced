@@ -17,11 +17,11 @@ using ns4;
 
 namespace ns3;
 
-internal static class Class885
+internal static class VectorHelper
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class886
+	internal sealed class Class886
 	{
 		public static readonly Class886 class886 = new Class886();
 
@@ -79,23 +79,23 @@ internal static class Class885
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct380
+	internal struct Struct380
 	{
 		public string @string;
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct381
+	internal struct Struct381
 	{
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct382
+	internal struct Struct382
 	{
 		public HashSet<DependencyObject> hashSet_1;
 
@@ -118,26 +118,26 @@ internal static class Class885
 		(StringDecryptor.Decode_3006(), StringDecryptor.Decode_3024())
 	};
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static string @string = StringDecryptor.Decode_3000();
+	internal static string @string = StringDecryptor.Decode_3000();
 
-	private static Dictionary<string, string> dictionary_2 = new Dictionary<string, string>(StringComparer.Ordinal);
+	internal static Dictionary<string, string> dictionary_2 = new Dictionary<string, string>(StringComparer.Ordinal);
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
 	[CompilerGenerated]
-	private static Action? action;
+	internal static Action? action;
 
-	private static Dictionary<string, string> dictionary_2_0 = new Dictionary<string, string>(StringComparer.Ordinal);
+	internal static Dictionary<string, string> dictionary_2_0 = new Dictionary<string, string>(StringComparer.Ordinal);
 
-	private static readonly ConditionalWeakTable<TextBlock, string> conditionalWeakTable_2 = new ConditionalWeakTable<TextBlock, string>();
+	internal static readonly ConditionalWeakTable<TextBlock, string> conditionalWeakTable_2 = new ConditionalWeakTable<TextBlock, string>();
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static HashSet<string>? hashSet_1;
+	internal static HashSet<string>? hashSet_1;
 
-	private static readonly ConditionalWeakTable<TextBlock, object> conditionalWeakTable_2_0 = new ConditionalWeakTable<TextBlock, object>();
+	internal static readonly ConditionalWeakTable<TextBlock, object> conditionalWeakTable_2_0 = new ConditionalWeakTable<TextBlock, object>();
 
 	[SpecialName]
 	public static string smethod_4142()
@@ -149,7 +149,7 @@ internal static class Class885
 		}
 	}
 
-	private static void smethod_4143()
+	internal static void smethod_4143()
 	{
 		if (@bool)
 		{
@@ -174,13 +174,13 @@ internal static class Class885
 	[CompilerGenerated]
 	public static void smethod_4144(Action? P_0)
 	{
-		Action action = Class885.action;
+		Action action = VectorHelper.action;
 		Action action2;
 		do
 		{
 			action2 = action;
 			Action value = (Action)Delegate.Combine(action2, P_0);
-			action = Interlocked.CompareExchange(ref Class885.action, value, action2);
+			action = Interlocked.CompareExchange(ref VectorHelper.action, value, action2);
 		}
 		while ((object)action != action2);
 	}
@@ -189,13 +189,13 @@ internal static class Class885
 	[CompilerGenerated]
 	public static void smethod_4145(Action? P_0)
 	{
-		Action action = Class885.action;
+		Action action = VectorHelper.action;
 		Action action2;
 		do
 		{
 			action2 = action;
 			Action value = (Action)Delegate.Remove(action2, P_0);
-			action = Interlocked.CompareExchange(ref Class885.action, value, action2);
+			action = Interlocked.CompareExchange(ref VectorHelper.action, value, action2);
 		}
 		while ((object)action != action2);
 	}
@@ -236,7 +236,7 @@ internal static class Class885
 		}
 	}
 
-	private static bool smethod_4149(string P_0, out string P_1, out string P_2)
+	internal static bool smethod_4149(string P_0, out string P_1, out string P_2)
 	{
 		P_1 = P_0;
 		P_2 = StringDecryptor.Decode_0();
@@ -264,7 +264,7 @@ internal static class Class885
 		return P_1.Length > 0;
 	}
 
-	private static bool smethod_4150(string P_0)
+	internal static bool smethod_4150(string P_0)
 	{
 		lock (@object)
 		{
@@ -276,7 +276,7 @@ internal static class Class885
 
 	public static string smethod_4151(string P_0)
 	{
-		(string, string)[] array = Class885.array;
+		(string, string)[] array = VectorHelper.array;
 		for (int i = 0; i < array.Length; i++)
 		{
 			var (text, result) = array[i];
@@ -288,7 +288,7 @@ internal static class Class885
 		return P_0;
 	}
 
-	private static void smethod_4152(string P_0, bool P_1)
+	internal static void smethod_4152(string P_0, bool P_1)
 	{
 		Dictionary<string, string> dictionary = ((P_0 == StringDecryptor.Decode_3000()) ? new Dictionary<string, string>(StringComparer.Ordinal) : smethod_4166(P_0));
 		lock (@object)
@@ -346,7 +346,7 @@ internal static class Class885
 		});
 	}
 
-	private static void smethod_4155(TextBlock P_0)
+	internal static void smethod_4155(TextBlock P_0)
 	{
 		if (conditionalWeakTable_2_0.TryGetValue(P_0, out object _))
 		{
@@ -364,7 +364,7 @@ internal static class Class885
 		}
 	}
 
-	private static bool smethod_4156(string P_0)
+	internal static bool smethod_4156(string P_0)
 	{
 		lock (@object)
 		{
@@ -373,12 +373,12 @@ internal static class Class885
 	}
 
 	[SpecialName]
-	private static HashSet<string> smethod_4157()
+	internal static HashSet<string> smethod_4157()
 	{
 		return hashSet_1 ?? (hashSet_1 = smethod_4158());
 	}
 
-	private static HashSet<string> smethod_4158()
+	internal static HashSet<string> smethod_4158()
 	{
 		HashSet<string> hashSet = new HashSet<string>(StringComparer.Ordinal);
 		try
@@ -395,7 +395,7 @@ internal static class Class885
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3001(), 192, StringDecryptor.Decode_3002());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3001(), 192, StringDecryptor.Decode_3002());
 		}
 		return hashSet;
 	}
@@ -416,7 +416,7 @@ internal static class Class885
 	{
 		Struct381 @struct = default(Struct381);
 		@struct.@string = P_2;
-		@struct.string_0 = P_1;
+		@struct.CardId = P_1;
 		smethod_4168(P_0, ref @struct);
 	}
 
@@ -446,9 +446,9 @@ internal static class Class885
 		smethod_4169(P_0, ref @struct);
 	}
 
-	private static string smethod_4164(string P_0)
+	internal static string smethod_4164(string P_0)
 	{
-		(string, string)[] array = Class885.array;
+		(string, string)[] array = VectorHelper.array;
 		for (int i = 0; i < array.Length; i++)
 		{
 			string item = array[i].Item1;
@@ -460,7 +460,7 @@ internal static class Class885
 		return StringDecryptor.Decode_3000();
 	}
 
-	private static string smethod_4165()
+	internal static string smethod_4165()
 	{
 		try
 		{
@@ -469,12 +469,12 @@ internal static class Class885
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3001(), 295, StringDecryptor.Decode_3007());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3001(), 295, StringDecryptor.Decode_3007());
 			return StringDecryptor.Decode_3000();
 		}
 	}
 
-	private static Dictionary<string, string> smethod_4166(string P_0)
+	internal static Dictionary<string, string> smethod_4166(string P_0)
 	{
 		Dictionary<string, string> dictionary = new Dictionary<string, string>(StringComparer.Ordinal);
 		try
@@ -525,7 +525,7 @@ internal static class Class885
 	{
 		if (P_0 is TextBlock textBlock && textBlock.Text == P_1.@string)
 		{
-			smethod_4153(textBlock, P_1.string_0);
+			smethod_4153(textBlock, P_1.CardId);
 		}
 		foreach (object child in LogicalTreeHelper.GetChildren(P_0))
 		{

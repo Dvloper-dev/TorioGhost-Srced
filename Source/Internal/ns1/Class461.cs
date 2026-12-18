@@ -12,7 +12,7 @@ namespace ns1;
 internal static class Class461
 {
 	[CompilerGenerated]
-	private static class Class462
+	internal static class Class462
 	{
 		public static Action action;
 
@@ -21,23 +21,23 @@ internal static class Class461
 		public static Action action_1;
 	}
 
-	private static string @string;
+	internal static string @string;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static bool bool_5;
+	internal static bool bool_5;
 
-	private static bool bool_6;
+	internal static bool bool_6;
 
 	[SpecialName]
 	public static bool smethod_2167()
@@ -55,16 +55,16 @@ internal static class Class461
 		smethod_2168();
 	}
 
-	private static void smethod_2168()
+	internal static void smethod_2168()
 	{
 		if (!bool_6)
 		{
-			Class905.sproperty_14.method_2285(smethod_2169);
+			DisposableResource.sproperty_14.method_2285(smethod_2169);
 			bool_6 = true;
 		}
 	}
 
-	private static void smethod_2169()
+	internal static void smethod_2169()
 	{
 		if (bool_0 || bool_1 || bool_2)
 		{
@@ -73,7 +73,7 @@ internal static class Class461
 			bool_2 = false;
 			Class89.smethod_107().method_287(false);
 			Class89.smethod_107().method_282(false);
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
 		}
 	}
 
@@ -114,24 +114,24 @@ internal static class Class461
 		if (@bool)
 		{
 			Class89.smethod_107().method_278();
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1227(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1227(), true);
 			if (bool_4)
 			{
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_1 ? StringDecryptor.Decode_1228() : StringDecryptor.Decode_0());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_1 ? StringDecryptor.Decode_1228() : StringDecryptor.Decode_0());
 			}
 			else if (bool_3)
 			{
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_0 ? StringDecryptor.Decode_1229() : StringDecryptor.Decode_0());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_0 ? StringDecryptor.Decode_1229() : StringDecryptor.Decode_0());
 			}
 			else if (bool_5)
 			{
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_2 ? StringDecryptor.Decode_1230() : StringDecryptor.Decode_0());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_2 ? StringDecryptor.Decode_1230() : StringDecryptor.Decode_0());
 			}
 		}
 		else
 		{
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1227(), false);
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1227(), false);
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
 		}
 		if (bool_3 || bool_4 || bool_5)
 		{
@@ -148,12 +148,12 @@ internal static class Class461
 		smethod_2174();
 	}
 
-	private static void smethod_2174()
+	internal static void smethod_2174()
 	{
 		bool_3 = false;
 		bool_4 = false;
 		bool_5 = false;
-		Class848.smethod_3993(StringDecryptor.Decode_1231());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_1231());
 		if (bool_0)
 		{
 			bool_0 = false;
@@ -166,26 +166,26 @@ internal static class Class461
 			Class89.smethod_107().method_282(false);
 		}
 		Class89.smethod_107().method_284(false);
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1227(), false);
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1227(), false);
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
 	}
 
-	private static void smethod_2175()
+	internal static void smethod_2175()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_1231());
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_1231(), @string, smethod_2176, null, bool_3 ? new Action(smethod_2177) : null));
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_1231());
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_1231(), @string, smethod_2176, null, bool_3 ? new Action(smethod_2177) : null));
 	}
 
-	private static void smethod_2176()
+	internal static void smethod_2176()
 	{
-		if (!Class896.sproperty_11.method_2210() && Class900.sproperty_12.method_2244())
+		if (!ThreadWorker.sproperty_11.method_2210() && WindowManager.sproperty_12.method_2244())
 		{
 			if (bool_3)
 			{
 				bool_0 = true;
 				Class946.smethod_4531(true);
 				Class89.smethod_107().method_287(true);
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_1229());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_1229());
 				NotificationManager.ShowNotification(StringDecryptor.Decode_1232());
 			}
 			else if (bool_4)
@@ -194,7 +194,7 @@ internal static class Class461
 				Class946.smethod_4531(bool_1);
 				Class89.smethod_107().method_287(false);
 				Class89.smethod_107().method_282(bool_1);
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_1 ? StringDecryptor.Decode_1228() : StringDecryptor.Decode_0());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_1 ? StringDecryptor.Decode_1228() : StringDecryptor.Decode_0());
 				NotificationManager.ShowNotification(bool_1 ? StringDecryptor.Decode_1234() : StringDecryptor.Decode_1233(), 2.0);
 			}
 			else if (bool_5)
@@ -203,20 +203,20 @@ internal static class Class461
 				Class946.smethod_4531(bool_2);
 				Class89.smethod_107().method_287(false);
 				Class89.smethod_107().method_282(bool_2);
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_2 ? StringDecryptor.Decode_1230() : StringDecryptor.Decode_0());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), bool_2 ? StringDecryptor.Decode_1230() : StringDecryptor.Decode_0());
 				NotificationManager.ShowNotification(bool_2 ? StringDecryptor.Decode_1236() : StringDecryptor.Decode_1235(), 2.0);
 			}
 		}
 	}
 
-	private static void smethod_2177()
+	internal static void smethod_2177()
 	{
 		if (bool_3 && bool_0)
 		{
 			bool_0 = false;
 			Class946.smethod_4531(false);
 			Class89.smethod_107().method_287(false);
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
 			NotificationManager.ShowNotification(StringDecryptor.Decode_1237());
 		}
 	}
@@ -228,23 +228,23 @@ internal static class Class461
 			bool_0 = false;
 			Class946.smethod_4531(false);
 			Class89.smethod_107().method_287(false);
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
 			NotificationManager.ShowNotification(StringDecryptor.Decode_1238());
 		}
 	}
 
 	internal static void smethod_2179()
 	{
-		if (Class975.smethod_4605() == null)
+		if (NotificationState.smethod_4605() == null)
 		{
 			return;
 		}
 		try
 		{
 			Class463 @class = Class463.smethod_2180();
-			bool flag = Class975.smethod_4609(StringDecryptor.Decode_96());
+			bool flag = NotificationState.smethod_4609(StringDecryptor.Decode_96());
 			int property_ = @class.property_200;
-			Class988.smethod_4625().method_2472(StringDecryptor.Decode_1227(), flag && property_ != 1);
+			ConcurrentQueue.smethod_4625().method_2472(StringDecryptor.Decode_1227(), flag && property_ != 1);
 			bool num = flag && property_ == 0;
 			bool flag2 = flag && property_ == 1;
 			bool flag3 = flag && property_ == 2;
@@ -259,7 +259,7 @@ internal static class Class461
 			class2.method_260(@class.property_208);
 			Class89.smethod_107().method_281(class2);
 			smethod_2171(num, flag2, flag3);
-			smethod_2170(Class975.smethod_4610(StringDecryptor.Decode_1239()));
+			smethod_2170(NotificationState.smethod_4610(StringDecryptor.Decode_1239()));
 			Class537.smethod_2395(@class.property_206);
 			Class537.smethod_2397(flag && @class.property_205);
 			if (flag)

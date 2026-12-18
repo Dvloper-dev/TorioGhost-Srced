@@ -7,10 +7,10 @@ using ns4;
 
 namespace ns20;
 
-internal sealed class NoUseDelay : Class959
+internal sealed class NoUseDelay : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly NoUseDelay class477 = new NoUseDelay();
+	internal static readonly NoUseDelay class477 = new NoUseDelay();
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -19,14 +19,14 @@ internal sealed class NoUseDelay : Class959
 		return class477;
 	}
 
-	private NoUseDelay()
+	internal NoUseDelay()
 		: base(StringDecryptor.Decode_2294())
 	{
 	}
 
 	protected override void method_939()
 	{
-		if (!Class103.smethod_773(true))
+		if (!ClientCore.smethod_773(true))
 		{
 			NotificationManager.ShowNotification(StringDecryptor.Decode_3910());
 		}
@@ -34,17 +34,17 @@ internal sealed class NoUseDelay : Class959
 
 	protected override void method_940()
 	{
-		Class103.smethod_773(false);
+		ClientCore.smethod_773(false);
 	}
 
 	internal static void smethod_2219()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
-			bool flag = Class975.smethod_4609(StringDecryptor.Decode_2293());
+			bool flag = NotificationState.smethod_4609(StringDecryptor.Decode_2293());
 			if (flag && smethod_2218().method_2364())
 			{
-				Class103.smethod_773(true);
+				ClientCore.smethod_773(true);
 			}
 			else
 			{

@@ -6,7 +6,7 @@ namespace ns2;
 
 internal static class Class588
 {
-	private static readonly Dictionary<string, bool> dictionary_2 = new Dictionary<string, bool>
+	internal static readonly Dictionary<string, bool> dictionary_2 = new Dictionary<string, bool>
 	{
 		[StringDecryptor.Decode_1410()] = true,
 		[StringDecryptor.Decode_1406()] = false,
@@ -15,7 +15,7 @@ internal static class Class588
 		[StringDecryptor.Decode_1408()] = true
 	};
 
-	private static readonly ConcurrentDictionary<string, bool> concurrentDictionary_2 = new ConcurrentDictionary<string, bool>();
+	internal static readonly ConcurrentDictionary<string, bool> concurrentDictionary_2 = new ConcurrentDictionary<string, bool>();
 
 	public static bool smethod_2689(string P_0)
 	{

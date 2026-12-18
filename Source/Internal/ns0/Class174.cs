@@ -7,10 +7,10 @@ namespace ns0;
 public class Class174
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly nint nint;
+	internal nint nint;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -36,7 +36,6 @@ public class Class174
 	public Class174(string P_0, nint P_1)
 	{
 		Class1084.smethod_4846(2095499650L);
-		base._002Ector();
 		@string = P_0;
 		nint = P_1;
 	}

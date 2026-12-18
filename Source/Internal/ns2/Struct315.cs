@@ -55,11 +55,11 @@ internal struct Struct315
 	public double double_8;
 
 	[SpecialName]
-	public readonly double method_1782()
+	public double method_1782()
 	{
 		if (!(double_8 > 0.0))
 		{
-			return Class103.smethod_492();
+			return ClientCore.smethod_492();
 		}
 		return double_8;
 	}

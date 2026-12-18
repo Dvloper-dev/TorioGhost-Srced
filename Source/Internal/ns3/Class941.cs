@@ -8,7 +8,7 @@ namespace ns3;
 
 internal static class Class941
 {
-	private struct Struct417
+	internal struct Struct417
 	{
 		public uint @uint;
 
@@ -17,32 +17,32 @@ internal static class Class941
 		public uint uint_1;
 	}
 
-	private const uint @uint = 2u;
+	internal const uint @uint = 2u;
 
-	private const uint uint_0 = 2031619u;
+	internal const uint uint_0 = 2031619u;
 
 	[ThreadStatic]
-	private static nint nint;
+	internal static nint nint;
 
-	private const double @double = 0.001;
+	internal const double @double = 0.001;
 
-	private const double double_0 = 0.05;
+	internal const double double_0 = 0.05;
 
-	private const int @int = 4;
+	internal const int @int = 4;
 
-	private const uint uint_1 = 4u;
+	internal const uint uint_1 = 4u;
 
 	[DllImport("kernel32.dll", EntryPoint = "CreateWaitableTimerExW", SetLastError = true)]
-	private static extern nint smethod_4499(nint P_0, nint P_1, uint P_2, uint P_3);
+	internal static extern nint smethod_4499(nint P_0, nint P_1, uint P_2, uint P_3);
 
 	[DllImport("kernel32.dll", EntryPoint = "SetWaitableTimer", SetLastError = true)]
-	private static extern bool smethod_4500(nint P_0, ref long P_1, int P_2, nint P_3, nint P_4, bool P_5);
+	internal static extern bool smethod_4500(nint P_0, ref long P_1, int P_2, nint P_3, nint P_4, bool P_5);
 
 	[DllImport("kernel32.dll", EntryPoint = "WaitForSingleObject")]
-	private static extern uint smethod_4501(nint P_0, uint P_1);
+	internal static extern uint smethod_4501(nint P_0, uint P_1);
 
 	[DllImport("kernel32.dll", EntryPoint = "CloseHandle")]
-	private static extern bool smethod_4502(nint P_0);
+	internal static extern bool smethod_4502(nint P_0);
 
 	public static double smethod_4503()
 	{
@@ -89,13 +89,13 @@ internal static class Class941
 	}
 
 	[DllImport("kernel32.dll", EntryPoint = "SetProcessInformation", SetLastError = true)]
-	private static extern bool smethod_4506(nint P_0, int P_1, ref Struct417 P_2, int P_3);
+	internal static extern bool smethod_4506(nint P_0, int P_1, ref Struct417 P_2, int P_3);
 
 	public static void smethod_4507()
 	{
 		try
 		{
-			Class937.smethod_4392(1u);
+			ProcessManager.smethod_4392(1u);
 			Struct417 @struct = new Struct417
 			{
 				@uint = 1u,
@@ -106,7 +106,7 @@ internal static class Class941
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3113(), 79, StringDecryptor.Decode_3114());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3113(), 79, StringDecryptor.Decode_3114());
 		}
 	}
 

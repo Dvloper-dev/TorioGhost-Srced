@@ -8,9 +8,9 @@ using ns5;
 
 namespace ns4;
 
-public static class Class952
+public static class CryptoHelper
 {
-	private static readonly byte[][] array;
+	internal static readonly byte[][] array;
 
 	public static void smethod_4535(List<byte> P_0, int P_1 = 3)
 	{
@@ -151,7 +151,7 @@ public static class Class952
 		P_0.AddRange(new byte[2] { 255, 224 });
 	}
 
-	static Class952()
+	static CryptoHelper()
 	{
 		Class1058.smethod_4787(730413144L);
 		array = new byte[8][]
@@ -167,7 +167,7 @@ public static class Class952
 		};
 	}
 
-	private static string smethod_4547(byte[] P_0, byte P_1)
+	internal static string smethod_4547(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

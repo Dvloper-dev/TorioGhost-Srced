@@ -15,7 +15,7 @@ namespace ns4;
 internal sealed class Class1024
 {
 	[CompilerGenerated]
-	private static class Class1025
+	internal static class Class1025
 	{
 		public static Class868.Delegate2 delegate2;
 
@@ -24,7 +24,7 @@ internal sealed class Class1024
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class1026
+	internal sealed class Class1026
 	{
 		public static readonly Class1026 class1026 = new Class1026();
 
@@ -73,7 +73,7 @@ internal sealed class Class1024
 	}
 
 	[CompilerGenerated]
-	private sealed class Class1027
+	internal sealed class Class1027
 	{
 		public uint @uint;
 
@@ -85,27 +85,27 @@ internal sealed class Class1024
 		}
 	}
 
-	private static readonly Lazy<Class1024> lazy_1;
+	internal static readonly Lazy<Class1024> lazy_1;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static Class937.Struct393[] array;
+	internal static ProcessManager.Struct393[] array;
 
-	private static HashSet<uint> hashSet_1;
+	internal static HashSet<uint> hashSet_1;
 
-	private static HashSet<uint> hashSet_1_0;
+	internal static HashSet<uint> hashSet_1_0;
 
-	private static volatile bool bool_0;
+	internal static volatile bool bool_0;
 
-	private static volatile bool bool_1;
+	internal static volatile bool bool_1;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static IDisposable? iDisposable_0;
+	internal static IDisposable? iDisposable_0;
 
-	private static readonly object @object;
+	internal static readonly object @object;
 
-	private static volatile bool bool_2;
+	internal static volatile bool bool_2;
 
 	[SpecialName]
 	public static Class1024 smethod_4753()
@@ -123,7 +123,7 @@ internal sealed class Class1024
 	{
 		lazy_1 = new Lazy<Class1024>(() => new Class1024());
 		@bool = false;
-		array = Array.Empty<Class937.Struct393>();
+		array = Array.Empty<ProcessManager.Struct393>();
 		hashSet_1 = new HashSet<uint>();
 		hashSet_1_0 = new HashSet<uint>();
 		bool_0 = true;
@@ -139,7 +139,7 @@ internal sealed class Class1024
 		});
 	}
 
-	private Class1024()
+	internal Class1024()
 	{
 	}
 
@@ -153,7 +153,7 @@ internal sealed class Class1024
 		hashSet_1 = Class887.smethod_4181();
 		hashSet_1_0 = Class887.smethod_4183();
 		string hotkey = GuiOverlayManager.Instance.Hotkey;
-		bool_1 = !string.IsNullOrWhiteSpace(hotkey) && Class848.smethod_4000(hotkey);
+		bool_1 = !string.IsNullOrWhiteSpace(hotkey) && UtilityHelper.smethod_4000(hotkey);
 		if (!bool_1)
 		{
 			GuiOverlayManager.Instance.NotifyHotkeyReleased();
@@ -188,12 +188,12 @@ internal sealed class Class1024
 		if (num)
 		{
 			bool_2 = true;
-			array = Array.Empty<Class937.Struct393>();
-			Class848.smethod_3988();
-			Class103.smethod_1001(true);
+			array = Array.Empty<ProcessManager.Struct393>();
+			UtilityHelper.smethod_3988();
+			ClientCore.smethod_1001(true);
 			if (bool_0)
 			{
-				Class848.smethod_4004();
+				UtilityHelper.smethod_4004();
 			}
 		}
 		else
@@ -202,7 +202,7 @@ internal sealed class Class1024
 		}
 	}
 
-	private static void smethod_4756()
+	internal static void smethod_4756()
 	{
 		if (!bool_2)
 		{
@@ -219,13 +219,13 @@ internal sealed class Class1024
 		});
 	}
 
-	private void method_2545()
+	internal void method_2545()
 	{
 		@bool = false;
 		bool_1 = false;
-		array = Array.Empty<Class937.Struct393>();
-		Class848.smethod_3988();
-		Class103.smethod_1001(true);
+		array = Array.Empty<ProcessManager.Struct393>();
+		UtilityHelper.smethod_3988();
+		ClientCore.smethod_1001(true);
 		lock (@object)
 		{
 			iDisposable?.Dispose();
@@ -234,7 +234,7 @@ internal sealed class Class1024
 		}
 		if (bool_0)
 		{
-			Class848.smethod_4004();
+			UtilityHelper.smethod_4004();
 		}
 	}
 
@@ -255,15 +255,15 @@ internal sealed class Class1024
 		bool_0 = P_0;
 		if (P_0 && @bool && GuiOverlayManager.Instance.OverlayShown)
 		{
-			Class848.smethod_4004();
+			UtilityHelper.smethod_4004();
 		}
 	}
 
-	public void method_2549(List<Class937.Struct393>? P_0)
+	public void method_2549(List<ProcessManager.Struct393>? P_0)
 	{
 		if (P_0 == null || P_0.Count == 0)
 		{
-			array = Array.Empty<Class937.Struct393>();
+			array = Array.Empty<ProcessManager.Struct393>();
 		}
 		else
 		{
@@ -273,12 +273,12 @@ internal sealed class Class1024
 
 	public void method_2550()
 	{
-		array = Array.Empty<Class937.Struct393>();
+		array = Array.Empty<ProcessManager.Struct393>();
 	}
 
-	public static bool smethod_4757(Class937.Struct392 P_0)
+	public static bool smethod_4757(ProcessManager.Struct392 P_0)
 	{
-		Class937.Struct393[] array = Class1024.array;
+		ProcessManager.Struct393[] array = Class1024.array;
 		if (array == null || array.Length == 0)
 		{
 			return false;
@@ -293,14 +293,14 @@ internal sealed class Class1024
 		return false;
 	}
 
-	private static bool smethod_4758(uint P_0)
+	internal static bool smethod_4758(uint P_0)
 	{
 		string hotkey = GuiOverlayManager.Instance.Hotkey;
 		if (string.IsNullOrWhiteSpace(hotkey) || hotkey.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
 			return false;
 		}
-		short num = Class848.smethod_4012(hotkey);
+		short num = UtilityHelper.smethod_4012(hotkey);
 		switch (num)
 		{
 		case 0:
@@ -328,12 +328,12 @@ internal sealed class Class1024
 		}
 	}
 
-	private static bool smethod_4759(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_4759(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0 && bool_2 && !@bool)
 		{
 			uint num = (uint)P_1;
-			Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+			ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 			if (@struct.nint != 2882343476u && smethod_4758(@struct.@uint))
 			{
 				switch (num)
@@ -351,7 +351,7 @@ internal sealed class Class1024
 		}
 		if (P_0 >= 0 && @bool)
 		{
-			if (!GuiOverlayManager.Instance.OverlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown || !Class900.sproperty_12.method_2244())
+			if (!GuiOverlayManager.Instance.OverlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown || !WindowManager.sproperty_12.method_2244())
 			{
 				if (@bool && (!GuiOverlayManager.Instance.OverlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown))
 				{
@@ -364,7 +364,7 @@ internal sealed class Class1024
 			bool flag2 = num2 == 257 || num2 == 261;
 			if (flag || flag2)
 			{
-				Class937.Struct394 struct2 = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+				ProcessManager.Struct394 struct2 = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 				uint @uint = struct2.@uint;
 				if (@uint == 122)
 				{
@@ -408,18 +408,18 @@ internal sealed class Class1024
 					}
 					if (hashSet_1.Contains(@uint))
 					{
-						Class848.smethod_3986(@uint);
+						UtilityHelper.smethod_3986(@uint);
 						return true;
 					}
 					if (bool_0 && hashSet_1_0.Contains(@uint))
 					{
-						Class848.smethod_3986(@uint);
+						UtilityHelper.smethod_3986(@uint);
 						return true;
 					}
 				}
 				else if (flag2)
 				{
-					Class848.smethod_3987(@uint);
+					UtilityHelper.smethod_3987(@uint);
 					if (smethod_4758(@uint))
 					{
 						bool_1 = false;
@@ -431,13 +431,13 @@ internal sealed class Class1024
 		return false;
 	}
 
-	private static bool smethod_4760(nint P_0, Class937.Struct392 P_1)
+	internal static bool smethod_4760(nint P_0, ProcessManager.Struct392 P_1)
 	{
 		if (P_0 == IntPtr.Zero)
 		{
 			return false;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (tuple.HasValue)
 		{
 			(int, int, int, int) value = tuple.Value;
@@ -450,7 +450,7 @@ internal sealed class Class1024
 				try
 				{
 					nint num = (nint)(uint)((ushort)P_1.@int | ((ushort)P_1.int_0 << 16));
-					if (Class937.smethod_4308(P_0, 132u, IntPtr.Zero, num, 2u, 20u, out var num2) != IntPtr.Zero && num2 != 0 && num2 != 1)
+					if (ProcessManager.smethod_4308(P_0, 132u, IntPtr.Zero, num, 2u, 20u, out var num2) != IntPtr.Zero && num2 != 0 && num2 != 1)
 					{
 						return true;
 					}
@@ -463,7 +463,7 @@ internal sealed class Class1024
 		try
 		{
 			nint num3 = (nint)(uint)((ushort)P_1.@int | ((ushort)P_1.int_0 << 16));
-			if (Class937.smethod_4308(P_0, 132u, IntPtr.Zero, num3, 2u, 20u, out var num4) != IntPtr.Zero && num4 != 0 && num4 != 1)
+			if (ProcessManager.smethod_4308(P_0, 132u, IntPtr.Zero, num3, 2u, 20u, out var num4) != IntPtr.Zero && num4 != 0 && num4 != 1)
 			{
 				return true;
 			}
@@ -474,11 +474,11 @@ internal sealed class Class1024
 		return false;
 	}
 
-	private static bool smethod_4761(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_4761(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0 && @bool)
 		{
-			if (!GuiOverlayManager.Instance.OverlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown || !Class900.sproperty_12.method_2244())
+			if (!GuiOverlayManager.Instance.OverlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown || !WindowManager.sproperty_12.method_2244())
 			{
 				if (@bool && (!GuiOverlayManager.Instance.OverlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown))
 				{
@@ -505,12 +505,12 @@ internal sealed class Class1024
 				{
 					return false;
 				}
-				Class937.Struct395 @struct = Marshal.PtrToStructure<Class937.Struct395>(P_2);
+				ProcessManager.Struct395 @struct = Marshal.PtrToStructure<ProcessManager.Struct395>(P_2);
 				bool flag = smethod_4757(@struct.struct392);
-				nint num2 = Class937.smethod_4299(@struct.struct392);
+				nint num2 = ProcessManager.smethod_4299(@struct.struct392);
 				if (num2 != IntPtr.Zero)
 				{
-					Class937.smethod_4300(num2, out var num3);
+					ProcessManager.smethod_4300(num2, out var num3);
 					if (num3 == (uint)Environment.ProcessId)
 					{
 						if (!GuiOverlayManager.Instance.IsOverlayBackgroundHwnd(num2))
@@ -520,10 +520,10 @@ internal sealed class Class1024
 					}
 					else
 					{
-						nint num4 = Class900.sproperty_12.method_2250();
+						nint num4 = WindowManager.sproperty_12.method_2250();
 						if (num4 != IntPtr.Zero)
 						{
-							Class937.smethod_4300(num4, out var num5);
+							ProcessManager.smethod_4300(num4, out var num5);
 							if (num3 != num5)
 							{
 								return false;
@@ -535,7 +535,7 @@ internal sealed class Class1024
 				{
 					return false;
 				}
-				nint num6 = Class900.sproperty_12.method_2250();
+				nint num6 = WindowManager.sproperty_12.method_2250();
 				if (num6 != IntPtr.Zero && smethod_4760(num6, @struct.struct392))
 				{
 					return false;

@@ -26,7 +26,7 @@ internal static class Class85
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class86
+	internal sealed class Class86
 	{
 		public static readonly Class86 class86 = new Class86();
 
@@ -44,29 +44,29 @@ internal static class Class85
 
 	public const char char_2 = '\ue171';
 
-	private const string @string = "hive_ui";
+	internal const string @string = "hive_ui";
 
-	private static readonly object @object;
+	internal static readonly object @object;
 
-	private static readonly Dictionary<long, string> dictionary_2;
+	internal static readonly Dictionary<long, string> dictionary_2;
 
-	private static Enum3 enum3;
+	internal static Enum3 enum3;
 
-	private static Enum2 enum2;
+	internal static Enum2 enum2;
 
-	private static Enum2 enum2_0;
-
-	[CompilerGenerated]
-	private static Action? action;
+	internal static Enum2 enum2_0;
 
 	[CompilerGenerated]
-	private static Action<Enum2>? action_1;
+	internal static Action? action;
 
 	[CompilerGenerated]
-	private static Action<Enum2>? action_1_0;
+	internal static Action<Enum2>? action_1;
 
 	[CompilerGenerated]
-	private static Action? action_0;
+	internal static Action<Enum2>? action_1_0;
+
+	[CompilerGenerated]
+	internal static Action? action_0;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -210,7 +210,7 @@ internal static class Class85
 	{
 		@object = new object();
 		dictionary_2 = new Dictionary<long, string>();
-		Class905.sproperty_14.method_2285(delegate
+		DisposableResource.sproperty_14.method_2285(delegate
 		{
 			smethod_102(StringDecryptor.Decode_3425(), Enum3.enum3);
 		});
@@ -254,7 +254,7 @@ internal static class Class85
 		action_1_0?.Invoke(P_0);
 	}
 
-	private static void smethod_95(Enum2 P_0, string P_1)
+	internal static void smethod_95(Enum2 P_0, string P_1)
 	{
 		lock (@object)
 		{
@@ -292,7 +292,7 @@ internal static class Class85
 		}
 	}
 
-	private static bool smethod_97(string P_0)
+	internal static bool smethod_97(string P_0)
 	{
 		if (P_0 == StringDecryptor.Decode_473() || P_0 == StringDecryptor.Decode_474() || P_0 == StringDecryptor.Decode_475())
 		{
@@ -318,7 +318,7 @@ internal static class Class85
 		string text = smethod_104(P_2).Trim();
 		lock (@object)
 		{
-			dictionary_2[P_0] = text;
+			dictionary_2[P_0] = default!;
 		}
 		if (text.Length == 0)
 		{
@@ -367,7 +367,7 @@ internal static class Class85
 		}
 	}
 
-	private static void smethod_100(string P_0)
+	internal static void smethod_100(string P_0)
 	{
 		lock (@object)
 		{
@@ -382,12 +382,12 @@ internal static class Class85
 		action?.Invoke();
 	}
 
-	private static void smethod_101(string P_0)
+	internal static void smethod_101(string P_0)
 	{
 		smethod_102(P_0, Enum3.enum3_0);
 	}
 
-	private static void smethod_102(string P_0, Enum3 P_1)
+	internal static void smethod_102(string P_0, Enum3 P_1)
 	{
 		bool flag;
 		lock (@object)
@@ -411,13 +411,13 @@ internal static class Class85
 		}
 	}
 
-	private static string smethod_103(string P_0)
+	internal static string smethod_103(string P_0)
 	{
 		int num = P_0.IndexOf('\n');
 		return ((num < 0) ? P_0 : P_0.Substring(0, num)).Replace(StringDecryptor.Decode_484(), StringDecryptor.Decode_0()).Trim();
 	}
 
-	private static string smethod_104(string P_0)
+	internal static string smethod_104(string P_0)
 	{
 		if (P_0.IndexOf('§') < 0)
 		{

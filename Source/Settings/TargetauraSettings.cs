@@ -5,28 +5,28 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("targetaura")]
-internal sealed class Class818 : Class1029
+[SettingCategoryAttribute("targetaura")]
+internal sealed class Class818 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class818 class818 = new Class818();
+	internal static readonly Class818 class818 = new Class818();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3751();
+	internal string @string = StringDecryptor.Decode_3751();
 
 	[CompilerGenerated]
-	private new string string_0 = StringDecryptor.Decode_207();
+	internal new string CardId = StringDecryptor.Decode_207();
 
 	[CompilerGenerated]
-	private int @int = -1;
+	internal int @int = -1;
 
 	[CompilerGenerated]
-	private double @double = 1.0;
+	internal double @double = 1.0;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1041("style", "Style", new string[] { "Ring", "Orbit" }, 268, Values = new string[] { "ring", "orbit" })]
+	[SettingChoice("style", "Style", new string[] { "Ring", "Orbit" }, 268, Values = new string[] { "ring", "orbit" })]
 	public string property_404
 	{
 		[CompilerGenerated]
@@ -37,27 +37,27 @@ internal sealed class Class818 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1041("color_mode", "Accent Color", new string[] { "Accent", "Rainbow", "Gradient" }, 271, Values = new string[] { "accent", "rainbow", "gradient" })]
+	[SettingChoice("color_mode", "Accent Color", new string[] { "Accent", "Rainbow", "Gradient" }, 271, Values = new string[] { "accent", "rainbow", "gradient" })]
 	public string property_405
 	{
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 275)]
-	[Class1050("color_mode", new object[] { "accent", "gradient" })]
+	[SettingColor("color_hue", "Color", 275)]
+	[SettingValues("color_mode", new object[] { "accent", "gradient" })]
 	public int property_406
 	{
 		[CompilerGenerated]
@@ -68,11 +68,11 @@ internal sealed class Class818 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("speed", "Speed", 0.25, 3.0, 278, Step = 0.05, Scale = 100.0, Unit = "%")]
+	[SettingRange("speed", "Speed", 0.25, 3.0, 278, Step = 0.05, Scale = 100.0, Unit = "%")]
 	public double property_407
 	{
 		[CompilerGenerated]
@@ -83,11 +83,11 @@ internal sealed class Class818 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("glow", "Glow", 281)]
+	[SettingEnum("glow", "Glow", 281)]
 	public bool property_408
 	{
 		[CompilerGenerated]
@@ -98,7 +98,7 @@ internal sealed class Class818 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

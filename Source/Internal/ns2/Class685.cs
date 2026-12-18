@@ -19,27 +19,27 @@ using ns4;
 
 namespace ns2;
 
-internal static class Class685
+internal static class RenderHelper
 {
-	internal readonly struct Struct317
+	internal struct Struct317
 	{
-		public readonly Vector3 vector3;
+		public Vector3 vector3;
 
-		public readonly Vector3 vector3_0;
+		public Vector3 vector3_0;
 
-		public readonly Vector3 vector3_1;
+		public Vector3 vector3_1;
 
-		public readonly Vector3 vector3_2;
+		public Vector3 vector3_2;
 
-		private readonly float @float;
+		internal float @float;
 
-		private readonly float float_0;
+		internal float float_0;
 
-		private readonly float float_1;
+		internal float float_1;
 
-		private readonly float float_2;
+		internal float float_2;
 
-		private readonly float float_3;
+		internal float float_3;
 
 		public Struct317(in Struct315 f)
 		{
@@ -100,21 +100,21 @@ internal static class Class685
 		}
 	}
 
-	public readonly struct Struct318
+	public struct Struct318
 	{
-		public readonly Vector3 vector3;
+		public Vector3 vector3;
 
-		public readonly Vector3 vector3_0;
+		public Vector3 vector3_0;
 
-		public readonly Vector3 vector3_1;
+		public Vector3 vector3_1;
 
-		public readonly float @float;
+		public float @float;
 
-		public readonly Vector3 vector3_2;
+		public Vector3 vector3_2;
 
-		public readonly Matrix4x4 matrix4x4;
+		public Matrix4x4 matrix4x4;
 
-		private readonly bool @bool;
+		internal bool @bool;
 
 		public Struct318(Vector3 P_0, float P_1, float P_2)
 			: this(P_0, P_1, P_2, Vector3.Zero, Matrix4x4.Identity)
@@ -134,7 +134,7 @@ internal static class Class685
 			@bool = true;
 		}
 
-		private Vector3 method_1786(Vector3 P_0)
+		internal Vector3 method_1786(Vector3 P_0)
 		{
 			return vector3_0 * P_0.X + Vector3.UnitY * P_0.Y + vector3_1 * P_0.Z;
 		}
@@ -170,23 +170,23 @@ internal static class Class685
 		}
 	}
 
-	private readonly struct Struct319
+	internal struct Struct319
 	{
-		public readonly Struct317 struct317;
+		public Struct317 struct317;
 
-		public readonly Struct318 struct318;
+		public Struct318 struct318;
 
-		public readonly Matrix4x4 matrix4x4;
+		public Matrix4x4 matrix4x4;
 
-		public readonly Vector3 vector3;
+		public Vector3 vector3;
 
-		public readonly Vector3 vector3_0;
+		public Vector3 vector3_0;
 
-		public readonly float @float;
+		public float @float;
 
-		public readonly float float_0;
+		public float float_0;
 
-		public readonly bool @bool;
+		public bool @bool;
 
 		public Struct319(in Struct318 place, in Struct317 proj)
 		{
@@ -195,7 +195,7 @@ internal static class Class685
 			Vector3 vector = place.method_1788(Vector3.UnitX);
 			Vector3 vector2 = place.method_1788(Vector3.UnitY);
 			Vector3 vector3 = place.method_1788(Vector3.UnitZ);
-			vector3_0 = new Vector3(Vector3.Dot(vector, Class685.vector3), Vector3.Dot(vector2, Class685.vector3), Vector3.Dot(vector3, Class685.vector3));
+			vector3_0 = new Vector3(Vector3.Dot(vector, RenderHelper.vector3), Vector3.Dot(vector2, RenderHelper.vector3), Vector3.Dot(vector3, RenderHelper.vector3));
 			Vector3 vector4 = smethod_3304(vector, in proj) * place.@float;
 			Vector3 vector5 = smethod_3304(vector2, in proj) * place.@float;
 			Vector3 vector6 = smethod_3304(vector3, in proj) * place.@float;
@@ -215,11 +215,11 @@ internal static class Class685
 		}
 	}
 
-	private sealed class Class686
+	internal sealed class Class686
 	{
-		public readonly List<Struct294> list_1 = new List<Struct294>(1024);
+		public List<Struct294> list_1 = new List<Struct294>(1024);
 
-		public readonly List<float> list_1_0 = new List<float>(1024);
+		public List<float> list_1_0 = new List<float>(1024);
 
 		public void method_1790()
 		{
@@ -240,10 +240,10 @@ internal static class Class685
 		}
 	}
 
-	private static class Class687
+	internal static class Class687
 	{
 		[CompilerGenerated]
-		private sealed class Class688
+		internal sealed class Class688
 		{
 			public int @int;
 
@@ -255,15 +255,15 @@ internal static class Class685
 			}
 		}
 
-		private static readonly object @object = new object();
+		internal static readonly object @object = new object();
 
-		private static ManualResetEventSlim[] array = Array.Empty<ManualResetEventSlim>();
+		internal static ManualResetEventSlim[] array = Array.Empty<ManualResetEventSlim>();
 
-		private static readonly CountdownEvent countdownEvent = new CountdownEvent(0);
+		internal static readonly CountdownEvent countdownEvent = new CountdownEvent(0);
 
-		private static Action<int>? action_1;
+		internal static Action<int>? action_1;
 
-		private static Exception? exception;
+		internal static Exception? exception;
 
 		public static void smethod_3305(int P_0, Action<int> P_1)
 		{
@@ -305,7 +305,7 @@ internal static class Class685
 			}
 		}
 
-		private static void smethod_3306(int P_0)
+		internal static void smethod_3306(int P_0)
 		{
 			if (Class687.array.Length >= P_0)
 			{
@@ -333,7 +333,7 @@ internal static class Class685
 			Class687.array = array;
 		}
 
-		private static void smethod_3307(int P_0, ManualResetEventSlim P_1)
+		internal static void smethod_3307(int P_0, ManualResetEventSlim P_1)
 		{
 			while (true)
 			{
@@ -356,7 +356,7 @@ internal static class Class685
 	}
 
 	[CompilerGenerated]
-	private sealed class Class689
+	internal sealed class Class689
 	{
 		public List<Struct294>[] array;
 
@@ -382,13 +382,13 @@ internal static class Class685
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct320
+	internal struct Struct320
 	{
 		public Vector2 vector2;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class690
+	internal sealed class Class690
 	{
 		public Struct315 struct315;
 
@@ -400,184 +400,184 @@ internal static class Class685
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct321
+	internal struct Struct321
 	{
 		public Vector3 vector3;
 
 		public float @float;
 	}
 
-	private static readonly Vector3 vector3 = Vector3.Normalize(new Vector3(0.35f, 1f, 0.25f));
+	internal static readonly Vector3 vector3 = Vector3.Normalize(new Vector3(0.35f, 1f, 0.25f));
 
-	private static readonly Stopwatch stopwatch = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch = Stopwatch.StartNew();
 
-	private static Vector3 vector3_0;
+	internal static Vector3 vector3_0;
 
-	private static double @double = -1.0;
+	internal static double @double = -1.0;
 
-	private static int @int = -1;
+	internal static int @int = -1;
 
-	private const double double_0 = 0.12;
+	internal const double double_0 = 0.12;
 
-	private const float @float = 3.5f;
+	internal const float @float = 3.5f;
 
-	private static float float_0 = float.NaN;
+	internal static float float_0 = float.NaN;
 
-	private static double double_1 = -1.0;
+	internal static double double_1 = -1.0;
 
-	private const float float_1 = 0.4f;
+	internal const float float_1 = 0.4f;
 
-	private static Vector3 vector3_1;
+	internal static Vector3 vector3_1;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static float float_2;
+	internal static float float_2;
 
-	private static float float_3;
+	internal static float float_3;
 
-	private static double double_2 = -1.0;
+	internal static double double_2 = -1.0;
 
-	private static double double_3 = -1.0;
+	internal static double double_3 = -1.0;
 
-	private static double double_4 = -1.0;
+	internal static double double_4 = -1.0;
 
-	private static double double_5 = -1.0;
+	internal static double double_5 = -1.0;
 
-	private static float float_4;
+	internal static float float_4;
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static double double_6 = -1.0;
+	internal static double double_6 = -1.0;
 
-	private static readonly float[] array = new float[3] { 0f, 0.3f, 1.22f };
+	internal static readonly float[] array = new float[3] { 0f, 0.3f, 1.22f };
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static nint nint_0;
+	internal static nint nint_0;
 
-	private static long @long;
+	internal static long @long;
 
 	public static volatile float float_5;
 
-	private const float float_6 = 84f;
+	internal const float float_6 = 84f;
 
-	private static Vector3 vector3_2 = new Vector3(float.NaN);
+	internal static Vector3 vector3_2 = new Vector3(float.NaN);
 
-	private static Vector3 vector3_3 = new Vector3(float.NaN);
+	internal static Vector3 vector3_3 = new Vector3(float.NaN);
 
-	private static Vector2 vector2 = new Vector2(float.NaN);
+	internal static Vector2 vector2 = new Vector2(float.NaN);
 
-	private static float float_7;
+	internal static float float_7;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static int int_1 = -1;
+	internal static int int_1 = -1;
 
-	private static double double_7;
+	internal static double double_7;
 
-	private const double double_8 = 0.02;
+	internal const double double_8 = 0.02;
 
-	private const double double_9 = 0.4;
+	internal const double double_9 = 0.4;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static double double_10 = double.NegativeInfinity;
+	internal static double double_10 = double.NegativeInfinity;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private const float float_8 = 0.08f;
+	internal const float float_8 = 0.08f;
 
-	private static readonly Stopwatch stopwatch_0 = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch_0 = Stopwatch.StartNew();
 
-	private static double double_11 = -1.0;
+	internal static double double_11 = -1.0;
 
-	private static double double_12;
+	internal static double double_12;
 
-	private static double double_13;
+	internal static double double_13;
 
-	private static double double_14;
+	internal static double double_14;
 
-	private static double double_15;
+	internal static double double_15;
 
-	private static double double_16 = -1.0;
+	internal static double double_16 = -1.0;
 
-	private static readonly Stopwatch stopwatch_1 = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch_1 = Stopwatch.StartNew();
 
-	private static float float_9 = float.NaN;
+	internal static float float_9 = float.NaN;
 
-	private static float float_10 = float.NaN;
+	internal static float float_10 = float.NaN;
 
-	private const double double_17 = 0.05;
+	internal const double double_17 = 0.05;
 
-	private static double double_18 = double.NaN;
+	internal static double double_18 = double.NaN;
 
-	private static Vector3 vector3_4;
+	internal static Vector3 vector3_4;
 
-	private static Vector3 vector3_5;
+	internal static Vector3 vector3_5;
 
-	private static double double_19 = double.NaN;
+	internal static double double_19 = double.NaN;
 
-	private static double double_20 = double.NaN;
+	internal static double double_20 = double.NaN;
 
-	private static double double_21 = 1.0 / 144.0;
+	internal static double double_21 = 1.0 / 144.0;
 
 	[ThreadStatic]
-	private static Struct315? nullable_1;
+	internal static Struct315? nullable_1;
 
-	private static double double_22 = double.NaN;
+	internal static double double_22 = double.NaN;
 
-	private static double double_23;
+	internal static double double_23;
 
-	private static float float_11 = float.NaN;
+	internal static float float_11 = float.NaN;
 
-	private static double double_24;
+	internal static double double_24;
 
-	private const double double_25 = 0.1;
+	internal const double double_25 = 0.1;
 
 	[CompilerGenerated]
-	private static bool bool_3 = false;
+	internal static bool bool_3 = false;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private const float float_12 = 0.995f;
+	internal const float float_12 = 0.995f;
 
-	private const float float_13 = 95f;
-
-	[ThreadStatic]
-	private static Class686? class686;
+	internal const float float_13 = 95f;
 
 	[ThreadStatic]
-	private static ulong[]? array_0;
-
-	private const int int_2 = 3000;
-
-	private static readonly int int_3 = Math.Clamp(Environment.ProcessorCount / 2, 1, 4);
+	internal static Class686? class686;
 
 	[ThreadStatic]
-	private static List<Struct294>[]? array_1;
+	internal static ulong[]? array_0;
+
+	internal const int int_2 = 3000;
+
+	internal static readonly int int_3 = Math.Clamp(Environment.ProcessorCount / 2, 1, 4);
 
 	[ThreadStatic]
-	private static Class686[]? array_2;
+	internal static List<Struct294>[]? array_1;
 
-	private const float float_14 = 0.05f;
+	[ThreadStatic]
+	internal static Class686[]? array_2;
 
-	private const float float_15 = 3f;
+	internal const float float_14 = 0.05f;
 
-	private const float float_16 = 1.6f;
+	internal const float float_15 = 3f;
+
+	internal const float float_16 = 1.6f;
 
 	internal const int int_4 = 10;
 
 	internal static readonly Vector2[] array_3 = smethod_3288(10);
 
-	private const float float_17 = 0.45f;
+	internal const float float_17 = 0.45f;
 
-	private const float float_18 = 0.6f;
+	internal const float float_18 = 0.6f;
 
-	private static readonly List<Struct294> list_1 = new List<Struct294>(2048);
+	internal static readonly List<Struct294> list_1 = new List<Struct294>(2048);
 
-	private static readonly List<Struct295> list_1_0 = new List<Struct295>(384);
+	internal static readonly List<Struct295> list_1_0 = new List<Struct295>(384);
 
-	private static bool smethod_3250(float P_0, double P_1)
+	internal static bool smethod_3250(float P_0, double P_1)
 	{
 		if (P_0 != float_0)
 		{
@@ -591,20 +591,20 @@ internal static class Class685
 		return true;
 	}
 
-	private static void smethod_3251(Vector3 P_0, double P_1)
+	internal static void smethod_3251(Vector3 P_0, double P_1)
 	{
 		if (P_1 - double_2 > 0.3)
 		{
-			float_2 = Class665.smethod_3159();
+			float_2 = StringHelper.smethod_3159();
 		}
 		double_2 = P_1;
-		float num = Class665.smethod_3159();
+		float num = StringHelper.smethod_3159();
 		if (Math.Abs(num - float_4) > 0.001f)
 		{
 			int_0 = Math.Sign(num - float_4);
 			double_6 = P_1 + 0.15;
 		}
-		float_4 = num;
+		float_4 = default!;
 		if (@bool && P_0 != vector3_1)
 		{
 			float num2 = P_0.Y - vector3_1.Y;
@@ -620,7 +620,7 @@ internal static class Class685
 			}
 			else if (Class661.smethod_3133() && P_1 < double_6 && num3 < 1.4f && num4 < 0.3f && num2 > 0f == int_0 < 0)
 			{
-				float num7 = Class665.smethod_3159();
+				float num7 = StringHelper.smethod_3159();
 				float val = ((int_0 > 0) ? smethod_3252(num7) : smethod_3253(num7));
 				float min = Math.Min(float_2, val);
 				float max = Math.Max(float_2, val);
@@ -635,7 +635,7 @@ internal static class Class685
 		@bool = true;
 		if (P_1 - double_4 > 0.8)
 		{
-			float num8 = Class665.smethod_3159();
+			float num8 = StringHelper.smethod_3159();
 			float num9 = smethod_3254(num8);
 			if (Math.Abs(num8 - num9) < 0.03f && Math.Abs(num9 - float_2) > 0.1f)
 			{
@@ -644,12 +644,12 @@ internal static class Class685
 				double_5 = P_1 + 0.3;
 			}
 		}
-		Class665.smethod_3158(float_2);
+		StringHelper.smethod_3158(float_2);
 	}
 
-	private static float smethod_3252(float P_0)
+	internal static float smethod_3252(float P_0)
 	{
-		float[] array = Class685.array;
+		float[] array = RenderHelper.array;
 		foreach (float num in array)
 		{
 			if (num >= P_0 - 0.005f)
@@ -657,10 +657,10 @@ internal static class Class685
 				return num;
 			}
 		}
-		return Class685.array[^1];
+		return RenderHelper.array[^1];
 	}
 
-	private static float smethod_3253(float P_0)
+	internal static float smethod_3253(float P_0)
 	{
 		for (int num = array.Length - 1; num >= 0; num--)
 		{
@@ -672,10 +672,10 @@ internal static class Class685
 		return array[0];
 	}
 
-	private static float smethod_3254(float P_0)
+	internal static float smethod_3254(float P_0)
 	{
-		float num = Class685.array[0];
-		float[] array = Class685.array;
+		float num = RenderHelper.array[0];
+		float[] array = RenderHelper.array;
 		foreach (float num2 in array)
 		{
 			if (Math.Abs(num2 - P_0) < Math.Abs(num - P_0))
@@ -696,17 +696,17 @@ internal static class Class685
 		return float_10;
 	}
 
-	private static float smethod_3256(float P_0, double P_1)
+	internal static float smethod_3256(float P_0, double P_1)
 	{
 		float num = smethod_3257(P_1);
 		if (float.IsFinite(num))
 		{
-			float_5 = Class936.smethod_4269(P_0 - num);
+			float_5 = AimCalculator.smethod_4269(P_0 - num);
 		}
 		return num;
 	}
 
-	private static float smethod_3257(double P_0)
+	internal static float smethod_3257(double P_0)
 	{
 		nint num = Class953.sproperty_16.method_2350();
 		if (num == IntPtr.Zero)
@@ -721,7 +721,7 @@ internal static class Class685
 				return float.NaN;
 			}
 			bool flag = nint == IntPtr.Zero;
-			nint = num;
+			nint = default!;
 			@long = tickCount + 2000;
 			nint_0 = Class99.smethod_133(num, StringDecryptor.Decode_1645(), 8, flag);
 			if (!flag)
@@ -734,7 +734,7 @@ internal static class Class685
 				return float.NaN;
 			}
 		}
-		byte[] array = Class103.smethod_160(nint_0, 8);
+		byte[] array = ClientCore.smethod_160(nint_0, 8);
 		if (array == null)
 		{
 			return float.NaN;
@@ -745,7 +745,7 @@ internal static class Class685
 		{
 			return float.NaN;
 		}
-		return Class936.smethod_4269(num3 + Class936.smethod_4269(num2 - num3) * (float)smethod_3266(P_0));
+		return AimCalculator.smethod_4269(num3 + AimCalculator.smethod_4269(num2 - num3) * (float)smethod_3266(P_0));
 	}
 
 	internal static float smethod_3258(in Struct315 f, float P_1)
@@ -759,7 +759,7 @@ internal static class Class685
 		{
 			return f.float_2;
 		}
-		if (Class665.smethod_3156() < 0.05f && Math.Abs(Class936.smethod_4269(f.float_2 - num)) > 45f)
+		if (StringHelper.smethod_3156() < 0.05f && Math.Abs(AimCalculator.smethod_4269(f.float_2 - num)) > 45f)
 		{
 			return num;
 		}
@@ -768,14 +768,14 @@ internal static class Class685
 
 	internal static bool smethod_3259(float P_0)
 	{
-		if (Math.Abs(P_0) >= 84f && Class665.smethod_3156() < 0.05f)
+		if (Math.Abs(P_0) >= 84f && StringHelper.smethod_3156() < 0.05f)
 		{
-			return Class665.smethod_3162() < 0.05f;
+			return StringHelper.smethod_3162() < 0.05f;
 		}
 		return false;
 	}
 
-	private static bool smethod_3260(int P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, Vector3 P_4, Vector3 P_5, double P_6, out Vector3 P_7)
+	internal static bool smethod_3260(int P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, Vector3 P_4, Vector3 P_5, double P_6, out Vector3 P_7)
 	{
 		bool flag = Class726.smethod_3517();
 		if (P_0 == 0 && !flag)
@@ -802,7 +802,7 @@ internal static class Class685
 		float num2 = vector2.LengthSquared();
 		float num3 = vector3.LengthSquared();
 		bool flag3 = num3 < 0.25f;
-		ulong? num4 = Class665.smethod_3167();
+		ulong? num4 = StringHelper.smethod_3167();
 		int num5;
 		if (num4.HasValue)
 		{
@@ -820,10 +820,10 @@ internal static class Class685
 			double_10 = totalSeconds;
 		}
 		bool_2 = false;
-		if (!flag4 && totalSeconds - double_10 >= 0.4 && !Class665.smethod_3163() && Class665.smethod_3156() <= 0.05f && smethod_3261(P_1, P_3, P_4, P_5, vector, P_0, out P_7, out var y))
+		if (!flag4 && totalSeconds - double_10 >= 0.4 && !StringHelper.smethod_3163() && StringHelper.smethod_3156() <= 0.05f && smethod_3261(P_1, P_3, P_4, P_5, vector, P_0, out P_7, out var y))
 		{
 			bool_2 = true;
-			Class685.vector2 = new Vector2(0f, y);
+			RenderHelper.vector2 = new Vector2(0f, y);
 			float_7 = 0f;
 			bool_0 = true;
 			int_1 = P_0;
@@ -831,10 +831,10 @@ internal static class Class685
 			return true;
 		}
 		P_7 = vector;
-		if (num2 < 0.5f || (flag3 && (!bool_0 || !float.IsFinite(Class685.vector2.X))) || Class665.smethod_3163() || Class665.smethod_3156() > 0.05f)
+		if (num2 < 0.5f || (flag3 && (!bool_0 || !float.IsFinite(RenderHelper.vector2.X))) || StringHelper.smethod_3163() || StringHelper.smethod_3156() > 0.05f)
 		{
 			int_1 = -1;
-			if (Class665.smethod_3163() || Class665.smethod_3156() > 0.05f)
+			if (StringHelper.smethod_3163() || StringHelper.smethod_3156() > 0.05f)
 			{
 				bool_0 = false;
 			}
@@ -845,15 +845,15 @@ internal static class Class685
 		float num7 = Vector2.Dot(value, vector2) / num2;
 		float y2 = (flag3 ? (Vector3.Dot(P_1 - vector - new Vector3(vector2.X * num7, float_7, vector2.Y * num7), P_3) / Math.Max(0.0001f, P_3.LengthSquared())) : (Vector2.Dot(value, vector3) / num3));
 		Vector2 vector4 = new Vector2(num7, y2);
-		bool flag5 = num6 || P_0 != int_1 || !float.IsFinite(Class685.vector2.X) || (vector4 - Class685.vector2).Length() > 0.3f;
+		bool flag5 = num6 || P_0 != int_1 || !float.IsFinite(RenderHelper.vector2.X) || (vector4 - RenderHelper.vector2).Length() > 0.3f;
 		double num8 = Math.Max(0.0, totalSeconds - double_7);
 		if (flag5)
 		{
-			Class685.vector2 = vector4;
+			RenderHelper.vector2 = vector4;
 		}
 		int_1 = P_0;
 		double_7 = totalSeconds;
-		float num9 = P_1.Y - vector.Y - Class685.vector2.Y * P_3.Y;
+		float num9 = P_1.Y - vector.Y - RenderHelper.vector2.Y * P_3.Y;
 		bool flag6 = totalSeconds - double_10 < 0.4;
 		if (flag2 || flag5 || !bool_0 || !float.IsFinite(float_7) || Math.Abs(num9 - float_7) > 0.6f)
 		{
@@ -864,10 +864,10 @@ internal static class Class685
 			float_7 += (num9 - float_7) * (float)(1.0 - Math.Exp((0.0 - num8) / 0.02));
 		}
 		bool_0 = true;
-		Vector2 vector5 = new Vector2(P_1.X, P_1.Z) - vector2 * Class685.vector2.X - vector3 * Class685.vector2.Y;
+		Vector2 vector5 = new Vector2(P_1.X, P_1.Z) - vector2 * RenderHelper.vector2.X - vector3 * RenderHelper.vector2.Y;
 		P_7.X = vector5.X;
 		P_7.Z = vector5.Y;
-		P_7.Y = (flag2 ? vector.Y : (P_1.Y - Class685.vector2.Y * P_3.Y - float_7));
+		P_7.Y = (flag2 ? vector.Y : (P_1.Y - RenderHelper.vector2.Y * P_3.Y - float_7));
 		return true;
 	}
 
@@ -894,20 +894,20 @@ internal static class Class685
 		bool flag = vector.LengthSquared() < 1E-08f;
 		bool flag2 = flag || num > 0.0025f;
 		P_7 = Vector3.Dot(P_0 - ((flag2 && !flag) ? (P_3 + vector * num2) : P_4), @struct.vector3) / @struct.@float;
-		if (!flag2 && P_5 == int_1 && Math.Abs(P_7 - Class685.vector2.Y) <= 0.3f)
+		if (!flag2 && P_5 == int_1 && Math.Abs(P_7 - RenderHelper.vector2.Y) <= 0.3f)
 		{
-			P_7 = Class685.vector2.Y;
+			P_7 = RenderHelper.vector2.Y;
 		}
 		P_6 = P_0 - @struct.vector3 * P_7;
 		return true;
 	}
 
-	private static void smethod_3262(int P_0, double P_1, double P_2, double P_3, ref double P_4, ref double P_5, ref double P_6, ref double P_7, ref double P_8, ref double P_9)
+	internal static void smethod_3262(int P_0, double P_1, double P_2, double P_3, ref double P_4, ref double P_5, ref double P_6, ref double P_7, ref double P_8, ref double P_9)
 	{
 		double num = P_7;
 		double num2 = P_8 + 1.62;
 		double num3 = P_9;
-		if (!Class103.smethod_504(ref P_4, ref P_5, ref P_6))
+		if (!ClientCore.smethod_504(ref P_4, ref P_5, ref P_6))
 		{
 			return;
 		}
@@ -953,14 +953,14 @@ internal static class Class685
 		else
 		{
 			@int = P_0;
-			Class665.smethod_3158(null);
+			StringHelper.smethod_3158(null);
 		}
 		P_7 = num4;
 		P_8 = num5 - 1.62;
 		P_9 = num6;
 	}
 
-	private static void smethod_3263(double P_0, double P_1, float P_2, float P_3)
+	internal static void smethod_3263(double P_0, double P_1, float P_2, float P_3)
 	{
 		double totalSeconds = stopwatch_0.Elapsed.TotalSeconds;
 		double num = totalSeconds - double_11;
@@ -986,7 +986,7 @@ internal static class Class685
 			double_14 += (num2 - double_14) * num4;
 			double_15 += (num3 - double_15) * num4;
 		}
-		bool num5 = Class665.smethod_3163();
+		bool num5 = StringHelper.smethod_3163();
 		if (!num5)
 		{
 			double_16 = -1.0;
@@ -1004,33 +1004,33 @@ internal static class Class685
 		if (num5 && num11 > 6.0)
 		{
 			float num12 = (float)(Math.Atan2(0.0 - double_14, double_15) * (180.0 / Math.PI));
-			num9 = Class936.smethod_4269(P_2 - num12);
+			num9 = AimCalculator.smethod_4269(P_2 - num12);
 			num10 = (float)Math.Min(1.0, (num11 - 6.0) / 6.0);
 		}
-		Class665.smethod_3160(num5 ? 1f : 0f, num8, num9, num10);
+		StringHelper.smethod_3160(num5 ? 1f : 0f, num8, num9, num10);
 	}
 
-	private static void smethod_3264(double P_0)
+	internal static void smethod_3264(double P_0)
 	{
 		double num = P_0 - double_21 * 0.5;
 		if (double.IsNaN(double_18) || num - double_18 > 0.020000000000000004)
 		{
-			double_18 = num;
+			double_18 = default!;
 		}
 	}
 
-	private static bool smethod_3265(Vector3 P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, int P_4)
+	internal static bool smethod_3265(Vector3 P_0, Vector3 P_1, Vector3 P_2, Vector3 P_3, int P_4)
 	{
 		if (!Class726.smethod_3517())
 		{
-			Class103.Class104.smethod_1158(P_0, P_1, P_2, P_3, P_4 == 0);
+			ClientCore.Class104.smethod_1158(P_0, P_1, P_2, P_3, P_4 == 0);
 		}
 		return true;
 	}
 
-	private static double smethod_3266(double P_0)
+	internal static double smethod_3266(double P_0)
 	{
-		if (!Class103.Class104.smethod_1153())
+		if (!ClientCore.Class104.smethod_1153())
 		{
 			if (!double.IsNaN(double_18))
 			{
@@ -1038,10 +1038,10 @@ internal static class Class685
 			}
 			return 1.0;
 		}
-		return Class103.Class104.smethod_1159(Math.Clamp(stopwatch_1.Elapsed.TotalSeconds - P_0, 0.0, 0.05));
+		return ClientCore.Class104.smethod_1159(Math.Clamp(stopwatch_1.Elapsed.TotalSeconds - P_0, 0.0, 0.05));
 	}
 
-	private static double smethod_3267(bool P_0, Vector3 P_1, Vector3 P_2)
+	internal static double smethod_3267(bool P_0, Vector3 P_1, Vector3 P_2)
 	{
 		double totalSeconds = stopwatch_1.Elapsed.TotalSeconds;
 		double num = totalSeconds - double_20;
@@ -1070,10 +1070,10 @@ internal static class Class685
 		return totalSeconds;
 	}
 
-	private static float smethod_3268(float P_0, double P_1)
+	internal static float smethod_3268(float P_0, double P_1)
 	{
-		nint num = Class103.smethod_695();
-		byte[] array = ((num == IntPtr.Zero) ? null : Class103.smethod_160(num, 16));
+		nint num = ClientCore.smethod_695();
+		byte[] array = ((num == IntPtr.Zero) ? null : ClientCore.smethod_160(num, 16));
 		if (array == null)
 		{
 			return P_0;
@@ -1089,13 +1089,13 @@ internal static class Class685
 		{
 			float_9 = num3;
 			smethod_3264(totalSeconds);
-			Class103.Class104.smethod_1154(true);
+			ClientCore.Class104.smethod_1154(true);
 		}
 		double num4 = smethod_3266(P_1);
 		float num5 = BitConverter.ToSingle(array, 0);
 		float num6 = BitConverter.ToSingle(array, 8);
 		float_10 = ((float.IsFinite(num5) && float.IsFinite(num6)) ? (num6 + (num5 - num6) * (float)num4) : float.NaN);
-		return Class936.smethod_4269(num3 + Class936.smethod_4269(num2 - num3) * (float)num4);
+		return AimCalculator.smethod_4269(num3 + AimCalculator.smethod_4269(num2 - num3) * (float)num4);
 	}
 
 	public static bool smethod_3269(out Struct315 P_0)
@@ -1108,7 +1108,7 @@ internal static class Class685
 			return true;
 		}
 		P_0 = default(Struct315);
-		if (!Class900.sproperty_12.method_2244())
+		if (!WindowManager.sproperty_12.method_2244())
 		{
 			return false;
 		}
@@ -1116,17 +1116,17 @@ internal static class Class685
 		{
 			return false;
 		}
-		if (Class896.sproperty_11.method_2210())
+		if (ThreadWorker.sproperty_11.method_2210())
 		{
 			return false;
 		}
-		int num = Class103.smethod_823();
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		int num = ClientCore.smethod_823();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return false;
 		}
-		(float, float)? tuple2 = Class103.smethod_691();
+		(float, float)? tuple2 = ClientCore.smethod_691();
 		if (!tuple2.HasValue)
 		{
 			return false;
@@ -1134,7 +1134,7 @@ internal static class Class685
 		(float Yaw, float Pitch) tuple3 = Class940.smethod_4495(tuple2.Value.Item1, tuple2.Value.Item2);
 		float item = tuple3.Yaw;
 		float item2 = tuple3.Pitch;
-		(float, float)? tuple4 = ((Class733.smethod_3538() || Class726.smethod_3517() || Class103.bool_47) ? Class103.smethod_692() : (((float, float)?)null));
+		(float, float)? tuple4 = ((Class733.smethod_3538() || Class726.smethod_3517() || ClientCore.bool_47) ? ClientCore.smethod_692() : (((float, float)?)null));
 		float num2 = tuple4?.Item1 ?? item;
 		float num3 = tuple4?.Item2 ?? item2;
 		double num4 = 1.62;
@@ -1214,21 +1214,21 @@ internal static class Class685
 		}
 		else if (Class726.smethod_3517())
 		{
-			Class103.smethod_504(ref num11, ref num12, ref num13);
+			ClientCore.smethod_504(ref num11, ref num12, ref num13);
 		}
 		else
 		{
 			smethod_3262(num, num18, num19, num20, ref num11, ref num12, ref num13, ref num5, ref num6, ref num7);
 		}
 		float num28 = smethod_3268(num2, num24);
-		Class665.smethod_3150(Class936.smethod_4269(num2 - num28));
+		StringHelper.smethod_3150(AimCalculator.smethod_4269(num2 - num28));
 		smethod_3263(num5, num7, num28, float.IsNaN(float_10) ? num3 : float_10);
-		(int, int, int, int)? tuple5 = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple5 = WindowManager.sproperty_12.method_2245();
 		if (!tuple5.HasValue)
 		{
 			return false;
 		}
-		(uint DpiX, uint DpiY) tuple6 = Class900.sproperty_12.method_2252();
+		(uint DpiX, uint DpiY) tuple6 = WindowManager.sproperty_12.method_2252();
 		double num29 = (double)tuple6.DpiX / 96.0;
 		double num30 = (double)tuple6.DpiY / 96.0;
 		double num31 = (double.IsNaN(num26) ? smethod_3271(tuple.Value.Item1, tuple.Value.Item2, tuple.Value.Item3, num25, num6) : num26);
@@ -1254,19 +1254,19 @@ internal static class Class685
 			double_3 = num5,
 			double_4 = num6,
 			double_5 = num7,
-			float_6 = (Class103.smethod_507() ?? 110f),
+			float_6 = (ClientCore.smethod_507() ?? 110f),
 			double_6 = (double)tuple5.Value.Item3 / num29,
 			double_7 = (double)tuple5.Value.Item4 / num30
 		};
 		return true;
 	}
 
-	private static bool smethod_3270(float P_0)
+	internal static bool smethod_3270(float P_0)
 	{
 		return Math.Abs(Math.Abs(P_0 - float_11) - 0.3f) < 0.02f;
 	}
 
-	private static double smethod_3271(float P_0, float P_1, float P_2, double P_3, double P_4)
+	internal static double smethod_3271(float P_0, float P_1, float P_2, double P_3, double P_4)
 	{
 		float? num = Class661.smethod_3136(P_0, (float)(P_3 + 1.62), P_2);
 		double? num2 = Class661.smethod_3131();
@@ -1277,10 +1277,10 @@ internal static class Class685
 			num3 = ((valueOrDefault > 1.5f) ? 1 : 0);
 			if (num3 != 0)
 			{
-				float num4 = Class665.smethod_3157();
-				if (Class665.smethod_3159() > 0.5f)
+				float num4 = StringHelper.smethod_3157();
+				if (StringHelper.smethod_3159() > 0.5f)
 				{
-					num = 1.62f - Class665.smethod_3159();
+					num = 1.62f - StringHelper.smethod_3159();
 				}
 				else if (num4 > 0.2f && num4 < 0.4f)
 				{
@@ -1351,10 +1351,10 @@ internal static class Class685
 		bool_3 = P_0;
 	}
 
-	private static void smethod_3274(float P_0, double P_1, double P_2, double? P_3, float? P_4, double P_5)
+	internal static void smethod_3274(float P_0, double P_1, double P_2, double? P_3, float? P_4, double P_5)
 	{
 		long tickCount = Environment.TickCount64;
-		if (tickCount - long_0 >= 250 && (!(Class665.smethod_3156() < 0.05f) || !(Class665.smethod_3157() < 0.5f)))
+		if (tickCount - long_0 >= 250 && (!(StringHelper.smethod_3156() < 0.05f) || !(StringHelper.smethod_3157() < 0.5f)))
 		{
 			long_0 = tickCount;
 		}
@@ -1374,7 +1374,7 @@ internal static class Class685
 	{
 		if (!f.@bool)
 		{
-			return Class936.smethod_4277(P_1.X, P_1.Y, P_1.Z, f.double_0, f.double_1, f.double_2, f.float_4, f.float_5, f.float_6, (int)f.double_6, (int)f.double_7, f.method_1782());
+			return AimCalculator.smethod_4277(P_1.X, P_1.Y, P_1.Z, f.double_0, f.double_1, f.double_2, f.float_4, f.float_5, f.float_6, (int)f.double_6, (int)f.double_7, f.method_1782());
 		}
 		Vector3 vector = P_1 - f.vector3_2;
 		double num = Vector3.Dot(vector, f.vector3);
@@ -1394,7 +1394,7 @@ internal static class Class685
 		return (num5, num6);
 	}
 
-	private static void smethod_3277(Class686 P_0, List<Struct294> P_1)
+	internal static void smethod_3277(Class686 P_0, List<Struct294> P_1)
 	{
 		int count = P_0.list_1.Count;
 		if (count != 0)
@@ -1457,7 +1457,7 @@ internal static class Class685
 		Class687.smethod_3305(P_0, P_1);
 	}
 
-	private static void smethod_3281(List<Struct316> P_0, Struct319 P_1, Func<Vector3, bool>? occluded, List<Struct294> P_3, Class686 P_4)
+	internal static void smethod_3281(List<Struct316> P_0, Struct319 P_1, Func<Vector3, bool>? occluded, List<Struct294> P_3, Class686 P_4)
 	{
 		int num = int_3;
 		List<Struct294>[] array = array_1 ?? (array_1 = smethod_3282<Struct294>(num));
@@ -1486,7 +1486,7 @@ internal static class Class685
 		}
 	}
 
-	private static List<T>[] smethod_3282<T>(int P_0)
+	internal static List<T>[] smethod_3282<T>(int P_0)
 	{
 		List<T>[] array = new List<T>[P_0];
 		for (int i = 0; i < P_0; i++)
@@ -1496,7 +1496,7 @@ internal static class Class685
 		return array;
 	}
 
-	private static void smethod_3283(List<Struct316> P_0, int P_1, int P_2, in Struct319 view, Func<Vector3, bool>? occluded, List<Struct294> P_5, Class686 P_6)
+	internal static void smethod_3283(List<Struct316> P_0, int P_1, int P_2, in Struct319 view, Func<Vector3, bool>? occluded, List<Struct294> P_5, Class686 P_6)
 	{
 		Span<Struct316> span = CollectionsMarshal.AsSpan(P_0);
 		for (int i = P_1; i < P_2; i++)
@@ -1505,7 +1505,7 @@ internal static class Class685
 		}
 	}
 
-	private static void smethod_3284(in Struct316 tri, in Struct319 view, Func<Vector3, bool>? occluded, List<Struct294> P_3, Class686 P_4)
+	internal static void smethod_3284(in Struct316 tri, in Struct319 view, Func<Vector3, bool>? occluded, List<Struct294> P_3, Class686 P_4)
 	{
 		Vector3 vector = Vector3.Cross(tri.vector3_0 - tri.vector3, tri.vector3_1 - tri.vector3);
 		if (!(vector.LengthSquared() >= view.float_0))
@@ -1583,7 +1583,7 @@ internal static class Class685
 		}
 	}
 
-	private static float smethod_3285(Vector3 P_0, in Struct319 view, float P_2)
+	internal static float smethod_3285(Vector3 P_0, in Struct319 view, float P_2)
 	{
 		if (P_2 <= 0f)
 		{
@@ -1593,7 +1593,7 @@ internal static class Class685
 		return P_2 + (1f - P_2) * Math.Clamp(num * 0.6f + 0.4f, 0f, 1f);
 	}
 
-	private static void smethod_3286(Vector3 P_0, Vector3 P_1, Vector3 P_2, in Struct317 proj, List<Struct294> P_4)
+	internal static void smethod_3286(Vector3 P_0, Vector3 P_1, Vector3 P_2, in Struct317 proj, List<Struct294> P_4)
 	{
 		Span<Vector3> span = stackalloc Vector3[3] { P_0, P_1, P_2 };
 		Span<Vector3> span2 = stackalloc Vector3[4];
@@ -1675,7 +1675,7 @@ internal static class Class685
 		return true;
 	}
 
-	private static Vector2[] smethod_3288(int P_0)
+	internal static Vector2[] smethod_3288(int P_0)
 	{
 		Vector2[] array = new Vector2[P_0 + 1];
 		for (int i = 0; i <= P_0; i++)
@@ -1685,7 +1685,7 @@ internal static class Class685
 		return array;
 	}
 
-	private static void smethod_3289(List<Struct294> P_0, Vector2 P_1, Vector2 P_2, Vector2 P_3, Vector2 P_4, Vector4 P_5, float P_6, float P_7)
+	internal static void smethod_3289(List<Struct294> P_0, Vector2 P_1, Vector2 P_2, Vector2 P_3, Vector2 P_4, Vector4 P_5, float P_6, float P_7)
 	{
 		Struct294 item = new Struct294(P_1, P_2, P_3, P_5);
 		item.method_1672(new Vector3(P_6, P_7, P_7));
@@ -1699,19 +1699,19 @@ internal static class Class685
 		P_0.Add(item);
 	}
 
-	private static System.Windows.Media.Color smethod_3290(Vector4 P_0)
+	internal static System.Windows.Media.Color smethod_3290(Vector4 P_0)
 	{
 		return System.Windows.Media.Color.FromArgb((byte)Math.Clamp(P_0.W * 255f, 0f, 255f), (byte)Math.Clamp(P_0.X * 255f, 0f, 255f), (byte)Math.Clamp(P_0.Y * 255f, 0f, 255f), (byte)Math.Clamp(P_0.Z * 255f, 0f, 255f));
 	}
 
-	private static Color4 smethod_3291(Vector4 P_0)
+	internal static Color4 smethod_3291(Vector4 P_0)
 	{
 		return new Color4(P_0.X, P_0.Y, P_0.Z, P_0.W);
 	}
 
-	private static double smethod_3292()
+	internal static double smethod_3292()
 	{
-		(uint, uint) tuple = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple = WindowManager.sproperty_12.method_2252();
 		if (tuple.Item1 == 0)
 		{
 			return 1.0;
@@ -1719,7 +1719,7 @@ internal static class Class685
 		return (double)tuple.Item1 / 96.0;
 	}
 
-	private static StreamGeometry smethod_3293(Vector2 P_0, Vector2 P_1, Vector2 P_2)
+	internal static StreamGeometry smethod_3293(Vector2 P_0, Vector2 P_1, Vector2 P_2)
 	{
 		StreamGeometry streamGeometry = new StreamGeometry();
 		using (StreamGeometryContext streamGeometryContext = streamGeometry.Open())
@@ -1732,14 +1732,14 @@ internal static class Class685
 		return streamGeometry;
 	}
 
-	private static (Vector2 A, Vector2 B, Vector2 C) smethod_3294(in Struct294 p)
+	internal static (Vector2 A, Vector2 B, Vector2 C) smethod_3294(in Struct294 p)
 	{
 		Struct320 @struct = default(Struct320);
 		@struct.vector2 = (p.vector2 + p.vector2_0 + p.vector2_1) / 3f;
 		return (A: smethod_3301(p.vector2, ref @struct), B: smethod_3301(p.vector2_0, ref @struct), C: smethod_3301(p.vector2_1, ref @struct));
 	}
 
-	private static void smethod_3295(DrawingContext P_0, in Struct294 p)
+	internal static void smethod_3295(DrawingContext P_0, in Struct294 p)
 	{
 		if (Class691.smethod_3308(p.vector2_2, p.vector2_3, p.vector2_4, p.vector2, p.vector2_0, p.vector2_1, out var matrix3x))
 		{
@@ -1758,7 +1758,7 @@ internal static class Class685
 		}
 	}
 
-	private static void smethod_3296(Class678.Class679 P_0, in Struct315 f)
+	internal static void smethod_3296(Class678.Class679 P_0, in Struct315 f)
 	{
 		P_0.method_1776(StringDecryptor.Decode_1646(), f.@int);
 		P_0.method_1776(StringDecryptor.Decode_1647(), Class733.smethod_3538() ? 1 : 0);
@@ -1771,18 +1771,18 @@ internal static class Class685
 		P_0.method_1776(StringDecryptor.Decode_1652(), f.float_1);
 		P_0.method_1776(StringDecryptor.Decode_1653(), f.float_3);
 		P_0.method_1776(StringDecryptor.Decode_1654(), f.float_2);
-		byte[] array = ((nint_0 == IntPtr.Zero) ? null : Class103.smethod_160(nint_0, 8));
+		byte[] array = ((nint_0 == IntPtr.Zero) ? null : ClientCore.smethod_160(nint_0, 8));
 		P_0.method_1776(StringDecryptor.Decode_1655(), (array == null) ? double.NaN : ((double)BitConverter.ToSingle(array, 0)));
 		P_0.method_1776(StringDecryptor.Decode_1656(), (array == null) ? double.NaN : ((double)BitConverter.ToSingle(array, 4)));
 		float num;
 		float num2;
-		bool flag = Class665.smethod_3175(f.float_0, out num, out num2);
+		bool flag = StringHelper.smethod_3175(f.float_0, out num, out num2);
 		P_0.method_1776(StringDecryptor.Decode_1657(), flag ? ((double)num2) : double.NaN);
 		P_0.method_1776(StringDecryptor.Decode_1658(), Class678.float_0);
 		Vector3 vector = new Vector3(float.NaN);
 		Vector3 vector2 = new Vector3(float.NaN);
 		Matrix4x4 matrix4x = default(Matrix4x4);
-		bool flag2 = flag && Class665.smethod_3149(out vector, out matrix4x);
+		bool flag2 = flag && StringHelper.smethod_3149(out vector, out matrix4x);
 		P_0.method_1776(StringDecryptor.Decode_1659(), flag2 ? (Math.Atan2(matrix4x.M31, matrix4x.M33) * (180.0 / Math.PI)) : double.NaN);
 		P_0.method_1776(StringDecryptor.Decode_1660(), flag2 ? (Math.Asin(Math.Clamp(0f - matrix4x.M32, -1f, 1f)) * (180.0 / Math.PI)) : double.NaN);
 		P_0.method_1776(StringDecryptor.Decode_1661(), Class678.@float);
@@ -1797,14 +1797,14 @@ internal static class Class685
 		P_0.method_1776(StringDecryptor.Decode_1664(), flag3 ? ((double)num3) : double.NaN);
 		double totalSeconds = stopwatch_1.Elapsed.TotalSeconds;
 		P_0.method_1776(StringDecryptor.Decode_1665(), smethod_3266(double_19));
-		P_0.method_1776(StringDecryptor.Decode_1666(), Class103.Class104.smethod_1153() ? 1 : 0);
+		P_0.method_1776(StringDecryptor.Decode_1666(), ClientCore.Class104.smethod_1153() ? 1 : 0);
 		P_0.method_1776(StringDecryptor.Decode_1667(), (totalSeconds - double_19) * 1000.0);
 		P_0.method_1776(StringDecryptor.Decode_1668(), f.@bool ? 1 : 0);
 		P_0.method_1777(StringDecryptor.Decode_1669(), f.vector3_2);
 		P_0.method_1776(StringDecryptor.Decode_1670(), smethod_3302(f.vector3_1));
 		P_0.method_1776(StringDecryptor.Decode_1671(), smethod_3303(f.vector3_1));
-		P_0.method_1776(StringDecryptor.Decode_1672(), Class685.vector2.X);
-		P_0.method_1776(StringDecryptor.Decode_1673(), Class685.vector2.Y);
+		P_0.method_1776(StringDecryptor.Decode_1672(), RenderHelper.vector2.X);
+		P_0.method_1776(StringDecryptor.Decode_1673(), RenderHelper.vector2.Y);
 		P_0.method_1776(StringDecryptor.Decode_1674(), float_7);
 		P_0.method_1776(StringDecryptor.Decode_1675(), bool_2 ? 1 : 0);
 		P_0.method_1777(StringDecryptor.Decode_1676(), new Vector3((float)f.double_3, (float)f.double_4, (float)f.double_5));
@@ -1815,11 +1815,11 @@ internal static class Class685
 		Vector3 vector6;
 		Vector3 value;
 		bool flag4 = Class678.smethod_3235(out vector6, out value);
-		P_0.method_1776(StringDecryptor.Decode_1680(), flag4 ? ((double)Class936.smethod_4269(smethod_3302(vector6) - smethod_3302(f.vector3_1))) : double.NaN);
+		P_0.method_1776(StringDecryptor.Decode_1680(), flag4 ? ((double)AimCalculator.smethod_4269(smethod_3302(vector6) - smethod_3302(f.vector3_1))) : double.NaN);
 		P_0.method_1776(StringDecryptor.Decode_1681(), flag4 ? ((double)(smethod_3303(vector6) - smethod_3303(f.vector3_1))) : double.NaN);
 		P_0.method_1776(StringDecryptor.Decode_1682(), flag4 ? ((double)Vector3.Distance(value, f.vector3_2)) : double.NaN);
 		string text = StringDecryptor.Decode_1683();
-		ulong? num4 = Class665.smethod_3167();
+		ulong? num4 = StringHelper.smethod_3167();
 		double num5;
 		if (num4.HasValue)
 		{
@@ -1831,22 +1831,22 @@ internal static class Class685
 			num5 = double.NaN;
 		}
 		P_0.method_1776(text, num5);
-		P_0.method_1776(StringDecryptor.Decode_1684(), Class665.smethod_3155());
-		P_0.method_1776(StringDecryptor.Decode_1142(), Class665.smethod_3153());
-		P_0.method_1776(StringDecryptor.Decode_1685(), Class665.smethod_3156());
-		P_0.method_1776(StringDecryptor.Decode_1686(), Class665.smethod_3162());
-		P_0.method_1776(StringDecryptor.Decode_1687(), Class665.smethod_3170());
-		P_0.method_1776(StringDecryptor.Decode_1688(), Class665.smethod_3157());
+		P_0.method_1776(StringDecryptor.Decode_1684(), StringHelper.smethod_3155());
+		P_0.method_1776(StringDecryptor.Decode_1142(), StringHelper.smethod_3153());
+		P_0.method_1776(StringDecryptor.Decode_1685(), StringHelper.smethod_3156());
+		P_0.method_1776(StringDecryptor.Decode_1686(), StringHelper.smethod_3162());
+		P_0.method_1776(StringDecryptor.Decode_1687(), StringHelper.smethod_3170());
+		P_0.method_1776(StringDecryptor.Decode_1688(), StringHelper.smethod_3157());
 		P_0.method_1776(StringDecryptor.Decode_1689(), Class703.sproperty_9.HeadOn ? 1 : 0);
 		P_0.method_1776(StringDecryptor.Decode_1690(), flag ? ((double)num) : double.NaN);
 		P_0.method_1776(StringDecryptor.Decode_1691(), Class678.float_1);
 		Matrix4x4 matrix4x2;
-		bool flag5 = flag && Class665.smethod_3173(out vector2, out matrix4x2);
+		bool flag5 = flag && StringHelper.smethod_3173(out vector2, out matrix4x2);
 		P_0.method_1777(StringDecryptor.Decode_1692(), flag2 ? vector : vector5);
 		P_0.method_1777(StringDecryptor.Decode_1693(), flag5 ? vector2 : vector5);
-		P_0.method_1778(StringDecryptor.Decode_1694(), Class662.smethod_3144(Class665.smethod_3146()));
-		P_0.method_1778(StringDecryptor.Decode_1695(), Class662.smethod_3144(Class665.smethod_3147()));
-		P_0.method_1778(StringDecryptor.Decode_1696(), Class662.smethod_3144(Class665.smethod_3148()));
+		P_0.method_1778(StringDecryptor.Decode_1694(), Class662.smethod_3144(StringHelper.smethod_3146()));
+		P_0.method_1778(StringDecryptor.Decode_1695(), Class662.smethod_3144(StringHelper.smethod_3147()));
+		P_0.method_1778(StringDecryptor.Decode_1696(), Class662.smethod_3144(StringHelper.smethod_3148()));
 	}
 
 	public static void smethod_3297(DirectRenderContext P_0)
@@ -1949,7 +1949,7 @@ internal static class Class685
 		}
 	}
 
-	private static void smethod_3299(DirectRenderContext P_0, in Struct294 p)
+	internal static void smethod_3299(DirectRenderContext P_0, in Struct294 p)
 	{
 		ID2D1DeviceContext deviceContext = P_0.DeviceContext;
 		ID2D1BitmapBrush iD2D1BitmapBrush = p.class691.method_1800(deviceContext);

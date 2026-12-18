@@ -7,16 +7,16 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns2;
 
-internal readonly struct Struct325 : IEquatable<Struct325>
+internal struct Struct325 : IEquatable<Struct325>
 {
 	[CompilerGenerated]
-	private readonly Enum29 enum29;
+	internal Enum29 enum29;
 
 	[CompilerGenerated]
-	private readonly bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private readonly Vector3 vector3;
+	internal Vector3 vector3;
 
 	public Struct325(Enum29 P_0, bool P_1, Vector3 P_2)
 	{
@@ -82,7 +82,7 @@ internal readonly struct Struct325 : IEquatable<Struct325>
 	}
 
 	[CompilerGenerated]
-	private bool method_1829(StringBuilder P_0)
+	internal bool method_1829(StringBuilder P_0)
 	{
 		P_0.Append(StringDecryptor.Decode_1717());
 		P_0.Append(method_1823().ToString());

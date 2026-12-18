@@ -11,7 +11,7 @@ internal static class Class866
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class867
+	internal sealed class Class867
 	{
 		public static readonly Class867 class867 = new Class867();
 
@@ -50,24 +50,24 @@ internal static class Class866
 		}
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static IDisposable? iDisposable_0;
+	internal static IDisposable? iDisposable_0;
 
 	[CompilerGenerated]
-	private static Action? action;
+	internal static Action? action;
 
-	private const int @int = 512;
+	internal const int @int = 512;
 
-	private const int int_0 = 256;
+	internal const int int_0 = 256;
 
-	private const int int_1 = 260;
+	internal const int int_1 = 260;
 
-	private const int int_2 = 16;
+	internal const int int_2 = 16;
 
-	private const int int_3 = 1;
+	internal const int int_3 = 1;
 
 	[SpecialName]
 	public static bool smethod_4061()
@@ -118,7 +118,7 @@ internal static class Class866
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2949(), 79, StringDecryptor.Decode_2950());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2949(), 79, StringDecryptor.Decode_2950());
 		}
 	}
 

@@ -7,21 +7,21 @@ namespace TorioClient.GUI.Overlay.Direct2D;
 
 internal sealed class GameFrameWait
 {
-	private const double MinMs = 4.0;
+	internal const double MinMs = 4.0;
 
-	private const double MaxMs = 25.0;
+	internal const double MaxMs = 25.0;
 
-	private const double StillMs = 6.944444444444445;
+	internal const double StillMs = 6.944444444444445;
 
-	private const double MovingMs = 100.0;
+	internal const double MovingMs = 100.0;
 
-	private const int ViewMatrix = 416;
+	internal const int ViewMatrix = 416;
 
-	private const int ViewMatrixSize = 64;
+	internal const int ViewMatrixSize = 64;
 
-	private byte[]? _view;
+	internal byte[]? _view;
 
-	private long _movedAt;
+	internal long _movedAt;
 
 	public void Wait(long lastTick)
 	{
@@ -30,10 +30,10 @@ internal sealed class GameFrameWait
 		{
 			Class941.smethod_4504(num);
 		}
-		nint num2 = Class103.smethod_502();
+		nint num2 = ClientCore.smethod_502();
 		while (true)
 		{
-			byte[] array = ((num2 == IntPtr.Zero) ? null : Class103.smethod_160(num2 + 416, 64));
+			byte[] array = ((num2 == IntPtr.Zero) ? null : ClientCore.smethod_160(num2 + 416, 64));
 			if (array != null && (_view == null || !MemoryExtensions.SequenceEqual<byte>(array, _view)))
 			{
 				_view = array;

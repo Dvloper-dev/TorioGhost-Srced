@@ -14,39 +14,39 @@ namespace TorioClient.GUI.Overlay.Direct2D;
 
 internal sealed class InGameFrames : IDisposable
 {
-	private const int WaitGpuMs = 200;
+	internal const int WaitGpuMs = 200;
 
-	private readonly int _layer;
+	internal int _layer;
 
-	private readonly ID2D1DeviceContext _d2d;
+	internal ID2D1DeviceContext _d2d;
 
-	private readonly ID3D11DeviceContext _context;
+	internal ID3D11DeviceContext _context;
 
-	private readonly ID3D11DeviceContext4? _context4;
+	internal ID3D11DeviceContext4? _context4;
 
-	private readonly ID3D11Fence? _fence;
+	internal ID3D11Fence? _fence;
 
-	private readonly ID3D11Query? _query;
+	internal ID3D11Query? _query;
 
-	private readonly AutoResetEvent _done = new AutoResetEvent(initialState: false);
+	internal AutoResetEvent _done = new AutoResetEvent(initialState: false);
 
-	private readonly ID3D11Texture2D[] _textures = new ID3D11Texture2D[4];
+	internal ID3D11Texture2D[] _textures = new ID3D11Texture2D[4];
 
-	private readonly ID2D1Bitmap1[] _bitmaps = new ID2D1Bitmap1[4];
+	internal ID2D1Bitmap1[] _bitmaps = new ID2D1Bitmap1[4];
 
-	private readonly nint[] _handles = new nint[4];
+	internal nint[] _handles = new nint[4];
 
-	private ulong _frame;
+	internal ulong _frame;
 
-	private int _generation;
+	internal int _generation;
 
-	private bool _handlesOpen;
+	internal bool _handlesOpen;
 
-	private bool _shown;
+	internal bool _shown;
 
-	private int _latest;
+	internal int _latest;
 
-	private readonly object _gate;
+	internal object _gate;
 
 	public int Width { get; }
 
@@ -111,11 +111,11 @@ internal sealed class InGameFrames : IDisposable
 
 	public int Begin()
 	{
-		Class103.Struct41? @struct = Class103.smethod_864();
+		ClientCore.Struct41? @struct = ClientCore.smethod_864();
 		if (@struct.HasValue)
 		{
-			Class103.Struct41 valueOrDefault = @struct.GetValueOrDefault();
-			Class103.Struct40 struct2 = valueOrDefault.method_610()[_layer];
+			ClientCore.Struct41 valueOrDefault = @struct.GetValueOrDefault();
+			ClientCore.Struct40 struct2 = valueOrDefault.method_610()[_layer];
 			if (_generation == 0 || struct2.method_576() != _generation)
 			{
 				return Send();
@@ -124,7 +124,7 @@ internal sealed class InGameFrames : IDisposable
 			{
 				if (_handlesOpen)
 				{
-					Class103.smethod_866(_layer);
+					ClientCore.smethod_866(_layer);
 					_handlesOpen = false;
 				}
 				if (struct2.method_580() != 0)
@@ -153,9 +153,9 @@ internal sealed class InGameFrames : IDisposable
 		return -1;
 	}
 
-	private int Send()
+	internal int Send()
 	{
-		_generation = Class103.smethod_865(_layer, _handles);
+		_generation = ClientCore.smethod_865(_layer, _handles);
 		_handlesOpen = _generation != 0;
 		return -1;
 	}
@@ -172,18 +172,18 @@ internal sealed class InGameFrames : IDisposable
 			return false;
 		}
 		_latest = slot;
-		return _shown = Class103.smethod_867(_layer, slot);
+		return _shown = ClientCore.smethod_867(_layer, slot);
 	}
 
 	public void Refresh()
 	{
 		if (_shown)
 		{
-			Class103.smethod_867(_layer, _latest);
+			ClientCore.smethod_867(_layer, _latest);
 		}
 	}
 
-	private bool WaitGpu()
+	internal bool WaitGpu()
 	{
 		if (_fence != null)
 		{
@@ -229,16 +229,16 @@ internal sealed class InGameFrames : IDisposable
 		if (_shown)
 		{
 			_shown = false;
-			Class103.smethod_868(_layer);
+			ClientCore.smethod_868(_layer);
 		}
 	}
 
 	public void Dispose()
 	{
-		Class103.smethod_868(_layer);
+		ClientCore.smethod_868(_layer);
 		if (_handlesOpen)
 		{
-			Class103.smethod_866(_layer);
+			ClientCore.smethod_866(_layer);
 		}
 		lock (_gate)
 		{
@@ -247,7 +247,7 @@ internal sealed class InGameFrames : IDisposable
 				_bitmaps[i]?.Dispose();
 				if (_handles[i] != IntPtr.Zero)
 				{
-					Class937.smethod_4365(_handles[i]);
+					ProcessManager.smethod_4365(_handles[i]);
 				}
 				_textures[i]?.Dispose();
 			}

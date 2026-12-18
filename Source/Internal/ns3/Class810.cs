@@ -17,7 +17,7 @@ namespace ns3;
 
 internal static class Class810
 {
-	private struct Struct348
+	internal struct Struct348
 	{
 		public double @double;
 
@@ -30,33 +30,33 @@ internal static class Class810
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct349
+	internal struct Struct349
 	{
 		public bool @bool;
 	}
 
-	private static readonly LinkedList<Struct348> linkedList_1 = new LinkedList<Struct348>();
+	internal static readonly LinkedList<Struct348> linkedList_1 = new LinkedList<Struct348>();
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static double @double = 3.0;
+	internal static double @double = 3.0;
 
-	private static double double_0 = 2.0;
+	internal static double double_0 = 2.0;
 
-	private static int @int = 0;
+	internal static int @int = 0;
 
-	private static bool bool_0 = false;
+	internal static bool bool_0 = false;
 
-	private static bool bool_1 = false;
+	internal static bool bool_1 = false;
 
-	private static SolidColorBrush solidColorBrush = smethod_3818(System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180));
+	internal static SolidColorBrush solidColorBrush = smethod_3818(System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180));
 
-	private static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180);
+	internal static System.Windows.Media.Color color = System.Windows.Media.Color.FromRgb(byte.MaxValue, 105, 180);
 
 	[SpecialName]
 	public static nint smethod_3807()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	[SpecialName]
@@ -107,7 +107,7 @@ internal static class Class810
 		if (!@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1299(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1299(), true);
 		}
 	}
 
@@ -118,12 +118,12 @@ internal static class Class810
 		{
 			linkedList_1.Clear();
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_1299(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1299(), false);
 	}
 
 	public static void smethod_3815()
 	{
-		Class532.smethod_2391();
+		HashHelper.smethod_2391();
 	}
 
 	public static void smethod_3816()
@@ -136,7 +136,7 @@ internal static class Class810
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
@@ -167,7 +167,7 @@ internal static class Class810
 		}
 	}
 
-	private static SolidColorBrush smethod_3818(System.Windows.Media.Color P_0)
+	internal static SolidColorBrush smethod_3818(System.Windows.Media.Color P_0)
 	{
 		SolidColorBrush solidColorBrush = new SolidColorBrush(P_0);
 		if (solidColorBrush.CanFreeze)
@@ -184,7 +184,7 @@ internal static class Class810
 
 	public static void smethod_3820(DirectRenderContext P_0)
 	{
-		if (!@bool || !Class900.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || Class896.sproperty_11.method_2210())
+		if (!@bool || !WindowManager.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
@@ -311,7 +311,7 @@ internal static class Class810
 		}
 	}
 
-	private static void smethod_3821(DirectRenderContext P_0, Vector2 P_1, float P_2, float P_3)
+	internal static void smethod_3821(DirectRenderContext P_0, Vector2 P_1, float P_2, float P_3)
 	{
 		if (!(P_2 < 1f))
 		{
@@ -355,7 +355,7 @@ internal static class Class810
 	{
 		Class811 @class = Class811.smethod_3825();
 		smethod_3810(@class.property_397);
-		smethod_3811(Class975.smethod_4609(StringDecryptor.Decode_2011()), @class.property_399, @class.property_400, @class.property_395, @class.property_396, @class.property_397);
+		smethod_3811(NotificationState.smethod_4609(StringDecryptor.Decode_2011()), @class.property_399, @class.property_400, @class.property_395, @class.property_396, @class.property_397);
 	}
 
 	[CompilerGenerated]

@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class Tracers : Class959
+internal sealed class Tracers : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Tracers class827 = new Tracers();
+	internal static readonly Tracers class827 = new Tracers();
 
 	[SpecialName]
 	[CompilerGenerated]

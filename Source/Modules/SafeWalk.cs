@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class SafeWalk : Class959
+internal sealed class SafeWalk : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly SafeWalk class373 = new SafeWalk();
+	internal static readonly SafeWalk class373 = new SafeWalk();
 
 	[SpecialName]
 	[CompilerGenerated]

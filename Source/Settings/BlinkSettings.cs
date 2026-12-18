@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns7;
 
-[Class1036("blink")]
-internal sealed class Class231 : Class1029
+[SettingCategoryAttribute("blink")]
+internal sealed class Class231 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class231 class231 = new Class231();
+	internal static readonly Class231 class231 = new Class231();
 
 	[CompilerGenerated]
-	private int @int = 5000;
+	internal int @int = 5000;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1039("max_hold_time", "Forced Release Time", 1000.0, 10000.0, 186, Step = 1.0, Scale = 0.001, Format = "F1", Unit = " s")]
+	[SettingRange("max_hold_time", "Forced Release Time", 1000.0, 10000.0, 186, Step = 1.0, Scale = 0.001, Format = "F1", Unit = " s")]
 	public int property_47
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class231 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1038("visuals", "Visuals", 189)]
+	[SettingEnum("visuals", "Visuals", 189)]
 	public bool property_48
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class231 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

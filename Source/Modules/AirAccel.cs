@@ -8,22 +8,22 @@ using ns4;
 
 namespace ns19;
 
-internal sealed class AirAccel : Class959
+internal sealed class AirAccel : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AirAccel class303 = new AirAccel();
+	internal static readonly AirAccel class303 = new AirAccel();
 
-	private readonly Class943 class943 = new Class943();
+	internal Class943 class943 = new Class943();
 
-	private bool @bool;
+	internal bool @bool;
 
-	private float @float = 1f;
+	internal float @float = 1f;
 
-	private float float_0 = 1f;
+	internal float float_0 = 1f;
 
-	private float float_1 = 1f;
+	internal float float_1 = 1f;
 
-	private int @int = 500;
+	internal int @int = 500;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -57,40 +57,40 @@ internal sealed class AirAccel : Class959
 		if (!P_0)
 		{
 			method_1079();
-			return Class103.smethod_222(false, @float);
+			return ClientCore.smethod_222(false, @float);
 		}
 		if (P_2 && float_0 < float_1)
 		{
-			Class988 @class = Class988.smethod_4625();
+			ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
 			string text = StringDecryptor.Decode_1330();
 			DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(3, 2);
 			defaultInterpolatedStringHandler.AppendFormatted(Math.Round(float_0, 2));
 			defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_1188());
 			defaultInterpolatedStringHandler.AppendFormatted(Math.Round(float_1, 2));
 			@class.method_2473(text, defaultInterpolatedStringHandler.ToStringAndClear());
-			Class103.smethod_222(true, @float);
+			ClientCore.smethod_222(true, @float);
 			method_1079();
 			method_1078();
 			return true;
 		}
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_1330(), $"{Math.Round(@float, 2)}");
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1330(), $"{Math.Round(@float, 2)}");
 		method_1079();
-		return Class103.smethod_222(true, @float);
+		return ClientCore.smethod_222(true, @float);
 	}
 
-	private void method_1078()
+	internal void method_1078()
 	{
 		if (@bool && !(float_0 >= float_1))
 		{
 			class943.method_2330(StringDecryptor.Decode_3904(), float_0, float_1, @int, delegate(double P_0)
 			{
 				@float = (float)Math.Clamp(P_0, 1.0, 3.0);
-				Class103.smethod_222(true, @float);
+				ClientCore.smethod_222(true, @float);
 			});
 		}
 	}
 
-	private void method_1079()
+	internal void method_1079()
 	{
 		class943.method_2333();
 	}
@@ -107,9 +107,9 @@ internal sealed class AirAccel : Class959
 	}
 
 	[CompilerGenerated]
-	private void method_1082(double P_0)
+	internal void method_1082(double P_0)
 	{
 		@float = (float)Math.Clamp(P_0, 1.0, 3.0);
-		Class103.smethod_222(true, @float);
+		ClientCore.smethod_222(true, @float);
 	}
 }

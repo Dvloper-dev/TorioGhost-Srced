@@ -7,40 +7,40 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("nametag")]
-internal sealed class Class800 : Class1029
+[SettingCategoryAttribute("nametag")]
+internal sealed class Class800 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class800 class800 = new Class800();
+	internal static readonly Class800 class800 = new Class800();
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_237();
+	internal string @string = StringDecryptor.Decode_237();
 
 	[CompilerGenerated]
-	private bool bool_2 = true;
+	internal bool bool_2 = true;
 
 	[CompilerGenerated]
-	private bool bool_3 = true;
+	internal bool bool_3 = true;
 
 	[CompilerGenerated]
-	private new string string_0 = StringDecryptor.Decode_1369();
+	internal new string CardId = StringDecryptor.Decode_1369();
 
 	[CompilerGenerated]
-	private double @double = 12.0;
+	internal double @double = 12.0;
 
 	[CompilerGenerated]
-	private double double_0 = 100.0;
+	internal double double_0 = 100.0;
 
-	[Class1038("show_name", "Show Player Name", 544)]
+	[SettingEnum("show_name", "Show Player Name", 544)]
 	public bool property_385
 	{
 		[CompilerGenerated]
@@ -51,11 +51,11 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("show_dist", "Show Distance", 547)]
+	[SettingEnum("show_dist", "Show Distance", 547)]
 	public bool property_386
 	{
 		[CompilerGenerated]
@@ -66,11 +66,11 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("show_item", "Show Held Item", 550)]
+	[SettingEnum("show_item", "Show Held Item", 550)]
 	public bool property_387
 	{
 		[CompilerGenerated]
@@ -81,11 +81,11 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1049("targets", "Targets", ItemFilterPreset.ESPTargets, 554)]
+	[SettingItems("targets", "Targets", ItemFilterPreset.ESPTargets, 554)]
 	public string property_388
 	{
 		[CompilerGenerated]
@@ -96,11 +96,11 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1038("friend_green", "Friend Color", 557)]
+	[SettingEnum("friend_green", "Friend Color", 557)]
 	public bool property_389
 	{
 		[CompilerGenerated]
@@ -111,11 +111,11 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1038("background", "Name Background", 560)]
+	[SettingEnum("background", "Name Background", 560)]
 	public bool property_390
 	{
 		[CompilerGenerated]
@@ -126,26 +126,26 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_3 = flag;
+			bool_3 = value;
 		}
 	}
 
-	[Class1041("font", "Font", new string[] { }, 563, Source = "fonts")]
+	[SettingChoice("font", "Font", new string[] { }, 563, Source = "fonts")]
 	public string property_391
 	{
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
-	[Class1039("font_size", "Font Size", 8.0, 32.0, 566, Unit = " px")]
+	[SettingRange("font_size", "Font Size", 8.0, 32.0, 566, Unit = " px")]
 	public double property_392
 	{
 		[CompilerGenerated]
@@ -156,11 +156,11 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("max_distance", "Max Distance", 10.0, 300.0, 569, Unit = " m")]
+	[SettingRange("max_distance", "Max Distance", 10.0, 300.0, 569, Unit = " m")]
 	public double property_393
 	{
 		[CompilerGenerated]
@@ -171,7 +171,7 @@ internal sealed class Class800 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 

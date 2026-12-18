@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class Zoom : Class959
+internal sealed class Zoom : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Zoom class834 = new Zoom();
+	internal static readonly Zoom class834 = new Zoom();
 
 	[SpecialName]
 	[CompilerGenerated]

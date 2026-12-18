@@ -11,13 +11,13 @@ namespace ns4;
 
 internal static class Class1001
 {
-	public readonly struct Struct439 : IEquatable<Struct439>
+	public struct Struct439 : IEquatable<Struct439>
 	{
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float;
 
 		[CompilerGenerated]
-		private readonly float float_0;
+		internal float float_0;
 
 		public Struct439(float P_0, float P_1)
 		{
@@ -68,7 +68,7 @@ internal static class Class1001
 		}
 
 		[CompilerGenerated]
-		private bool method_2505(StringBuilder P_0)
+		internal bool method_2505(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3754());
 			P_0.Append(method_2501().ToString());
@@ -130,28 +130,28 @@ internal static class Class1001
 		enum50_1
 	}
 
-	public readonly struct Struct440 : IEquatable<Struct440>
+	public struct Struct440 : IEquatable<Struct440>
 	{
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		[CompilerGenerated]
-		private readonly float @float;
+		internal float @float;
 
 		[CompilerGenerated]
-		private readonly string string_0;
+		internal string CardId;
 
 		[CompilerGenerated]
-		private readonly Enum50 enum50;
+		internal Enum50 enum50;
 
 		[CompilerGenerated]
-		private readonly float float_0;
+		internal float float_0;
 
 		public Struct440(string P_0, float P_1, string P_2, Enum50 P_3, float P_4 = 0f)
 		{
 			@string = P_0;
 			@float = P_1;
-			string_0 = P_2;
+			CardId = P_2;
 			enum50 = P_3;
 			float_0 = P_4;
 		}
@@ -188,14 +188,14 @@ internal static class Class1001
 		[CompilerGenerated]
 		public string method_2511()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_2512(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -241,7 +241,7 @@ internal static class Class1001
 		}
 
 		[CompilerGenerated]
-		private bool method_2517(StringBuilder P_0)
+		internal bool method_2517(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3850());
 			P_0.Append((object?)method_2507());
@@ -271,7 +271,7 @@ internal static class Class1001
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return (((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<float>.Default.GetHashCode(@float)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<Enum50>.Default.GetHashCode(enum50)) * -1521134295 + EqualityComparer<float>.Default.GetHashCode(float_0);
+			return (((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<float>.Default.GetHashCode(@float)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<Enum50>.Default.GetHashCode(enum50)) * -1521134295 + EqualityComparer<float>.Default.GetHashCode(float_0);
 		}
 
 		[CompilerGenerated]
@@ -287,7 +287,7 @@ internal static class Class1001
 		[CompilerGenerated]
 		public bool Equals(Struct440 P_0)
 		{
-			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<float>.Default.Equals(@float, P_0.@float) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0) && EqualityComparer<Enum50>.Default.Equals(enum50, P_0.enum50))
+			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<float>.Default.Equals(@float, P_0.@float) && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId) && EqualityComparer<Enum50>.Default.Equals(enum50, P_0.enum50))
 			{
 				return EqualityComparer<float>.Default.Equals(float_0, P_0.float_0);
 			}
@@ -307,7 +307,7 @@ internal static class Class1001
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct441
+	internal struct Struct441
 	{
 		public (float Pitch, int Ticks, double Err) valueTuple_3;
 
@@ -338,7 +338,7 @@ internal static class Class1001
 		[StringDecryptor.Decode_1815()] = new Struct439(0.03f, 0.92f)
 	};
 
-	private static readonly Struct440[] array = new Struct440[10]
+	internal static readonly Struct440[] array = new Struct440[10]
 	{
 		new Struct440(StringDecryptor.Decode_730(), 1.5f, StringDecryptor.Decode_730(), Enum50.enum50),
 		new Struct440(StringDecryptor.Decode_731(), 1.5f, StringDecryptor.Decode_731(), Enum50.enum50),
@@ -360,17 +360,17 @@ internal static class Class1001
 		{
 			return text;
 		}
-		string text2 = text;
+		string text2 = default!;
 		int num2 = num + 1;
 		return text2.Substring(num2, text2.Length - num2);
 	}
 
 	public static string smethod_4655()
 	{
-		int num = Class103.smethod_969();
+		int num = ClientCore.smethod_969();
 		if (num >= 0 && num <= 8)
 		{
-			Struct77[] array = Class103.smethod_602();
+			Struct77[] array = ClientCore.smethod_602();
 			if (array != null && num < array.Length)
 			{
 				Struct77 @struct = array[num];
@@ -385,7 +385,7 @@ internal static class Class1001
 				}
 			}
 		}
-		return smethod_4654(Class103.smethod_656());
+		return smethod_4654(ClientCore.smethod_656());
 	}
 
 	public static Struct440? smethod_4656(string? P_0)

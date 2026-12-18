@@ -14,19 +14,19 @@ namespace TorioClient.GUI;
 
 internal sealed class NameSpoofListPanel : StackPanel
 {
-	private readonly StackPanel _rows = new StackPanel();
+	internal StackPanel _rows = new StackPanel();
 
-	private readonly Dictionary<TextBox, Action> _onLeave = new Dictionary<TextBox, Action>();
+	internal Dictionary<TextBox, Action> _onLeave = new Dictionary<TextBox, Action>();
 
-	private Window? _window;
+	internal Window? _window;
 
-	private bool _subscribed;
+	internal bool _subscribed;
 
-	private bool _live;
+	internal bool _live;
 
-	private bool _refreshPending;
+	internal bool _refreshPending;
 
-	private static readonly string[] Starts = new string[16]
+	internal static readonly string[] Starts = new string[16]
 	{
 		StringDecryptor.Decode_2408(),
 		StringDecryptor.Decode_2409(),
@@ -46,7 +46,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		StringDecryptor.Decode_2423()
 	};
 
-	private static readonly string[] Ends = new string[14]
+	internal static readonly string[] Ends = new string[14]
 	{
 		StringDecryptor.Decode_2424(),
 		StringDecryptor.Decode_2425(),
@@ -64,7 +64,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		StringDecryptor.Decode_2437()
 	};
 
-	private static readonly Random Rng = new Random();
+	internal static readonly Random Rng = new Random();
 
 	public static UIElement CreateSafe()
 	{
@@ -116,7 +116,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		Refresh();
 	}
 
-	private void Live(bool on)
+	internal void Live(bool on)
 	{
 		if (on != _live)
 		{
@@ -134,7 +134,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		}
 	}
 
-	private void OnFaceChanged(string name)
+	internal void OnFaceChanged(string name)
 	{
 		if (Class793.smethod_3755(name) != null)
 		{
@@ -142,12 +142,12 @@ internal sealed class NameSpoofListPanel : StackPanel
 		}
 	}
 
-	private void OnChanged()
+	internal void OnChanged()
 	{
 		Ui(Refresh);
 	}
 
-	private void Ui(Action a)
+	internal void Ui(Action a)
 	{
 		if (base.Dispatcher.CheckAccess())
 		{
@@ -181,7 +181,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		return StringDecryptor.Decode_2404() + Rng.Next(10, 99);
 	}
 
-	private void HookWindowClicks(bool on)
+	internal void HookWindowClicks(bool on)
 	{
 		if (on)
 		{
@@ -198,7 +198,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		}
 	}
 
-	private void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
+	internal void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
 	{
 		TextBox textBox = TypingBox();
 		if (textBox != null && e.OriginalSource is DependencyObject src && !IsWithin(src, textBox))
@@ -207,7 +207,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		}
 	}
 
-	private static bool IsWithin(DependencyObject src, DependencyObject scope)
+	internal static bool IsWithin(DependencyObject src, DependencyObject scope)
 	{
 		for (DependencyObject dependencyObject = src; dependencyObject != null; dependencyObject = ((dependencyObject is Visual || dependencyObject is Visual3D) ? VisualTreeHelper.GetParent(dependencyObject) : LogicalTreeHelper.GetParent(dependencyObject)))
 		{
@@ -219,7 +219,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		return false;
 	}
 
-	private TextBox? TypingBox()
+	internal TextBox? TypingBox()
 	{
 		TextBox activeBox = OverlayTextBoxHelper.ActiveBox;
 		if (activeBox != null && _onLeave.ContainsKey(activeBox))
@@ -233,7 +233,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		return textBox;
 	}
 
-	private void LeaveTyping()
+	internal void LeaveTyping()
 	{
 		TextBox textBox = TypingBox();
 		if (textBox != null && _onLeave.TryGetValue(textBox, out Action value))
@@ -247,7 +247,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		}
 	}
 
-	private void ReleaseFocus()
+	internal void ReleaseFocus()
 	{
 		TextBox activeBox = OverlayTextBoxHelper.ActiveBox;
 		if (activeBox != null && IsAncestorOf(activeBox))
@@ -260,7 +260,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		}
 	}
 
-	private static Button RandomButton()
+	internal static Button RandomButton()
 	{
 		Button button = PlayerUi.SmallButton(StringDecryptor.Decode_0(), PlayerUi.Text);
 		button.Content = MaterialIcons.Icon(StringDecryptor.Decode_2405(), 16.0, PlayerUi.Text);
@@ -270,7 +270,7 @@ internal sealed class NameSpoofListPanel : StackPanel
 		return button;
 	}
 
-	private void Refresh()
+	internal void Refresh()
 	{
 		if (TypingBox() != null)
 		{

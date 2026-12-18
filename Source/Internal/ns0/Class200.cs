@@ -6,7 +6,7 @@ namespace ns0;
 
 public static class Class200
 {
-	private static readonly Dictionary<string, long> dictionary_2;
+	internal static readonly Dictionary<string, long> dictionary_2;
 
 	public static bool smethod_1230(string? P_0, out long P_1)
 	{
@@ -94,7 +94,7 @@ public static class Class200
 		};
 	}
 
-	private static string smethod_1231(byte[] P_0, byte P_1)
+	internal static string smethod_1231(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

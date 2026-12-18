@@ -12,9 +12,9 @@ namespace TorioClient.GUI;
 
 internal static class HueSlider
 {
-	private static readonly Dictionary<int, ControlTemplate?> BarTemplates = new Dictionary<int, ControlTemplate>();
+	internal static readonly Dictionary<int, ControlTemplate?> BarTemplates = new Dictionary<int, ControlTemplate>();
 
-	private static ControlTemplate? ParseHueTemplate(int thumb)
+	internal static ControlTemplate? ParseHueTemplate(int thumb)
 	{
 		try
 		{

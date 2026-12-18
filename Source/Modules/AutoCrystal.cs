@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class AutoCrystal : Class959
+internal sealed class AutoCrystal : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoCrystal class436 = new AutoCrystal();
+	internal static readonly AutoCrystal class436 = new AutoCrystal();
 
 	[SpecialName]
 	[CompilerGenerated]

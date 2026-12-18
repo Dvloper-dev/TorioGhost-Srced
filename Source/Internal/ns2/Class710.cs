@@ -6,28 +6,28 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns2;
 
-internal sealed class Class710(string, float, Func<float, Struct325[]>, Enum31 = Enum31.enum31, Enum32 = Enum32.enum32) : IEquatable<Class710>
+internal sealed class Class710(string P_0, float P_1, Func<float, Struct325[]> P_2, Enum31 P_3 = Enum31.enum31, Enum32 P_4 = Enum32.enum32) : IEquatable<Class710>
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string = P_0;
 
 	[CompilerGenerated]
-	private readonly float @float;
+	internal float @float = P_1;
 
 	[CompilerGenerated]
-	private readonly Func<float, Struct325[]> func_2;
+	internal Func<float, Struct325[]> func_2 = P_2;
 
 	[CompilerGenerated]
-	private readonly Enum31 enum31;
+	internal Enum31 enum31 = P_3;
 
 	[CompilerGenerated]
-	private readonly Enum32 enum32;
+	internal Enum32 enum32 = P_4;
 
 	[CompilerGenerated]
-	private readonly Enum30 enum30;
+	internal Enum30 enum30;
 
 	[CompilerGenerated]
-	private Type property_317
+	internal Type property_317
 	{
 		[CompilerGenerated]
 		get
@@ -36,15 +36,6 @@ internal sealed class Class710(string, float, Func<float, Struct325[]>, Enum31 =
 		}
 	}
 
-	public Class710(string P_0, float P_1, Func<float, Struct325[]> P_2, Enum31 P_3 = Enum31.enum31, Enum32 P_4 = Enum32.enum32)
-	{
-		@string = P_0;
-		@float = P_1;
-		func_2 = P_2;
-		enum31 = P_3;
-		enum32 = P_4;
-		base._002Ector();
-	}
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -145,7 +136,7 @@ internal sealed class Class710(string, float, Func<float, Struct325[]>, Enum31 =
 	}
 
 	[CompilerGenerated]
-	private bool method_1843(StringBuilder P_0)
+	internal bool method_1843(StringBuilder P_0)
 	{
 		RuntimeHelpers.EnsureSufficientExecutionStack();
 		P_0.Append(StringDecryptor.Decode_1721());
@@ -196,7 +187,7 @@ internal sealed class Class710(string, float, Func<float, Struct325[]>, Enum31 =
 	{
 		if ((object)this != P_0)
 		{
-			if ((object)P_0 != null && property_317 == P_0.property_317 && EqualityComparer<string>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<float>.Default.Equals(@float, P_0.@float) && EqualityComparer<Func<float, Struct325[]>>.Default.Equals(func_2, P_0.func_2) && EqualityComparer<Enum31>.Default.Equals(enum31, P_0.enum31) && EqualityComparer<Enum32>.Default.Equals(enum32, P_0.enum32))
+			if ((object)P_0 != null && property_317 == P_0.property_317 && EqualityComparer<float>.Default.Equals(@float, P_0.@float) && EqualityComparer<Func<float, Struct325[]>>.Default.Equals(func_2, P_0.func_2) && EqualityComparer<Enum31>.Default.Equals(enum31, P_0.enum31) && EqualityComparer<Enum32>.Default.Equals(enum32, P_0.enum32))
 			{
 				return EqualityComparer<Enum30>.Default.Equals(enum30, P_0.enum30);
 			}
@@ -208,19 +199,9 @@ internal sealed class Class710(string, float, Func<float, Struct325[]>, Enum31 =
 	[CompilerGenerated]
 	public Class710 method_1844()
 	{
-		return new Class710(this);
+		return this;
 	}
 
-	[CompilerGenerated]
-	private Class710(Class710 P_0)
-	{
-		@string = P_0.@string;
-		@float = P_0.@float;
-		func_2 = P_0.func_2;
-		enum31 = P_0.enum31;
-		enum32 = P_0.enum32;
-		enum30 = P_0.enum30;
-	}
 
 	[CompilerGenerated]
 	public void method_1845(out string P_0, out float P_1, out Func<float, Struct325[]> P_2, out Enum31 P_3, out Enum32 P_4)

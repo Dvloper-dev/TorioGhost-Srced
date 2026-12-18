@@ -12,27 +12,27 @@ namespace TorioClient.GUI.ClickGui;
 
 public sealed class AccentColorPicker : Border
 {
-	private const double SquareW = 220.0;
+	internal const double SquareW = 220.0;
 
-	private const double SquareH = 150.0;
+	internal const double SquareH = 150.0;
 
-	private const double BarW = 16.0;
+	internal const double BarW = 16.0;
 
-	private readonly Border _hueFill;
+	internal Border _hueFill;
 
-	private readonly Ellipse _svThumb;
+	internal Ellipse _svThumb;
 
-	private readonly Border _hueThumb;
+	internal Border _hueThumb;
 
-	private readonly Border _preview;
+	internal Border _preview;
 
-	private readonly TextBlock _hexText;
+	internal TextBlock _hexText;
 
-	private double _h;
+	internal double _h;
 
-	private double _s = 1.0;
+	internal double _s = 1.0;
 
-	private double _v = 1.0;
+	internal double _v = 1.0;
 
 	public Color Current => Hsv(_h, _s, _v);
 
@@ -222,7 +222,7 @@ public sealed class AccentColorPicker : Border
 		Refresh();
 	}
 
-	private void Refresh()
+	internal void Refresh()
 	{
 		_hueFill.Background = new SolidColorBrush(Hsv(_h, 1.0, 1.0));
 		Canvas.SetLeft(_svThumb, _s * 220.0 - _svThumb.Width / 2.0);
@@ -240,19 +240,19 @@ public sealed class AccentColorPicker : Border
 		hexText.Text = defaultInterpolatedStringHandler.ToStringAndClear();
 	}
 
-	private void Nudge(Action apply)
+	internal void Nudge(Action apply)
 	{
 		apply();
 		Refresh();
 		this.ColorChanging?.Invoke(Current);
 	}
 
-	private void Commit()
+	internal void Commit()
 	{
 		this.ColorCommitted?.Invoke(Current);
 	}
 
-	private void HookDrag(FrameworkElement area, Action<Point> apply)
+	internal void HookDrag(FrameworkElement area, Action<Point> apply)
 	{
 		bool dragging = false;
 		area.MouseLeftButtonDown += delegate(object _, MouseButtonEventArgs e)

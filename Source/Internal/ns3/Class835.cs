@@ -14,7 +14,7 @@ namespace ns3;
 internal static class Class835
 {
 	[CompilerGenerated]
-	private static class Class836
+	internal static class Class836
 	{
 		public static Action<float> action_1;
 
@@ -27,7 +27,7 @@ internal static class Class835
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class837
+	internal sealed class Class837
 	{
 		public static readonly Class837 class837 = new Class837();
 
@@ -40,7 +40,7 @@ internal static class Class835
 	}
 
 	[CompilerGenerated]
-	private sealed class Class838
+	internal sealed class Class838
 	{
 		public CancellationToken cancellationToken;
 
@@ -94,41 +94,41 @@ internal static class Class835
 		}
 	}
 
-	private const float @float = 0.4f;
+	internal const float @float = 0.4f;
 
-	private const float float_0 = 0.5f;
+	internal const float float_0 = 0.5f;
 
-	private static string @string = StringDecryptor.Decode_2030();
+	internal static string @string = StringDecryptor.Decode_2030();
 
-	private static bool @bool = true;
+	internal static bool @bool = true;
 
-	private const float float_1 = 30f;
+	internal const float float_1 = 30f;
 
-	private const float float_2 = 5f;
+	internal const float float_2 = 5f;
 
-	private static float float_3 = 5f;
+	internal static float float_3 = 5f;
 
-	private static float float_4 = 110f;
+	internal static float float_4 = 110f;
 
-	private static float float_5 = 30f;
+	internal static float float_5 = 30f;
 
-	private static float float_6 = 10f;
+	internal static float float_6 = 10f;
 
-	private static float float_7 = 1f;
+	internal static float float_7 = 1f;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static volatile bool bool_1;
+	internal static volatile bool bool_1;
 
-	private static volatile bool bool_2;
+	internal static volatile bool bool_2;
 
-	private static volatile bool bool_3;
+	internal static volatile bool bool_3;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static CancellationTokenSource? cancellationTokenSource_0;
+	internal static CancellationTokenSource? cancellationTokenSource_0;
 
-	private static float float_8;
+	internal static float float_8;
 
 	[SpecialName]
 	public static bool smethod_3905()
@@ -182,7 +182,7 @@ internal static class Class835
 			float_5 = 30f;
 			cancellationTokenSource = new CancellationTokenSource();
 			smethod_3916();
-			Class848.smethod_3995(smethod_3915);
+			UtilityHelper.smethod_3995(smethod_3915);
 		}
 	}
 
@@ -192,19 +192,19 @@ internal static class Class835
 		{
 			bool_0 = false;
 			smethod_3918();
-			Class848.smethod_3996();
+			UtilityHelper.smethod_3996();
 			cancellationTokenSource_0?.Cancel();
 			cancellationTokenSource?.Cancel();
 			if (!GuiOverlayManager.Instance.OverlayShown)
 			{
-				Class103.smethod_637(false);
+				ClientCore.smethod_637(false);
 			}
 			smethod_3913(1f);
 			smethod_3912();
 		}
 	}
 
-	private static void smethod_3912()
+	internal static void smethod_3912()
 	{
 		bool_1 = false;
 		bool_2 = false;
@@ -213,18 +213,18 @@ internal static class Class835
 		float_5 = 30f;
 	}
 
-	private static void smethod_3913(float P_0)
+	internal static void smethod_3913(float P_0)
 	{
 		float_7 = P_0;
-		Class103.smethod_487(P_0);
+		ClientCore.smethod_487(P_0);
 	}
 
-	private static float smethod_3914(float P_0)
+	internal static float smethod_3914(float P_0)
 	{
-		return Class103.smethod_488(P_0) ?? float_7;
+		return ClientCore.smethod_488(P_0) ?? float_7;
 	}
 
-	private static void smethod_3915(float P_0)
+	internal static void smethod_3915(float P_0)
 	{
 		if (bool_1 && bool_3 && !bool_2)
 		{
@@ -239,29 +239,29 @@ internal static class Class835
 		}
 	}
 
-	private static void smethod_3916()
+	internal static void smethod_3916()
 	{
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_2025(), @string, smethod_3919, smethod_3920, smethod_3921));
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_2025(), @string, smethod_3919, smethod_3920, smethod_3921));
 	}
 
-	private static void smethod_3917()
+	internal static void smethod_3917()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_2025());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_2025());
 		smethod_3916();
 	}
 
-	private static void smethod_3918()
+	internal static void smethod_3918()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_2025());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_2025());
 	}
 
-	private static void smethod_3919()
+	internal static void smethod_3919()
 	{
-		if (!bool_0 || GuiOverlayManager.Instance.OverlayShown || Class896.sproperty_11.method_2210())
+		if (!bool_0 || GuiOverlayManager.Instance.OverlayShown || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
-		if (!Class103.smethod_485())
+		if (!ClientCore.smethod_485())
 		{
 			NotificationManager.ShowNotification(StringDecryptor.Decode_2026(), 2.0);
 			return;
@@ -269,10 +269,10 @@ internal static class Class835
 		Class946.smethod_4531(true);
 		NotificationManager.ShowNotification(StringDecryptor.Decode_2027());
 		bool_1 = true;
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_2025(), true);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_2025(), true);
 		bool_3 = false;
 		float_8 = 0f;
-		Class103.smethod_637(true);
+		ClientCore.smethod_637(true);
 		cancellationTokenSource_0?.Cancel();
 		cancellationTokenSource_0 = CancellationTokenSource.CreateLinkedTokenSource(cancellationTokenSource?.Token ?? CancellationToken.None);
 		float_5 = 30f;
@@ -282,13 +282,13 @@ internal static class Class835
 		});
 	}
 
-	private static void smethod_3920()
+	internal static void smethod_3920()
 	{
 		if (!bool_0 || !bool_1)
 		{
 			return;
 		}
-		if (GuiOverlayManager.Instance.OverlayShown || Class896.sproperty_11.method_2210())
+		if (GuiOverlayManager.Instance.OverlayShown || ThreadWorker.sproperty_11.method_2210())
 		{
 			smethod_3921();
 		}
@@ -312,20 +312,20 @@ internal static class Class835
 		}
 	}
 
-	private static void smethod_3921()
+	internal static void smethod_3921()
 	{
 		if (bool_0 && bool_1)
 		{
 			Class946.smethod_4531(false);
 			NotificationManager.ShowNotification(StringDecryptor.Decode_2028());
 			bool_1 = false;
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_2025(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_2025(), false);
 			bool_3 = false;
 			cancellationTokenSource_0?.Cancel();
 			cancellationTokenSource_0 = CancellationTokenSource.CreateLinkedTokenSource(cancellationTokenSource?.Token ?? CancellationToken.None);
 			if (!GuiOverlayManager.Instance.OverlayShown)
 			{
-				Class103.smethod_637(false);
+				ClientCore.smethod_637(false);
 			}
 			smethod_3922(float_7, 1f, 0.5f, cancellationTokenSource_0.Token);
 			float_5 = 30f;
@@ -333,7 +333,7 @@ internal static class Class835
 		}
 	}
 
-	private static Task smethod_3922(float P_0, float P_1, float P_2, CancellationToken P_3, Action? onComplete = null)
+	internal static Task smethod_3922(float P_0, float P_1, float P_2, CancellationToken P_3, Action? onComplete = null)
 	{
 		bool_2 = true;
 		return Task.Run(async delegate
@@ -380,7 +380,7 @@ internal static class Class835
 		}, P_3);
 	}
 
-	private static float smethod_3923(float P_0)
+	internal static float smethod_3923(float P_0)
 	{
 		P_0 *= 2f;
 		if (P_0 < 1f)
@@ -393,8 +393,8 @@ internal static class Class835
 
 	internal static void smethod_3924()
 	{
-		smethod_3907(Class975.smethod_4610(StringDecryptor.Decode_2029()), Class839.smethod_3925().property_433);
-		if (Class975.smethod_4609(StringDecryptor.Decode_2029()))
+		smethod_3907(NotificationState.smethod_4610(StringDecryptor.Decode_2029()), Class839.smethod_3925().property_433);
+		if (NotificationState.smethod_4609(StringDecryptor.Decode_2029()))
 		{
 			smethod_3910();
 		}

@@ -5,43 +5,43 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("minimap")]
-internal sealed class Class781 : Class1029
+[SettingCategoryAttribute("minimap")]
+internal sealed class Class781 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class781 class781 = new Class781();
+	internal static readonly Class781 class781 = new Class781();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3273();
+	internal string @string = StringDecryptor.Decode_3273();
 
 	[CompilerGenerated]
-	private double @double = 48.0;
+	internal double @double = 48.0;
 
 	[CompilerGenerated]
-	private double double_0 = 48.0;
+	internal double double_0 = 48.0;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private bool bool_2 = true;
+	internal bool bool_2 = true;
 
 	[CompilerGenerated]
-	private bool bool_3;
+	internal bool bool_3;
 
 	[CompilerGenerated]
-	private double double_1 = 9.0;
+	internal double double_1 = 9.0;
 
 	[CompilerGenerated]
-	private int @int = -1;
+	internal int @int = -1;
 
-	[Class1041("style", "Style", new string[] { "Map", "Radar" }, 825, Values = new string[] { "map", "radar" })]
+	[SettingChoice("style", "Style", new string[] { "Map", "Radar" }, 825, Values = new string[] { "map", "radar" })]
 	public string property_370
 	{
 		[CompilerGenerated]
@@ -52,12 +52,12 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1039("range", "Range", 16.0, 96.0, 828, Unit = " m")]
-	[Class1050("style", new object[] { "map" })]
+	[SettingRange("range", "Range", 16.0, 96.0, 828, Unit = " m")]
+	[SettingValues("style", new object[] { "map" })]
 	public double property_371
 	{
 		[CompilerGenerated]
@@ -68,12 +68,12 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("radar_range", "Range", 8.0, 200.0, 832, Unit = " m")]
-	[Class1050("style", new object[] { "radar" })]
+	[SettingRange("radar_range", "Range", 8.0, 200.0, 832, Unit = " m")]
+	[SettingValues("style", new object[] { "radar" })]
 	public double property_372
 	{
 		[CompilerGenerated]
@@ -84,12 +84,12 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 
-	[Class1038("show_players", "Show Players", 835)]
-	[Class1050("style", new object[] { "map" })]
+	[SettingEnum("show_players", "Show Players", 835)]
+	[SettingValues("style", new object[] { "map" })]
 	public bool property_373
 	{
 		[CompilerGenerated]
@@ -100,11 +100,11 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("player_heads", "Player Heads", 839)]
+	[SettingEnum("player_heads", "Player Heads", 839)]
 	public bool property_374
 	{
 		[CompilerGenerated]
@@ -115,11 +115,11 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1038("show_names", "Show Names", 842)]
+	[SettingEnum("show_names", "Show Names", 842)]
 	public bool property_375
 	{
 		[CompilerGenerated]
@@ -130,11 +130,11 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1038("track_friends", "Track Friends", 846)]
+	[SettingEnum("track_friends", "Track Friends", 846)]
 	public bool property_376
 	{
 		[CompilerGenerated]
@@ -145,12 +145,12 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_2 = flag;
+			bool_2 = value;
 		}
 	}
 
-	[Class1038("cave_mode", "Cave Mode", 849)]
-	[Class1050("style", new object[] { "map" })]
+	[SettingEnum("cave_mode", "Cave Mode", 849)]
+	[SettingValues("style", new object[] { "map" })]
 	public bool property_377
 	{
 		[CompilerGenerated]
@@ -161,11 +161,11 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_3 = flag;
+			bool_3 = value;
 		}
 	}
 
-	[Class1039("roundness", "Roundness", 0.0, 100.0, 853, Unit = " %")]
+	[SettingRange("roundness", "Roundness", 0.0, 100.0, 853, Unit = " %")]
 	public double property_378
 	{
 		[CompilerGenerated]
@@ -176,11 +176,11 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 857)]
+	[SettingColor("color_hue", "Color", 857)]
 	public int property_379
 	{
 		[CompilerGenerated]
@@ -191,7 +191,7 @@ internal sealed class Class781 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

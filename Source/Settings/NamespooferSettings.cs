@@ -3,11 +3,11 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("namespoofer")]
-internal sealed class Class797 : Class1029
+[SettingCategoryAttribute("namespoofer")]
+internal sealed class Class797 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class797 class797 = new Class797();
+	internal static readonly Class797 class797 = new Class797();
 
 	[SpecialName]
 	[CompilerGenerated]

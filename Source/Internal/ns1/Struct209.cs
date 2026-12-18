@@ -6,28 +6,28 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns1;
 
-internal readonly struct Struct209 : IEquatable<Struct209>
+internal struct Struct209 : IEquatable<Struct209>
 {
 	[CompilerGenerated]
-	private readonly Struct208? nullable_1;
+	internal Struct208? nullable_1;
 
 	[CompilerGenerated]
-	private readonly Struct208? nullable_1_0;
+	internal Struct208? nullable_1_0;
 
 	[CompilerGenerated]
-	private readonly Struct208? nullable_1_1;
+	internal Struct208? nullable_1_1;
 
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly float @float;
+	internal float @float;
 
 	[CompilerGenerated]
-	private readonly bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private readonly bool bool_0;
+	internal bool bool_0;
 
 	public Struct209(Struct208? P_0, Struct208? P_1, Struct208? P_2, string P_3 = "", float P_4 = float.NaN, bool P_5 = false, bool P_6 = false)
 	{
@@ -159,7 +159,7 @@ internal readonly struct Struct209 : IEquatable<Struct209>
 	}
 
 	[CompilerGenerated]
-	private bool method_1355(StringBuilder P_0)
+	internal bool method_1355(StringBuilder P_0)
 	{
 		P_0.Append(StringDecryptor.Decode_1263());
 		P_0.Append(method_1340().ToString());

@@ -12,7 +12,7 @@ internal static class Class255
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class256
+	internal sealed class Class256
 	{
 		public static readonly Class256 class256 = new Class256();
 
@@ -25,7 +25,7 @@ internal static class Class255
 	}
 
 	[CompilerGenerated]
-	private sealed class Class257
+	internal sealed class Class257
 	{
 		public bool @bool;
 
@@ -37,7 +37,7 @@ internal static class Class255
 		}
 	}
 
-	private static readonly string[] array = new string[27]
+	internal static readonly string[] array = new string[27]
 	{
 		StringDecryptor.Decode_841(),
 		StringDecryptor.Decode_521(),
@@ -68,15 +68,15 @@ internal static class Class255
 		StringDecryptor.Decode_849()
 	};
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static Task? task;
+	internal static Task? task;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
 	[SpecialName]
 	public static bool smethod_1394()
@@ -102,7 +102,7 @@ internal static class Class255
 		cancellationTokenSource = null;
 		if (!P_0)
 		{
-			Class103.smethod_480(false);
+			ClientCore.smethod_480(false);
 			return true;
 		}
 		cancellationTokenSource = new CancellationTokenSource();
@@ -110,7 +110,7 @@ internal static class Class255
 		return true;
 	}
 
-	private static async Task smethod_1397(CancellationToken P_0)
+	internal static async Task smethod_1397(CancellationToken P_0)
 	{
 		bool flag = false;
 		while (!P_0.IsCancellationRequested)
@@ -122,15 +122,15 @@ internal static class Class255
 				{
 					flag2 = bool_0;
 				}
-				bool flag3 = smethod_1398(Class103.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839(), flag2);
+				bool flag3 = smethod_1398(ClientCore.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839(), flag2);
 				if (flag3 && !flag)
 				{
-					Class103.smethod_480(true);
+					ClientCore.smethod_480(true);
 					flag = true;
 				}
 				else if (!flag3 && flag)
 				{
-					Class103.smethod_480(false);
+					ClientCore.smethod_480(false);
 					flag = false;
 				}
 				await Task.Delay(50, P_0).ConfigureAwait(continueOnCapturedContext: false);
@@ -146,11 +146,11 @@ internal static class Class255
 		}
 		if (flag)
 		{
-			Class103.smethod_480(false);
+			ClientCore.smethod_480(false);
 		}
 	}
 
-	private static bool smethod_1398(string P_0, bool P_1)
+	internal static bool smethod_1398(string P_0, bool P_1)
 	{
 		if (smethod_1399(P_0))
 		{
@@ -163,7 +163,7 @@ internal static class Class255
 		return true;
 	}
 
-	private static bool smethod_1399(string P_0)
+	internal static bool smethod_1399(string P_0)
 	{
 		if (string.IsNullOrWhiteSpace(P_0) || P_0 == StringDecryptor.Decode_839())
 		{
@@ -176,7 +176,7 @@ internal static class Class255
 		return true;
 	}
 
-	private static bool smethod_1400(string P_0)
+	internal static bool smethod_1400(string P_0)
 	{
 		if (string.IsNullOrWhiteSpace(P_0) || P_0 == StringDecryptor.Decode_839())
 		{
@@ -199,7 +199,7 @@ internal static class Class255
 
 	internal static void smethod_1401()
 	{
-		bool @bool = Class975.smethod_4609(StringDecryptor.Decode_840());
+		bool @bool = NotificationState.smethod_4609(StringDecryptor.Decode_840());
 		bool bool_0 = Class258.smethod_1402().property_58;
 		Task.Run(() => smethod_1396(@bool, bool_0));
 	}

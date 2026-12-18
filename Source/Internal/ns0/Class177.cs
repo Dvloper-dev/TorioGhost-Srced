@@ -25,7 +25,7 @@ public class Class177 : IDisposable
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class178
+	internal sealed class Class178
 	{
 		public static readonly Class178 class178 = new Class178();
 
@@ -60,7 +60,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class179
+	internal sealed class Class179
 	{
 		public Class177 class177;
 
@@ -72,11 +72,11 @@ public class Class177 : IDisposable
 
 		public int int_0;
 
-		public Class175 class175;
+		public ResourceRegistry class175;
 
 		public Action<string> action_1;
 
-		internal Task<(Class175 fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)>? method_896()
+		internal Task<(ResourceRegistry fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)>? method_896()
 		{
 			Class1058.smethod_4786(2025459189L);
 			return class177.method_873(list_1, cancellationToken, delegate(string P_0)
@@ -120,7 +120,7 @@ public class Class177 : IDisposable
 					{
 						for (int i = 0; i < array.Length; i++)
 						{
-							Class175 obj = class175;
+							ResourceRegistry obj = class175;
 							DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(1, 2);
 							defaultInterpolatedStringHandler.AppendFormatted(text2);
 							defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_74());
@@ -143,7 +143,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class180
+	internal sealed class Class180
 	{
 		public Func<(string, nint[])> func_1;
 
@@ -154,7 +154,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class181
+	internal sealed class Class181
 	{
 		public Class177 class177;
 
@@ -192,10 +192,10 @@ public class Class177 : IDisposable
 			}
 			try
 			{
-				nuint num = (nuint)Marshal.SizeOf<Class937.Struct406>();
+				nuint num = (nuint)Marshal.SizeOf<ProcessManager.Struct406>();
 				nint num2 = IntPtr.Zero;
-				Class937.Struct406 @struct;
-				while (!cancellationToken.IsCancellationRequested && Class937.smethod_4374(class177.nint, num2, out @struct, num) != 0)
+				ProcessManager.Struct406 @struct;
+				while (!cancellationToken.IsCancellationRequested && ProcessManager.smethod_4374(class177.nint, num2, out @struct, num) != 0)
 				{
 					long num3 = ((IntPtr)@struct.nint).ToInt64();
 					long num4 = (long)@struct.nuint;
@@ -206,7 +206,7 @@ public class Class177 : IDisposable
 					{
 						long num6 = Math.Min(4194304L, num4 - num5);
 						byte[] array = arrayPool_1.Rent((int)num6);
-						if (Class937.smethod_4366(class177.nint, (nint)(num3 + num5), array, (nuint)num6, out var num7) && num7 != 0)
+						if (ProcessManager.smethod_4366(class177.nint, (nint)(num3 + num5), array, (nuint)num6, out var num7) && num7 != 0)
 						{
 							int item = (int)num7;
 							try
@@ -399,7 +399,7 @@ public class Class177 : IDisposable
 			}
 		}
 
-		private static string smethod_1220(byte[] P_0, byte P_1)
+		internal static string smethod_1220(byte[] P_0, byte P_1)
 		{
 			for (int i = 0; i < P_0.Length; i++)
 			{
@@ -410,7 +410,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class182
+	internal sealed class Class182
 	{
 		public Class194 class194;
 
@@ -424,9 +424,9 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class183
+	internal sealed class Class183
 	{
-		public Class195 class195;
+		public SettingValue class195;
 
 		public Class177 class177;
 
@@ -441,7 +441,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class184
+	internal sealed class Class184
 	{
 		public byte?[] array;
 
@@ -452,7 +452,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class185
+	internal sealed class Class185
 	{
 		public List<(string, Func<(string, nint[])>, Enum7)> list_1;
 
@@ -464,7 +464,7 @@ public class Class177 : IDisposable
 
 		public Lazy<nint> lazy_1_1;
 
-		internal void method_907(Class195 P_0, string? display = null, bool P_2 = false)
+		internal void method_907(SettingValue P_0, string? display = null, bool P_2 = false)
 		{
 			Class1055.smethod_4778(898177039L);
 			Class186 @class = new Class186
@@ -479,28 +479,28 @@ public class Class177 : IDisposable
 		internal (string, nint[]) method_908()
 		{
 			Class1071.smethod_4817(1502437282L);
-			return (Class197.class195_28.method_931(), new nint[1] { class177.method_880(Class197.class195_28, lazy_1, Class197.class195_54.method_931(), 128, 148) });
+			return (ClassRegistry.class195_28.method_931(), new nint[1] { class177.method_880(ClassRegistry.class195_28, lazy_1, ClassRegistry.class195_54.method_931(), 128, 148) });
 		}
 
 		internal (string, nint[]) method_909()
 		{
-			return (Class197.class194.method_927(), new nint[1] { class177.method_876(Class197.class194) });
+			return (ClassRegistry.class194.method_927(), new nint[1] { class177.method_876(ClassRegistry.class194) });
 		}
 
 		internal (string, nint[]) method_910()
 		{
 			Class1066.smethod_4805(2040895726L);
-			if (!Class197.class196.method_938(class177.@string, out string[] array))
+			if (!ClassRegistry.class196.method_938(class177.@string, out string[] array))
 			{
-				return (Class197.class196.method_935(), new nint[1] { IntPtr.Zero });
+				return (ClassRegistry.class196.method_935(), new nint[1] { IntPtr.Zero });
 			}
 			List<nint> list = new List<nint>();
 			string[] array2 = array;
 			foreach (string text in array2)
 			{
-				list.Add(class177.method_876(new Class194(Class197.class196.method_935(), text, Class197.class196.method_936())));
+				list.Add(class177.method_876(new Class194(ClassRegistry.class196.method_935(), text, ClassRegistry.class196.method_936())));
 			}
-			return (Class197.class196.method_935(), list.ToArray());
+			return (ClassRegistry.class196.method_935(), list.ToArray());
 		}
 
 		internal (string, nint[]) method_911()
@@ -510,18 +510,18 @@ public class Class177 : IDisposable
 				_ = 1078046101;
 			}
 			Class1082.smethod_4842(1061327800L);
-			return (Class197.class195_44.method_931(), new nint[1] { class177.method_880(Class197.class195_44, lazy_1_0, Class197.class195_51.method_931(), 14) });
+			return (ClassRegistry.class195_44.method_931(), new nint[1] { class177.method_880(ClassRegistry.class195_44, lazy_1_0, ClassRegistry.class195_51.method_931(), 14) });
 		}
 
 		internal (string, nint[]) method_912()
 		{
-			return (Class197.class195_51.method_931(), new nint[1] { lazy_1_0.Value });
+			return (ClassRegistry.class195_51.method_931(), new nint[1] { lazy_1_0.Value });
 		}
 
 		internal (string, nint[]) method_913()
 		{
 			Class1062.smethod_4795(1605690620L);
-			return (Class197.class195_54.method_931(), new nint[1] { lazy_1.Value });
+			return (ClassRegistry.class195_54.method_931(), new nint[1] { lazy_1.Value });
 		}
 
 		internal (string, nint[]) method_914()
@@ -530,20 +530,20 @@ public class Class177 : IDisposable
 			{
 				_ = 429150218;
 			}
-			return (Class197.class195_56.method_931(), new nint[1] { lazy_1_1.Value });
+			return (ClassRegistry.class195_56.method_931(), new nint[1] { lazy_1_1.Value });
 		}
 
 		internal (string, nint[]) method_915()
 		{
 			Class1088.smethod_4855(729392910L);
-			return (Class197.class195_57.method_931(), new nint[1] { class177.method_880(Class197.class195_57, lazy_1_1, Class197.class195_56.method_931(), 75) });
+			return (ClassRegistry.class195_57.method_931(), new nint[1] { class177.method_880(ClassRegistry.class195_57, lazy_1_1, ClassRegistry.class195_56.method_931(), 75) });
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class186
+	internal sealed class Class186
 	{
-		public Class195 class195;
+		public SettingValue class195;
 
 		public bool @bool;
 
@@ -556,9 +556,9 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class187
+	internal sealed class Class187
 	{
-		public Class195 class195;
+		public SettingValue class195;
 
 		public Class185 class185;
 
@@ -580,7 +580,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class188
+	internal sealed class Class188
 	{
 		public byte?[] array;
 
@@ -603,7 +603,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class189
+	internal sealed class Class189
 	{
 		public string @string;
 
@@ -624,7 +624,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class190
+	internal sealed class Class190
 	{
 		public nint[] array;
 
@@ -652,7 +652,7 @@ public class Class177 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class191
+	internal sealed class Class191
 	{
 		public Class177 class177;
 
@@ -673,33 +673,33 @@ public class Class177 : IDisposable
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct79 : IAsyncStateMachine
+	internal struct Struct79 : IAsyncStateMachine
 	{
 		public int @int;
 
-		public AsyncTaskMethodBuilder<Class175> asyncTaskMethodBuilder_1;
+		public AsyncTaskMethodBuilder<ResourceRegistry> asyncTaskMethodBuilder_1;
 
 		public Class177 class177;
 
 		public CancellationToken cancellationToken;
 
-		private Class179 class179;
+		internal Class179 class179;
 
-		private List<(string, Func<(string, nint[])>)> list_1;
+		internal List<(string, Func<(string, nint[])>)> list_1;
 
-		private bool @bool;
+		internal bool @bool;
 
-		private Task<(Class175 fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> task_1;
+		internal Task<(ResourceRegistry fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> task_1;
 
-		private TaskAwaiter taskAwaiter;
+		internal TaskAwaiter taskAwaiter;
 
-		private TaskAwaiter<(Class175 fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> taskAwaiter_1;
+		internal TaskAwaiter<(ResourceRegistry fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> taskAwaiter_1;
 
-		private void MoveNext()
+		internal void MoveNext()
 		{
 			int num = @int;
 			Class177 @class = class177;
-			Class175 result;
+			ResourceRegistry result;
 			try
 			{
 				TaskAwaiter awaiter;
@@ -710,7 +710,7 @@ public class Class177 : IDisposable
 					class179 = new Class179();
 					class179.class177 = class177;
 					class179.cancellationToken = cancellationToken;
-					class179.class175 = new Class175();
+					class179.class175 = new ResourceRegistry();
 					if (@class.method_886())
 					{
 						list_1 = smethod_1208(@class.method_888()).moduleOnly;
@@ -785,7 +785,7 @@ public class Class177 : IDisposable
 					goto case 2;
 					IL_01c4:
 					awaiter.GetResult();
-					task_1 = Task.Run((Func<Task<(Class175, List<nint>, List<byte>)>?>)class179.method_896, class179.cancellationToken);
+					task_1 = Task.Run((Func<Task<(ResourceRegistry, List<nint>, List<byte>)>?>)class179.method_896, class179.cancellationToken);
 					awaiter = Task.Run((Action)class179.method_898, class179.cancellationToken).GetAwaiter();
 					if (!awaiter.IsCompleted)
 					{
@@ -798,7 +798,7 @@ public class Class177 : IDisposable
 				}
 				try
 				{
-					TaskAwaiter<(Class175, List<nint>, List<byte>)> awaiter2;
+					TaskAwaiter<(ResourceRegistry, List<nint>, List<byte>)> awaiter2;
 					if (num != 3)
 					{
 						awaiter2 = task_1.GetAwaiter();
@@ -813,11 +813,11 @@ public class Class177 : IDisposable
 					else
 					{
 						awaiter2 = taskAwaiter_1;
-						taskAwaiter_1 = default(TaskAwaiter<(Class175, List<nint>, List<byte>)>);
+						taskAwaiter_1 = default(TaskAwaiter<(ResourceRegistry, List<nint>, List<byte>)>);
 						num = (@int = -1);
 					}
-					(Class175, List<nint>, List<byte>) result2 = awaiter2.GetResult();
-					Class175 item = result2.Item1;
+					(ResourceRegistry, List<nint>, List<byte>) result2 = awaiter2.GetResult();
+					ResourceRegistry item = result2.Item1;
 					List<nint> item2 = result2.Item2;
 					List<byte> item3 = result2.Item3;
 					IEnumerator<KeyValuePair<string, nint>> enumerator = item.method_865().GetEnumerator();
@@ -825,7 +825,7 @@ public class Class177 : IDisposable
 					{
 						while (enumerator.MoveNext())
 						{
-							var (text2, num3) = (KeyValuePair<string, nint>)(ref enumerator.Current);
+							var (text2, num3) = enumerator.Current;
 							class179.class175.method_859(text2, num3);
 							smethod_1213(text2, num3);
 						}
@@ -837,17 +837,17 @@ public class Class177 : IDisposable
 							enumerator?.Dispose();
 						}
 					}
-					if (!@bool && !Class197.smethod_1224(@class.@string) && item2.Count > 0)
+					if (!@bool && !ClassRegistry.smethod_1224(@class.@string) && item2.Count > 0)
 					{
 						class179.class175.method_860(smethod_1221(new byte[10] { 247, 199, 223, 216, 247, 196, 222, 223, 209, 206 }, 177), item2, item3);
 					}
-					if (Class197.class195_20.method_934(@class.@string, out string text3))
+					if (ClassRegistry.class195_20.method_934(@class.@string, out string text3))
 					{
-						@class.method_877(Class197.class195_20.method_931(), class179.class175.method_861(Class197.class195_20.method_931()), smethod_1212(text3).Length);
+						@class.method_877(ClassRegistry.class195_20.method_931(), class179.class175.method_861(ClassRegistry.class195_20.method_931()), smethod_1212(text3).Length);
 					}
 					if (item2.Count > 0)
 					{
-						int num4 = smethod_1212(Class197.sproperty_6).Length;
+						int num4 = smethod_1212(ClassRegistry.sproperty_6).Length;
 						List<nint>.Enumerator enumerator2 = item2.GetEnumerator();
 						try
 						{
@@ -869,7 +869,7 @@ public class Class177 : IDisposable
 				catch (Exception)
 				{
 				}
-				if (class179.class175.method_862(Class197.class195_20.method_931()) | @bool)
+				if (class179.class175.method_862(ClassRegistry.class195_20.method_931()) | @bool)
 				{
 					try
 					{
@@ -877,7 +877,7 @@ public class Class177 : IDisposable
 					}
 					catch (Exception ex2)
 					{
-						Class918.smethod_4230(ex2, smethod_1221(new byte[19]
+						MemoryManager.smethod_4230(ex2, smethod_1221(new byte[19]
 						{
 							24, 20, 4, 47, 38, 35, 63, 55, 19, 3,
 							50, 51, 61, 58, 48, 36, 121, 59, 42
@@ -895,7 +895,7 @@ public class Class177 : IDisposable
 				}
 				catch (Exception ex3)
 				{
-					Class918.smethod_4230(ex3, smethod_1221(new byte[19]
+					MemoryManager.smethod_4230(ex3, smethod_1221(new byte[19]
 					{
 						34, 34, 50, 229, 236, 237, 241, 253, 217, 213,
 						228, 233, 231, 228, 238, 254, 163, 237, 252
@@ -931,7 +931,7 @@ public class Class177 : IDisposable
 		}
 
 		[DebuggerHidden]
-		private void SetStateMachine(IAsyncStateMachine P_0)
+		internal void SetStateMachine(IAsyncStateMachine P_0)
 		{
 			asyncTaskMethodBuilder_1.SetStateMachine(P_0);
 		}
@@ -942,7 +942,7 @@ public class Class177 : IDisposable
 			this.SetStateMachine(P_0);
 		}
 
-		private static string smethod_1221(byte[] P_0, byte P_1)
+		internal static string smethod_1221(byte[] P_0, byte P_1)
 		{
 			for (int i = 0; i < P_0.Length; i++)
 			{
@@ -954,11 +954,11 @@ public class Class177 : IDisposable
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct80 : IAsyncStateMachine
+	internal struct Struct80 : IAsyncStateMachine
 	{
 		public int @int;
 
-		public AsyncTaskMethodBuilder<(Class175 fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> asyncTaskMethodBuilder_1;
+		public AsyncTaskMethodBuilder<(ResourceRegistry fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> asyncTaskMethodBuilder_1;
 
 		public Class177 class177;
 
@@ -968,15 +968,15 @@ public class Class177 : IDisposable
 
 		public CancellationToken cancellationToken;
 
-		private Class181 class181;
+		internal Class181 class181;
 
-		private ConfiguredTaskAwaitable.ConfiguredTaskAwaiter configuredTaskAwaiter;
+		internal ConfiguredTaskAwaitable.ConfiguredTaskAwaiter configuredTaskAwaiter;
 
-		private void MoveNext()
+		internal void MoveNext()
 		{
 			int num = @int;
 			Class177 @class = class177;
-			(Class175, List<nint>, List<byte>) result;
+			(ResourceRegistry, List<nint>, List<byte>) result;
 			try
 			{
 				if (num != 0)
@@ -986,7 +986,7 @@ public class Class177 : IDisposable
 					class181.action_1 = action_1;
 					class181.iReadOnlyList_1 = iReadOnlyList_1;
 					string text2;
-					string text = ((!Class197.smethod_1224(@class.@string) && Class14.smethod_54(@class.@string) < Enum0.enum0_2 && Class197.class195.method_934(@class.@string, out text2)) ? text2 : StringDecryptor.Decode_0());
+					string text = ((!ClassRegistry.smethod_1224(@class.@string) && Class14.smethod_54(@class.@string) < Enum0.enum0_2 && ClassRegistry.class195.method_934(@class.@string, out text2)) ? text2 : StringDecryptor.Decode_0());
 					class181.array = smethod_1212(text);
 					class181.array_0 = class181.iReadOnlyList_1.Select(Class178.class178.method_892).ToArray();
 					class181.concurrentDictionary_2 = new ConcurrentDictionary<string, nint>(StringComparer.Ordinal);
@@ -1040,7 +1040,7 @@ public class Class177 : IDisposable
 						class181.arrayPool_1.Return(item.Item2);
 					}
 					cancellationToken.ThrowIfCancellationRequested();
-					Class175 class2 = new Class175();
+					ResourceRegistry class2 = new ResourceRegistry();
 					IEnumerator<Class194> enumerator = class181.iReadOnlyList_1.GetEnumerator();
 					try
 					{
@@ -1107,7 +1107,7 @@ public class Class177 : IDisposable
 		}
 
 		[DebuggerHidden]
-		private void SetStateMachine(IAsyncStateMachine P_0)
+		internal void SetStateMachine(IAsyncStateMachine P_0)
 		{
 			asyncTaskMethodBuilder_1.SetStateMachine(P_0);
 		}
@@ -1118,7 +1118,7 @@ public class Class177 : IDisposable
 			this.SetStateMachine(P_0);
 		}
 
-		private static string smethod_1222(byte[] P_0, byte P_1)
+		internal static string smethod_1222(byte[] P_0, byte P_1)
 		{
 			for (int i = 0; i < P_0.Length; i++)
 			{
@@ -1128,65 +1128,65 @@ public class Class177 : IDisposable
 		}
 	}
 
-	private const uint @uint = 2035711u;
+	internal const uint @uint = 2035711u;
 
-	private const uint uint_0 = 4096u;
+	internal const uint uint_0 = 4096u;
 
-	private const uint uint_1 = 4u;
+	internal const uint uint_1 = 4u;
 
-	private const uint uint_2 = 64u;
+	internal const uint uint_2 = 64u;
 
-	private const uint uint_3 = 256u;
+	internal const uint uint_3 = 256u;
 
-	private const uint uint_4 = 3u;
+	internal const uint uint_4 = 3u;
 
-	private const long @long = 4190208L;
+	internal const long @long = 4190208L;
 
-	private const int @int = 4096;
+	internal const int @int = 4096;
 
-	private const int int_0 = 4194304;
+	internal const int int_0 = 4194304;
 
-	private const int int_1 = 5;
+	internal const int int_1 = 5;
 
-	private nint nint;
+	internal nint nint;
 
-	private nint nint_0;
+	internal nint nint_0;
 
-	private uint uint_5;
+	internal uint uint_5;
 
-	private readonly List<(long Base, long End)> list_1;
+	internal List<(long Base, long End)> list_1;
 
-	private readonly string @string;
+	internal string @string;
 
-	private bool @bool;
-
-	[CompilerGenerated]
-	private Action? action;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private EventHandler<Class176>? eventHandler_1;
+	internal Action? action;
 
-	private const bool bool_0 = false;
+	[CompilerGenerated]
+	internal EventHandler<Class176>? eventHandler_1;
 
-	private const bool bool_1 = true;
+	internal const bool bool_0 = false;
 
-	private int int_2;
+	internal const bool bool_1 = true;
 
-	private int int_3;
+	internal int int_2;
 
-	private int int_4;
+	internal int int_3;
 
-	private readonly ConcurrentBag<string> concurrentBag_1;
+	internal int int_4;
 
-	private byte[]? array;
+	internal ConcurrentBag<string> concurrentBag_1;
 
-	private int int_5;
+	internal byte[]? array;
 
-	private const int int_6 = 512;
+	internal int int_5;
 
-	private static readonly object @object = new object();
+	internal const int int_6 = 512;
 
-	private static byte[]? array_0;
+	internal static readonly object @object = new object();
+
+	internal static byte[]? array_0;
 
 	public Action? property_12
 	{
@@ -1243,7 +1243,6 @@ public class Class177 : IDisposable
 		nint_0 = IntPtr.Zero;
 		list_1 = new List<(long, long)>();
 		concurrentBag_1 = new ConcurrentBag<string>();
-		base._002Ector();
 		@string = P_0;
 	}
 
@@ -1258,7 +1257,7 @@ public class Class177 : IDisposable
 		{
 			if (nint != IntPtr.Zero)
 			{
-				Class937.smethod_4365(nint);
+				ProcessManager.smethod_4365(nint);
 				nint = IntPtr.Zero;
 			}
 			@bool = true;
@@ -1266,9 +1265,9 @@ public class Class177 : IDisposable
 		}
 	}
 
-	public async Task<Class175> method_872(CancellationToken P_0 = default(CancellationToken))
+	public async Task<ResourceRegistry> method_872(CancellationToken P_0 = default(CancellationToken))
 	{
-		Class175 class175 = new Class175();
+		ResourceRegistry class175 = new ResourceRegistry();
 		if (!method_886())
 		{
 			return class175;
@@ -1280,7 +1279,7 @@ public class Class177 : IDisposable
 		int @int = 0;
 		eventHandler_1?.Invoke(this, new Class176(Struct79.smethod_1221(new byte[8] { 74, 110, 122, 110, 105, 119, 113, 71 }, (byte)25), 0, int_0));
 		await Task.Delay(150, P_0);
-		Task<(Class175 fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> task = Task.Run(delegate
+		Task<(ResourceRegistry fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> task = Task.Run(delegate
 		{
 			Class1058.smethod_4786(2025459189L);
 			return method_873(list_1, P_0, delegate(string text4)
@@ -1313,7 +1312,7 @@ public class Class177 : IDisposable
 						{
 							for (int i = 0; i < array.Length; i++)
 							{
-								Class175 class178 = class175;
+								ResourceRegistry class178 = class175;
 								DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(1, 2);
 								defaultInterpolatedStringHandler.AppendFormatted(text5);
 								defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_74());
@@ -1356,17 +1355,17 @@ public class Class177 : IDisposable
 				class175.method_859(text2, num2);
 				smethod_1213(text2, num2);
 			}
-			if (!flag && !Class197.smethod_1224(@string) && list.Count > 0)
+			if (!flag && !ClassRegistry.smethod_1224(@string) && list.Count > 0)
 			{
 				class175.method_860(Struct79.smethod_1221(new byte[10] { 247, 199, 223, 216, 247, 196, 222, 223, 209, 206 }, (byte)177), list, list2);
 			}
-			if (Class197.class195_20.method_934(@string, out string text3))
+			if (ClassRegistry.class195_20.method_934(@string, out string text3))
 			{
-				method_877(Class197.class195_20.method_931(), class175.method_861(Class197.class195_20.method_931()), smethod_1212(text3).Length);
+				method_877(ClassRegistry.class195_20.method_931(), class175.method_861(ClassRegistry.class195_20.method_931()), smethod_1212(text3).Length);
 			}
 			if (list.Count > 0)
 			{
-				int num3 = smethod_1212(Class197.sproperty_6).Length;
+				int num3 = smethod_1212(ClassRegistry.sproperty_6).Length;
 				foreach (nint item2 in list)
 				{
 					method_877(Struct79.smethod_1221(new byte[10] { 34, 16, 10, 11, 42, 27, 3, 12, 4, 25 }, (byte)100), item2, num3);
@@ -1376,7 +1375,7 @@ public class Class177 : IDisposable
 		catch (Exception)
 		{
 		}
-		if (class175.method_862(Class197.class195_20.method_931()) || flag)
+		if (class175.method_862(ClassRegistry.class195_20.method_931()) || flag)
 		{
 			try
 			{
@@ -1384,7 +1383,7 @@ public class Class177 : IDisposable
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, Struct79.smethod_1221(new byte[19]
+				MemoryManager.smethod_4230(ex2, Struct79.smethod_1221(new byte[19]
 				{
 					24, 20, 4, 47, 38, 35, 63, 55, 19, 3,
 					50, 51, 61, 58, 48, 36, 121, 59, 42
@@ -1402,7 +1401,7 @@ public class Class177 : IDisposable
 		}
 		catch (Exception ex3)
 		{
-			Class918.smethod_4230(ex3, Struct79.smethod_1221(new byte[19]
+			MemoryManager.smethod_4230(ex3, Struct79.smethod_1221(new byte[19]
 			{
 				34, 34, 50, 229, 236, 237, 241, 253, 217, 213,
 				228, 233, 231, 228, 238, 254, 163, 237, 252
@@ -1415,10 +1414,10 @@ public class Class177 : IDisposable
 		return class175;
 	}
 
-	private async Task<(Class175 fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> method_873(IReadOnlyList<Class194> P_0, CancellationToken P_1, Action<string>? onProgress = null)
+	internal async Task<(ResourceRegistry fullMemResults, List<nint> fbAddresses, List<byte> fbOriginals)> method_873(IReadOnlyList<Class194> P_0, CancellationToken P_1, Action<string>? onProgress = null)
 	{
 		string text2;
-		string text = ((!Class197.smethod_1224(@string) && Class14.smethod_54(@string) < Enum0.enum0_2 && Class197.class195.method_934(@string, out text2)) ? text2 : StringDecryptor.Decode_0());
+		string text = ((!ClassRegistry.smethod_1224(@string) && Class14.smethod_54(@string) < Enum0.enum0_2 && ClassRegistry.class195.method_934(@string, out text2)) ? text2 : StringDecryptor.Decode_0());
 		byte?[] array = smethod_1212(text);
 		(Class194 Sig, byte?[] Parsed)[] array_0 = P_0.Select(delegate(Class194 class2)
 		{
@@ -1449,10 +1448,10 @@ public class Class177 : IDisposable
 				}
 				try
 				{
-					nuint num3 = (nuint)Marshal.SizeOf<Class937.Struct406>();
+					nuint num3 = (nuint)Marshal.SizeOf<ProcessManager.Struct406>();
 					nint num4 = IntPtr.Zero;
-					Class937.Struct406 @struct;
-					while (!cancellationToken.IsCancellationRequested && Class937.smethod_4374(nint, num4, out @struct, num3) != 0)
+					ProcessManager.Struct406 @struct;
+					while (!cancellationToken.IsCancellationRequested && ProcessManager.smethod_4374(nint, num4, out @struct, num3) != 0)
 					{
 						long num5 = ((IntPtr)@struct.nint).ToInt64();
 						long num6 = (long)@struct.nuint;
@@ -1463,7 +1462,7 @@ public class Class177 : IDisposable
 						{
 							long num8 = Math.Min(4194304L, num6 - num7);
 							byte[] array2 = arrayPool_1.Rent((int)num8);
-							if (Class937.smethod_4366(nint, (nint)(num5 + num7), array2, (nuint)num8, out var num9) && num9 != 0)
+							if (ProcessManager.smethod_4366(nint, (nint)(num5 + num7), array2, (nuint)num8, out var num9) && num9 != 0)
 							{
 								int item3 = (int)num9;
 								try
@@ -1596,7 +1595,7 @@ public class Class177 : IDisposable
 				arrayPool_1.Return(item.Item2);
 			}
 			P_1.ThrowIfCancellationRequested();
-			Class175 @class = new Class175();
+			ResourceRegistry @class = new ResourceRegistry();
 			foreach (Class194 item4 in P_0)
 			{
 				nint value;
@@ -1621,7 +1620,7 @@ public class Class177 : IDisposable
 		}
 	}
 
-	private static IEnumerable<T> smethod_1205<T>(ChannelReader<T> P_0, CancellationToken P_1)
+	internal static IEnumerable<T> smethod_1205<T>(ChannelReader<T> P_0, CancellationToken P_1)
 	{
 		int num2 = default(int);
 		while (true)
@@ -1654,7 +1653,7 @@ public class Class177 : IDisposable
 		}
 	}
 
-	private static void smethod_1206(ref int P_0, ref int P_1, int P_2, CancellationTokenSource P_3)
+	internal static void smethod_1206(ref int P_0, ref int P_1, int P_2, CancellationTokenSource P_3)
 	{
 		if (false)
 		{
@@ -1668,7 +1667,7 @@ public class Class177 : IDisposable
 		}
 	}
 
-	private bool method_874(nint P_0, out float P_1)
+	internal bool method_874(nint P_0, out float P_1)
 	{
 		if (false)
 		{
@@ -1677,7 +1676,7 @@ public class Class177 : IDisposable
 		Class1064.smethod_4799(55542099L);
 		P_1 = 0f;
 		byte[] array = new byte[4];
-		if (Class937.smethod_4366(nint, P_0, array, 4u, out var num) && num == 4)
+		if (ProcessManager.smethod_4366(nint, P_0, array, 4u, out var num) && num == 4)
 		{
 			P_1 = BitConverter.ToSingle(array, 0);
 			return true;
@@ -1685,7 +1684,7 @@ public class Class177 : IDisposable
 		return false;
 	}
 
-	private static int smethod_1207(byte[] P_0, int P_1, byte?[] P_2, int P_3 = 0)
+	internal static int smethod_1207(byte[] P_0, int P_1, byte?[] P_2, int P_3 = 0)
 	{
 		Class1067.smethod_4806(1989078693L);
 		if (P_2.Length == 0 || P_3 > P_1 - P_2.Length)
@@ -1711,21 +1710,21 @@ public class Class177 : IDisposable
 		return -1;
 	}
 
-	private List<Class194> method_875(string P_0)
+	internal List<Class194> method_875(string P_0)
 	{
 		if (false)
 		{
 			_ = 312207595;
 		}
 		List<Class194> list = new List<Class194>();
-		if (Class197.class195_20.method_934(P_0, out string text))
+		if (ClassRegistry.class195_20.method_934(P_0, out string text))
 		{
-			list.Add(new Class194(Class197.class195_20.method_931(), text, Enum7.enum7_0));
+			list.Add(new Class194(ClassRegistry.class195_20.method_931(), text, Enum7.enum7_0));
 		}
 		return list;
 	}
 
-	private static (List<(string, Func<(string, nint[])>)> moduleOnly, List<(string, Func<(string, nint[])>)> fullMemory) smethod_1208(List<(string DisplayName, Func<(string, nint[])> ScanFunc, Enum7 Method)> src)
+	internal static (List<(string, Func<(string, nint[])>)> moduleOnly, List<(string, Func<(string, nint[])>)> fullMemory) smethod_1208(List<(string DisplayName, Func<(string, nint[])> ScanFunc, Enum7 Method)> src)
 	{
 		Class1081.smethod_4841(1899854507L);
 		List<(string, Func<(string, nint[])>)> list = new List<(string, Func<(string, nint[])>)>();
@@ -1775,7 +1774,7 @@ public class Class177 : IDisposable
 				nint num4 = method_881(array3, 0);
 				byte[] array4 = (from b in array.Take(7)
 					select b.Value).ToArray();
-				if (num4 != IntPtr.Zero && Class103.smethod_189(num4, array4))
+				if (num4 != IntPtr.Zero && ClientCore.smethod_189(num4, array4))
 				{
 					num3 = num4 + num;
 				}
@@ -1784,11 +1783,11 @@ public class Class177 : IDisposable
 		return num3;
 	}
 
-	private void method_877(string P_0, nint P_1, int P_2)
+	internal void method_877(string P_0, nint P_1, int P_2)
 	{
 	}
 
-	private (string, nint[]) method_878(Class195 P_0, bool P_1)
+	internal (string, nint[]) method_878(SettingValue P_0, bool P_1)
 	{
 		if (false)
 		{
@@ -1806,7 +1805,7 @@ public class Class177 : IDisposable
 		return (P_0.method_931(), new nint[1] { IntPtr.Zero });
 	}
 
-	private Lazy<nint> method_879(Class195 P_0)
+	internal Lazy<nint> method_879(SettingValue P_0)
 	{
 		if (false)
 		{
@@ -1816,7 +1815,7 @@ public class Class177 : IDisposable
 		return new Lazy<nint>(() => (!P_0.method_934(@string, out text)) ? IntPtr.Zero : method_876(new Class194(P_0.method_931(), text, P_0.method_932())), LazyThreadSafetyMode.ExecutionAndPublication);
 	}
 
-	private nint method_880(Class195 P_0, Lazy<nint> P_1, string P_2, params int[] offsets)
+	internal nint method_880(SettingValue P_0, Lazy<nint> P_1, string P_2, params int[] offsets)
 	{
 		if (false)
 		{
@@ -1834,7 +1833,7 @@ public class Class177 : IDisposable
 			foreach (int num in offsets)
 			{
 				nint num2 = value + num;
-				if (Class937.smethod_4366(nint, num2, array2, (nuint)array2.Length, out var num3) && (int)num3 == array2.Length && smethod_1211(array2, 0, array))
+				if (ProcessManager.smethod_4366(nint, num2, array2, (nuint)array2.Length, out var num3) && (int)num3 == array2.Length && smethod_1211(array2, 0, array))
 				{
 					return num2;
 				}
@@ -1843,7 +1842,7 @@ public class Class177 : IDisposable
 		return method_876(new Class194(P_0.method_931(), text, P_0.method_932()));
 	}
 
-	private nint method_881(byte?[] P_0, int P_1, Func<byte[], int, int>? matcher = null)
+	internal nint method_881(byte?[] P_0, int P_1, Func<byte[], int, int>? matcher = null)
 	{
 		if (nint_0 == IntPtr.Zero)
 		{
@@ -1874,7 +1873,7 @@ public class Class177 : IDisposable
 		{
 			long val = num3 - num4;
 			int num6 = (int)Math.Min(4194304L, val);
-			if (!Class937.smethod_4366(nint, (nint)num4, array3, (nuint)num6, out var num7) || num7 == 0)
+			if (!ProcessManager.smethod_4366(nint, (nint)num4, array3, (nuint)num6, out var num7) || num7 == 0)
 			{
 				break;
 			}
@@ -1900,7 +1899,7 @@ public class Class177 : IDisposable
 		return IntPtr.Zero;
 	}
 
-	private void method_882()
+	internal void method_882()
 	{
 		if (false)
 		{
@@ -1917,7 +1916,7 @@ public class Class177 : IDisposable
 		for (num = 0L; num < uint_5; num += (long)num3)
 		{
 			int num2 = (int)Math.Min(4194304L, uint_5 - num);
-			if (!Class937.smethod_4366(nint, (nint)(((IntPtr)nint_0).ToInt64() + num), array2, (nuint)num2, out num3) || num3 == 0)
+			if (!ProcessManager.smethod_4366(nint, (nint)(((IntPtr)nint_0).ToInt64() + num), array2, (nuint)num2, out num3) || num3 == 0)
 			{
 				break;
 			}
@@ -1927,12 +1926,12 @@ public class Class177 : IDisposable
 		Volatile.Write(ref this.array, array);
 	}
 
-	private void method_883()
+	internal void method_883()
 	{
 		Volatile.Write(ref array, null);
 	}
 
-	private List<nint> method_884(byte?[] P_0, int P_1, string P_2)
+	internal List<nint> method_884(byte?[] P_0, int P_1, string P_2)
 	{
 		if (false)
 		{
@@ -1953,7 +1952,7 @@ public class Class177 : IDisposable
 		return list;
 	}
 
-	private List<nint> method_885(byte?[] P_0, int P_1)
+	internal List<nint> method_885(byte?[] P_0, int P_1)
 	{
 		List<nint> list = new List<nint>();
 		if (nint_0 == IntPtr.Zero || P_0.Length == 0)
@@ -1990,7 +1989,7 @@ public class Class177 : IDisposable
 				break;
 			}
 			int num4 = (int)Math.Min(4194304 + num, num2 - num3);
-			if (!Class937.smethod_4366(nint, (nint)num3, array2, (nuint)num4, out var num5) || num5 == 0)
+			if (!ProcessManager.smethod_4366(nint, (nint)num3, array2, (nuint)num4, out var num5) || num5 == 0)
 			{
 				continue;
 			}
@@ -2014,19 +2013,19 @@ public class Class177 : IDisposable
 		return list;
 	}
 
-	private bool method_886()
+	internal bool method_886()
 	{
 		if (false)
 		{
 			_ = 1014278532;
 		}
 		Class1062.smethod_4796(193190031L);
-		Process process = Class937.smethod_4407();
+		Process process = ProcessManager.smethod_4407();
 		if (process == null)
 		{
 			return false;
 		}
-		nint = Class937.smethod_4364(2035711u, false, process.Id);
+		nint = ProcessManager.smethod_4364(2035711u, false, process.Id);
 		if (nint == IntPtr.Zero)
 		{
 			return false;
@@ -2034,14 +2033,14 @@ public class Class177 : IDisposable
 		return method_887();
 	}
 
-	private bool method_887()
+	internal bool method_887()
 	{
-		if (!Class937.smethod_4376(nint, Array.Empty<nint>(), 0u, out var num, 3u))
+		if (!ProcessManager.smethod_4376(nint, Array.Empty<nint>(), 0u, out var num, 3u))
 		{
 			num = 8192u;
 		}
 		nint[] array = new nint[num / (uint)IntPtr.Size + 64];
-		if (!Class937.smethod_4376(nint, array, num, out num, 3u))
+		if (!ProcessManager.smethod_4376(nint, array, num, out num, 3u))
 		{
 			return false;
 		}
@@ -2050,11 +2049,11 @@ public class Class177 : IDisposable
 		char[] array2 = new char[260];
 		for (int i = 0; i < num2; i++)
 		{
-			if (array[i] != IntPtr.Zero && Class937.smethod_4379(nint, array[i], out var @struct, (uint)Marshal.SizeOf<Class937.Struct407>()))
+			if (array[i] != IntPtr.Zero && ProcessManager.smethod_4379(nint, array[i], out var @struct, (uint)Marshal.SizeOf<ProcessManager.Struct407>()))
 			{
 				long num3 = ((IntPtr)@struct.nint).ToInt64();
 				list_1.Add((num3, num3 + @struct.@uint));
-				uint num4 = Class937.smethod_4377(nint, array[i], array2, 260u);
+				uint num4 = ProcessManager.smethod_4377(nint, array[i], array2, 260u);
 				if (num4 != 0 && Path.GetFileName(new string(array2, 0, (int)num4)).ToLowerInvariant() == smethod_1219(new byte[21]
 				{
 					152, 159, 153, 157, 154, 136, 154, 154, 137, 208,
@@ -2070,7 +2069,7 @@ public class Class177 : IDisposable
 		return nint_0 != IntPtr.Zero;
 	}
 
-	private static int smethod_1209(byte[] P_0, int P_1, byte?[] P_2)
+	internal static int smethod_1209(byte[] P_0, int P_1, byte?[] P_2)
 	{
 		if (false)
 		{
@@ -2119,7 +2118,7 @@ public class Class177 : IDisposable
 		return -1;
 	}
 
-	private static int smethod_1210(byte?[] P_0)
+	internal static int smethod_1210(byte?[] P_0)
 	{
 		if (false)
 		{
@@ -2136,7 +2135,7 @@ public class Class177 : IDisposable
 		return -1;
 	}
 
-	private static bool smethod_1211(byte[] P_0, int P_1, byte?[] P_2)
+	internal static bool smethod_1211(byte[] P_0, int P_1, byte?[] P_2)
 	{
 		Class1055.smethod_4779(1615655395L);
 		for (int i = 0; i < P_2.Length; i++)
@@ -2150,7 +2149,7 @@ public class Class177 : IDisposable
 		return true;
 	}
 
-	private static byte?[] smethod_1212(string P_0)
+	internal static byte?[] smethod_1212(string P_0)
 	{
 		if (false)
 		{
@@ -2169,52 +2168,52 @@ public class Class177 : IDisposable
 		return array2;
 	}
 
-	private static void smethod_1213(string P_0, nint P_1)
+	internal static void smethod_1213(string P_0, nint P_1)
 	{
 		if (P_1 == IntPtr.Zero)
 		{
-			_ = P_0 == Class197.class195_20.method_931();
+			_ = P_0 == ClassRegistry.class195_20.method_931();
 		}
 	}
 
-	private List<(string DisplayName, Func<(string, nint[])> ScanFunc, Enum7 Method)> method_888()
+	internal List<(string DisplayName, Func<(string, nint[])> ScanFunc, Enum7 Method)> method_888()
 	{
 		Class185 CS_0024_003C_003E8__locals77 = new Class185();
 		CS_0024_003C_003E8__locals77.class177 = this;
 		CS_0024_003C_003E8__locals77.list_1 = new List<(string, Func<(string, nint[])>, Enum7)>();
-		CS_0024_003C_003E8__locals77.lazy_1_0 = method_879(Class197.class195_51);
-		CS_0024_003C_003E8__locals77.lazy_1_1 = method_879(Class197.class195_56);
-		CS_0024_003C_003E8__locals77.lazy_1 = method_879(Class197.class195_54);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_0, smethod_1219(new byte[13]
+		CS_0024_003C_003E8__locals77.lazy_1_0 = method_879(ClassRegistry.class195_51);
+		CS_0024_003C_003E8__locals77.lazy_1_1 = method_879(ClassRegistry.class195_56);
+		CS_0024_003C_003E8__locals77.lazy_1 = method_879(ClassRegistry.class195_54);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_0, smethod_1219(new byte[13]
 		{
 			234, 222, 221, 222, 148, 157, 254, 216, 204, 219,
 			219, 201, 149
 		}, 176));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_1);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_2);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_4);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_5);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_36);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_38);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_37);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_39);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_7);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_6);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_3);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_8);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_9);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_13);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_24);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_25);
-		Class195[] array = new Class195[2]
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_1);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_2);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_4);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_5);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_36);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_38);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_37);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_39);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_7);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_6);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_3);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_8);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_9);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_13);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_24);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_25);
+		SettingValue[] array = new SettingValue[2]
 		{
-			Class197.class195_26,
-			Class197.class195_27
+			ClassRegistry.class195_26,
+			ClassRegistry.class195_27
 		};
 		for (int i = 0; i < array.Length; i++)
 		{
 			Class185 class185 = CS_0024_003C_003E8__locals77;
-			Class195 class195 = array[i];
+			SettingValue class195 = array[i];
 			class185.list_1.Add((class195.method_931(), delegate
 			{
 				if (false)
@@ -2234,78 +2233,78 @@ public class Class177 : IDisposable
 		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[9] { 218, 246, 240, 211, 213, 234, 194, 202, 193 }, 157), delegate
 		{
 			Class1071.smethod_4817(1502437282L);
-			return (Class197.class195_28.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_880(Class197.class195_28, CS_0024_003C_003E8__locals77.lazy_1, Class197.class195_54.method_931(), 128, 148) });
+			return (ClassRegistry.class195_28.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_880(ClassRegistry.class195_28, CS_0024_003C_003E8__locals77.lazy_1, ClassRegistry.class195_54.method_931(), 128, 148) });
 		}, Enum7.enum7));
-		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[9] { 60, 26, 15, 9, 94, 54, 244, 228, 239 }, 122), () => (Class197.class194.method_927(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_876(Class197.class194) }), Enum7.enum7));
+		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[9] { 60, 26, 15, 9, 94, 54, 244, 228, 239 }, 122), () => (ClassRegistry.class194.method_927(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_876(ClassRegistry.class194) }), Enum7.enum7));
 		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[6] { 22, 54, 20, 3, 13, 27 }, 94), delegate
 		{
 			Class1066.smethod_4805(2040895726L);
-			if (!Class197.class196.method_938(CS_0024_003C_003E8__locals77.class177.@string, out string[] array2))
+			if (!ClassRegistry.class196.method_938(CS_0024_003C_003E8__locals77.class177.@string, out string[] array2))
 			{
-				return (Class197.class196.method_935(), new nint[1] { IntPtr.Zero });
+				return (ClassRegistry.class196.method_935(), new nint[1] { IntPtr.Zero });
 			}
 			List<nint> list = new List<nint>();
 			string[] array3 = array2;
 			foreach (string text in array3)
 			{
-				list.Add(CS_0024_003C_003E8__locals77.class177.method_876(new Class194(Class197.class196.method_935(), text, Class197.class196.method_936())));
+				list.Add(CS_0024_003C_003E8__locals77.class177.method_876(new Class194(ClassRegistry.class196.method_935(), text, ClassRegistry.class196.method_936())));
 			}
-			return (Class197.class196.method_935(), list.ToArray());
+			return (ClassRegistry.class196.method_935(), list.ToArray());
 		}, Enum7.enum7));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_14, smethod_1219(new byte[21]
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_14, smethod_1219(new byte[21]
 		{
 			50, 22, 10, 7, 14, 31, 38, 1, 4, 74,
 			56, 9, 3, 29, 6, 4, 24, 4, 26, 0,
 			12
 		}, 97));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_23);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_10);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_11);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_12);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_21, smethod_1219(new byte[17]
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_23);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_10);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_11);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_12);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_21, smethod_1219(new byte[17]
 		{
 			8, 15, 19, 14, 7, 55, 17, 7, 19, 29,
 			26, 53, 46, 2, 25, 11, 29
 		}, 95));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_22, smethod_1219(new byte[16]
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_22, smethod_1219(new byte[16]
 		{
 			96, 87, 75, 86, 95, 111, 73, 95, 75, 53,
 			50, 29, 6, 60, 44, 50
 		}, 55));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_16, smethod_1219(new byte[16]
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_16, smethod_1219(new byte[16]
 		{
 			173, 156, 158, 145, 152, 182, 135, 147, 150, 147,
 			217, 169, 143, 157, 143, 138
 		}, 239));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_17, smethod_1219(new byte[14]
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_17, smethod_1219(new byte[14]
 		{
 			225, 200, 202, 197, 204, 234, 219, 207, 202, 199,
 			141, 235, 193, 212
 		}, 163));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_18, smethod_1219(new byte[9] { 207, 230, 234, 240, 166, 200, 248, 236, 228 }, 130));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_19, smethod_1219(new byte[10] { 239, 198, 202, 208, 134, 228, 196, 198, 217, 206 }, 162));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_15);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_29, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_30);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_35, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_31);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_32);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_34, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_33, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_43, smethod_1219(new byte[12]
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_18, smethod_1219(new byte[9] { 207, 230, 234, 240, 166, 200, 248, 236, 228 }, 130));
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_19, smethod_1219(new byte[10] { 239, 198, 202, 208, 134, 228, 196, 198, 217, 206 }, 162));
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_15);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_29, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_30);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_35, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_31);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_32);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_34, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_33, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_43, smethod_1219(new byte[12]
 		{
 			89, 106, 113, 101, 122, 118, 102, 53, 68, 118,
 			113, 119
 		}, 14));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_48);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_49, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_50, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_46);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_47);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_45);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_58, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_60, null, true);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_59, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_48);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_49, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_50, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_46);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_47);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_45);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_58, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_60, null, true);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_59, null, true);
 		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[11]
 		{
 			112, 80, 10, 52, 47, 51, 0, 32, 42, 38,
@@ -2317,11 +2316,11 @@ public class Class177 : IDisposable
 				_ = 1078046101;
 			}
 			Class1082.smethod_4842(1061327800L);
-			return (Class197.class195_44.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_880(Class197.class195_44, CS_0024_003C_003E8__locals77.lazy_1_0, Class197.class195_51.method_931(), 14) });
+			return (ClassRegistry.class195_44.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_880(ClassRegistry.class195_44, CS_0024_003C_003E8__locals77.lazy_1_0, ClassRegistry.class195_51.method_931(), 14) });
 		}, Enum7.enum7));
-		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[7] { 91, 114, 110, 87, 107, 114, 80 }, 26), () => (Class197.class195_51.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.lazy_1_0.Value }), Enum7.enum7));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_52);
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_53);
+		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[7] { 91, 114, 110, 87, 107, 114, 80 }, 26), () => (ClassRegistry.class195_51.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.lazy_1_0.Value }), Enum7.enum7));
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_52);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_53);
 		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[13]
 		{
 			156, 190, 189, 184, 189, 187, 177, 149, 180, 182,
@@ -2329,25 +2328,25 @@ public class Class177 : IDisposable
 		}, 208), delegate
 		{
 			Class1062.smethod_4795(1605690620L);
-			return (Class197.class195_54.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.lazy_1.Value });
+			return (ClassRegistry.class195_54.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.lazy_1.Value });
 		}, Enum7.enum7));
-		CS_0024_003C_003E8__locals77.method_907(Class197.class195_55);
+		CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195_55);
 		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[4] { 125, 83, 75, 102 }, 59), delegate
 		{
 			if (false)
 			{
 				_ = 429150218;
 			}
-			return (Class197.class195_56.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.lazy_1_1.Value });
+			return (ClassRegistry.class195_56.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.lazy_1_1.Value });
 		}, Enum7.enum7));
 		CS_0024_003C_003E8__locals77.list_1.Add((smethod_1219(new byte[4] { 239, 197, 221, 245 }, 169), delegate
 		{
 			Class1088.smethod_4855(729392910L);
-			return (Class197.class195_57.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_880(Class197.class195_57, CS_0024_003C_003E8__locals77.lazy_1_1, Class197.class195_56.method_931(), 75) });
+			return (ClassRegistry.class195_57.method_931(), new nint[1] { CS_0024_003C_003E8__locals77.class177.method_880(ClassRegistry.class195_57, CS_0024_003C_003E8__locals77.lazy_1_1, ClassRegistry.class195_56.method_931(), 75) });
 		}, Enum7.enum7));
-		if (Class14.smethod_54(@string) >= Enum0.enum0_2 || Class197.smethod_1224(@string))
+		if (Class14.smethod_54(@string) >= Enum0.enum0_2 || ClassRegistry.smethod_1224(@string))
 		{
-			CS_0024_003C_003E8__locals77.method_907(Class197.class195);
+			CS_0024_003C_003E8__locals77.method_907(ClassRegistry.class195);
 		}
 		return CS_0024_003C_003E8__locals77.list_1;
 	}
@@ -2360,12 +2359,12 @@ public class Class177 : IDisposable
 		{
 			return false;
 		}
-		if (!Class937.smethod_4376(P_0, Array.Empty<nint>(), 0u, out var num, 3u))
+		if (!ProcessManager.smethod_4376(P_0, Array.Empty<nint>(), 0u, out var num, 3u))
 		{
 			num = 8192u;
 		}
 		nint[] array = new nint[num / (uint)IntPtr.Size + 64];
-		if (!Class937.smethod_4376(P_0, array, num, out num, 3u))
+		if (!ProcessManager.smethod_4376(P_0, array, num, out num, 3u))
 		{
 			return false;
 		}
@@ -2377,11 +2376,11 @@ public class Class177 : IDisposable
 			{
 				continue;
 			}
-			uint num3 = Class937.smethod_4377(P_0, array[i], array2, 260u);
+			uint num3 = ProcessManager.smethod_4377(P_0, array[i], array2, 260u);
 			if (num3 != 0)
 			{
 				string fileName = Path.GetFileName(new string(array2, 0, (int)num3));
-				if (P_1(fileName) && Class937.smethod_4379(P_0, array[i], out var @struct, (uint)Marshal.SizeOf<Class937.Struct407>()))
+				if (P_1(fileName) && ProcessManager.smethod_4379(P_0, array[i], out var @struct, (uint)Marshal.SizeOf<ProcessManager.Struct407>()))
 				{
 					P_2 = @struct.nint;
 					P_3 = @struct.@uint;
@@ -2392,7 +2391,7 @@ public class Class177 : IDisposable
 		return false;
 	}
 
-	private static void smethod_1215(nint P_0, nint P_1, uint P_2, int P_3, Func<byte[], int, nint, bool> P_4)
+	internal static void smethod_1215(nint P_0, nint P_1, uint P_2, int P_3, Func<byte[], int, nint, bool> P_4)
 	{
 		Class1075.smethod_4825(1827392327L);
 		byte[] array = new byte[4194304 + P_3];
@@ -2400,7 +2399,7 @@ public class Class177 : IDisposable
 		for (long num2 = ((IntPtr)P_1).ToInt64(); num2 < num; num2 += 4194304)
 		{
 			int num3 = (int)Math.Min(4194304 + P_3, num - num2);
-			if (Class937.smethod_4366(P_0, (nint)num2, array, (nuint)num3, out var num4) && num4 != 0 && P_4(array, (int)num4, (nint)num2))
+			if (ProcessManager.smethod_4366(P_0, (nint)num2, array, (nuint)num3, out var num4) && num4 != 0 && P_4(array, (int)num4, (nint)num2))
 			{
 				break;
 			}
@@ -2496,11 +2495,11 @@ public class Class177 : IDisposable
 		{
 			return Task.FromResult(IntPtr.Zero);
 		}
-		if (!Class197.class195_20.method_934(P_0, out string text))
+		if (!ClassRegistry.class195_20.method_934(P_0, out string text))
 		{
 			return Task.FromResult(IntPtr.Zero);
 		}
-		Class194 class194 = new Class194(Class197.class195_20.method_931(), text, Enum7.enum7_0);
+		Class194 class194 = new Class194(ClassRegistry.class195_20.method_931(), text, Enum7.enum7_0);
 		return Task.Run(delegate
 		{
 			if (false)
@@ -2512,7 +2511,7 @@ public class Class177 : IDisposable
 		}, P_1);
 	}
 
-	private nint method_890(Class194 P_0, CancellationToken P_1)
+	internal nint method_890(Class194 P_0, CancellationToken P_1)
 	{
 		lock (@object)
 		{
@@ -2520,16 +2519,16 @@ public class Class177 : IDisposable
 		}
 	}
 
-	private nint method_891(Class194 P_0, CancellationToken P_1)
+	internal nint method_891(Class194 P_0, CancellationToken P_1)
 	{
 		Class1057.smethod_4784(725752651L);
 		byte?[] array = smethod_1212(P_0.method_930());
 		byte[] array2 = array_0 ?? (array_0 = new byte[4194304]);
-		nuint num = (nuint)Marshal.SizeOf<Class937.Struct406>();
+		nuint num = (nuint)Marshal.SizeOf<ProcessManager.Struct406>();
 		nint num2 = IntPtr.Zero;
 		Stopwatch stopwatch = Stopwatch.StartNew();
-		Class937.Struct406 @struct;
-		while (!P_1.IsCancellationRequested && Class937.smethod_4374(nint, num2, out @struct, num) != 0)
+		ProcessManager.Struct406 @struct;
+		while (!P_1.IsCancellationRequested && ProcessManager.smethod_4374(nint, num2, out @struct, num) != 0)
 		{
 			long num3 = ((IntPtr)@struct.nint).ToInt64();
 			long num4 = (long)@struct.nuint;
@@ -2538,7 +2537,7 @@ public class Class177 : IDisposable
 			while (flag && num5 < num4)
 			{
 				long num6 = Math.Min(4194304L, num4 - num5);
-				if (Class937.smethod_4366(nint, (nint)(num3 + num5), array2, (nuint)num6, out var num7) && num7 != 0)
+				if (ProcessManager.smethod_4366(nint, (nint)(num3 + num5), array2, (nuint)num6, out var num7) && num7 != 0)
 				{
 					int num8 = (int)Math.Min((long)num7, num6);
 					int num9 = smethod_1207(array2, num8, array);
@@ -2580,7 +2579,7 @@ public class Class177 : IDisposable
 		return IntPtr.Zero;
 	}
 
-	private static string smethod_1219(byte[] P_0, byte P_1)
+	internal static string smethod_1219(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

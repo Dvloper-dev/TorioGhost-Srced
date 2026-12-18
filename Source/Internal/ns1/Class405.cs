@@ -5,7 +5,7 @@ namespace ns1;
 
 internal static class Class405
 {
-	private const int @int = 24;
+	internal const int @int = 24;
 
 	public static void smethod_1938(int P_0, int P_1)
 	{
@@ -33,11 +33,11 @@ internal static class Class405
 		}
 	}
 
-	private static void smethod_1939(int P_0, int P_1)
+	internal static void smethod_1939(int P_0, int P_1)
 	{
 		if (P_0 != 0 || P_1 != 0)
 		{
-			Class856.smethod_4015(1, P_0, P_1);
+			MemoryPool.smethod_4015(1, P_0, P_1);
 		}
 	}
 }

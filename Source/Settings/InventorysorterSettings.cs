@@ -7,55 +7,55 @@ using ns4;
 
 namespace ns7;
 
-[Class1036("inventorysorter")]
-internal sealed class Class267 : Class1029
+[SettingCategoryAttribute("inventorysorter")]
+internal sealed class Class267 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class267 class267 = new Class267();
+	internal static readonly Class267 class267 = new Class267();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_901();
+	internal string @string = StringDecryptor.Decode_901();
 
 	[CompilerGenerated]
-	private new string string_0 = StringDecryptor.Decode_745();
+	internal new string CardId = StringDecryptor.Decode_745();
 
 	[CompilerGenerated]
-	private string string_1 = StringDecryptor.Decode_905();
+	internal string string_1 = StringDecryptor.Decode_905();
 
 	[CompilerGenerated]
-	private string string_2 = StringDecryptor.Decode_903();
+	internal string string_2 = StringDecryptor.Decode_903();
 
 	[CompilerGenerated]
-	private string string_3 = StringDecryptor.Decode_904();
+	internal string string_3 = StringDecryptor.Decode_904();
 
 	[CompilerGenerated]
-	private string string_4 = StringDecryptor.Decode_917();
+	internal string string_4 = StringDecryptor.Decode_917();
 
 	[CompilerGenerated]
-	private string string_5 = StringDecryptor.Decode_912();
+	internal string string_5 = StringDecryptor.Decode_912();
 
 	[CompilerGenerated]
-	private string string_6 = StringDecryptor.Decode_928();
+	internal string string_6 = StringDecryptor.Decode_928();
 
 	[CompilerGenerated]
-	private string string_7 = StringDecryptor.Decode_928();
+	internal string string_7 = StringDecryptor.Decode_928();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private string string_8 = StringDecryptor.Decode_3464();
+	internal string string_8 = StringDecryptor.Decode_3464();
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(40.0, 80.0);
+	internal Struct444 struct444 = new Struct444(40.0, 80.0);
 
 	[CompilerGenerated]
-	private int @int = 150;
+	internal int @int = 150;
 
-	[Class1041("slot1", "Slot 1", new string[] { }, 430, Source = "sorter_kinds")]
+	[SettingChoice("slot1", "Slot 1", new string[] { }, 430, Source = "sorter_kinds")]
 	public string property_59
 	{
 		[CompilerGenerated]
@@ -66,26 +66,26 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1041("slot2", "Slot 2", new string[] { }, 431, Source = "sorter_kinds")]
+	[SettingChoice("slot2", "Slot 2", new string[] { }, 431, Source = "sorter_kinds")]
 	public string property_60
 	{
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
-	[Class1041("slot3", "Slot 3", new string[] { }, 432, Source = "sorter_kinds")]
+	[SettingChoice("slot3", "Slot 3", new string[] { }, 432, Source = "sorter_kinds")]
 	public string property_61
 	{
 		[CompilerGenerated]
@@ -96,11 +96,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_1 = text;
+			string_1 = value;
 		}
 	}
 
-	[Class1041("slot4", "Slot 4", new string[] { }, 433, Source = "sorter_kinds")]
+	[SettingChoice("slot4", "Slot 4", new string[] { }, 433, Source = "sorter_kinds")]
 	public string property_62
 	{
 		[CompilerGenerated]
@@ -111,11 +111,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_2 = text;
+			string_2 = value;
 		}
 	}
 
-	[Class1041("slot5", "Slot 5", new string[] { }, 434, Source = "sorter_kinds")]
+	[SettingChoice("slot5", "Slot 5", new string[] { }, 434, Source = "sorter_kinds")]
 	public string property_63
 	{
 		[CompilerGenerated]
@@ -126,11 +126,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_3 = text;
+			string_3 = value;
 		}
 	}
 
-	[Class1041("slot6", "Slot 6", new string[] { }, 435, Source = "sorter_kinds")]
+	[SettingChoice("slot6", "Slot 6", new string[] { }, 435, Source = "sorter_kinds")]
 	public string property_64
 	{
 		[CompilerGenerated]
@@ -141,11 +141,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_4 = text;
+			string_4 = value;
 		}
 	}
 
-	[Class1041("slot7", "Slot 7", new string[] { }, 436, Source = "sorter_kinds")]
+	[SettingChoice("slot7", "Slot 7", new string[] { }, 436, Source = "sorter_kinds")]
 	public string property_65
 	{
 		[CompilerGenerated]
@@ -156,11 +156,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_5 = text;
+			string_5 = value;
 		}
 	}
 
-	[Class1041("slot8", "Slot 8", new string[] { }, 437, Source = "sorter_kinds")]
+	[SettingChoice("slot8", "Slot 8", new string[] { }, 437, Source = "sorter_kinds")]
 	public string property_66
 	{
 		[CompilerGenerated]
@@ -171,11 +171,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_6 = text;
+			string_6 = value;
 		}
 	}
 
-	[Class1041("slot9", "Slot 9", new string[] { }, 438, Source = "sorter_kinds")]
+	[SettingChoice("slot9", "Slot 9", new string[] { }, 438, Source = "sorter_kinds")]
 	public string property_67
 	{
 		[CompilerGenerated]
@@ -186,11 +186,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_7 = text;
+			string_7 = value;
 		}
 	}
 
-	[Class1038("drop_junk", "Drop Junk", 441)]
+	[SettingEnum("drop_junk", "Drop Junk", 441)]
 	public bool property_68
 	{
 		[CompilerGenerated]
@@ -201,12 +201,12 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1049("junk", "Junk", ItemFilterPreset.SorterJunk, 444)]
-	[Class1050("drop_junk", new object[] { true })]
+	[SettingItems("junk", "Junk", ItemFilterPreset.SorterJunk, 444)]
+	[SettingValues("drop_junk", new object[] { true })]
 	public string property_69
 	{
 		[CompilerGenerated]
@@ -217,11 +217,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_8 = text;
+			string_8 = value;
 		}
 	}
 
-	[Class1038("sort_inventory", "Sort Inventory", 448)]
+	[SettingEnum("sort_inventory", "Sort Inventory", 448)]
 	public bool property_70
 	{
 		[CompilerGenerated]
@@ -232,11 +232,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1045("delay_min", "delay_max", "Click Delay", 20.0, 300.0, 451, Unit = " ms")]
+	[SettingRange3("delay_min", "delay_max", "Click Delay", 20.0, 300.0, 451, Unit = " ms")]
 	public Struct444 property_71
 	{
 		[CompilerGenerated]
@@ -247,11 +247,11 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1039("start_delay", "Start Delay", 0.0, 1000.0, 455, Step = 10.0, Unit = " ms")]
+	[SettingRange("start_delay", "Start Delay", 0.0, 1000.0, 455, Step = 10.0, Unit = " ms")]
 	public int property_72
 	{
 		[CompilerGenerated]
@@ -262,7 +262,7 @@ internal sealed class Class267 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

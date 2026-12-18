@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoStrafe : Class959
+internal sealed class AutoStrafe : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoStrafe class321 = new AutoStrafe();
+	internal static readonly AutoStrafe class321 = new AutoStrafe();
 
 	[SpecialName]
 	[CompilerGenerated]

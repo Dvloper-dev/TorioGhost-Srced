@@ -4,16 +4,16 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("playerlist")]
-internal sealed class Class808 : Class1029
+[SettingCategoryAttribute("playerlist")]
+internal sealed class Class808 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class808 class808 = new Class808();
+	internal static readonly Class808 class808 = new Class808();
 
 	[CompilerGenerated]
-	private int @int = 12;
+	internal int @int = 12;
 
-	[Class1039("rows_per_column", "Rows per Column", 4.0, 40.0, 248)]
+	[SettingRange("rows_per_column", "Rows per Column", 4.0, 40.0, 248)]
 	public int property_394
 	{
 		[CompilerGenerated]
@@ -24,7 +24,7 @@ internal sealed class Class808 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

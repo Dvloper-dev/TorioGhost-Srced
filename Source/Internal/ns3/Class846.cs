@@ -10,21 +10,21 @@ namespace ns3;
 
 internal static class Class846
 {
-	private readonly struct Struct360 : IEquatable<Struct360>
+	internal struct Struct360 : IEquatable<Struct360>
 	{
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		[CompilerGenerated]
-		private readonly string string_0;
+		internal string CardId;
 
 		[CompilerGenerated]
-		private readonly ushort @ushort;
+		internal ushort @ushort;
 
 		public Struct360(string P_0, string P_1, ushort P_2)
 		{
 			@string = P_0;
-			string_0 = P_1;
+			CardId = P_1;
 			@ushort = P_2;
 		}
 
@@ -46,14 +46,14 @@ internal static class Class846
 		[CompilerGenerated]
 		public string method_2088()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_2089(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -85,7 +85,7 @@ internal static class Class846
 		}
 
 		[CompilerGenerated]
-		private bool method_2092(StringBuilder P_0)
+		internal bool method_2092(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_1721());
 			P_0.Append((object?)method_2086());
@@ -111,7 +111,7 @@ internal static class Class846
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return (EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<ushort>.Default.GetHashCode(@ushort);
+			return (EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<ushort>.Default.GetHashCode(@ushort);
 		}
 
 		[CompilerGenerated]
@@ -127,7 +127,7 @@ internal static class Class846
 		[CompilerGenerated]
 		public bool Equals(Struct360 P_0)
 		{
-			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0))
+			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId))
 			{
 				return EqualityComparer<ushort>.Default.Equals(@ushort, P_0.@ushort);
 			}
@@ -143,7 +143,7 @@ internal static class Class846
 		}
 	}
 
-	private struct Struct361
+	internal struct Struct361
 	{
 		public ushort @ushort;
 
@@ -160,14 +160,14 @@ internal static class Class846
 		public short short_2;
 	}
 
-	private struct Struct362
+	internal struct Struct362
 	{
 		public uint @uint;
 
 		public Struct361 struct361;
 	}
 
-	private static readonly Struct360[] array = new Struct360[16]
+	internal static readonly Struct360[] array = new Struct360[16]
 	{
 		new Struct360(StringDecryptor.Decode_2045(), StringDecryptor.Decode_2826(), 4096),
 		new Struct360(StringDecryptor.Decode_2044(), StringDecryptor.Decode_2827(), 8192),
@@ -187,57 +187,57 @@ internal static class Class846
 		new Struct360(StringDecryptor.Decode_2048(), StringDecryptor.Decode_2842(), 16)
 	};
 
-	private const int @int = 6;
+	internal const int @int = 6;
 
-	private const int int_0 = 7;
+	internal const int int_0 = 7;
 
-	private const byte @byte = 30;
+	internal const byte @byte = 30;
 
-	private const long @long = 2L;
+	internal const long @long = 2L;
 
-	private const long long_0 = 1000L;
+	internal const long long_0 = 1000L;
 
-	private const uint @uint = 1167u;
+	internal const uint @uint = 1167u;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly long[] array_0 = new long[4];
+	internal static readonly long[] array_0 = new long[4];
 
-	private static long long_1;
+	internal static long long_1;
 
-	private static ushort @ushort;
+	internal static ushort @ushort;
 
-	private static byte byte_0;
+	internal static byte byte_0;
 
-	private static byte byte_1;
+	internal static byte byte_1;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static readonly bool[] array_1 = new bool[4];
+	internal static readonly bool[] array_1 = new bool[4];
 
-	private static short @short;
+	internal static short @short;
 
-	private static short short_0;
+	internal static short short_0;
 
-	private static short short_1;
+	internal static short short_1;
 
-	private static short short_2;
+	internal static short short_2;
 
-	private static int int_1;
+	internal static int int_1;
 
-	private static long long_2;
+	internal static long long_2;
 
 	public static volatile bool bool_0;
 
 	public static volatile bool bool_1;
 
-	private static int int_2;
+	internal static int int_2;
 
-	private const int int_3 = 7849;
+	internal const int int_3 = 7849;
 
-	private const int int_4 = 8689;
+	internal const int int_4 = 8689;
 
-	private const long long_3 = 200L;
+	internal const long long_3 = 200L;
 
 	[SpecialName]
 	public static bool smethod_3967()
@@ -271,7 +271,7 @@ internal static class Class846
 		}
 	}
 
-	private static int smethod_3969()
+	internal static int smethod_3969()
 	{
 		int num = 0;
 		for (int i = 0; i < array.Length; i++)
@@ -300,7 +300,7 @@ internal static class Class846
 		}
 	}
 
-	private static (float X, float Y) smethod_3971(short P_0, short P_1, int P_2)
+	internal static (float X, float Y) smethod_3971(short P_0, short P_1, int P_2)
 	{
 		double num = Math.Sqrt((double)P_0 * (double)P_0 + (double)P_1 * (double)P_1);
 		if (num <= (double)P_2)
@@ -377,7 +377,7 @@ internal static class Class846
 			{
 				int_1 = num2;
 			}
-			long_2 = num;
+			long_2 = default!;
 			int_1 &= num2;
 			int num3 = num2 & ~int_1;
 			for (int j = 0; j < array.Length; j++)
@@ -391,7 +391,7 @@ internal static class Class846
 		return null;
 	}
 
-	private static int smethod_3978(string? P_0)
+	internal static int smethod_3978(string? P_0)
 	{
 		if (string.IsNullOrEmpty(P_0) || !P_0.StartsWith(StringDecryptor.Decode_2825(), StringComparison.OrdinalIgnoreCase))
 		{
@@ -407,13 +407,13 @@ internal static class Class846
 		return -1;
 	}
 
-	private static bool smethod_3979(int P_0)
+	internal static bool smethod_3979(int P_0)
 	{
 		smethod_3981();
 		return smethod_3980(P_0);
 	}
 
-	private static bool smethod_3980(int P_0)
+	internal static bool smethod_3980(int P_0)
 	{
 		lock (@object)
 		{
@@ -426,7 +426,7 @@ internal static class Class846
 		}
 	}
 
-	private static void smethod_3981()
+	internal static void smethod_3981()
 	{
 		long num = Stopwatch.GetTimestamp() * 1000 / Stopwatch.Frequency;
 		lock (@object)
@@ -435,7 +435,7 @@ internal static class Class846
 			{
 				return;
 			}
-			long_1 = num;
+			long_1 = default!;
 			ushort num2 = 0;
 			byte val = 0;
 			byte val2 = 0;
@@ -463,7 +463,7 @@ internal static class Class846
 				bool flag = num8 == 0;
 				if (flag != array_1[num7])
 				{
-					array_1[num7] = flag;
+					array_1[num7] = default!;
 				}
 				switch (num8)
 				{
@@ -497,11 +497,11 @@ internal static class Class846
 		}
 	}
 
-	private static long smethod_3982(short P_0, short P_1)
+	internal static long smethod_3982(short P_0, short P_1)
 	{
 		return (long)P_0 * (long)P_0 + (long)P_1 * (long)P_1;
 	}
 
 	[DllImport("xinput1_4.dll", EntryPoint = "XInputGetState")]
-	private static extern uint smethod_3983(uint P_0, out Struct362 P_1);
+	internal static extern uint smethod_3983(uint P_0, out Struct362 P_1);
 }

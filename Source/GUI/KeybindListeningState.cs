@@ -6,11 +6,11 @@ namespace TorioClient.GUI;
 
 public static class KeybindListeningState
 {
-	private static readonly object _lock = new object();
+	internal static readonly object _lock = new object();
 
-	private static Action? _activeUnbindAction;
+	internal static Action? _activeUnbindAction;
 
-	private static long _lastEscapeConsumedTicks = 0L;
+	internal static long _lastEscapeConsumedTicks = 0L;
 
 	public static bool IsListening
 	{
@@ -40,7 +40,7 @@ public static class KeybindListeningState
 				_activeUnbindAction = null;
 			}
 		}
-		Class848.smethod_3988();
+		UtilityHelper.smethod_3988();
 	}
 
 	public static void MarkEscapeConsumed()

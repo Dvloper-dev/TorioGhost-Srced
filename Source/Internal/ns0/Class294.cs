@@ -20,7 +20,7 @@ namespace ns0;
 internal static class Class294
 {
 	[CompilerGenerated]
-	private static class Class295
+	internal static class Class295
 	{
 		public static Action action;
 
@@ -43,7 +43,7 @@ internal static class Class294
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class296
+	internal sealed class Class296
 	{
 		public static readonly Class296 class296 = new Class296();
 
@@ -134,7 +134,7 @@ internal static class Class294
 				window?.Hide();
 				return;
 			}
-			bool flag = Class900.sproperty_12.method_2244();
+			bool flag = WindowManager.sproperty_12.method_2244();
 			bool overlayModeEnabled = GuiOverlayManager.Instance.OverlayModeEnabled;
 			int num;
 			if (!overlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown)
@@ -154,9 +154,9 @@ internal static class Class294
 				num = 1;
 			}
 			bool flag2 = (byte)num != 0;
-			bool flag3 = Class905.sproperty_14.method_2281() == 1;
-			Class896.Enum46 @enum = Class896.sproperty_11.method_2209();
-			bool flag4 = ((@enum == Class896.Enum46.enum46 || @enum == Class896.Enum46.enum46_3) ? true : false);
+			bool flag3 = DisposableResource.sproperty_14.method_2281() == 1;
+			ThreadWorker.Enum46 @enum = ThreadWorker.sproperty_11.method_2209();
+			bool flag4 = ((@enum == ThreadWorker.Enum46.enum46 || @enum == ThreadWorker.Enum46.enum46_3) ? true : false);
 			bool flag5 = !flag4;
 			if (!flag || HudEditor.IsOpen)
 			{
@@ -184,7 +184,7 @@ internal static class Class294
 				nint handle = new WindowInteropHelper(window).Handle;
 				if (handle != IntPtr.Zero)
 				{
-					Class937.smethod_4289(handle, Class937.nint, 0, 0, 0, 0, 19u);
+					ProcessManager.smethod_4289(handle, ProcessManager.nint, 0, 0, 0, 0, 19u);
 				}
 			}
 		}
@@ -199,7 +199,7 @@ internal static class Class294
 	}
 
 	[CompilerGenerated]
-	private sealed class Class297
+	internal sealed class Class297
 	{
 		public bool @bool;
 
@@ -210,7 +210,7 @@ internal static class Class294
 	}
 
 	[CompilerGenerated]
-	private sealed class Class298
+	internal sealed class Class298
 	{
 		public Class981 class981;
 
@@ -221,7 +221,7 @@ internal static class Class294
 	}
 
 	[CompilerGenerated]
-	private sealed class Class299
+	internal sealed class Class299
 	{
 		public Class981 class981;
 
@@ -232,7 +232,7 @@ internal static class Class294
 	}
 
 	[CompilerGenerated]
-	private sealed class Class300
+	internal sealed class Class300
 	{
 		public Class981 class981;
 
@@ -243,7 +243,7 @@ internal static class Class294
 	}
 
 	[CompilerGenerated]
-	private sealed class Class301
+	internal sealed class Class301
 	{
 		public double @double;
 
@@ -253,33 +253,33 @@ internal static class Class294
 		}
 	}
 
-	private static Window? window;
+	internal static Window? window;
 
-	private static MediaIslandView? mediaIslandView;
+	internal static MediaIslandView? mediaIslandView;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static volatile bool bool_2 = false;
+	internal static volatile bool bool_2 = false;
 
-	private static bool bool_3 = false;
+	internal static bool bool_3 = false;
 
-	private static double @double = 24.0;
+	internal static double @double = 24.0;
 
-	private static DispatcherTimer? dispatcherTimer;
+	internal static DispatcherTimer? dispatcherTimer;
 
 	public const string @string = "media";
 
-	private static Size size = new Size(380.0, 140.0);
+	internal static Size size = new Size(380.0, 140.0);
 
-	private static double double_0 = 1.0;
+	internal static double double_0 = 1.0;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
 	public static void smethod_1554(double P_0)
 	{
@@ -393,12 +393,12 @@ internal static class Class294
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_1003(), 138, StringDecryptor.Decode_569());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1003(), 138, StringDecryptor.Decode_569());
 			}
 		}, DispatcherPriority.Send);
 	}
 
-	private static void smethod_1560()
+	internal static void smethod_1560()
 	{
 		if (window != null)
 		{
@@ -406,8 +406,8 @@ internal static class Class294
 		}
 		mediaIslandView = new MediaIslandView();
 		mediaIslandView.RequestDragMove += smethod_1563;
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-		(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+		(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = (double)tuple2.DpiX / 96.0;
 		double num2 = (double)tuple2.DpiY / 96.0;
 		double left = 0.0;
@@ -456,7 +456,7 @@ internal static class Class294
 		mediaIslandView.UpdateTrackInfo(Class982.smethod_4622().method_2422());
 	}
 
-	private static void smethod_1561()
+	internal static void smethod_1561()
 	{
 		if (dispatcherTimer != null)
 		{
@@ -476,13 +476,13 @@ internal static class Class294
 		dispatcherTimer.Start();
 	}
 
-	private static void smethod_1562()
+	internal static void smethod_1562()
 	{
 		dispatcherTimer?.Stop();
 		dispatcherTimer = null;
 	}
 
-	private static void smethod_1563()
+	internal static void smethod_1563()
 	{
 		if (window == null || !bool_1)
 		{
@@ -495,7 +495,7 @@ internal static class Class294
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1003(), 235, StringDecryptor.Decode_1004());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1003(), 235, StringDecryptor.Decode_1004());
 		}
 		finally
 		{
@@ -505,14 +505,14 @@ internal static class Class294
 		}
 	}
 
-	private static void smethod_1564()
+	internal static void smethod_1564()
 	{
 		if (window != null)
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue)
 			{
-				(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+				(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 				double num = (double)tuple2.DpiX / 96.0;
 				double num2 = (double)tuple2.DpiY / 96.0;
 				double screenW = (double)tuple.Value.Item3 / num;
@@ -524,7 +524,7 @@ internal static class Class294
 		}
 	}
 
-	private static void smethod_1565()
+	internal static void smethod_1565()
 	{
 		lock (@object)
 		{
@@ -533,10 +533,10 @@ internal static class Class294
 				Class982.smethod_4622().method_2424(smethod_1567);
 				Class982.smethod_4622().method_2426(smethod_1568);
 				Class982.smethod_4622().method_2428(smethod_1569);
-				Class905.sproperty_14.method_2283(smethod_1570);
-				Class905.sproperty_14.method_2285(smethod_1570);
-				Class896.sproperty_11.method_2214(smethod_1571);
-				Class900.sproperty_12.method_2240(smethod_1572);
+				DisposableResource.sproperty_14.method_2283(smethod_1570);
+				DisposableResource.sproperty_14.method_2285(smethod_1570);
+				ThreadWorker.sproperty_11.method_2214(smethod_1571);
+				WindowManager.sproperty_12.method_2240(smethod_1572);
 				GuiOverlayManager.Instance.MainScreenStateChanged += smethod_1573;
 				HudEditor.OpenChanged += smethod_1573;
 				bool_0 = true;
@@ -544,7 +544,7 @@ internal static class Class294
 		}
 	}
 
-	private static void smethod_1566()
+	internal static void smethod_1566()
 	{
 		lock (@object)
 		{
@@ -553,10 +553,10 @@ internal static class Class294
 				Class982.smethod_4622().method_2425(smethod_1567);
 				Class982.smethod_4622().method_2427(smethod_1568);
 				Class982.smethod_4622().method_2429(smethod_1569);
-				Class905.sproperty_14.method_2284(smethod_1570);
-				Class905.sproperty_14.method_2286(smethod_1570);
-				Class896.sproperty_11.method_2215(smethod_1571);
-				Class900.sproperty_12.method_2241(smethod_1572);
+				DisposableResource.sproperty_14.method_2284(smethod_1570);
+				DisposableResource.sproperty_14.method_2286(smethod_1570);
+				ThreadWorker.sproperty_11.method_2215(smethod_1571);
+				WindowManager.sproperty_12.method_2241(smethod_1572);
 				GuiOverlayManager.Instance.MainScreenStateChanged -= smethod_1573;
 				HudEditor.OpenChanged -= smethod_1573;
 				bool_0 = false;
@@ -564,7 +564,7 @@ internal static class Class294
 		}
 	}
 
-	private static void smethod_1567(Class981 P_0)
+	internal static void smethod_1567(Class981 P_0)
 	{
 		Application.Current?.Dispatcher.BeginInvoke((Action)delegate
 		{
@@ -572,7 +572,7 @@ internal static class Class294
 		});
 	}
 
-	private static void smethod_1568(Class981 P_0)
+	internal static void smethod_1568(Class981 P_0)
 	{
 		Application.Current?.Dispatcher.BeginInvoke((Action)delegate
 		{
@@ -580,7 +580,7 @@ internal static class Class294
 		});
 	}
 
-	private static void smethod_1569(Class981 P_0)
+	internal static void smethod_1569(Class981 P_0)
 	{
 		Application.Current?.Dispatcher.BeginInvoke((Action)delegate
 		{
@@ -588,22 +588,22 @@ internal static class Class294
 		});
 	}
 
-	private static void smethod_1570()
+	internal static void smethod_1570()
 	{
 		smethod_1574();
 	}
 
-	private static void smethod_1571(bool P_0)
+	internal static void smethod_1571(bool P_0)
 	{
 		smethod_1574();
 	}
 
-	private static void smethod_1572(bool P_0)
+	internal static void smethod_1572(bool P_0)
 	{
 		smethod_1574();
 	}
 
-	private static void smethod_1573(bool P_0)
+	internal static void smethod_1573(bool P_0)
 	{
 		smethod_1574();
 	}
@@ -623,7 +623,7 @@ internal static class Class294
 			}
 			else
 			{
-				bool flag = Class900.sproperty_12.method_2244();
+				bool flag = WindowManager.sproperty_12.method_2244();
 				bool overlayModeEnabled = GuiOverlayManager.Instance.OverlayModeEnabled;
 				int num;
 				if (!overlayModeEnabled || !GuiOverlayManager.Instance.OverlayShown)
@@ -643,9 +643,9 @@ internal static class Class294
 					num = 1;
 				}
 				bool flag2 = (byte)num != 0;
-				bool flag3 = Class905.sproperty_14.method_2281() == 1;
-				Class896.Enum46 @enum = Class896.sproperty_11.method_2209();
-				bool flag4 = ((@enum == Class896.Enum46.enum46 || @enum == Class896.Enum46.enum46_3) ? true : false);
+				bool flag3 = DisposableResource.sproperty_14.method_2281() == 1;
+				ThreadWorker.Enum46 @enum = ThreadWorker.sproperty_11.method_2209();
+				bool flag4 = ((@enum == ThreadWorker.Enum46.enum46 || @enum == ThreadWorker.Enum46.enum46_3) ? true : false);
 				bool flag5 = !flag4;
 				if (!flag || HudEditor.IsOpen)
 				{
@@ -668,7 +668,7 @@ internal static class Class294
 		}, DispatcherPriority.Normal);
 	}
 
-	private static void smethod_1575(bool P_0)
+	internal static void smethod_1575(bool P_0)
 	{
 		if (window == null)
 		{
@@ -678,7 +678,7 @@ internal static class Class294
 		if (handle != IntPtr.Zero)
 		{
 			bool_1 = P_0;
-			uint num = (uint)((IntPtr)Class937.smethod_4286(handle, -20)).ToInt64();
+			uint num = (uint)((IntPtr)ProcessManager.smethod_4286(handle, -20)).ToInt64();
 			if (P_0)
 			{
 				num &= 0xFFFFFFDFu;
@@ -688,19 +688,19 @@ internal static class Class294
 			{
 				num |= 0x80800A0;
 			}
-			Class937.smethod_4287(handle, -20, new IntPtr(num));
-			Class937.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 55u);
+			ProcessManager.smethod_4287(handle, -20, new IntPtr(num));
+			ProcessManager.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 55u);
 		}
 	}
 
-	private static void smethod_1576()
+	internal static void smethod_1576()
 	{
 		if (window == null || mediaIslandView == null || bool_2)
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-		bool flag = Class900.sproperty_12.method_2244();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+		bool flag = WindowManager.sproperty_12.method_2244();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200 || !flag)
 		{
 			if (window.IsVisible)
@@ -709,7 +709,7 @@ internal static class Class294
 			}
 			return;
 		}
-		(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+		(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = (double)tuple2.DpiX / 96.0;
 		double num2 = (double)tuple2.DpiY / 96.0;
 		double num3 = (double)tuple.Value.Item1 / num;
@@ -748,7 +748,7 @@ internal static class Class294
 				nint handle = new WindowInteropHelper(window).Handle;
 				if (handle != IntPtr.Zero)
 				{
-					Class937.smethod_4289(handle, Class937.nint, 0, 0, 0, 0, 19u);
+					ProcessManager.smethod_4289(handle, ProcessManager.nint, 0, 0, 0, 0, 19u);
 				}
 			}
 		});
@@ -774,7 +774,7 @@ internal static class Class294
 	{
 		smethod_1555(Class302.smethod_1581().property_82);
 		smethod_1554(Class302.smethod_1581().property_83);
-		if (Class975.smethod_4609(StringDecryptor.Decode_195()))
+		if (NotificationState.smethod_4609(StringDecryptor.Decode_195()))
 		{
 			smethod_1558();
 		}
@@ -796,7 +796,7 @@ internal static class Class294
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1003(), 138, StringDecryptor.Decode_569());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1003(), 138, StringDecryptor.Decode_569());
 		}
 	}
 }

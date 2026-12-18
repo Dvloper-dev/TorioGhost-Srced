@@ -10,7 +10,7 @@ internal static class Class801
 {
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct347
+	internal struct Struct347
 	{
 		public Vector3 vector3;
 
@@ -21,13 +21,13 @@ internal static class Class801
 		public Vector3 vector3_0;
 	}
 
-	private const float @float = 1.15f;
+	internal const float @float = 1.15f;
 
-	private const float float_0 = 1.5f;
+	internal const float float_0 = 1.5f;
 
-	private const float float_1 = 0.34906584f;
+	internal const float float_1 = 0.34906584f;
 
-	private const float float_2 = 0.17453292f;
+	internal const float float_2 = 0.17453292f;
 
 	public static Vector3 smethod_3788(in Struct214 proj)
 	{

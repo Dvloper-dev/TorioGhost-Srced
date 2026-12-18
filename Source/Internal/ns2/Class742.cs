@@ -16,55 +16,55 @@ namespace ns2;
 
 internal static class Class742
 {
-	private class Class743
+	internal class Class743
 	{
 		[CompilerGenerated]
-		private nint nint;
+		internal nint nint;
 
 		[CompilerGenerated]
-		private string @string = string.Empty;
+		internal string @string = string.Empty;
 
 		[CompilerGenerated]
-		private double @double;
+		internal double @double;
 
 		[CompilerGenerated]
-		private double double_0;
+		internal double double_0;
 
 		[CompilerGenerated]
-		private double double_1;
+		internal double double_1;
 
 		[CompilerGenerated]
-		private double double_2;
+		internal double double_2;
 
 		[CompilerGenerated]
-		private double double_3;
+		internal double double_3;
 
 		[CompilerGenerated]
-		private double double_4;
+		internal double double_4;
 
 		[CompilerGenerated]
-		private long @long;
+		internal long @long;
 
 		[CompilerGenerated]
-		private long long_0;
+		internal long long_0;
 
 		[CompilerGenerated]
-		private bool @bool;
+		internal bool @bool;
 
 		[CompilerGenerated]
-		private long long_1;
+		internal long long_1;
 
 		[CompilerGenerated]
-		private double double_5;
+		internal double double_5;
 
 		[CompilerGenerated]
-		private long long_2;
+		internal long long_2;
 
 		[CompilerGenerated]
-		private double double_6;
+		internal double double_6;
 
 		[CompilerGenerated]
-		private bool bool_0;
+		internal bool bool_0;
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -291,7 +291,7 @@ internal static class Class742
 		}
 	}
 
-	private struct Struct335
+	internal struct Struct335
 	{
 		public (Point Start, Point End)[] array;
 
@@ -299,28 +299,28 @@ internal static class Class742
 	}
 
 	[CompilerGenerated]
-	private static class Class744
+	internal static class Class744
 	{
 		public static Action<Class85.Enum2> action_1;
 
 		public static Action action;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static double @double = 100.0;
+	internal static double @double = 100.0;
 
-	private static readonly Dictionary<nint, Class743> dictionary_2 = new Dictionary<nint, Class743>();
+	internal static readonly Dictionary<nint, Class743> dictionary_2 = new Dictionary<nint, Class743>();
 
-	private static readonly (double X, double Y, double Z)[] array = new(double, double, double)[8];
+	internal static readonly (double X, double Y, double Z)[] array = new(double, double, double)[8];
 
-	private static readonly (double Vx, double Vy, double Vz)[] array_0 = new(double, double, double)[8];
+	internal static readonly (double Vx, double Vy, double Vz)[] array_0 = new(double, double, double)[8];
 
-	private static readonly List<(Point Start, Point End)> list_1 = new List<(Point, Point)>(12);
+	internal static readonly List<(Point Start, Point End)> list_1 = new List<(Point, Point)>(12);
 
-	private static readonly (int A, int B)[] array_1 = new(int, int)[12]
+	internal static readonly (int A, int B)[] array_1 = new(int, int)[12]
 	{
 		(0, 1),
 		(1, 2),
@@ -336,25 +336,25 @@ internal static class Class742
 		(3, 7)
 	};
 
-	private static OverlayGpu.Camera camera;
+	internal static OverlayGpu.Camera camera;
 
-	private static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
+	internal static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
 
-	private const float @float = 2f;
+	internal const float @float = 2f;
 
-	private static readonly Vector4 vector4 = new Vector4(0.55f, 0.95f, 1f, 1f);
+	internal static readonly Vector4 vector4 = new Vector4(0.55f, 0.95f, 1f, 1f);
 
-	private static readonly List<Struct335> list_1_0 = new List<Struct335>();
+	internal static readonly List<Struct335> list_1_0 = new List<Struct335>();
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static readonly Color4 color4 = new Color4(1f, 0.55f, 0.1f);
+	internal static readonly Color4 color4 = new Color4(1f, 0.55f, 0.1f);
 
 	public const string @string = "[Seeker]";
 
-	private static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
+	internal static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
 
-	private const string string_0 = "iron_sword";
+	internal const string CardId = "iron_sword";
 
 	[SpecialName]
 	public static bool smethod_3559()
@@ -372,7 +372,7 @@ internal static class Class742
 		{
 			bool num = @bool;
 			@bool = true;
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1303(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1303(), true);
 			if (!bool_1)
 			{
 				bool_1 = true;
@@ -388,12 +388,12 @@ internal static class Class742
 		{
 			@bool = false;
 			smethod_3563(false);
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1303(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1303(), false);
 		}
 		return true;
 	}
 
-	private static void smethod_3561(Class85.Enum2 P_0)
+	internal static void smethod_3561(Class85.Enum2 P_0)
 	{
 		if (@bool && !bool_0 && P_0 == Class85.Enum2.enum2_0)
 		{
@@ -402,7 +402,7 @@ internal static class Class742
 		}
 	}
 
-	private static void smethod_3562()
+	internal static void smethod_3562()
 	{
 		if (@bool && bool_0)
 		{
@@ -410,13 +410,13 @@ internal static class Class742
 		}
 	}
 
-	private static void smethod_3563(bool P_0)
+	internal static void smethod_3563(bool P_0)
 	{
 		bool_0 = P_0;
 		if (P_0)
 		{
-			Class532.smethod_2389(StringDecryptor.Decode_1303(), true);
-			Class103.smethod_453();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1303(), true);
+			ClientCore.smethod_453();
 		}
 		else
 		{
@@ -432,12 +432,12 @@ internal static class Class742
 			{
 				hashSet_1.Clear();
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1303(), false);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1303(), false);
 		}
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_1303(), P_0 ? StringDecryptor.Decode_1886() : StringDecryptor.Decode_0());
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1303(), P_0 ? StringDecryptor.Decode_1886() : StringDecryptor.Decode_0());
 	}
 
-	private static bool smethod_3564(string? P_0)
+	internal static bool smethod_3564(string? P_0)
 	{
 		if (!string.IsNullOrWhiteSpace(P_0))
 		{
@@ -471,7 +471,7 @@ internal static class Class742
 		return color4;
 	}
 
-	private static bool smethod_3567(nint P_0, double P_1, double P_2, double P_3)
+	internal static bool smethod_3567(nint P_0, double P_1, double P_2, double P_3)
 	{
 		Class83.Class84 @class = Class83.smethod_78(P_0, new Vector3((float)P_1, (float)P_2, (float)P_3));
 		if (@class == null)
@@ -511,14 +511,14 @@ internal static class Class742
 			return;
 		}
 		Struct214 proj = @struct.GetValueOrDefault();
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
 		double num = 1.62;
 		long num2 = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-		List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4, bool_0).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4, bool_0).Entities;
 		HashSet<nint> hashSet = new HashSet<nint>();
 		lock (dictionary_2)
 		{
@@ -535,18 +535,18 @@ internal static class Class742
 					double num4 = Math.Floor(item2.Item1);
 					double num5 = Math.Floor(num3 + 0.1);
 					double num6 = Math.Floor(item2.Item3);
-					if (Class103.smethod_414())
+					if (ClientCore.smethod_414())
 					{
 						int num7 = (int)num4;
 						int num8 = (int)num5;
 						int num9 = (int)num6;
-						if (!Class103.smethod_444(num7, num8, num9))
+						if (!ClientCore.smethod_444(num7, num8, num9))
 						{
 							num4 = num7;
 							num5 = num8;
 							num6 = num9;
 						}
-						else if (!Class103.smethod_444(num7, num8 + 1, num9))
+						else if (!ClientCore.smethod_444(num7, num8 + 1, num9))
 						{
 							num4 = num7;
 							num5 = num8 + 1;
@@ -565,7 +565,7 @@ internal static class Class742
 						@class.method_1940(num5);
 						@class.method_1942(num6);
 						@class.method_1944(num2);
-						value = @class;
+						value = value;
 						dictionary_2[item2.Item4] = value;
 					}
 					double num10 = (double)(num2 - value.method_1943()) / 1000.0;
@@ -648,7 +648,7 @@ internal static class Class742
 				else if (num2 - value2.method_1953() >= 250)
 				{
 					value2.method_1954(num2);
-					if (Class103.smethod_444((int)value2.method_1937(), (int)value2.method_1939(), (int)value2.method_1941()))
+					if (ClientCore.smethod_444((int)value2.method_1937(), (int)value2.method_1939(), (int)value2.method_1941()))
 					{
 						list.Add(item3.Key);
 					}
@@ -662,7 +662,7 @@ internal static class Class742
 		smethod_3570(in proj);
 	}
 
-	private static void smethod_3570(in Struct214 proj)
+	internal static void smethod_3570(in Struct214 proj)
 	{
 		double num = proj.@double;
 		double double_ = proj.double_0;
@@ -701,7 +701,7 @@ internal static class Class742
 						{
 							continue;
 						}
-						Vector3 vector = Class103.smethod_207(value.method_1927());
+						Vector3 vector = ClientCore.smethod_207(value.method_1927());
 						num2 = value.method_1931() + (double)vector.X - 0.5;
 						num3 = value.method_1955() + (double)vector.Y;
 						num4 = value.method_1935() + (double)vector.Z - 0.5;
@@ -838,6 +838,6 @@ internal static class Class742
 
 	internal static void smethod_3572()
 	{
-		smethod_3568(Class975.smethod_4609(StringDecryptor.Decode_1889()), Class745.smethod_3573().property_330);
+		smethod_3568(NotificationState.smethod_4609(StringDecryptor.Decode_1889()), Class745.smethod_3573().property_330);
 	}
 }

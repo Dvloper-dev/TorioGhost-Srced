@@ -9,36 +9,36 @@ namespace ns0;
 
 internal static class Class94
 {
-	private const int @int = 4000;
+	internal const int @int = 4000;
 
-	private static readonly HashSet<string> hashSet_1 = new HashSet<string>();
+	internal static readonly HashSet<string> hashSet_1 = new HashSet<string>();
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static int int_0;
+	internal static int int_0;
 
-	private const int int_1 = 96;
+	internal const int int_1 = 96;
 
 	public static void smethod_116()
 	{
-		nint num = Class103.smethod_899();
+		nint num = ClientCore.smethod_899();
 		if (num == IntPtr.Zero)
 		{
 			return;
 		}
 		if (num != nint)
 		{
-			nint = num;
+			nint = default!;
 			int_0 = 0;
 		}
 		for (int i = 0; i < 16; i++)
 		{
 			nint num2 = num + (int_0 & 0xF) * 8864;
-			byte[] array = Class103.smethod_160(num2, 4);
+			byte[] array = ClientCore.smethod_160(num2, 4);
 			if (array != null && BitConverter.ToInt32(array, 0) == 1)
 			{
-				byte[] array2 = Class103.smethod_160(num2, 8864);
-				Class103.smethod_164(num2, new byte[4]);
+				byte[] array2 = ClientCore.smethod_160(num2, 8864);
+				ClientCore.smethod_164(num2, new byte[4]);
 				int_0++;
 				if (array2 != null)
 				{
@@ -50,7 +50,7 @@ internal static class Class94
 		}
 	}
 
-	private static void smethod_117(byte[] P_0)
+	internal static void smethod_117(byte[] P_0)
 	{
 		int num = BitConverter.ToInt32(P_0, 4);
 		int val = Math.Min(BitConverter.ToInt32(P_0, 8), 256);
@@ -131,7 +131,7 @@ internal static class Class94
 		Class1013.smethod_4697(text2);
 	}
 
-	private static void smethod_118(byte[] P_0, int P_1, int P_2, int P_3, int P_4, SortedDictionary<(int, int), string> found)
+	internal static void smethod_118(byte[] P_0, int P_1, int P_2, int P_3, int P_4, SortedDictionary<(int, int), string> found)
 	{
 		for (int i = P_4; i + 32 <= P_2; i += 8)
 		{
@@ -152,12 +152,12 @@ internal static class Class94
 		}
 	}
 
-	private static string smethod_119(byte[] P_0, int P_1, int P_2)
+	internal static string smethod_119(byte[] P_0, int P_1, int P_2)
 	{
 		return Encoding.UTF8.GetString(P_0, P_1, P_2);
 	}
 
-	private static string smethod_120(string P_0)
+	internal static string smethod_120(string P_0)
 	{
 		StringBuilder stringBuilder = new StringBuilder(P_0.Length);
 		foreach (char c in P_0)
@@ -178,7 +178,7 @@ internal static class Class94
 		return stringBuilder.ToString();
 	}
 
-	private static string smethod_121(int P_0)
+	internal static string smethod_121(int P_0)
 	{
 		switch (P_0)
 		{

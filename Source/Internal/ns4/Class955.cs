@@ -17,7 +17,7 @@ namespace ns4;
 public static class Class955
 {
 	[CompilerGenerated]
-	private static class Class956
+	internal static class Class956
 	{
 		public static Action action;
 
@@ -80,7 +80,7 @@ public static class Class955
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class957
+	internal sealed class Class957
 	{
 		public static readonly Class957 class957 = new Class957();
 
@@ -101,7 +101,7 @@ public static class Class955
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3151(), 113, StringDecryptor.Decode_3847());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3151(), 113, StringDecryptor.Decode_3847());
 			}
 		}
 
@@ -112,7 +112,7 @@ public static class Class955
 	}
 
 	[CompilerGenerated]
-	private sealed class Class958
+	internal sealed class Class958
 	{
 		public string @string;
 
@@ -138,24 +138,24 @@ public static class Class955
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct421
+	internal struct Struct421
 	{
 		public GCGenerationInfo[] array;
 	}
 
-	private static int @int;
+	internal static int @int;
 
-	private static Timer? timer;
+	internal static Timer? timer;
 
-	private const long @long = 157286400L;
+	internal const long @long = 157286400L;
 
-	private const long long_0 = 67108864L;
+	internal const long long_0 = 67108864L;
 
-	private static long long_1 = -4611686018427387904L;
+	internal static long long_1 = -4611686018427387904L;
 
-	private static Timer? timer_0;
+	internal static Timer? timer_0;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
 	public static void smethod_4548()
 	{
@@ -208,7 +208,7 @@ public static class Class955
 		}
 	}
 
-	private static void smethod_4551()
+	internal static void smethod_4551()
 	{
 		smethod_4564(StringDecryptor.Decode_1189(), Class419.smethod_2008);
 		smethod_4564(StringDecryptor.Decode_1280(), Class520.smethod_2337);
@@ -235,12 +235,12 @@ public static class Class955
 		smethod_4564(StringDecryptor.Decode_1231(), Class461.smethod_2173);
 		smethod_4564(StringDecryptor.Decode_2250(), Class473.smethod_2209);
 		smethod_4564(StringDecryptor.Decode_3145(), Class89.smethod_107().method_279);
-		smethod_4564(StringDecryptor.Decode_3146(), Class856.smethod_4014);
-		smethod_4564(StringDecryptor.Decode_3147(), Class103.smethod_156);
+		smethod_4564(StringDecryptor.Decode_3146(), MemoryPool.smethod_4014);
+		smethod_4564(StringDecryptor.Decode_3147(), ClientCore.smethod_156);
 		smethod_4564(StringDecryptor.Decode_31(), Class294.smethod_1559);
 		smethod_4564(StringDecryptor.Decode_1986(), Class793.smethod_3765);
 		smethod_4564(StringDecryptor.Decode_1294(), Class565.smethod_2588);
-		smethod_4564(StringDecryptor.Decode_3148(), Class173.smethod_1203);
+		smethod_4564(StringDecryptor.Decode_3148(), BitHelper.smethod_1203);
 	}
 
 	public static void smethod_4552()
@@ -262,17 +262,17 @@ public static class Class955
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3151(), 113, StringDecryptor.Decode_3847());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3151(), 113, StringDecryptor.Decode_3847());
 			}
 		}, null, TimeSpan.FromSeconds(15L), TimeSpan.FromSeconds(30L));
 	}
 
-	private static void smethod_4553(Process P_0)
+	internal static void smethod_4553(Process P_0)
 	{
 		if (Environment.TickCount64 - long_1 >= 600000)
 		{
 			GCMemoryInfo gCMemoryInfo = GC.GetGCMemoryInfo(GCKind.Any);
-			bool flag = Class896.sproperty_11.method_2210() || !Class900.sproperty_12.method_2244();
+			bool flag = ThreadWorker.sproperty_11.method_2210() || !WindowManager.sproperty_12.method_2244();
 			if (gCMemoryInfo.FragmentedBytes >= (flag ? 67108864 : 157286400))
 			{
 				DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(14, 2);
@@ -307,7 +307,7 @@ public static class Class955
 		}
 	}
 
-	private static void smethod_4556()
+	internal static void smethod_4556()
 	{
 		try
 		{
@@ -319,11 +319,11 @@ public static class Class955
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3151(), 179, StringDecryptor.Decode_3152());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3151(), 179, StringDecryptor.Decode_3152());
 		}
 	}
 
-	private static void smethod_4557()
+	internal static void smethod_4557()
 	{
 		long index = GC.GetGCMemoryInfo(GCKind.Background).Index;
 		long index2 = GC.GetGCMemoryInfo(GCKind.FullBlocking).Index;
@@ -335,38 +335,38 @@ public static class Class955
 		}
 	}
 
-	private static long smethod_4558()
+	internal static long smethod_4558()
 	{
 		using Process process = Process.GetCurrentProcess();
 		return process.PrivateMemorySize64;
 	}
 
 	[Conditional("DEBUG")]
-	private static void smethod_4559(long P_0, long P_1)
+	internal static void smethod_4559(long P_0, long P_1)
 	{
 	}
 
 	[Conditional("DEBUG")]
-	private static void smethod_4560(string P_0, long P_1, Process? proc)
+	internal static void smethod_4560(string P_0, long P_1, Process? proc)
 	{
 		using Process process = ((proc == null) ? Process.GetCurrentProcess() : null);
 		(proc ?? process).Refresh();
 	}
 
 	[Conditional("DEBUG")]
-	private static void smethod_4561(Process P_0)
+	internal static void smethod_4561(Process P_0)
 	{
 	}
 
 	[Conditional("DEBUG")]
-	private static void smethod_4562(Process P_0, string P_1)
+	internal static void smethod_4562(Process P_0, string P_1)
 	{
 		GCMemoryInfo gCMemoryInfo = GC.GetGCMemoryInfo();
 		GCGenerationInfo[] array = gCMemoryInfo.GenerationInfo.ToArray();
 		_ = gCMemoryInfo.TotalCommittedBytes;
 	}
 
-	private static string smethod_4563(long P_0)
+	internal static string smethod_4563(long P_0)
 	{
 		try
 		{

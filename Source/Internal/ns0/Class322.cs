@@ -14,13 +14,13 @@ namespace ns0;
 internal static class Class322
 {
 	[CompilerGenerated]
-	private static class Class323
+	internal static class Class323
 	{
 		public static Class868.Delegate2 delegate2;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class324
+	internal sealed class Class324
 	{
 		public CancellationToken cancellationToken;
 
@@ -30,37 +30,37 @@ internal static class Class322
 		}
 	}
 
-	private static volatile short @short = 65;
+	internal static volatile short @short = 65;
 
-	private static volatile short short_0 = 68;
+	internal static volatile short short_0 = 68;
 
-	private const int @int = 350;
+	internal const int @int = 350;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly object object_0 = new object();
+	internal static readonly object object_0 = new object();
 
-	private static bool @bool = false;
+	internal static bool @bool = false;
 
-	private static double @double = 250.0;
+	internal static double @double = 250.0;
 
-	private static double double_0 = 550.0;
+	internal static double double_0 = 550.0;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static volatile bool bool_2;
+	internal static volatile bool bool_2;
 
-	private static volatile bool bool_3;
+	internal static volatile bool bool_3;
 
-	private static short short_1;
+	internal static short short_1;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
 	[SpecialName]
 	public static bool smethod_1632()
@@ -139,7 +139,7 @@ internal static class Class322
 			cancellationTokenSource = new CancellationTokenSource();
 			CancellationToken cancellationToken = cancellationTokenSource.Token;
 			Task.Run(() => smethod_1643(cancellationToken));
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1031(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1031(), true);
 		}
 	}
 
@@ -158,21 +158,21 @@ internal static class Class322
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_1032(), 132, StringDecryptor.Decode_569());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1032(), 132, StringDecryptor.Decode_569());
 				}
 				smethod_1640();
 				iDisposable?.Dispose();
 				iDisposable = null;
-				Class988.smethod_4625().method_2471(StringDecryptor.Decode_1031(), false);
+				ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1031(), false);
 			}
 		}
 	}
 
-	private static bool smethod_1636(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_1636(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0)
 		{
-			Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+			ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 			if (@struct.nint != 2882343476u && (smethod_1637(@struct.@uint, @short) || smethod_1637(@struct.@uint, short_0)))
 			{
 				uint num = (uint)P_1;
@@ -182,11 +182,11 @@ internal static class Class322
 				{
 					if (smethod_1637(@struct.@uint, @short))
 					{
-						bool_2 = flag;
+						bool_2 = default!;
 					}
 					else
 					{
-						bool_3 = flag;
+						bool_3 = default!;
 					}
 				}
 			}
@@ -194,7 +194,7 @@ internal static class Class322
 		return false;
 	}
 
-	private static bool smethod_1637(uint P_0, short P_1)
+	internal static bool smethod_1637(uint P_0, short P_1)
 	{
 		bool flag = P_0 == (uint)P_1;
 		if (!flag)
@@ -229,21 +229,21 @@ internal static class Class322
 		return flag;
 	}
 
-	private static void smethod_1638()
+	internal static void smethod_1638()
 	{
 		short num = Class845.smethod_3960(StringDecryptor.Decode_259(), 65);
 		short num2 = Class845.smethod_3960(StringDecryptor.Decode_260(), 68);
 		if (num != @short || num2 != short_0)
 		{
 			smethod_1640();
-			@short = num;
+			@short = default!;
 			short_0 = num2;
 			bool_2 = Class879.smethod_4116(num);
 			bool_3 = Class879.smethod_4116(num2);
 		}
 	}
 
-	private static void smethod_1639(bool P_0)
+	internal static void smethod_1639(bool P_0)
 	{
 		short num = (P_0 ? @short : short_0);
 		lock (object_0)
@@ -253,18 +253,18 @@ internal static class Class322
 				smethod_1641();
 				try
 				{
-					Class856.smethod_4017(num, true);
+					MemoryPool.smethod_4017(num, true);
 				}
 				catch
 				{
 				}
-				short_1 = num;
+				short_1 = default!;
 				bool_4 = P_0;
 			}
 		}
 	}
 
-	private static void smethod_1640()
+	internal static void smethod_1640()
 	{
 		lock (object_0)
 		{
@@ -272,7 +272,7 @@ internal static class Class322
 		}
 	}
 
-	private static void smethod_1641()
+	internal static void smethod_1641()
 	{
 		if (short_1 == 0)
 		{
@@ -282,7 +282,7 @@ internal static class Class322
 		{
 			try
 			{
-				Class856.smethod_4017(short_1, false);
+				MemoryPool.smethod_4017(short_1, false);
 			}
 			catch
 			{
@@ -291,14 +291,14 @@ internal static class Class322
 		short_1 = 0;
 	}
 
-	private static int smethod_1642()
+	internal static int smethod_1642()
 	{
 		double num = @double;
 		double num2 = double_0;
 		return (int)Math.Round(num + Random.Shared.NextDouble() * (num2 - num));
 	}
 
-	private static async Task smethod_1643(CancellationToken P_0)
+	internal static async Task smethod_1643(CancellationToken P_0)
 	{
 		bool flag = Random.Shared.Next(2) == 0;
 		long num = 0L;
@@ -309,7 +309,7 @@ internal static class Class322
 			{
 				long tickCount = Environment.TickCount64;
 				smethod_1638();
-				bool num3 = Class900.sproperty_12.method_2244() && !Class896.sproperty_11.method_2210() && !GuiOverlayManager.Instance.OverlayShown;
+				bool num3 = WindowManager.sproperty_12.method_2244() && !ThreadWorker.sproperty_11.method_2210() && !GuiOverlayManager.Instance.OverlayShown;
 				bool flag2 = Class874.smethod_4077() || Class879.smethod_4116(1);
 				bool flag3 = !bool_0 || Class891.smethod_4185().method_2185();
 				bool flag4 = !bool_1 || flag2;
@@ -353,6 +353,6 @@ internal static class Class322
 
 	internal static void smethod_1644()
 	{
-		smethod_1633(Class975.smethod_4609(StringDecryptor.Decode_1033()));
+		smethod_1633(NotificationState.smethod_4609(StringDecryptor.Decode_1033()));
 	}
 }

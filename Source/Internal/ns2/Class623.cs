@@ -12,7 +12,7 @@ namespace ns2;
 
 internal static class Class623
 {
-	private struct Struct270
+	internal struct Struct270
 	{
 		public Vector3 vector3;
 
@@ -25,7 +25,7 @@ internal static class Class623
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct271
+	internal struct Struct271
 	{
 		public Vector3 vector3;
 
@@ -34,25 +34,25 @@ internal static class Class623
 		public Matrix4x4 matrix4x4;
 	}
 
-	private const float @float = 0.42f;
+	internal const float @float = 0.42f;
 
-	private const float float_0 = 0.12f;
+	internal const float float_0 = 0.12f;
 
-	private const double @double = 6.0;
+	internal const double @double = 6.0;
 
-	private const int @int = 48;
+	internal const int @int = 48;
 
-	private static readonly List<Struct270> list_1 = new List<Struct270>(48);
+	internal static readonly List<Struct270> list_1 = new List<Struct270>(48);
 
-	private static Vector3 vector3;
+	internal static Vector3 vector3;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static float float_1;
+	internal static float float_1;
 
-	private static double double_0;
+	internal static double double_0;
 
 	public static void smethod_2896()
 	{
@@ -119,12 +119,12 @@ internal static class Class623
 		}
 	}
 
-	private static bool smethod_2898(Vector3 P_0, float P_1)
+	internal static bool smethod_2898(Vector3 P_0, float P_1)
 	{
 		(int, int, int) tuple = ((int)MathF.Floor(P_0.X), (int)MathF.Floor(P_1 - 0.01f), (int)MathF.Floor(P_0.Z));
 		try
 		{
-			if (!Class103.smethod_434(new(int, int, int)[1] { tuple }).TryGetValue(tuple, out (string, ulong) value) || string.IsNullOrEmpty(value.Item1))
+			if (!ClientCore.smethod_434(new(int, int, int)[1] { tuple }).TryGetValue(tuple, out (string, ulong) value) || string.IsNullOrEmpty(value.Item1))
 			{
 				return true;
 			}
@@ -132,12 +132,12 @@ internal static class Class623
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1504(), 69, StringDecryptor.Decode_1505());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1504(), 69, StringDecryptor.Decode_1505());
 			return true;
 		}
 	}
 
-	public static void smethod_2899(List<Struct316> P_0, Enum23 P_1, in Class685.Struct318 place, double P_3)
+	public static void smethod_2899(List<Struct316> P_0, Enum23 P_1, in RenderHelper.Struct318 place, double P_3)
 	{
 		foreach (Struct270 item in list_1)
 		{

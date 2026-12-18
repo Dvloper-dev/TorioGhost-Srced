@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoStap : Class959
+internal sealed class AutoStap : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoStap class317 = new AutoStap();
+	internal static readonly AutoStap class317 = new AutoStap();
 
 	[SpecialName]
 	[CompilerGenerated]

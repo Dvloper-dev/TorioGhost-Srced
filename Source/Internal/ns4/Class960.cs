@@ -10,7 +10,7 @@ internal static class Class960
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class961
+	internal sealed class Class961
 	{
 		public static readonly Class961 class961 = new Class961();
 
@@ -22,9 +22,9 @@ internal static class Class960
 		}
 	}
 
-	private static readonly ConcurrentDictionary<string, Enum48> concurrentDictionary_2 = new ConcurrentDictionary<string, Enum48>(StringComparer.OrdinalIgnoreCase);
+	internal static readonly ConcurrentDictionary<string, Enum48> concurrentDictionary_2 = new ConcurrentDictionary<string, Enum48>(StringComparer.OrdinalIgnoreCase);
 
-	private static readonly string[] array = new string[5]
+	internal static readonly string[] array = new string[5]
 	{
 		StringDecryptor.Decode_1550(),
 		StringDecryptor.Decode_3161(),
@@ -33,7 +33,7 @@ internal static class Class960
 		StringDecryptor.Decode_3163()
 	};
 
-	private static readonly string[] array_0 = new string[9]
+	internal static readonly string[] array_0 = new string[9]
 	{
 		StringDecryptor.Decode_953(),
 		StringDecryptor.Decode_1177(),
@@ -46,7 +46,7 @@ internal static class Class960
 		StringDecryptor.Decode_1562()
 	};
 
-	private static readonly string[] array_1 = new string[7]
+	internal static readonly string[] array_1 = new string[7]
 	{
 		StringDecryptor.Decode_975(),
 		StringDecryptor.Decode_1172(),
@@ -57,20 +57,20 @@ internal static class Class960
 		StringDecryptor.Decode_1630()
 	};
 
-	private static readonly string[] array_2 = new string[3]
+	internal static readonly string[] array_2 = new string[3]
 	{
 		StringDecryptor.Decode_603(),
 		StringDecryptor.Decode_622(),
 		StringDecryptor.Decode_1594()
 	};
 
-	private static readonly string[] array_3 = new string[2]
+	internal static readonly string[] array_3 = new string[2]
 	{
 		StringDecryptor.Decode_1526(),
 		StringDecryptor.Decode_3165()
 	};
 
-	private static readonly string[] array_4 = new string[8]
+	internal static readonly string[] array_4 = new string[8]
 	{
 		StringDecryptor.Decode_2993(),
 		StringDecryptor.Decode_3166(),
@@ -82,7 +82,7 @@ internal static class Class960
 		StringDecryptor.Decode_1595()
 	};
 
-	private static readonly string[] array_5 = new string[34]
+	internal static readonly string[] array_5 = new string[34]
 	{
 		StringDecryptor.Decode_2995(),
 		StringDecryptor.Decode_3160(),
@@ -120,7 +120,7 @@ internal static class Class960
 		StringDecryptor.Decode_3172()
 	};
 
-	private static readonly string[] array_6 = new string[48]
+	internal static readonly string[] array_6 = new string[48]
 	{
 		StringDecryptor.Decode_976(),
 		StringDecryptor.Decode_1174(),
@@ -172,7 +172,7 @@ internal static class Class960
 		StringDecryptor.Decode_959()
 	};
 
-	private static readonly string[] array_7 = new string[29]
+	internal static readonly string[] array_7 = new string[29]
 	{
 		StringDecryptor.Decode_601(),
 		StringDecryptor.Decode_680(),
@@ -205,7 +205,7 @@ internal static class Class960
 		StringDecryptor.Decode_1366()
 	};
 
-	private static readonly string[] array_8 = new string[5]
+	internal static readonly string[] array_8 = new string[5]
 	{
 		StringDecryptor.Decode_646(),
 		StringDecryptor.Decode_1937(),
@@ -214,7 +214,7 @@ internal static class Class960
 		StringDecryptor.Decode_3189()
 	};
 
-	private static readonly string[] array_9 = new string[6]
+	internal static readonly string[] array_9 = new string[6]
 	{
 		StringDecryptor.Decode_1544(),
 		StringDecryptor.Decode_1546(),
@@ -224,7 +224,7 @@ internal static class Class960
 		StringDecryptor.Decode_1597()
 	};
 
-	private static readonly string[] array_10 = new string[45]
+	internal static readonly string[] array_10 = new string[45]
 	{
 		StringDecryptor.Decode_1616(),
 		StringDecryptor.Decode_1557(),
@@ -279,18 +279,18 @@ internal static class Class960
 		int num = text.LastIndexOf(':');
 		if (num >= 0)
 		{
-			string text2 = text;
+			string text2 = default!;
 			int num2 = num + 1;
 			text = text2.Substring(num2, text2.Length - num2);
 		}
 		if (text.StartsWith(StringDecryptor.Decode_1543()))
 		{
-			string text2 = text;
+			string text2 = default!;
 			text = text2.Substring(5, text2.Length - 5);
 		}
 		else if (text.StartsWith(StringDecryptor.Decode_3158()))
 		{
-			string text2 = text;
+			string text2 = default!;
 			text = text2.Substring(5, text2.Length - 5);
 		}
 		int num3 = text.IndexOf('.');
@@ -310,7 +310,7 @@ internal static class Class960
 		return concurrentDictionary_2.GetOrAdd(P_0, (string text) => Enum48.enum48_0 | smethod_4570(smethod_4566(text)));
 	}
 
-	private static bool smethod_4568(string P_0, string[] P_1)
+	internal static bool smethod_4568(string P_0, string[] P_1)
 	{
 		foreach (string text in P_1)
 		{
@@ -322,7 +322,7 @@ internal static class Class960
 		return false;
 	}
 
-	private static bool smethod_4569(string P_0, string[] P_1)
+	internal static bool smethod_4569(string P_0, string[] P_1)
 	{
 		foreach (string value in P_1)
 		{
@@ -334,7 +334,7 @@ internal static class Class960
 		return false;
 	}
 
-	private static Enum48 smethod_4570(string P_0)
+	internal static Enum48 smethod_4570(string P_0)
 	{
 		if (smethod_4568(P_0, array))
 		{
@@ -379,7 +379,7 @@ internal static class Class960
 		return Enum48.enum48_2 | Enum48.enum48_3;
 	}
 
-	private static bool smethod_4571(string P_0)
+	internal static bool smethod_4571(string P_0)
 	{
 		return smethod_4569(P_0, array_7);
 	}

@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class Trajectories : Class959
+internal sealed class Trajectories : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Trajectories class830 = new Trajectories();
+	internal static readonly Trajectories class830 = new Trajectories();
 
 	[SpecialName]
 	[CompilerGenerated]

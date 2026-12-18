@@ -6,51 +6,51 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("automace")]
-internal sealed class Class442 : Class1029
+[SettingCategoryAttribute("automace")]
+internal sealed class Class442 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class442 class442 = new Class442();
+	internal static readonly Class442 class442 = new Class442();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private double @double = 1.5;
+	internal double @double = 1.5;
 
 	[CompilerGenerated]
-	private int @int = 100;
+	internal int @int = 100;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(12.0, 12.0);
+	internal Struct444 struct444 = new Struct444(12.0, 12.0);
 
 	public const string @string = "off";
 
-	public new const string string_0 = "any";
+	public new const string CardId = "any";
 
 	public const string string_1 = "density";
 
 	public const string string_2 = "breach";
 
 	[CompilerGenerated]
-	private string string_3 = StringDecryptor.Decode_281();
+	internal string string_3 = StringDecryptor.Decode_281();
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
 	[CompilerGenerated]
-	private string string_4 = StringDecryptor.Decode_275();
+	internal string string_4 = StringDecryptor.Decode_275();
 
 	[CompilerGenerated]
-	private double double_0 = 8.0;
+	internal double double_0 = 8.0;
 
 	[CompilerGenerated]
-	private double double_1 = 4.5;
+	internal double double_1 = 4.5;
 
 	[CompilerGenerated]
-	private double double_2 = 90.0;
+	internal double double_2 = 90.0;
 
-	[Class1038("target_mobs", "Target Mobs", 697)]
+	[SettingEnum("target_mobs", "Target Mobs", 697)]
 	public bool property_174
 	{
 		[CompilerGenerated]
@@ -61,11 +61,11 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("min_fall", "Min Fall", 0.5, 10.0, 700, Step = 0.1, Format = "F1", Unit = " m")]
+	[SettingRange("min_fall", "Min Fall", 0.5, 10.0, 700, Step = 0.1, Format = "F1", Unit = " m")]
 	public double property_175
 	{
 		[CompilerGenerated]
@@ -76,11 +76,11 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("chance", "Chance", 0.0, 100.0, 703, Unit = "%")]
+	[SettingRange("chance", "Chance", 0.0, 100.0, 703, Unit = "%")]
 	public int property_176
 	{
 		[CompilerGenerated]
@@ -91,11 +91,11 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1045("cps_min", "cps_max", "Auto CPS", 1.0, 30.0, 706, Step = 0.1, Format = "F1")]
+	[SettingRange3("cps_min", "cps_max", "Auto CPS", 1.0, 30.0, 706, Step = 0.1, Format = "F1")]
 	public Struct444 property_177
 	{
 		[CompilerGenerated]
@@ -106,11 +106,11 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1041("swap", "Auto Swap", new string[] { "Off", "Any Mace", "Density", "Breach" }, 711, Values = new string[] { "off", "any", "density", "breach" })]
+	[SettingChoice("swap", "Auto Swap", new string[] { "Off", "Any Mace", "Density", "Breach" }, 711, Values = new string[] { "off", "any", "density", "breach" })]
 	public string property_178
 	{
 		[CompilerGenerated]
@@ -121,12 +121,12 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_3 = text;
+			string_3 = value;
 		}
 	}
 
-	[Class1038("switch_back", "Switch Back", 714)]
-	[Class1050("swap", new object[] { "any", "density", "breach" })]
+	[SettingEnum("switch_back", "Switch Back", 714)]
+	[SettingValues("swap", new object[] { "any", "density", "breach" })]
 	public bool property_179
 	{
 		[CompilerGenerated]
@@ -137,11 +137,11 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1041("aim", "Aim Mode", new string[] { "Off", "Silent", "Camera" }, 717, Values = new string[] { "off", "silent", "camera" })]
+	[SettingChoice("aim", "Aim Mode", new string[] { "Off", "Silent", "Camera" }, 717, Values = new string[] { "off", "silent", "camera" })]
 	public string property_180
 	{
 		[CompilerGenerated]
@@ -152,12 +152,12 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			string_4 = text;
+			string_4 = value;
 		}
 	}
 
-	[Class1039("aim_smooth", "Aim Smoothness", 1.0, 20.0, 720)]
-	[Class1050("aim", new object[] { "camera" })]
+	[SettingRange("aim_smooth", "Aim Smoothness", 1.0, 20.0, 720)]
+	[SettingValues("aim", new object[] { "camera" })]
 	public double property_181
 	{
 		[CompilerGenerated]
@@ -168,12 +168,12 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 
-	[Class1039("aim_distance", "Max Distance", 1.0, 6.0, 723, Step = 0.1, Format = "F1", Unit = " m")]
-	[Class1050("aim", new object[] { "silent", "camera" })]
+	[SettingRange("aim_distance", "Max Distance", 1.0, 6.0, 723, Step = 0.1, Format = "F1", Unit = " m")]
+	[SettingValues("aim", new object[] { "silent", "camera" })]
 	public double property_182
 	{
 		[CompilerGenerated]
@@ -184,12 +184,12 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
-	[Class1039("aim_fov", "Aim FOV", 15.0, 360.0, 727, Unit = "°")]
-	[Class1050("aim", new object[] { "silent", "camera" })]
+	[SettingRange("aim_fov", "Aim FOV", 15.0, 360.0, 727, Unit = "°")]
+	[SettingValues("aim", new object[] { "silent", "camera" })]
 	public double property_183
 	{
 		[CompilerGenerated]
@@ -200,7 +200,7 @@ internal sealed class Class442 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_2 = num;
+			double_2 = value;
 		}
 	}
 

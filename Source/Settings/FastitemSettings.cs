@@ -4,16 +4,16 @@ using ns4;
 
 namespace ns7;
 
-[Class1036("fastitem")]
-internal sealed class Class258 : Class1029
+[SettingCategoryAttribute("fastitem")]
+internal sealed class Class258 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class258 class258 = new Class258();
+	internal static readonly Class258 class258 = new Class258();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
-	[Class1038("food_only", "Food Only", 144)]
+	[SettingEnum("food_only", "Food Only", 144)]
 	public bool property_58
 	{
 		[CompilerGenerated]
@@ -24,7 +24,7 @@ internal sealed class Class258 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

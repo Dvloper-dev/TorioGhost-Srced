@@ -17,34 +17,34 @@ namespace ns3;
 
 internal static class Class774
 {
-	private struct Struct341
+	internal struct Struct341
 	{
 		public (Point Start, Point End)[] array;
 
 		public Vector2[][] array_0;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
 	[CompilerGenerated]
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
 	[CompilerGenerated]
-	private static double @double = 0.25;
+	internal static double @double = 0.25;
 
 	[CompilerGenerated]
-	private static bool bool_1 = false;
+	internal static bool bool_1 = false;
 
 	[CompilerGenerated]
-	private static double double_0 = 1.8;
+	internal static double double_0 = 1.8;
 
-	private static readonly (double X, double Y, double Z)[] array = new(double, double, double)[8];
+	internal static readonly (double X, double Y, double Z)[] array = new(double, double, double)[8];
 
-	private static readonly (double Vx, double Vy, double Vz)[] array_0 = new(double, double, double)[8];
+	internal static readonly (double Vx, double Vy, double Vz)[] array_0 = new(double, double, double)[8];
 
-	private static readonly List<(Point Start, Point End)> list_1 = new List<(Point, Point)>(12);
+	internal static readonly List<(Point Start, Point End)> list_1 = new List<(Point, Point)>(12);
 
-	private static readonly (int A, int B)[] array_1 = new(int, int)[12]
+	internal static readonly (int A, int B)[] array_1 = new(int, int)[12]
 	{
 		(0, 1),
 		(1, 2),
@@ -60,7 +60,7 @@ internal static class Class774
 		(3, 7)
 	};
 
-	private static readonly int[][] array_2 = new int[6][]
+	internal static readonly int[][] array_2 = new int[6][]
 	{
 		new int[4] { 0, 1, 2, 3 },
 		new int[4] { 4, 5, 6, 7 },
@@ -70,9 +70,9 @@ internal static class Class774
 		new int[4] { 3, 0, 4, 7 }
 	};
 
-	private static Struct341? nullable_1 = null;
+	internal static Struct341? nullable_1 = null;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
 	[SpecialName]
 	public static bool smethod_3665()
@@ -166,7 +166,7 @@ internal static class Class774
 		if (@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1305(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1305(), true);
 		}
 	}
 
@@ -177,7 +177,7 @@ internal static class Class774
 		{
 			nullable_1 = null;
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_1305(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1305(), false);
 	}
 
 	public static void smethod_3678()
@@ -186,7 +186,7 @@ internal static class Class774
 		{
 			return;
 		}
-		if (!Class900.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || Class896.sproperty_11.method_2210())
+		if (!WindowManager.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown || ThreadWorker.sproperty_11.method_2210())
 		{
 			lock (@object)
 			{
@@ -194,7 +194,7 @@ internal static class Class774
 				return;
 			}
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			lock (@object)
@@ -203,7 +203,7 @@ internal static class Class774
 				return;
 			}
 		}
-		if (!Class103.smethod_690().HasValue)
+		if (!ClientCore.smethod_690().HasValue)
 		{
 			lock (@object)
 			{
@@ -211,7 +211,7 @@ internal static class Class774
 				return;
 			}
 		}
-		Struct75? @struct = Class103.smethod_589();
+		Struct75? @struct = ClientCore.smethod_589();
 		if (!@struct.HasValue || !@struct.Value.method_792())
 		{
 			lock (@object)
@@ -305,7 +305,7 @@ internal static class Class774
 
 	public static void smethod_3679(DirectRenderContext P_0)
 	{
-		if (!@bool || Class896.sproperty_11.method_2210())
+		if (!@bool || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
@@ -361,6 +361,6 @@ internal static class Class774
 	internal static void smethod_3680()
 	{
 		Class775 @class = Class775.smethod_3681();
-		smethod_3674(Class975.smethod_4609(StringDecryptor.Decode_1926()), @class.property_365, @class.property_366, @class.property_367, @class.property_369);
+		smethod_3674(NotificationState.smethod_4609(StringDecryptor.Decode_1926()), @class.property_365, @class.property_366, @class.property_367, @class.property_369);
 	}
 }

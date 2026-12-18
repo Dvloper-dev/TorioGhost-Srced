@@ -14,7 +14,7 @@ internal static class Class985
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class986
+	internal sealed class Class986
 	{
 		public static readonly Class986 class986 = new Class986();
 
@@ -22,12 +22,12 @@ internal static class Class985
 
 		internal void method_2454()
 		{
-			Class103.smethod_283();
+			ClientCore.smethod_283();
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class987
+	internal sealed class Class987
 	{
 		public Type type;
 
@@ -37,7 +37,7 @@ internal static class Class985
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
 	public static void smethod_4624()
 	{
@@ -46,19 +46,19 @@ internal static class Class985
 			return;
 		}
 		@bool = true;
-		Class988 @class = Class988.smethod_4625();
-		Type[] types = typeof(Class959).Assembly.GetTypes();
+		ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
+		Type[] types = typeof(BaseModule).Assembly.GetTypes();
 		foreach (Type type in types)
 		{
-			if (!type.IsAbstract && typeof(Class959).IsAssignableFrom(type) && type.GetProperties(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic).FirstOrDefault((PropertyInfo P_0) => P_0.PropertyType == type)?.GetValue(null) is Interface16 @interface)
+			if (!type.IsAbstract && typeof(BaseModule).IsAssignableFrom(type) && type.GetProperties(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic).FirstOrDefault((PropertyInfo P_0) => P_0.PropertyType == type)?.GetValue(null) is Interface16 @interface)
 			{
 				@class.method_2464(@interface);
 			}
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_3261(), true);
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_3262(), StringDecryptor.Decode_2858(), delegate
+		HashHelper.smethod_2389(StringDecryptor.Decode_3261(), true);
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_3262(), StringDecryptor.Decode_2858(), delegate
 		{
-			Class103.smethod_283();
+			ClientCore.smethod_283();
 		}));
 	}
 }

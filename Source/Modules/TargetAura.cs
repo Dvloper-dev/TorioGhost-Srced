@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class TargetAura : Class959
+internal sealed class TargetAura : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly TargetAura class816 = new TargetAura();
+	internal static readonly TargetAura class816 = new TargetAura();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -8,11 +8,11 @@ namespace TorioClient.GUI.Overlay;
 
 public static class OverlayZOrder
 {
-	private const uint GW_HWNDFIRST = 0u;
+	internal const uint GW_HWNDFIRST = 0u;
 
-	private const uint GW_HWNDNEXT = 2u;
+	internal const uint GW_HWNDNEXT = 2u;
 
-	private static readonly ConcurrentDictionary<nint, byte> _hudWindows = new ConcurrentDictionary<nint, byte>();
+	internal static readonly ConcurrentDictionary<nint, byte> _hudWindows = new ConcurrentDictionary<nint, byte>();
 
 	public static void Register(Window window)
 	{
@@ -32,7 +32,7 @@ public static class OverlayZOrder
 		int num = 0;
 		foreach (nint key in _hudWindows.Keys)
 		{
-			if (key != exclude && Class937.smethod_4304(key))
+			if (key != exclude && ProcessManager.smethod_4304(key))
 			{
 				num++;
 			}
@@ -42,16 +42,16 @@ public static class OverlayZOrder
 			return IntPtr.Zero;
 		}
 		nint result = IntPtr.Zero;
-		nint num2 = Class937.smethod_4294(exclude, 0u);
+		nint num2 = ProcessManager.smethod_4294(exclude, 0u);
 		int num3 = 0;
 		while (num2 != IntPtr.Zero && num > 0 && num3 < 4096)
 		{
-			if (num2 != exclude && _hudWindows.ContainsKey(num2) && Class937.smethod_4304(num2))
+			if (num2 != exclude && _hudWindows.ContainsKey(num2) && ProcessManager.smethod_4304(num2))
 			{
 				result = num2;
 				num--;
 			}
-			num2 = Class937.smethod_4294(num2, 2u);
+			num2 = ProcessManager.smethod_4294(num2, 2u);
 			num3++;
 		}
 		return result;

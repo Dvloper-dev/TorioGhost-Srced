@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class ItemPhysics : Class959
+internal sealed class ItemPhysics : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ItemPhysics class752 = new ItemPhysics();
+	internal static readonly ItemPhysics class752 = new ItemPhysics();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -6,19 +6,18 @@ using ns4;
 namespace ns18;
 
 [AttributeUsage(AttributeTargets.Property)]
-internal sealed class Class1048 : Class1037
+internal sealed class SettingFilter : SettingAttributeBase
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly ItemFilterPreset itemFilterPreset;
+	internal ItemFilterPreset itemFilterPreset;
 
-	public Class1048(string P_0, string P_1, string P_2, ItemFilterPreset P_3, [CallerLineNumber] int line = 0)
+	public SettingFilter(string P_0, string P_1, string P_2, ItemFilterPreset P_3, [CallerLineNumber] int line = 0)
 	{
 		@string = P_1;
 		itemFilterPreset = P_3;
-		base._002Ector(P_0, P_2, line);
 	}
 
 	[SpecialName]

@@ -9,71 +9,60 @@ namespace TorioClient.GUI;
 
 internal sealed record ModuleInfo(string Id, string Name)
 {
-	public string StateKey { get; init; }
+	public string StateKey { get; set; }
 
-	public string[] Aliases { get; init; }
+	public string[] Aliases { get; set; }
 
-	public ModuleCategory Category { get; init; }
+	public ModuleCategory Category { get; set; }
 
-	public string? Header { get; init; }
+	public string? Header { get; set; }
 
-	public string? Description { get; init; }
+	public string? Description { get; set; }
 
-	public Func<MainWindow, ModuleCard?>? Card { get; init; }
+	public Func<MainWindow, ModuleCard?>? Card { get; set; }
 
-	public Func<MainWindow, TextBox?>? KeyBox { get; init; }
+	public Func<MainWindow, TextBox?>? KeyBox { get; set; }
 
-	public ModuleKey Key { get; init; }
+	public ModuleKey Key { get; set; }
 
-	public string KeyName { get; init; }
+	public string KeyName { get; set; }
 
-	public string KeyLabel { get; init; }
+	public string KeyLabel { get; set; }
 
-	public bool Mouse { get; init; }
+	public bool Mouse { get; set; }
 
-	public Func<string>? ShownKey { get; init; }
+	public Func<string>? ShownKey { get; set; }
 
-	public Func<bool>? HoldKey { get; init; }
+	public Func<bool>? HoldKey { get; set; }
 
-	public Action? Press { get; init; }
+	public Action? Press { get; set; }
 
-	public bool KeyNotInMenu { get; init; }
+	public bool KeyNotInMenu { get; set; }
 
-	public ModuleStartup Startup { get; init; }
+	public ModuleStartup Startup { get; set; }
 
-	public bool LoadState { get; init; }
+	public bool LoadState { get; set; }
 
-	public bool SelfToggling { get; init; }
+	public bool SelfToggling { get; set; }
 
-	public bool OwnSound { get; init; }
+	public bool OwnSound { get; set; }
 
-	public Action<MainWindow>? Apply { get; init; }
+	public Action<MainWindow>? Apply { get; set; }
 
-	public bool ApplyInBackground { get; init; }
+	public bool ApplyInBackground { get; set; }
 
-	public bool ApplyFirst { get; init; }
+	public bool ApplyFirst { get; set; }
 
-	public Action<MainWindow>? StartupApply { get; init; }
+	public Action<MainWindow>? StartupApply { get; set; }
 
-	public Func<Class1029>? Settings { get; init; }
+	public Func<SettingBase>? Settings { get; set; }
 
-	public bool InClickGui { get; init; }
+	public bool InClickGui { get; set; }
 
-	public Action<MainWindow, string>? OnSetting { get; init; }
+	public Action<MainWindow, string>? OnSetting { get; set; }
 
-	public Func<MainWindow, Panel?>? SettingsHost { get; init; }
+	public Func<MainWindow, Panel?>? SettingsHost { get; set; }
 
-	public ModuleInfo(string Id, string Name)
-	{
-		StateKey = Id;
-		Aliases = Array.Empty<string>();
-		Key = ModuleKey.Toggle;
-		KeyName = Id;
-		KeyLabel = StringDecryptor.Decode_2139();
-		LoadState = true;
-		InClickGui = true;
-		base._002Ector();
-	}
 
 	[CompilerGenerated]
 	public override string ToString()

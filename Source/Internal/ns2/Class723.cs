@@ -12,35 +12,35 @@ namespace ns2;
 internal static class Class723
 {
 	[CompilerGenerated]
-	private static class Class724
+	internal static class Class724
 	{
 		public static Action<bool> action_1;
 	}
 
-	private static bool @bool = true;
+	internal static bool @bool = true;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static double double_2;
+	internal static double double_2;
 
-	private static double double_3;
+	internal static double double_3;
 
-	private static double double_4;
+	internal static double double_4;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
 	[SpecialName]
 	public static nint smethod_3505()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	[SpecialName]
@@ -78,7 +78,7 @@ internal static class Class723
 				Class89.smethod_107().method_274(smethod_3513);
 				bool_1 = true;
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1301(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1301(), true);
 		}
 	}
 
@@ -91,21 +91,21 @@ internal static class Class723
 			Class89.smethod_107().method_275(smethod_3513);
 			bool_1 = false;
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_1301(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1301(), false);
 	}
 
 	public static void smethod_3512()
 	{
-		Class532.smethod_2391();
+		HashHelper.smethod_2391();
 	}
 
-	private static void smethod_3513(bool P_0)
+	internal static void smethod_3513(bool P_0)
 	{
 		if (!bool_0 || !@bool || !P_0)
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (tuple.HasValue)
 		{
 			double num = 1.62;
@@ -137,7 +137,7 @@ internal static class Class723
 
 	public static void smethod_3515(DirectRenderContext P_0)
 	{
-		if (@bool && bool_0 && bool_2 && Class900.sproperty_12.method_2244() && !GuiOverlayManager.Instance.OverlayShown)
+		if (@bool && bool_0 && bool_2 && WindowManager.sproperty_12.method_2244() && !GuiOverlayManager.Instance.OverlayShown)
 		{
 			Struct214? @struct = Struct214.smethod_2375();
 			if (@struct.HasValue)

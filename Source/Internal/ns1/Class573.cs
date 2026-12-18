@@ -17,7 +17,7 @@ internal static class Class573
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class574
+	internal sealed class Class574
 	{
 		public static readonly Class574 class574 = new Class574();
 
@@ -34,7 +34,7 @@ internal static class Class573
 	}
 
 	[CompilerGenerated]
-	private sealed class Class575
+	internal sealed class Class575
 	{
 		public HashSet<nint> hashSet_1;
 
@@ -46,68 +46,68 @@ internal static class Class573
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct222
+	internal struct Struct222
 	{
 		public Dictionary<string, nint> dictionary_2;
 
-		public Class685.Struct318 struct318;
+		public RenderHelper.Struct318 struct318;
 	}
 
 	[CompilerGenerated]
-	private static bool @bool;
+	internal static bool @bool;
 
 	[CompilerGenerated]
-	private static bool bool_0;
+	internal static bool bool_0;
 
 	[CompilerGenerated]
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static readonly Class668 class668 = new Class668();
+	internal static readonly Class668 class668 = new Class668();
 
-	private static readonly Stopwatch stopwatch = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch = Stopwatch.StartNew();
 
-	private static readonly List<(Vector2 A, Vector2 B)> list_1 = new List<(Vector2, Vector2)>(256);
+	internal static readonly List<(Vector2 A, Vector2 B)> list_1 = new List<(Vector2, Vector2)>(256);
 
-	private static readonly List<Vector2[]> list_1_0 = new List<Vector2[]>(64);
+	internal static readonly List<Vector2[]> list_1_0 = new List<Vector2[]>(64);
 
-	private static readonly List<(int Start, int Count)> list_1_1 = new List<(int, int)>(16);
+	internal static readonly List<(int Start, int Count)> list_1_1 = new List<(int, int)>(16);
 
-	private static readonly List<Vector2> list_1_2 = new List<Vector2>(512);
+	internal static readonly List<Vector2> list_1_2 = new List<Vector2>(512);
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static readonly List<Vector3> list_1_3 = new List<Vector3>(512);
+	internal static readonly List<Vector3> list_1_3 = new List<Vector3>(512);
 
-	private static readonly List<Vector4> list_1_4 = new List<Vector4>(512);
+	internal static readonly List<Vector4> list_1_4 = new List<Vector4>(512);
 
-	private static float @float;
+	internal static float @float;
 
-	private static readonly List<(Vector3 A, Vector3 B)> list_1_5 = new List<(Vector3, Vector3)>(64);
+	internal static readonly List<(Vector3 A, Vector3 B)> list_1_5 = new List<(Vector3, Vector3)>(64);
 
-	private static Vector3 vector3;
+	internal static Vector3 vector3;
 
-	private static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
+	internal static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
 
-	private static readonly List<ID2D1PathGeometry> list_1_6 = new List<ID2D1PathGeometry>(16);
+	internal static readonly List<ID2D1PathGeometry> list_1_6 = new List<ID2D1PathGeometry>(16);
 
-	private static readonly Class668 class668_0 = new Class668();
+	internal static readonly Class668 class668_0 = new Class668();
 
-	private static readonly Dictionary<nint, (Vector3 Feet, float Alpha)> dictionary_2 = new Dictionary<nint, (Vector3, float)>();
+	internal static readonly Dictionary<nint, (Vector3 Feet, float Alpha)> dictionary_2 = new Dictionary<nint, (Vector3, float)>();
 
-	private static readonly Class668 class668_1 = new Class668();
+	internal static readonly Class668 class668_1 = new Class668();
 
 	internal static readonly List<Vector2[]> list_1_7 = new List<Vector2[]>(64);
 
-	private static readonly Dictionary<nint, (int Start, int Count)> dictionary_2_0 = new Dictionary<nint, (int, int)>();
+	internal static readonly Dictionary<nint, (int Start, int Count)> dictionary_2_0 = new Dictionary<nint, (int, int)>();
 
-	private static long @long;
+	internal static long @long;
 
 	[CompilerGenerated]
-	private static bool bool_3 = false;
+	internal static bool bool_3 = false;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static readonly (string Bone, Vector3 Min, Vector3 Max, float Inflate)[] array = new(string, Vector3, Vector3, float)[6]
+	internal static readonly (string Bone, Vector3 Min, Vector3 Max, float Inflate)[] array = new(string, Vector3, Vector3, float)[6]
 	{
 		(StringDecryptor.Decode_1390(), new Vector3(-4f, -8f, -4f), new Vector3(4f, 0f, 4f), 0.5f),
 		(StringDecryptor.Decode_1391(), new Vector3(-4f, 0f, -2f), new Vector3(4f, 12f, 2f), 0.25f),
@@ -117,7 +117,7 @@ internal static class Class573
 		(StringDecryptor.Decode_1404(), new Vector3(-2f, 0f, -2f), new Vector3(2f, 12f, 2f), 0.25f)
 	};
 
-	private static readonly Vector2[] array_0 = new Vector2[8];
+	internal static readonly Vector2[] array_0 = new Vector2[8];
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -206,7 +206,7 @@ internal static class Class573
 		}
 	}
 
-	private static void smethod_2635(DirectRenderContext P_0, Color4 P_1, float P_2, float P_3, bool P_4)
+	internal static void smethod_2635(DirectRenderContext P_0, Color4 P_1, float P_2, float P_3, bool P_4)
 	{
 		list_1_6.Clear();
 		try
@@ -252,9 +252,9 @@ internal static class Class573
 		}
 	}
 
-	private static bool smethod_2636(DirectRenderContext P_0, Color4 P_1, float P_2, float P_3, bool P_4, bool P_5, bool P_6, int P_7)
+	internal static bool smethod_2636(DirectRenderContext P_0, Color4 P_1, float P_2, float P_3, bool P_4, bool P_5, bool P_6, int P_7)
 	{
-		if (!Class685.smethod_3269(out var @struct) || !@struct.@bool)
+		if (!RenderHelper.smethod_3269(out var @struct) || !@struct.@bool)
 		{
 			return false;
 		}
@@ -279,7 +279,7 @@ internal static class Class573
 		double num = @struct.double_7 * 0.5 / Math.Tan((double)@struct.float_6 * (Math.PI / 360.0));
 		OverlayGpu.Batch batch = Class573.batch;
 		batch.Clear();
-		batch.Cam = OverlayGpu.Camera.FromBasis(@struct.vector3, @struct.vector3_0, @struct.vector3_1, (float)(@struct.double_6 * 0.5), (float)(@struct.double_7 * 0.5), (float)(num * Class103.smethod_492()), (float)num);
+		batch.Cam = OverlayGpu.Camera.FromBasis(@struct.vector3, @struct.vector3_0, @struct.vector3_1, (float)(@struct.double_6 * 0.5), (float)(@struct.double_7 * 0.5), (float)(num * ClientCore.smethod_492()), (float)num);
 		Vector4 vector = new Vector4(P_1.R, P_1.G, P_1.B, 1f);
 		float num2 = (P_6 ? Class720.smethod_3480() : 0f);
 		batch.GlowGain = Class720.smethod_3478();
@@ -354,11 +354,11 @@ internal static class Class573
 
 	public static void smethod_2637(DirectRenderContext P_0, IReadOnlyList<(nint Actor, Vector3 Feet, float Alpha)> ghosts)
 	{
-		if (ghosts.Count == 0 || !Class685.smethod_3269(out var f) || !Class103.smethod_371())
+		if (ghosts.Count == 0 || !RenderHelper.smethod_3269(out var f) || !ClientCore.smethod_371())
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
@@ -368,7 +368,7 @@ internal static class Class573
 		{
 			dictionary_2[ghost.Actor] = (ghost.Feet, ghost.Alpha);
 		}
-		List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4).Entities;
 		foreach (var (key, @class) in class668_0.method_1741(item, stopwatch.Elapsed.TotalSeconds))
 		{
 			if (!dictionary_2.TryGetValue(key, out (Vector3, float) value) || @class.dictionary_2 == null)
@@ -377,7 +377,7 @@ internal static class Class573
 			}
 			list_1.Clear();
 			list_1_0.Clear();
-			smethod_2646(@class.dictionary_2, new Class685.Struct318(value.Item1, @class.@float, 1f), in f);
+			smethod_2646(@class.dictionary_2, new RenderHelper.Struct318(value.Item1, @class.@float, 1f), in f);
 			if (list_1_0.Count == 0)
 			{
 				continue;
@@ -414,16 +414,16 @@ internal static class Class573
 		{
 			return dictionary_2_0;
 		}
-		if (!Class685.smethod_3269(out var f) || !Class103.smethod_371())
+		if (!RenderHelper.smethod_3269(out var f) || !ClientCore.smethod_371())
 		{
 			return dictionary_2_0;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return dictionary_2_0;
 		}
-		List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4).Entities;
 		item.RemoveAll(((float X, float Y, float Z, nint Ptr, string Name) e) => !P_0.Contains(e.Ptr));
 		foreach (var (key, @class) in class668_1.method_1741(item, stopwatch.Elapsed.TotalSeconds))
 		{
@@ -431,7 +431,7 @@ internal static class Class573
 			{
 				list_1.Clear();
 				list_1_0.Clear();
-				smethod_2646(@class.dictionary_2, new Class685.Struct318(@class.vector3_0, @class.@float, 1f), in f);
+				smethod_2646(@class.dictionary_2, new RenderHelper.Struct318(@class.vector3_0, @class.@float, 1f), in f);
 				if (list_1_0.Count != 0)
 				{
 					dictionary_2_0[key] = (list_1_7.Count, list_1_0.Count);
@@ -444,7 +444,7 @@ internal static class Class573
 		return dictionary_2_0;
 	}
 
-	private static bool smethod_2639()
+	internal static bool smethod_2639()
 	{
 		list_1.Clear();
 		list_1_0.Clear();
@@ -453,38 +453,38 @@ internal static class Class573
 		{
 			return false;
 		}
-		if (!Class685.smethod_3269(out var f))
+		if (!RenderHelper.smethod_3269(out var f))
 		{
 			return false;
 		}
-		if (!Class103.smethod_371())
+		if (!ClientCore.smethod_371())
 		{
 			return false;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return false;
 		}
 		double totalSeconds = stopwatch.Elapsed.TotalSeconds;
 		long tickCount = Environment.TickCount64;
-		if (smethod_2632() && smethod_2641(in f, out var place) && Class665.smethod_3151() != IntPtr.Zero)
+		if (smethod_2632() && smethod_2641(in f, out var place) && StringHelper.smethod_3151() != IntPtr.Zero)
 		{
-			Dictionary<string, nint> dictionary = class668.method_1742(Class665.smethod_3151(), tickCount);
+			Dictionary<string, nint> dictionary = class668.method_1742(StringHelper.smethod_3151(), tickCount);
 			if (dictionary.Count > 0)
 			{
 				dictionary = new Dictionary<string, nint>(dictionary, StringComparer.OrdinalIgnoreCase);
-				if (Class665.smethod_3146() != IntPtr.Zero)
+				if (StringHelper.smethod_3146() != IntPtr.Zero)
 				{
-					dictionary[StringDecryptor.Decode_1390()] = Class665.smethod_3146();
+					dictionary[StringDecryptor.Decode_1390()] = StringHelper.smethod_3146();
 				}
-				if (Class665.smethod_3147() != IntPtr.Zero)
+				if (StringHelper.smethod_3147() != IntPtr.Zero)
 				{
-					dictionary[StringDecryptor.Decode_1391()] = Class665.smethod_3147();
+					dictionary[StringDecryptor.Decode_1391()] = StringHelper.smethod_3147();
 				}
-				if (Class665.smethod_3148() != IntPtr.Zero)
+				if (StringHelper.smethod_3148() != IntPtr.Zero)
 				{
-					dictionary[StringDecryptor.Decode_1392()] = Class665.smethod_3148();
+					dictionary[StringDecryptor.Decode_1392()] = StringHelper.smethod_3148();
 				}
 				if (smethod_2642())
 				{
@@ -494,13 +494,13 @@ internal static class Class573
 				smethod_2640(dictionary, in place, in f);
 			}
 		}
-		List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4).Entities;
 		foreach (var item4 in class668.method_1741(item, totalSeconds))
 		{
 			nint item2 = item4.Actor;
 			Class668.Class669 item3 = item4.Track;
 			@float = (float)((uint)(item2 * 2654435761u >>> 7) % 61) * 0.131f;
-			smethod_2640(item3.dictionary_2, new Class685.Struct318(item3.vector3_0, item3.@float, 1f), in f);
+			smethod_2640(item3.dictionary_2, new RenderHelper.Struct318(item3.vector3_0, item3.@float, 1f), in f);
 		}
 		if (list_1.Count <= 0 && list_1_0.Count <= 0 && list_1_3.Count <= 0)
 		{
@@ -509,7 +509,7 @@ internal static class Class573
 		return true;
 	}
 
-	private static void smethod_2640(Dictionary<string, nint> P_0, in Class685.Struct318 place, in Struct315 f)
+	internal static void smethod_2640(Dictionary<string, nint> P_0, in RenderHelper.Struct318 place, in Struct315 f)
 	{
 		int count = list_1_0.Count;
 		if (smethod_2630())
@@ -526,18 +526,18 @@ internal static class Class573
 		}
 	}
 
-	internal static bool smethod_2641(in Struct315 f, out Class685.Struct318 P_1)
+	internal static bool smethod_2641(in Struct315 f, out RenderHelper.Struct318 P_1)
 	{
-		P_1 = default(Class685.Struct318);
+		P_1 = default(RenderHelper.Struct318);
 		if (f.@int == 0)
 		{
 			return false;
 		}
-		bool num = Class103.smethod_371();
+		bool num = ClientCore.smethod_371();
 		float num2 = 0f;
 		float num4;
-		bool num3 = num && Class665.smethod_3175(f.float_0, out num4, out num2);
-		if (Class665.smethod_3180() && Environment.TickCount64 - @long > 1000)
+		bool num3 = num && StringHelper.smethod_3175(f.float_0, out num4, out num2);
+		if (StringHelper.smethod_3180() && Environment.TickCount64 - @long > 1000)
 		{
 			@long = Environment.TickCount64;
 		}
@@ -545,7 +545,7 @@ internal static class Class573
 		{
 			return false;
 		}
-		P_1 = new Class685.Struct318(smethod_2645(in f), Class685.smethod_3258(in f, num2), 1f, Vector3.Zero, Class665.smethod_3161());
+		P_1 = new RenderHelper.Struct318(smethod_2645(in f), RenderHelper.smethod_3258(in f, num2), 1f, Vector3.Zero, StringHelper.smethod_3161());
 		return true;
 	}
 
@@ -563,7 +563,7 @@ internal static class Class573
 		bool_3 = P_0;
 	}
 
-	private static void smethod_2644(Dictionary<string, nint> P_0)
+	internal static void smethod_2644(Dictionary<string, nint> P_0)
 	{
 		long tickCount = Environment.TickCount64;
 		if (tickCount - long_0 < 500)
@@ -639,7 +639,7 @@ internal static class Class573
 
 	internal static Vector3 smethod_2645(in Struct315 f)
 	{
-		Vector3 result = new Vector3((float)f.double_3, (float)f.double_4 + Class665.smethod_3157(), (float)f.double_5);
+		Vector3 result = new Vector3((float)f.double_3, (float)f.double_4 + StringHelper.smethod_3157(), (float)f.double_5);
 		if (!double.IsNaN(f.@double))
 		{
 			result.Y = (float)f.@double;
@@ -647,7 +647,7 @@ internal static class Class573
 		return result;
 	}
 
-	private static void smethod_2646(Dictionary<string, nint> P_0, in Class685.Struct318 place, in Struct315 f)
+	internal static void smethod_2646(Dictionary<string, nint> P_0, in RenderHelper.Struct318 place, in Struct315 f)
 	{
 		float? obj;
 		if (!P_0.TryGetValue(StringDecryptor.Decode_1391(), out var value))
@@ -707,7 +707,7 @@ internal static class Class573
 			{
 				Vector3 vector12 = new Vector3(((k & 1) == 0) ? vector7.X : vector8.X, ((k & 2) == 0) ? vector7.Y : vector8.Y, ((k & 4) == 0) ? vector7.Z : vector8.Z);
 				Vector3 vector13 = vector6 + vector3 * vector12.X + vector4 * vector12.Y + vector5 * vector12.Z;
-				(double, double)? tuple2 = Class685.smethod_3276(in f, place.method_1787(Class668.smethod_3193(vector13)));
+				(double, double)? tuple2 = RenderHelper.smethod_3276(in f, place.method_1787(Class668.smethod_3193(vector13)));
 				if (!tuple2.HasValue)
 				{
 					flag = false;
@@ -729,7 +729,7 @@ internal static class Class573
 		}
 	}
 
-	private static Vector2[] smethod_2647(Vector2[] P_0)
+	internal static Vector2[] smethod_2647(Vector2[] P_0)
 	{
 		Vector2[] array = (Vector2[])P_0.Clone();
 		Array.Sort(array, (Vector2 vector, Vector2 vector2) => (vector.X == vector2.X) ? vector.Y.CompareTo(vector2.Y) : vector.X.CompareTo(vector2.X));
@@ -758,7 +758,7 @@ internal static class Class573
 		return array2;
 	}
 
-	private static void smethod_2648(Dictionary<string, nint> P_0, Class685.Struct318 P_1, in Struct315 f)
+	internal static void smethod_2648(Dictionary<string, nint> P_0, RenderHelper.Struct318 P_1, in Struct315 f)
 	{
 		Struct222 @struct = default(Struct222);
 		@struct.dictionary_2 = P_0;
@@ -786,7 +786,7 @@ internal static class Class573
 		smethod_2649(in f, vector10, vector11);
 	}
 
-	private static void smethod_2649(in Struct315 f, Vector3? P_1, Vector3? P_2)
+	internal static void smethod_2649(in Struct315 f, Vector3? P_1, Vector3? P_2)
 	{
 		if (!P_1.HasValue || !P_2.HasValue)
 		{
@@ -797,8 +797,8 @@ internal static class Class573
 			list_1_5.Add((P_1.Value - vector3, P_2.Value - vector3));
 			return;
 		}
-		(double, double)? tuple = Class685.smethod_3276(in f, P_1.Value);
-		(double, double)? tuple2 = Class685.smethod_3276(in f, P_2.Value);
+		(double, double)? tuple = RenderHelper.smethod_3276(in f, P_1.Value);
+		(double, double)? tuple2 = RenderHelper.smethod_3276(in f, P_2.Value);
 		if (tuple.HasValue && tuple2.HasValue)
 		{
 			list_1.Add((new Vector2((float)tuple.Value.Item1, (float)tuple.Value.Item2), new Vector2((float)tuple2.Value.Item1, (float)tuple2.Value.Item2)));

@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("hitbox")]
-internal sealed class Class476 : Class1029
+[SettingCategoryAttribute("hitbox")]
+internal sealed class Class476 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class476 class476 = new Class476();
+	internal static readonly Class476 class476 = new Class476();
 
 	[CompilerGenerated]
-	private double @double = 1.08;
+	internal double @double = 1.08;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
-	[Class1039("hitbox", "Expand", 1.0, 3.0, 64, Step = 0.01, Format = "F2", Unit = "x")]
+	[SettingRange("hitbox", "Expand", 1.0, 3.0, 64, Step = 0.01, Format = "F2", Unit = "x")]
 	public double property_226
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class476 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("stealth_mode", "Shadow Spoof", 67)]
+	[SettingEnum("stealth_mode", "Shadow Spoof", 67)]
 	public bool property_227
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class476 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

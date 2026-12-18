@@ -9,7 +9,7 @@ namespace ns4;
 internal static class Class1034
 {
 	[CompilerGenerated]
-	private sealed class Class1035
+	internal sealed class Class1035
 	{
 		public Class7 class7;
 
@@ -20,8 +20,8 @@ internal static class Class1034
 
 		internal void method_2583(string P_0, string P_1, object P_2)
 		{
-			Class1029[] array = smethod_4773();
-			foreach (Class1029 @class in array)
+			SettingBase[] array = smethod_4773();
+			foreach (SettingBase @class in array)
 			{
 				if (string.Equals(@class.method_2561(), P_0, StringComparison.OrdinalIgnoreCase))
 				{
@@ -31,17 +31,17 @@ internal static class Class1034
 		}
 	}
 
-	private static readonly List<Class1029> list_1 = new List<Class1029>();
+	internal static readonly List<SettingBase> list_1 = new List<SettingBase>();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	public static void smethod_4767(Class1029 P_0)
+	public static void smethod_4767(SettingBase P_0)
 	{
 		lock (list_1)
 		{
@@ -64,10 +64,10 @@ internal static class Class1034
 			bool_0 = true;
 			try
 			{
-				Type[] types = typeof(Class1029).Assembly.GetTypes();
+				Type[] types = typeof(SettingBase).Assembly.GetTypes();
 				foreach (Type type in types)
 				{
-					if (!type.IsAbstract && typeof(Class1029).IsAssignableFrom(type))
+					if (!type.IsAbstract && typeof(SettingBase).IsAssignableFrom(type))
 					{
 						try
 						{
@@ -99,8 +99,8 @@ internal static class Class1034
 			});
 			P_0.method_38(delegate(string b, string text, object obj)
 			{
-				Class1029[] array2 = smethod_4773();
-				foreach (Class1029 @class in array2)
+				SettingBase[] array2 = smethod_4773();
+				foreach (SettingBase @class in array2)
 				{
 					if (string.Equals(@class.method_2561(), b, StringComparison.OrdinalIgnoreCase))
 					{
@@ -109,7 +109,7 @@ internal static class Class1034
 				}
 			});
 		}
-		Class1029[] array = smethod_4773();
+		SettingBase[] array = smethod_4773();
 		for (int num = 0; num < array.Length; num++)
 		{
 			smethod_4772(array[num], P_0);
@@ -118,17 +118,17 @@ internal static class Class1034
 
 	public static void smethod_4770(Class7 P_0)
 	{
-		Class1029[] array = smethod_4773();
+		SettingBase[] array = smethod_4773();
 		for (int i = 0; i < array.Length; i++)
 		{
 			smethod_4772(array[i], P_0);
 		}
 	}
 
-	private static void smethod_4771(Class7 P_0, string P_1)
+	internal static void smethod_4771(Class7 P_0, string P_1)
 	{
-		Class1029[] array = smethod_4773();
-		foreach (Class1029 @class in array)
+		SettingBase[] array = smethod_4773();
+		foreach (SettingBase @class in array)
 		{
 			if (smethod_4774(@class.method_2561()) == smethod_4774(P_1))
 			{
@@ -137,7 +137,7 @@ internal static class Class1034
 		}
 	}
 
-	private static void smethod_4772(Class1029 P_0, Class7 P_1)
+	internal static void smethod_4772(SettingBase P_0, Class7 P_1)
 	{
 		try
 		{
@@ -148,7 +148,7 @@ internal static class Class1034
 		}
 	}
 
-	private static Class1029[] smethod_4773()
+	internal static SettingBase[] smethod_4773()
 	{
 		lock (list_1)
 		{

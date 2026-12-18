@@ -10,13 +10,13 @@ namespace ns0;
 
 internal static class Class99
 {
-	private sealed class Class100
+	internal sealed class Class100
 	{
 		public nint nint;
 
 		public long @long;
 
-		public readonly Dictionary<string, nint> dictionary_2;
+		public Dictionary<string, nint> dictionary_2;
 
 		public List<(string Name, nint Pool)>? list_1;
 
@@ -33,12 +33,11 @@ internal static class Class99
 			Class1070.smethod_4814(1186288609L);
 			dictionary_2 = new Dictionary<string, nint>();
 			long_0 = -4611686018427387904L;
-			base._002Ector();
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class101
+	internal sealed class Class101
 	{
 		public nint nint;
 
@@ -48,43 +47,43 @@ internal static class Class99
 		}
 	}
 
-	private const int @int = 16;
+	internal const int @int = 16;
 
-	private const int int_0 = 24;
+	internal const int int_0 = 24;
 
-	private const int int_1 = 4096;
+	internal const int int_1 = 4096;
 
-	private const int int_2 = 128;
+	internal const int int_2 = 128;
 
-	private const uint @uint = uint.MaxValue;
+	internal const uint @uint = uint.MaxValue;
 
-	private static readonly int[] array;
+	internal static readonly int[] array;
 
-	private static readonly int[] array_0;
+	internal static readonly int[] array_0;
 
-	private static readonly uint[] array_1;
+	internal static readonly uint[] array_1;
 
-	private const int int_3 = 4;
+	internal const int int_3 = 4;
 
-	private static readonly List<Class100> list_1;
+	internal static readonly List<Class100> list_1;
 
-	private static Class100? class100;
+	internal static Class100? class100;
 
-	private static readonly object @object;
+	internal static readonly object @object;
 
-	private static int int_4;
+	internal static int int_4;
 
-	private static readonly int[] array_2;
+	internal static readonly int[] array_2;
 
-	private const int int_5 = 512;
+	internal const int int_5 = 512;
 
-	private static readonly Dictionary<nint, int> dictionary_2;
+	internal static readonly Dictionary<nint, int> dictionary_2;
 
-	private static void smethod_130(string P_0)
+	internal static void smethod_130(string P_0)
 	{
 	}
 
-	private static bool smethod_131(nint P_0)
+	internal static bool smethod_131(nint P_0)
 	{
 		if (((IntPtr)P_0).ToInt64() > 65536)
 		{
@@ -107,7 +106,7 @@ internal static class Class99
 		}
 	}
 
-	private static nint smethod_134(nint P_0, string P_1, int P_2, bool P_3)
+	internal static nint smethod_134(nint P_0, string P_1, int P_2, bool P_3)
 	{
 		if (false)
 		{
@@ -118,8 +117,8 @@ internal static class Class99
 		{
 			return IntPtr.Zero;
 		}
-		nint num = Class103.smethod_163(P_0 + 16);
-		uint? num2 = Class103.smethod_162(P_0 + 24);
+		nint num = ClientCore.smethod_163(P_0 + 16);
+		uint? num2 = ClientCore.smethod_162(P_0 + 24);
 		if (!smethod_131(num) || !num2.HasValue)
 		{
 			if (P_3)
@@ -180,7 +179,7 @@ internal static class Class99
 			{
 				return list;
 			}
-			nint num = Class103.smethod_163(P_0 + 16);
+			nint num = ClientCore.smethod_163(P_0 + 16);
 			if (!smethod_131(num))
 			{
 				return list;
@@ -195,8 +194,8 @@ internal static class Class99
 				}
 				@class.dictionary_2[P_1] = value;
 			}
-			nint num2 = Class103.smethod_163(value + 32);
-			nint num3 = Class103.smethod_163(value + 40);
+			nint num2 = ClientCore.smethod_163(value + 32);
+			nint num3 = ClientCore.smethod_163(value + 40);
 			if (!smethod_131(num2) || ((IntPtr)num3).ToInt64() < ((IntPtr)num2).ToInt64())
 			{
 				return list;
@@ -206,7 +205,7 @@ internal static class Class99
 			{
 				return list;
 			}
-			byte[] array = Class103.smethod_160(num2, num4 * 4);
+			byte[] array = ClientCore.smethod_160(num2, num4 * 4);
 			if (array == null)
 			{
 				return list;
@@ -216,9 +215,9 @@ internal static class Class99
 			{
 				return list;
 			}
-			nint num6 = Class103.smethod_163(value + num5);
+			nint num6 = ClientCore.smethod_163(value + num5);
 			int num7 = (num4 + 128 - 1) / 128;
-			byte[] array2 = Class103.smethod_160(num6, num7 * 8);
+			byte[] array2 = ClientCore.smethod_160(num6, num7 * 8);
 			if (array2 == null)
 			{
 				return list;
@@ -252,12 +251,12 @@ internal static class Class99
 		{
 			return false;
 		}
-		nint num = Class103.smethod_163(P_0 + 16);
-		if (!smethod_131(num) || num != Class103.smethod_163(P_1 + 16))
+		nint num = ClientCore.smethod_163(P_0 + 16);
+		if (!smethod_131(num) || num != ClientCore.smethod_163(P_1 + 16))
 		{
 			return false;
 		}
-		uint? num2 = Class103.smethod_162(P_0 + 24);
+		uint? num2 = ClientCore.smethod_162(P_0 + 24);
 		if (!num2.HasValue || num2.Value == uint.MaxValue)
 		{
 			return false;
@@ -266,15 +265,15 @@ internal static class Class99
 		return true;
 	}
 
-	private static string? smethod_137(nint P_0, int P_1)
+	internal static string? smethod_137(nint P_0, int P_1)
 	{
-		nint num = Class103.smethod_163(P_0 + P_1);
+		nint num = ClientCore.smethod_163(P_0 + P_1);
 		if (!smethod_131(num))
 		{
 			return null;
 		}
-		nint num2 = Class103.smethod_163(num + 8);
-		byte[] array = Class103.smethod_160(num + 16, 8);
+		nint num2 = ClientCore.smethod_163(num + 8);
+		byte[] array = ClientCore.smethod_160(num + 16, 8);
 		if (!smethod_131(num2) || array == null)
 		{
 			return null;
@@ -284,7 +283,7 @@ internal static class Class99
 		{
 			return null;
 		}
-		byte[] array2 = Class103.smethod_160(num2, (int)num3);
+		byte[] array2 = ClientCore.smethod_160(num2, (int)num3);
 		if (array2 == null)
 		{
 			return null;
@@ -300,7 +299,7 @@ internal static class Class99
 		return Encoding.ASCII.GetString(array2);
 	}
 
-	private static Class100 smethod_138(nint P_0)
+	internal static Class100 smethod_138(nint P_0)
 	{
 		if (false)
 		{
@@ -343,7 +342,7 @@ internal static class Class99
 		return class100 = class2;
 	}
 
-	private static bool smethod_139(Class100 P_0)
+	internal static bool smethod_139(Class100 P_0)
 	{
 		Class1066.smethod_4804(223685656L);
 		List<(string, nint)> list = P_0.list_1;
@@ -351,14 +350,14 @@ internal static class Class99
 		{
 			return true;
 		}
-		if (Class103.smethod_163(P_0.nint + P_0.@int) == P_0.nint_0)
+		if (ClientCore.smethod_163(P_0.nint + P_0.@int) == P_0.nint_0)
 		{
 			return smethod_137(list[0].Item2, int_4) == list[0].Item1;
 		}
 		return false;
 	}
 
-	private static nint smethod_140(Class100 P_0, string P_1, bool P_2)
+	internal static nint smethod_140(Class100 P_0, string P_1, bool P_2)
 	{
 		Class1061.smethod_4794(740716312L);
 		nint num = smethod_141(P_0, P_1);
@@ -391,7 +390,7 @@ internal static class Class99
 		return num;
 	}
 
-	private static nint smethod_141(Class100 P_0, string P_1)
+	internal static nint smethod_141(Class100 P_0, string P_1)
 	{
 		if (P_0.list_1 == null)
 		{
@@ -414,7 +413,7 @@ internal static class Class99
 		return IntPtr.Zero;
 	}
 
-	private static void smethod_142(Class100 P_0, bool P_1)
+	internal static void smethod_142(Class100 P_0, bool P_1)
 	{
 		Class1079.smethod_4837(978015310L);
 		P_0.long_0 = Environment.TickCount64;
@@ -425,20 +424,20 @@ internal static class Class99
 		}
 	}
 
-	private static List<(string, nint)>? smethod_143(Class100 P_0, bool P_1)
+	internal static List<(string, nint)>? smethod_143(Class100 P_0, bool P_1)
 	{
 		nint nint = P_0.nint;
-		Class171 @class = Class103.sproperty_5?.method_837();
+		Class171 @class = ClientCore.sproperty_5?.method_837();
 		int num = @class?.method_822() ?? 0;
 		int num2 = ((@class != null) ? (@class.method_822() + 8) : 512);
 		int[] array = ((!(@class != null)) ? Class99.array : new int[1] { @class.method_824() });
 		int[] array2 = ((!(@class != null)) ? array_2 : new int[1] { @class.method_826() });
 		int[] array3 = ((!(@class != null)) ? array_0 : new int[1] { @class.method_828() });
-		for (int i = num; i < num2; i += 8)
+		for (int i = default!; i < num2; i += 8)
 		{
-			nint num3 = Class103.smethod_163(nint + i);
-			nint num4 = Class103.smethod_163(nint + i + 8);
-			nint num5 = Class103.smethod_163(nint + i + 16);
+			nint num3 = ClientCore.smethod_163(nint + i);
+			nint num4 = ClientCore.smethod_163(nint + i + 8);
+			nint num5 = ClientCore.smethod_163(nint + i + 16);
 			if (!smethod_131(num3) || ((IntPtr)num4).ToInt64() <= ((IntPtr)num3).ToInt64() || ((IntPtr)num5).ToInt64() < ((IntPtr)num4).ToInt64())
 			{
 				continue;
@@ -465,7 +464,7 @@ internal static class Class99
 						List<(string, nint)> list = new List<(string, nint)>();
 						for (long num11 = 0L; num11 < num8; num11++)
 						{
-							nint num12 = Class103.smethod_163(num3 + (nint)(num11 * num7) + num9);
+							nint num12 = ClientCore.smethod_163(num3 + (nint)(num11 * num7) + num9);
 							if (smethod_131(num12))
 							{
 								string text = smethod_137(num12, num10);
@@ -498,22 +497,22 @@ internal static class Class99
 								defaultInterpolatedStringHandler.AppendFormatted(list.Count);
 								smethod_130(defaultInterpolatedStringHandler.ToStringAndClear());
 							}
-							Class103.smethod_1085(smethod_149(new byte[15]
+							ClientCore.smethod_1085(smethod_149(new byte[15]
 							{
 								235, 225, 228, 229, 188, 227, 251, 250, 250, 193,
 								253, 250, 238, 244, 238
 							}, 142), i);
-							Class103.smethod_1085(smethod_149(new byte[15]
+							ClientCore.smethod_1085(smethod_149(new byte[15]
 							{
 								180, 188, 167, 160, 251, 184, 184, 188, 188, 137,
 								175, 174, 180, 186, 186
 							}, 209), num7);
-							Class103.smethod_1085(smethod_149(new byte[15]
+							ClientCore.smethod_1085(smethod_149(new byte[15]
 							{
 								185, 179, 170, 171, 206, 145, 141, 140, 136, 172,
 								136, 169, 135, 141, 143
 							}, 220), num9);
-							Class103.smethod_1085(smethod_149(new byte[13]
+							ClientCore.smethod_1085(smethod_149(new byte[13]
 							{
 								145, 155, 130, 131, 214, 141, 131, 139, 153, 180,
 								144, 153, 111
@@ -581,11 +580,11 @@ internal static class Class99
 		return null;
 	}
 
-	private static nint smethod_144(nint P_0, uint P_1, int P_2, bool P_3)
+	internal static nint smethod_144(nint P_0, uint P_1, int P_2, bool P_3)
 	{
-		nint num = Class103.smethod_163(P_0 + 8);
-		nint num2 = Class103.smethod_163(P_0 + 32);
-		nint num3 = Class103.smethod_163(P_0 + 40);
+		nint num = ClientCore.smethod_163(P_0 + 8);
+		nint num2 = ClientCore.smethod_163(P_0 + 32);
+		nint num3 = ClientCore.smethod_163(P_0 + 40);
 		if (!smethod_131(num) || !smethod_131(num2))
 		{
 			if (P_3)
@@ -607,17 +606,17 @@ internal static class Class99
 			return IntPtr.Zero;
 		}
 		long num4 = (((IntPtr)num3).ToInt64() - ((IntPtr)num2).ToInt64()) / 4;
-		Class171 @class = Class103.sproperty_5?.method_837();
+		Class171 @class = ClientCore.sproperty_5?.method_837();
 		uint[] array = ((!(@class != null)) ? array_1 : new uint[1] { @class.method_832() });
 		foreach (uint num5 in array)
 		{
 			uint num6 = P_1 & num5;
-			nint num7 = Class103.smethod_163(num + (nint)(num6 / 4096 * 8));
+			nint num7 = ClientCore.smethod_163(num + (nint)(num6 / 4096 * 8));
 			if (!smethod_131(num7))
 			{
 				continue;
 			}
-			uint? num8 = Class103.smethod_162(num7 + (nint)(num6 % 4096 * 4));
+			uint? num8 = ClientCore.smethod_162(num7 + (nint)(num6 % 4096 * 4));
 			if (!num8.HasValue || num8.Value == uint.MaxValue)
 			{
 				continue;
@@ -627,7 +626,7 @@ internal static class Class99
 			{
 				continue;
 			}
-			uint? num10 = Class103.smethod_162(num2 + (nint)(num9 * 4));
+			uint? num10 = ClientCore.smethod_162(num2 + (nint)(num9 * 4));
 			if (num10.HasValue && num10.Value == P_1)
 			{
 				nint result = smethod_148(P_0, num9, P_2, P_3);
@@ -659,7 +658,7 @@ internal static class Class99
 				defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(2, 1);
 				defaultInterpolatedStringHandler.AppendLiteral(smethod_149(new byte[2] { 176, 249 }, 128));
 				defaultInterpolatedStringHandler.AppendFormatted(num5, StringDecryptor.Decode_447());
-				Class103.smethod_1084(text, defaultInterpolatedStringHandler.ToStringAndClear());
+				ClientCore.smethod_1084(text, defaultInterpolatedStringHandler.ToStringAndClear());
 				return result;
 			}
 		}
@@ -698,7 +697,7 @@ internal static class Class99
 			for (j = 1; i + j < list2.Count && list2[i + j].Item2 == item + j * 8 && j < 128; j++)
 			{
 			}
-			byte[] array = Class103.smethod_160(item, j * 8);
+			byte[] array = ClientCore.smethod_160(item, j * 8);
 			if (array != null)
 			{
 				for (int k = 0; k < j; k++)
@@ -710,7 +709,7 @@ internal static class Class99
 		return list;
 	}
 
-	private static int smethod_146(nint P_0)
+	internal static int smethod_146(nint P_0)
 	{
 		Class1057.smethod_4784(1227903259L);
 		if (dictionary_2.TryGetValue(P_0, out var value))
@@ -722,16 +721,16 @@ internal static class Class99
 		int item2 = tuple.To;
 		for (int i = item; i <= item2; i += 8)
 		{
-			nint num = Class103.smethod_163(P_0 + i);
-			nint num2 = Class103.smethod_163(P_0 + i + 8);
-			nint num3 = Class103.smethod_163(P_0 + i + 16);
-			if (smethod_131(num) && ((IntPtr)num2).ToInt64() > ((IntPtr)num).ToInt64() && ((IntPtr)num3).ToInt64() >= ((IntPtr)num2).ToInt64() && (((IntPtr)num2).ToInt64() - ((IntPtr)num).ToInt64()) / 8 <= 4096 && smethod_131(Class103.smethod_163(num)))
+			nint num = ClientCore.smethod_163(P_0 + i);
+			nint num2 = ClientCore.smethod_163(P_0 + i + 8);
+			nint num3 = ClientCore.smethod_163(P_0 + i + 16);
+			if (smethod_131(num) && ((IntPtr)num2).ToInt64() > ((IntPtr)num).ToInt64() && ((IntPtr)num3).ToInt64() >= ((IntPtr)num2).ToInt64() && (((IntPtr)num2).ToInt64() - ((IntPtr)num).ToInt64()) / 8 <= 4096 && smethod_131(ClientCore.smethod_163(num)))
 			{
 				if (dictionary_2.Count > 64)
 				{
 					dictionary_2.Clear();
 				}
-				Class103.smethod_1085(smethod_149(new byte[12]
+				ClientCore.smethod_1085(smethod_149(new byte[12]
 				{
 					255, 245, 232, 233, 176, 239, 193, 216, 206, 204,
 					197, 193
@@ -742,10 +741,10 @@ internal static class Class99
 		return -1;
 	}
 
-	private static (int From, int To) smethod_147()
+	internal static (int From, int To) smethod_147()
 	{
 		Class1081.smethod_4841(894730292L);
-		Class171 @class = Class103.sproperty_5?.method_837();
+		Class171 @class = ClientCore.sproperty_5?.method_837();
 		if ((object)@class != null)
 		{
 			return (From: @class.method_830(), To: @class.method_830());
@@ -754,7 +753,7 @@ internal static class Class99
 		return (From: num, To: num + 48);
 	}
 
-	private static nint smethod_148(nint P_0, uint P_1, int P_2, bool P_3)
+	internal static nint smethod_148(nint P_0, uint P_1, int P_2, bool P_3)
 	{
 		Class1067.smethod_4808(107668877L);
 		(int From, int To) tuple = smethod_147();
@@ -762,9 +761,9 @@ internal static class Class99
 		int item2 = tuple.To;
 		for (int i = item; i <= item2; i += 8)
 		{
-			nint num = Class103.smethod_163(P_0 + i);
-			nint num2 = Class103.smethod_163(P_0 + i + 8);
-			nint num3 = Class103.smethod_163(P_0 + i + 16);
+			nint num = ClientCore.smethod_163(P_0 + i);
+			nint num2 = ClientCore.smethod_163(P_0 + i + 8);
+			nint num3 = ClientCore.smethod_163(P_0 + i + 16);
 			if (!smethod_131(num) || ((IntPtr)num2).ToInt64() < ((IntPtr)num).ToInt64() || ((IntPtr)num3).ToInt64() < ((IntPtr)num2).ToInt64())
 			{
 				continue;
@@ -774,7 +773,7 @@ internal static class Class99
 			{
 				continue;
 			}
-			nint num5 = Class103.smethod_163(num + (nint)(P_1 / 128 * 8));
+			nint num5 = ClientCore.smethod_163(num + (nint)(P_1 / 128 * 8));
 			if (smethod_131(num5))
 			{
 				if (P_3)
@@ -791,7 +790,7 @@ internal static class Class99
 					defaultInterpolatedStringHandler.AppendLiteral(smethod_149(new byte[7] { 31, 48, 32, 37, 38, 55, 108 }, 63));
 					smethod_130(defaultInterpolatedStringHandler.ToStringAndClear());
 				}
-				Class103.smethod_1085(smethod_149(new byte[12]
+				ClientCore.smethod_1085(smethod_149(new byte[12]
 				{
 					27, 17, 244, 245, 172, 243, 229, 252, 234, 232,
 					233, 237
@@ -827,7 +826,7 @@ internal static class Class99
 		dictionary_2 = new Dictionary<nint, int>();
 	}
 
-	private static string smethod_149(byte[] P_0, byte P_1)
+	internal static string smethod_149(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

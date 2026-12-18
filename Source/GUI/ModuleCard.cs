@@ -22,29 +22,29 @@ public class ModuleCard : HeaderedContentControl
 
 	public static readonly RoutedEvent ResetClickedEvent;
 
-	private bool _isChanging;
+	internal bool _isChanging;
 
-	private Border? _headerBorder;
+	internal Border? _headerBorder;
 
-	private Border? _bodyWrapper;
+	internal Border? _bodyWrapper;
 
-	private CheckBox? _toggleSwitch;
+	internal CheckBox? _toggleSwitch;
 
-	private TextBlock? _headerText;
+	internal TextBlock? _headerText;
 
-	private TextBlock? _errorText;
+	internal TextBlock? _errorText;
 
-	private Border? _settingsIconContainer;
+	internal Border? _settingsIconContainer;
 
-	private RotateTransform? _settingsIconRotation;
+	internal RotateTransform? _settingsIconRotation;
 
-	private Border? _resetButtonContainer;
+	internal Border? _resetButtonContainer;
 
-	private FrameworkElement? _descriptionContainer;
+	internal FrameworkElement? _descriptionContainer;
 
-	private TextBlock? _descriptionText;
+	internal TextBlock? _descriptionText;
 
-	private static readonly DependencyPropertyDescriptor VisibilityDescriptor;
+	internal static readonly DependencyPropertyDescriptor VisibilityDescriptor;
 
 	public bool? IsChecked
 	{
@@ -94,7 +94,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private bool IsCardExpanded
+	internal bool IsCardExpanded
 	{
 		get
 		{
@@ -153,7 +153,7 @@ public class ModuleCard : HeaderedContentControl
 		_headerText = GetTemplateChild(StringDecryptor.Decode_2132()) as TextBlock;
 		if (_headerText != null)
 		{
-			Class885.smethod_4159(_headerText);
+			VectorHelper.smethod_4159(_headerText);
 		}
 		_errorText = GetTemplateChild(StringDecryptor.Decode_2133()) as TextBlock;
 		_settingsIconContainer = GetTemplateChild(StringDecryptor.Decode_2134()) as Border;
@@ -185,7 +185,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 		if (_descriptionText != null)
 		{
-			Class885.smethod_4162(_descriptionText, Description);
+			VectorHelper.smethod_4162(_descriptionText, Description);
 		}
 		HookContent(base.Content);
 		UpdateCursor();
@@ -195,15 +195,15 @@ public class ModuleCard : HeaderedContentControl
 		UpdateDescriptionVisibility(animate: false);
 	}
 
-	private static void OnDescriptionChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnDescriptionChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (d is ModuleCard { _descriptionText: not null } moduleCard)
 		{
-			Class885.smethod_4162(moduleCard._descriptionText, (e.NewValue as string) ?? string.Empty);
+			VectorHelper.smethod_4162(moduleCard._descriptionText, (e.NewValue as string) ?? string.Empty);
 		}
 	}
 
-	private void ModuleCard_MouseEnter(object sender, MouseEventArgs e)
+	internal void ModuleCard_MouseEnter(object sender, MouseEventArgs e)
 	{
 		if (!IsCardExpanded && !string.IsNullOrWhiteSpace(Description))
 		{
@@ -211,12 +211,12 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void ModuleCard_MouseLeave(object sender, MouseEventArgs e)
+	internal void ModuleCard_MouseLeave(object sender, MouseEventArgs e)
 	{
 		FadeDescription(show: false);
 	}
 
-	private void FadeDescription(bool show)
+	internal void FadeDescription(bool show)
 	{
 		if (_descriptionContainer == null)
 		{
@@ -249,7 +249,7 @@ public class ModuleCard : HeaderedContentControl
 		_descriptionContainer.BeginAnimation(UIElement.OpacityProperty, doubleAnimation);
 	}
 
-	private void UpdateDescriptionVisibility(bool animate)
+	internal void UpdateDescriptionVisibility(bool animate)
 	{
 		if (_descriptionContainer == null)
 		{
@@ -277,7 +277,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void HookContent(object? content)
+	internal void HookContent(object? content)
 	{
 		if (content is UIElement uIElement)
 		{
@@ -288,7 +288,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void UnhookContent(object? content)
+	internal void UnhookContent(object? content)
 	{
 		if (content is UIElement uIElement)
 		{
@@ -297,7 +297,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void OnContentVisibilityPropertyChanged(object? sender, EventArgs e)
+	internal void OnContentVisibilityPropertyChanged(object? sender, EventArgs e)
 	{
 		UpdateCursor();
 		UpdateSettingsIconVisibility();
@@ -307,7 +307,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private bool HasVisibleContent()
+	internal bool HasVisibleContent()
 	{
 		if (base.Content == null)
 		{
@@ -320,7 +320,7 @@ public class ModuleCard : HeaderedContentControl
 		return true;
 	}
 
-	private void Content_IsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
+	internal void Content_IsVisibleChanged(object sender, DependencyPropertyChangedEventArgs e)
 	{
 		UpdateCursor();
 		UpdateSettingsIconVisibility();
@@ -330,7 +330,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void ModuleCard_Loaded(object sender, RoutedEventArgs e)
+	internal void ModuleCard_Loaded(object sender, RoutedEventArgs e)
 	{
 		HookContent(base.Content);
 		UpdateCursor();
@@ -343,7 +343,7 @@ public class ModuleCard : HeaderedContentControl
 		UpdateSettingsIconVisibility();
 	}
 
-	private void UpdateCursor()
+	internal void UpdateCursor()
 	{
 		bool flag = HasVisibleContent();
 		if (_headerBorder != null)
@@ -362,7 +362,7 @@ public class ModuleCard : HeaderedContentControl
 		UpdateSettingsIconVisibility();
 	}
 
-	private void UpdateSettingsIconVisibility()
+	internal void UpdateSettingsIconVisibility()
 	{
 		if (_settingsIconContainer != null)
 		{
@@ -388,7 +388,7 @@ public class ModuleCard : HeaderedContentControl
 		UpdateSettingsIconVisibility();
 	}
 
-	private static void OnIsCheckedChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnIsCheckedChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (!(d is ModuleCard { _isChanging: false } moduleCard))
 		{
@@ -405,7 +405,7 @@ public class ModuleCard : HeaderedContentControl
 		{
 			if (moduleCard._toggleSwitch != null && moduleCard._toggleSwitch.IsChecked != flag)
 			{
-				moduleCard._toggleSwitch.IsChecked = flag;
+				moduleCard._toggleSwitch.IsChecked = default!;
 			}
 			RoutedEventArgs e2 = new RoutedEventArgs();
 			if (flag == true)
@@ -423,7 +423,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private static void OnShowToggleChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnShowToggleChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (d is ModuleCard moduleCard)
 		{
@@ -431,7 +431,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private static void OnHasErrorChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
+	internal static void OnHasErrorChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
 	{
 		if (d is ModuleCard moduleCard)
 		{
@@ -439,7 +439,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void UpdateToggleVisibility()
+	internal void UpdateToggleVisibility()
 	{
 		if (_toggleSwitch != null)
 		{
@@ -447,7 +447,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void UpdateErrorVisibility()
+	internal void UpdateErrorVisibility()
 	{
 		if (_errorText != null)
 		{
@@ -455,7 +455,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void ToggleSwitch_Checked(object sender, RoutedEventArgs e)
+	internal void ToggleSwitch_Checked(object sender, RoutedEventArgs e)
 	{
 		if (!_isChanging)
 		{
@@ -463,7 +463,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void ToggleSwitch_Unchecked(object sender, RoutedEventArgs e)
+	internal void ToggleSwitch_Unchecked(object sender, RoutedEventArgs e)
 	{
 		if (!_isChanging)
 		{
@@ -471,7 +471,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void HeaderBorder_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void HeaderBorder_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		if (HasVisibleContent() && _bodyWrapper != null)
 		{
@@ -486,7 +486,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void ExpandCard()
+	internal void ExpandCard()
 	{
 		if (_bodyWrapper != null)
 		{
@@ -528,7 +528,7 @@ public class ModuleCard : HeaderedContentControl
 		}
 	}
 
-	private void CollapseCard()
+	internal void CollapseCard()
 	{
 		if (_bodyWrapper == null)
 		{

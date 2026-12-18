@@ -14,44 +14,44 @@ namespace ns1;
 internal static class Class374
 {
 	[CompilerGenerated]
-	private static class Class375
+	internal static class Class375
 	{
 		public static ThreadStart threadStart;
 
 		public static Class868.Delegate2 delegate2;
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private const double @double = 0.25;
+	internal const double @double = 0.25;
 
-	private const double double_0 = 2.5;
+	internal const double double_0 = 2.5;
 
-	private static Dictionary<uint, int> dictionary_2 = new Dictionary<uint, int>();
+	internal static Dictionary<uint, int> dictionary_2 = new Dictionary<uint, int>();
 
-	private static uint[] array = Array.Empty<uint>();
+	internal static uint[] array = Array.Empty<uint>();
 
-	private static HashSet<uint> hashSet_1 = new HashSet<uint>();
+	internal static HashSet<uint> hashSet_1 = new HashSet<uint>();
 
-	private static short @short = 16;
+	internal static short @short = 16;
 
-	private static readonly bool[] array_0 = new bool[256];
+	internal static readonly bool[] array_0 = new bool[256];
 
-	private static readonly bool[] array_1 = new bool[256];
+	internal static readonly bool[] array_1 = new bool[256];
 
-	private static readonly bool[] array_2 = new bool[256];
+	internal static readonly bool[] array_2 = new bool[256];
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Thread? thread;
+	internal static Thread? thread;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private const int @int = 1;
+	internal const int @int = 1;
 
-	private const int int_0 = 24;
+	internal const int int_0 = 24;
 
 	[SpecialName]
 	public static bool smethod_1832()
@@ -59,7 +59,7 @@ internal static class Class374
 		return @bool;
 	}
 
-	private static void smethod_1833()
+	internal static void smethod_1833()
 	{
 		Class887.Class888 @class = Class887.smethod_4182();
 		Dictionary<uint, int> dictionary = new Dictionary<uint, int>();
@@ -105,11 +105,11 @@ internal static class Class374
 			uint[] array = Class374.array;
 			foreach (uint num in array)
 			{
-				array_0[num] = (Class937.smethod_4325((int)num) & 0x8000) != 0;
+				array_0[num] = (ProcessManager.smethod_4325((int)num) & 0x8000) != 0;
 			}
 			foreach (uint item in hashSet_1)
 			{
-				array_0[item] = (Class937.smethod_4325((int)item) & 0x8000) != 0;
+				array_0[item] = (ProcessManager.smethod_4325((int)item) & 0x8000) != 0;
 			}
 			smethod_1840();
 			thread = new Thread(smethod_1835)
@@ -133,23 +133,23 @@ internal static class Class374
 				{
 					if (array_2[num2] && array_0[num2])
 					{
-						Class856.smethod_4017((short)num2, true);
+						MemoryPool.smethod_4017((short)num2, true);
 					}
 					array_2[num2] = false;
 					array_1[num2] = false;
 				}
 				foreach (uint item2 in hashSet_1)
 				{
-					array_0[item2] = (Class937.smethod_4325((int)item2) & 0x8000) != 0;
+					array_0[item2] = (ProcessManager.smethod_4325((int)item2) & 0x8000) != 0;
 				}
 				smethod_1837();
 			}
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1144(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1144(), P_0);
 		return true;
 	}
 
-	private static void smethod_1835()
+	internal static void smethod_1835()
 	{
 		while (@bool)
 		{
@@ -165,7 +165,7 @@ internal static class Class374
 		}
 	}
 
-	private static bool smethod_1836()
+	internal static bool smethod_1836()
 	{
 		foreach (uint item in hashSet_1)
 		{
@@ -181,14 +181,14 @@ internal static class Class374
 		return false;
 	}
 
-	private static void smethod_1837()
+	internal static void smethod_1837()
 	{
 		if (bool_0)
 		{
 			if (!smethod_1836())
 			{
 				bool_0 = false;
-				Class856.smethod_4017(@short, false);
+				MemoryPool.smethod_4017(@short, false);
 			}
 			else if (!Class879.smethod_4101())
 			{
@@ -197,10 +197,10 @@ internal static class Class374
 		}
 	}
 
-	private static void smethod_1838()
+	internal static void smethod_1838()
 	{
-		Class978.Struct424? @struct = ((Class900.sproperty_12.method_2244() && !Class103.smethod_698()) ? Class978.smethod_4615() : ((Class978.Struct424?)null));
-		float? num = ((!@struct.HasValue) ? ((float?)null) : Class103.smethod_691()?.Yaw);
+		Class978.Struct424? @struct = ((WindowManager.sproperty_12.method_2244() && !ClientCore.smethod_698()) ? Class978.smethod_4615() : ((Class978.Struct424?)null));
+		float? num = ((!@struct.HasValue) ? ((float?)null) : ClientCore.smethod_691()?.Yaw);
 		bool property_ = Class376.smethod_1844().property_110;
 		int num2;
 		if (!Class351.smethod_1743() && @struct.HasValue)
@@ -256,14 +256,14 @@ internal static class Class374
 				if (flag5 && flag6 && !array_2[num11])
 				{
 					array_2[num11] = true;
-					Class856.smethod_4017((short)num11, false);
+					MemoryPool.smethod_4017((short)num11, false);
 				}
 				else if (!flag5 && array_2[num11])
 				{
 					array_2[num11] = false;
 					if (flag6 && !Class1022.smethod_4740())
 					{
-						Class856.smethod_4017((short)num11, true);
+						MemoryPool.smethod_4017((short)num11, true);
 					}
 				}
 			}
@@ -272,7 +272,7 @@ internal static class Class374
 				if (!bool_0 && !smethod_1836())
 				{
 					bool_0 = true;
-					Class856.smethod_4017(@short, true);
+					MemoryPool.smethod_4017(@short, true);
 				}
 			}
 			else
@@ -282,7 +282,7 @@ internal static class Class374
 		}
 	}
 
-	private static bool smethod_1839(Class978.Struct424 P_0, double P_1, double P_2)
+	internal static bool smethod_1839(Class978.Struct424 P_0, double P_1, double P_2)
 	{
 		double num = P_0.@double + P_1;
 		double num2 = P_0.double_1 + P_2;
@@ -310,7 +310,7 @@ internal static class Class374
 				list2.Add((item, num8, item2));
 			}
 		}
-		foreach (KeyValuePair<(int, int, int), (string, ulong)> item8 in Class103.smethod_434(list2))
+		foreach (KeyValuePair<(int, int, int), (string, ulong)> item8 in ClientCore.smethod_434(list2))
 		{
 			item8.Deconstruct(out var _, out var value);
 			if ((Class960.smethod_4567(value.Item1) & Enum48.enum48_3) != Enum48.enum48)
@@ -330,7 +330,7 @@ internal static class Class374
 				list3.Add((item3, num11, item4));
 			}
 		}
-		Dictionary<(int, int, int), (string, ulong)> dictionary = Class103.smethod_434(list3);
+		Dictionary<(int, int, int), (string, ulong)> dictionary = ClientCore.smethod_434(list3);
 		foreach (var item10 in list)
 		{
 			int item5 = item10.Item1;
@@ -354,7 +354,7 @@ internal static class Class374
 		return false;
 	}
 
-	private static void smethod_1840()
+	internal static void smethod_1840()
 	{
 		if (iDisposable == null)
 		{
@@ -362,7 +362,7 @@ internal static class Class374
 		}
 	}
 
-	private static void smethod_1841()
+	internal static void smethod_1841()
 	{
 		if (iDisposable != null)
 		{
@@ -371,11 +371,11 @@ internal static class Class374
 		}
 	}
 
-	private static bool smethod_1842(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_1842(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0)
 		{
-			Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+			ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 			uint num = @struct.@uint & 0xFF;
 			if (@struct.nint != 2882343476u && (dictionary_2.ContainsKey(num) || hashSet_1.Contains(num)))
 			{
@@ -399,7 +399,7 @@ internal static class Class374
 						if (@bool && array_1[num])
 						{
 							array_2[num] = true;
-							Class848.smethod_3986(num);
+							UtilityHelper.smethod_3986(num);
 							return true;
 						}
 					}
@@ -411,6 +411,6 @@ internal static class Class374
 
 	internal static void smethod_1843()
 	{
-		smethod_1834(Class975.smethod_4609(StringDecryptor.Decode_1145()));
+		smethod_1834(NotificationState.smethod_4609(StringDecryptor.Decode_1145()));
 	}
 }

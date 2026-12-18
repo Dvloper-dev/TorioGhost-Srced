@@ -4,28 +4,28 @@ using ns4;
 
 namespace ns7;
 
-[Class1036("fakelag")]
-internal sealed class Class253 : Class1029
+[SettingCategoryAttribute("fakelag")]
+internal sealed class Class253 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class253 class253 = new Class253();
+	internal static readonly Class253 class253 = new Class253();
 
 	[CompilerGenerated]
-	private int @int = 150;
+	internal int @int = 150;
 
 	[CompilerGenerated]
-	private int int_0 = 200;
+	internal int int_0 = 200;
 
 	[CompilerGenerated]
-	private double @double = 1.5;
+	internal double @double = 1.5;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1039("active_delay", "Active Delay", 0.0, 2000.0, 192, Unit = " ms")]
+	[SettingRange("active_delay", "Active Delay", 0.0, 2000.0, 192, Unit = " ms")]
 	public int property_53
 	{
 		[CompilerGenerated]
@@ -36,11 +36,11 @@ internal sealed class Class253 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("ghost_delay", "Ghost Delay", 0.0, 2000.0, 195, Unit = " ms")]
+	[SettingRange("ghost_delay", "Ghost Delay", 0.0, 2000.0, 195, Unit = " ms")]
 	public int property_54
 	{
 		[CompilerGenerated]
@@ -51,11 +51,11 @@ internal sealed class Class253 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			int_0 = num;
+			int_0 = value;
 		}
 	}
 
-	[Class1039("multiplier_when_hit", "Multiplier When Hit", 0.0, 5.0, 198, Step = 0.01, Format = "F2")]
+	[SettingRange("multiplier_when_hit", "Multiplier When Hit", 0.0, 5.0, 198, Step = 0.01, Format = "F2")]
 	public double property_55
 	{
 		[CompilerGenerated]
@@ -66,11 +66,11 @@ internal sealed class Class253 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("hardstop_when_hit", "Hardstop When Hit", 201)]
+	[SettingEnum("hardstop_when_hit", "Hardstop When Hit", 201)]
 	public bool property_56
 	{
 		[CompilerGenerated]
@@ -81,11 +81,11 @@ internal sealed class Class253 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("visuals", "Visuals", 204)]
+	[SettingEnum("visuals", "Visuals", 204)]
 	public bool property_57
 	{
 		[CompilerGenerated]
@@ -96,7 +96,7 @@ internal sealed class Class253 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

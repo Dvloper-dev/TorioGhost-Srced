@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("murdermystery")]
-internal sealed class Class791 : Class1029
+[SettingCategoryAttribute("murdermystery")]
+internal sealed class Class791 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class791 class791 = new Class791();
+	internal static readonly Class791 class791 = new Class791();
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0 = true;
+	internal bool bool_0 = true;
 
-	[Class1038("mark_detective", "Mark Detective", 485)]
+	[SettingEnum("mark_detective", "Mark Detective", 485)]
 	public bool property_383
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class791 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("notify", "Notify", 488)]
+	[SettingEnum("notify", "Notify", 488)]
 	public bool property_384
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class791 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 

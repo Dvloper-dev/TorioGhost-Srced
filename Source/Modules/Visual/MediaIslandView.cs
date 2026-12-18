@@ -21,32 +21,32 @@ namespace TorioClient.Modules.Visual;
 
 public class MediaIslandView : UserControl, IComponentConnector
 {
-	private static readonly BitmapImage bitmapImage = new BitmapImage(new Uri(StringDecryptor.Decode_1933(), UriKind.Absolute));
+	internal static readonly BitmapImage bitmapImage = new BitmapImage(new Uri(StringDecryptor.Decode_1933(), UriKind.Absolute));
 
-	private static readonly BitmapImage bitmapImage_0 = new BitmapImage(new Uri(StringDecryptor.Decode_1934(), UriKind.Absolute));
+	internal static readonly BitmapImage bitmapImage_0 = new BitmapImage(new Uri(StringDecryptor.Decode_1934(), UriKind.Absolute));
 
 	public static readonly DependencyProperty dependencyProperty = DependencyProperty.Register(StringDecryptor.Decode_1935(), typeof(Brush), typeof(MediaIslandView));
 
-	private readonly SolidColorBrush solidColorBrush = new SolidColorBrush(Color.FromRgb(byte.MaxValue, 95, 162));
+	internal SolidColorBrush solidColorBrush = new SolidColorBrush(Color.FromRgb(byte.MaxValue, 95, 162));
 
-	private BitmapSource? bitmapSource;
+	internal BitmapSource? bitmapSource;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private readonly ScaleTransform[] array = new ScaleTransform[3];
+	internal ScaleTransform[] array = new ScaleTransform[3];
 
-	private static readonly SolidColorBrush solidColorBrush_0 = Freeze(new SolidColorBrush(Color.FromArgb(200, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
+	internal static readonly SolidColorBrush solidColorBrush_0 = Freeze(new SolidColorBrush(Color.FromArgb(200, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
 
-	private bool bool_0;
+	internal bool bool_0;
 
-	private bool bool_1;
+	internal bool bool_1;
 
-	private bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private Action? action;
+	internal Action? action;
 
-	private static readonly double[] array_0 = new double[3] { 0.52, 0.38, 0.61 };
+	internal static readonly double[] array_0 = new double[3] { 0.52, 0.38, 0.61 };
 
 	internal Grid grid;
 
@@ -84,7 +84,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 
 	internal Button button_1;
 
-	private bool bool_3;
+	internal bool bool_3;
 
 	public Brush Accent
 	{
@@ -128,7 +128,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private static SolidColorBrush Freeze(SolidColorBrush b)
+	internal static SolidColorBrush Freeze(SolidColorBrush b)
 	{
 		b.Freeze();
 		return b;
@@ -180,15 +180,15 @@ public class MediaIslandView : UserControl, IComponentConnector
 		ImageSource imageSource;
 		if (track == null || !track.method_2420())
 		{
-			Class885.smethod_4162(textBlock, StringDecryptor.Decode_1927());
-			Class885.smethod_4162(textBlock_0, StringDecryptor.Decode_1928());
+			VectorHelper.smethod_4162(textBlock, StringDecryptor.Decode_1927());
+			VectorHelper.smethod_4162(textBlock_0, StringDecryptor.Decode_1928());
 			ImageBrush obj = imageBrush_0;
 			imageSource = (imageBrush.ImageSource = null);
 			obj.ImageSource = imageSource;
 			image.Source = bitmapImage;
 			TextBlock obj2 = textBlock_1;
 			string text = (textBlock_2.Text = StringDecryptor.Decode_1929());
-			obj2.Text = text;
+			obj2.Text = default!;
 			slider.Value = 0.0;
 			SetControlsEnabled(on: false);
 			SetBarsRunning(run: false);
@@ -230,13 +230,13 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private void UpdateSpin()
+	internal void UpdateSpin()
 	{
 		Class981 @class = Class982.smethod_4622().method_2422();
 		bool flag = bool_1 && @class != null && @class.method_2420() && @class.method_2414();
 		if (flag != bool_2)
 		{
-			bool_2 = flag;
+			bool_2 = default!;
 			if (flag)
 			{
 				double num = rotateTransform.Angle % 360.0;
@@ -254,7 +254,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private void BuildBars()
+	internal void BuildBars()
 	{
 		for (int i = 0; i < array.Length; i++)
 		{
@@ -274,7 +274,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private void SetBarsRunning(bool run)
+	internal void SetBarsRunning(bool run)
 	{
 		if (run == bool_0)
 		{
@@ -303,7 +303,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private static Color? CoverAccent(BitmapSource src)
+	internal static Color? CoverAccent(BitmapSource src)
 	{
 		try
 		{
@@ -352,7 +352,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private void SetControlsEnabled(bool on)
+	internal void SetControlsEnabled(bool on)
 	{
 		Control[] array = new Control[4] { button, button_0, button_1, slider };
 		foreach (Control obj in array)
@@ -362,7 +362,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private static string FormatTime(TimeSpan t)
+	internal static string FormatTime(TimeSpan t)
 	{
 		DefaultInterpolatedStringHandler defaultInterpolatedStringHandler;
 		if (!(t.TotalHours >= 1.0))
@@ -382,27 +382,27 @@ public class MediaIslandView : UserControl, IComponentConnector
 		return defaultInterpolatedStringHandler.ToStringAndClear();
 	}
 
-	private async void PlayPauseButton_Click(object sender, RoutedEventArgs e)
+	internal async void PlayPauseButton_Click(object sender, RoutedEventArgs e)
 	{
 		await Class982.smethod_4622().method_2445();
 	}
 
-	private async void PrevButton_Click(object sender, RoutedEventArgs e)
+	internal async void PrevButton_Click(object sender, RoutedEventArgs e)
 	{
 		await Class982.smethod_4622().method_2447();
 	}
 
-	private async void NextButton_Click(object sender, RoutedEventArgs e)
+	internal async void NextButton_Click(object sender, RoutedEventArgs e)
 	{
 		await Class982.smethod_4622().method_2446();
 	}
 
-	private void TrackSeekSlider_DragStarted(object sender, DragStartedEventArgs e)
+	internal void TrackSeekSlider_DragStarted(object sender, DragStartedEventArgs e)
 	{
 		@bool = true;
 	}
 
-	private async void TrackSeekSlider_DragCompleted(object sender, DragCompletedEventArgs e)
+	internal async void TrackSeekSlider_DragCompleted(object sender, DragCompletedEventArgs e)
 	{
 		@bool = false;
 		Class981 @class = Class982.smethod_4622().method_2422();
@@ -412,7 +412,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private void TrackSeekSlider_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
+	internal void TrackSeekSlider_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
 	{
 		if (@bool)
 		{
@@ -424,7 +424,7 @@ public class MediaIslandView : UserControl, IComponentConnector
 		}
 	}
 
-	private void Pill_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void Pill_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		if (e.ButtonState != MouseButtonState.Pressed)
 		{

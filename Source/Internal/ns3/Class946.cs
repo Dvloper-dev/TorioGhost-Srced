@@ -16,7 +16,7 @@ internal static class Class946
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class947
+	internal sealed class Class947
 	{
 		public static readonly Class947 class947 = new Class947();
 
@@ -44,7 +44,7 @@ internal static class Class946
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3139(), 187, StringDecryptor.Decode_3845());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3139(), 187, StringDecryptor.Decode_3845());
 			}
 		}
 
@@ -56,13 +56,13 @@ internal static class Class946
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3139(), 199, StringDecryptor.Decode_3846());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3139(), 199, StringDecryptor.Decode_3846());
 			}
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class948
+	internal sealed class Class948
 	{
 		public string @string;
 
@@ -73,7 +73,7 @@ internal static class Class946
 	}
 
 	[CompilerGenerated]
-	private sealed class Class949
+	internal sealed class Class949
 	{
 		public SoundPlayer soundPlayer;
 
@@ -89,27 +89,27 @@ internal static class Class946
 		}
 	}
 
-	private static SoundPlayer? soundPlayer;
+	internal static SoundPlayer? soundPlayer;
 
-	private static SoundPlayer? soundPlayer_0;
+	internal static SoundPlayer? soundPlayer_0;
 
-	private static SoundPlayer? soundPlayer_1;
+	internal static SoundPlayer? soundPlayer_1;
 
-	private static readonly Dictionary<string, Class945> dictionary_2;
+	internal static readonly Dictionary<string, Class945> dictionary_2;
 
-	private static Class945? class945;
-
-	[CompilerGenerated]
-	private static bool @bool;
+	internal static Class945? class945;
 
 	[CompilerGenerated]
-	private static bool bool_0;
+	internal static bool @bool;
 
-	private static readonly Lazy<SoundPlayer?> lazy_1;
+	[CompilerGenerated]
+	internal static bool bool_0;
 
-	private static long @long;
+	internal static readonly Lazy<SoundPlayer?> lazy_1;
 
-	private static bool bool_1;
+	internal static long @long;
+
+	internal static bool bool_1;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -158,7 +158,7 @@ internal static class Class946
 		smethod_4517();
 	}
 
-	private static void smethod_4517()
+	internal static void smethod_4517()
 	{
 		try
 		{
@@ -194,7 +194,7 @@ internal static class Class946
 		smethod_4519(StringDecryptor.Decode_3133(), StringDecryptor.Decode_3134(), StringDecryptor.Decode_3135(), StringDecryptor.Decode_3136());
 	}
 
-	private static void smethod_4519(string P_0, string P_1, string P_2, string P_3)
+	internal static void smethod_4519(string P_0, string P_1, string P_2, string P_3)
 	{
 		Uri uri = new Uri(StringDecryptor.Decode_3137() + P_2, UriKind.Absolute);
 		Uri uri2 = new Uri(StringDecryptor.Decode_3137() + P_3, UriKind.Absolute);
@@ -249,7 +249,7 @@ internal static class Class946
 		}
 	}
 
-	private static void smethod_4524(Class945 P_0)
+	internal static void smethod_4524(Class945 P_0)
 	{
 		try
 		{
@@ -258,11 +258,11 @@ internal static class Class946
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3139(), 149, StringDecryptor.Decode_3140());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3139(), 149, StringDecryptor.Decode_3140());
 		}
 	}
 
-	private static SoundPlayer? smethod_4525(Uri? P_0, string? P_1)
+	internal static SoundPlayer? smethod_4525(Uri? P_0, string? P_1)
 	{
 		try
 		{
@@ -285,7 +285,7 @@ internal static class Class946
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3139(), 174, StringDecryptor.Decode_3141());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3139(), 174, StringDecryptor.Decode_3141());
 		}
 		return null;
 	}
@@ -300,7 +300,7 @@ internal static class Class946
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3139(), 187, StringDecryptor.Decode_3845());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3139(), 187, StringDecryptor.Decode_3845());
 			}
 		});
 	}
@@ -315,12 +315,12 @@ internal static class Class946
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3139(), 199, StringDecryptor.Decode_3846());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3139(), 199, StringDecryptor.Decode_3846());
 			}
 		});
 	}
 
-	private static void smethod_4528(SoundPlayer? player, bool P_1, string P_2)
+	internal static void smethod_4528(SoundPlayer? player, bool P_1, string P_2)
 	{
 		if (Class283.smethod_1536())
 		{

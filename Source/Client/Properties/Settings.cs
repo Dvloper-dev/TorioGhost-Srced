@@ -8,7 +8,7 @@ namespace TorioClient.Properties;
 [GeneratedCode("Microsoft.VisualStudio.Editors.SettingsDesigner.SettingsSingleFileGenerator", "17.14.0.0")]
 internal sealed class Settings : ApplicationSettingsBase
 {
-	private static Settings settings = (Settings)SettingsBase.Synchronized(new Settings());
+	internal static Settings settings = (Settings)SettingsBase.Synchronized(new Settings());
 
 	[SpecialName]
 	public static Settings smethod_66()

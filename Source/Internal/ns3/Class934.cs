@@ -12,7 +12,7 @@ internal sealed class Class934 : EventListener
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class935
+	internal sealed class Class935
 	{
 		public static readonly Class935 class935 = new Class935();
 
@@ -54,25 +54,25 @@ internal sealed class Class934 : EventListener
 		}
 	}
 
-	private const string @string = "Microsoft-Windows-DotNETRuntime";
+	internal const string @string = "Microsoft-Windows-DotNETRuntime";
 
-	private const long @long = 1L;
+	internal const long @long = 1L;
 
-	private const int @int = 10;
+	internal const int @int = 10;
 
-	private const uint @uint = 1u;
+	internal const uint @uint = 1u;
 
-	private const int int_0 = 30000;
+	internal const int int_0 = 30000;
 
-	private const int int_1 = 6;
+	internal const int int_1 = 6;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<(string Type, long Size), (long Bytes, int Count)> dictionary_2 = new Dictionary<(string, long), (long, int)>();
+	internal static readonly Dictionary<(string Type, long Size), (long Bytes, int Count)> dictionary_2 = new Dictionary<(string, long), (long, int)>();
 
-	private static Class934? class934;
+	internal static Class934? class934;
 
-	private static Timer? timer;
+	internal static Timer? timer;
 
 	public static void smethod_4254()
 	{
@@ -121,7 +121,7 @@ internal sealed class Class934 : EventListener
 		}
 	}
 
-	private static void smethod_4255()
+	internal static void smethod_4255()
 	{
 		List<KeyValuePair<(string, long), (long, int)>> source;
 		lock (@object)

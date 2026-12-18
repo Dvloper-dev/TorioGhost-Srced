@@ -10,7 +10,7 @@ namespace ns4;
 public class Class953 : IDisposable
 {
 	[CompilerGenerated]
-	private sealed class Class954
+	internal sealed class Class954
 	{
 		public Class953 class953;
 
@@ -22,35 +22,35 @@ public class Class953 : IDisposable
 		}
 	}
 
-	private static Class953? class953;
+	internal static Class953? class953;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private const int @int = 50;
+	internal const int @int = 50;
 
-	private const int int_0 = 300;
+	internal const int int_0 = 300;
 
-	private Class177? class177;
+	internal Class177? class177;
 
-	private Class175? class175;
+	internal ResourceRegistry? class175;
 
-	private string? @string;
+	internal string? @string;
 
-	private readonly object object_0 = new object();
+	internal object object_0 = new object();
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private bool @bool;
-
-	[CompilerGenerated]
-	private Action<nint>? action_1;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private nint nint = IntPtr.Zero;
+	internal Action<nint>? action_1;
 
-	private int int_1 = -1;
+	[CompilerGenerated]
+	internal nint nint = IntPtr.Zero;
 
-	private readonly object object_1 = new object();
+	internal int int_1 = -1;
+
+	internal object object_1 = new object();
 
 	public static Class953 sproperty_16
 	{
@@ -102,17 +102,17 @@ public class Class953 : IDisposable
 
 	[SpecialName]
 	[CompilerGenerated]
-	private void method_2351(nint P_0)
+	internal void method_2351(nint P_0)
 	{
 		nint = P_0;
 	}
 
-	private Class953()
+	internal Class953()
 	{
-		Class103.smethod_1073(method_2352);
+		ClientCore.smethod_1073(method_2352);
 	}
 
-	private void method_2352(int P_0)
+	internal void method_2352(int P_0)
 	{
 		lock (object_1)
 		{
@@ -123,8 +123,8 @@ public class Class953 : IDisposable
 				{
 					method_2354();
 					method_2351(IntPtr.Zero);
-					Class103.smethod_213(IntPtr.Zero);
-					Class103.smethod_472(IntPtr.Zero);
+					ClientCore.smethod_213(IntPtr.Zero);
+					ClientCore.smethod_472(IntPtr.Zero);
 					action_1?.Invoke(IntPtr.Zero);
 				}
 				else
@@ -135,22 +135,22 @@ public class Class953 : IDisposable
 		}
 	}
 
-	public void method_2353(Class177 P_0, Class175 P_1, string P_2)
+	public void method_2353(Class177 P_0, ResourceRegistry P_1, string P_2)
 	{
 		class177 = P_0;
 		class175 = P_1;
 		@string = P_2;
-		method_2351(P_1.method_861(Class197.class195_20.method_931()));
-		Class103.smethod_213(method_2350());
-		Class103.smethod_472(method_2350());
+		method_2351(P_1.method_861(ClassRegistry.class195_20.method_931()));
+		ClientCore.smethod_213(method_2350());
+		ClientCore.smethod_472(method_2350());
 		action_1?.Invoke(method_2350());
 		if (method_2350() != IntPtr.Zero)
 		{
-			Class905.sproperty_14.method_2287(1);
+			DisposableResource.sproperty_14.method_2287(1);
 		}
 	}
 
-	private void method_2354()
+	internal void method_2354()
 	{
 		lock (object_0)
 		{
@@ -163,7 +163,7 @@ public class Class953 : IDisposable
 		}
 	}
 
-	private void method_2355()
+	internal void method_2355()
 	{
 		method_2354();
 		CancellationTokenSource cancellationTokenSource = new CancellationTokenSource();
@@ -204,9 +204,9 @@ public class Class953 : IDisposable
 				if (num != IntPtr.Zero)
 				{
 					method_2351(num);
-					class175.method_859(Class197.class195_20.method_931(), num);
-					Class103.smethod_213(num);
-					Class103.smethod_472(num);
+					class175.method_859(ClassRegistry.class195_20.method_931(), num);
+					ClientCore.smethod_213(num);
+					ClientCore.smethod_472(num);
 				}
 				action_1?.Invoke(num);
 			}
@@ -224,7 +224,7 @@ public class Class953 : IDisposable
 		if (!@bool)
 		{
 			method_2354();
-			Class103.smethod_1074(method_2352);
+			ClientCore.smethod_1074(method_2352);
 			@bool = true;
 			GC.SuppressFinalize(this);
 		}

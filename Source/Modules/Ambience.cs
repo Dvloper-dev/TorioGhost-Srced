@@ -9,20 +9,20 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class Ambience : Class959
+internal sealed class Ambience : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Ambience class540 = new Ambience();
+	internal static readonly Ambience class540 = new Ambience();
 
-	private int @int = 1000;
+	internal int @int = 1000;
 
-	private float @float;
+	internal float @float;
 
-	private Timer? timer;
+	internal Timer? timer;
 
-	private uint? nullable_1;
+	internal uint? nullable_1;
 
-	private bool? nullable_1_0;
+	internal bool? nullable_1_0;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -63,8 +63,8 @@ internal sealed class Ambience : Class959
 		Class542 @class = Class542.smethod_2427();
 		@int = @class.property_262;
 		@float = (float)@class.property_263;
-		bool num = Class103.smethod_1018(P_0, @int);
-		bool flag = Class103.smethod_878(P_0, @float);
+		bool num = ClientCore.smethod_1018(P_0, @int);
+		bool flag = ClientCore.smethod_878(P_0, @float);
 		if (P_0)
 		{
 		}
@@ -72,11 +72,11 @@ internal sealed class Ambience : Class959
 		return num || flag;
 	}
 
-	private void method_1431(bool P_0)
+	internal void method_1431(bool P_0)
 	{
 		if (P_0 && timer == null)
 		{
-			nullable_1 = Class103.smethod_879();
+			nullable_1 = ClientCore.smethod_879();
 			nullable_1_0 = null;
 			timer = new Timer(delegate
 			{
@@ -90,32 +90,32 @@ internal sealed class Ambience : Class959
 		}
 	}
 
-	private void method_1432()
+	internal void method_1432()
 	{
 		try
 		{
-			if (Class905.sproperty_14.method_2281() != 1)
+			if (DisposableResource.sproperty_14.method_2281() != 1)
 			{
-				nullable_1 = Class103.smethod_879();
+				nullable_1 = ClientCore.smethod_879();
 				return;
 			}
-			uint? num = Class103.smethod_879();
+			uint? num = ClientCore.smethod_879();
 			if (!num.HasValue || !nullable_1.HasValue)
 			{
-				nullable_1 = num;
+				nullable_1 = default!;
 				return;
 			}
 			uint num2 = num.Value - nullable_1.Value;
-			nullable_1 = num;
+			nullable_1 = default!;
 			bool flag = num2 != 0;
 			if (nullable_1_0 != flag)
 			{
-				nullable_1_0 = flag;
+				nullable_1_0 = default!;
 			}
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_3913(), 82, StringDecryptor.Decode_3914());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3913(), 82, StringDecryptor.Decode_3914());
 		}
 	}
 
@@ -124,7 +124,7 @@ internal sealed class Ambience : Class959
 		@float = (float)Math.Clamp(Math.Round(P_0, 1), 0.0, 1.0);
 		if (method_2364())
 		{
-			return Class103.smethod_878(true, @float);
+			return ClientCore.smethod_878(true, @float);
 		}
 		return true;
 	}
@@ -134,13 +134,13 @@ internal sealed class Ambience : Class959
 		@int = P_0;
 		if (method_2364())
 		{
-			return Class103.smethod_1018(true, @int);
+			return ClientCore.smethod_1018(true, @int);
 		}
 		return true;
 	}
 
 	[CompilerGenerated]
-	private void method_1435(object? P_0)
+	internal void method_1435(object? P_0)
 	{
 		method_1432();
 	}

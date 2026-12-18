@@ -16,7 +16,7 @@ namespace ns1;
 internal static class Class520
 {
 	[CompilerGenerated]
-	private static class Class521
+	internal static class Class521
 	{
 		public static Action<bool> action_1;
 
@@ -29,7 +29,7 @@ internal static class Class520
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class522
+	internal sealed class Class522
 	{
 		public static readonly Class522 class522 = new Class522();
 
@@ -65,7 +65,7 @@ internal static class Class520
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3911(), 264, StringDecryptor.Decode_3912());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3911(), 264, StringDecryptor.Decode_3912());
 			}
 			finally
 			{
@@ -96,63 +96,63 @@ internal static class Class520
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static Task? task;
+	internal static Task? task;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static Class175? class175;
+	internal static ResourceRegistry? class175;
 
-	private static string @string = StringDecryptor.Decode_1285();
+	internal static string @string = StringDecryptor.Decode_1285();
 
-	private static double @double = 12.0;
+	internal static double @double = 12.0;
 
-	private static string string_0 = StringDecryptor.Decode_965();
+	internal static string CardId = StringDecryptor.Decode_965();
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private static double double_2 = 2.0;
+	internal static double double_2 = 2.0;
 
-	private const double double_3 = 0.7;
+	internal const double double_3 = 0.7;
 
-	private const double double_4 = 0.12;
+	internal const double double_4 = 0.12;
 
-	private static readonly Class943 class943 = new Class943();
+	internal static readonly Class943 class943 = new Class943();
 
-	private static double double_5 = 12.0;
+	internal static double double_5 = 12.0;
 
-	private static double double_6 = 12.0;
+	internal static double double_6 = 12.0;
 
-	private const int @int = 500;
+	internal const int @int = 500;
 
-	private static bool bool_5;
+	internal static bool bool_5;
 
-	private static readonly bool[] array = new bool[9];
+	internal static readonly bool[] array = new bool[9];
 
-	private static bool bool_6;
+	internal static bool bool_6;
 
-	private static string[] array_0 = Array.Empty<string>();
+	internal static string[] array_0 = Array.Empty<string>();
 
-	private static bool bool_7;
+	internal static bool bool_7;
 
-	private static int int_0;
+	internal static int int_0;
 
-	public static bool smethod_2334(bool P_0, Class175? P_1 = null)
+	public static bool smethod_2334(bool P_0, ResourceRegistry? P_1 = null)
 	{
 		Class523 @class = Class523.smethod_2359();
 		lock (@object)
@@ -163,7 +163,7 @@ internal static class Class520
 			}
 			@string = @class.property_255;
 			bool_7 = @class.property_256;
-			string_0 = smethod_2354(Struct359.smethod_3927(StringDecryptor.Decode_83()));
+			CardId = smethod_2354(Struct359.smethod_3927(StringDecryptor.Decode_83()));
 			bool_2 = @class.property_257;
 			if (!bool_2)
 			{
@@ -173,7 +173,7 @@ internal static class Class520
 			double_2 = Class424.smethod_2030().property_152;
 			double num = @class.property_258.method_2637();
 			double num2 = @class.property_258.method_2639();
-			double_5 = num;
+			double_5 = default!;
 			double_6 = num2;
 			@double = (double_5 + double_6) / 2.0;
 			bool_5 = @class.property_259.method_2643();
@@ -186,11 +186,11 @@ internal static class Class520
 		{
 			if (@string == StringDecryptor.Decode_1279())
 			{
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1280(), StringDecryptor.Decode_1281());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1280(), StringDecryptor.Decode_1281());
 			}
 			else if (bool_7)
 			{
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1280(), StringDecryptor.Decode_1282());
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1280(), StringDecryptor.Decode_1282());
 			}
 			else
 			{
@@ -208,7 +208,7 @@ internal static class Class520
 					obj = defaultInterpolatedStringHandler.ToStringAndClear();
 				}
 				string text = (string)obj;
-				Class988.smethod_4625().method_2473(StringDecryptor.Decode_1280(), text);
+				ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1280(), text);
 			}
 			return smethod_2335();
 		}
@@ -232,8 +232,8 @@ internal static class Class520
 		}
 		try
 		{
-			Class896.sproperty_11.method_2219();
-			_ = Class900.sproperty_12;
+			ThreadWorker.sproperty_11.method_2219();
+			_ = WindowManager.sproperty_12;
 			if (!Class891.smethod_4185().method_2189())
 			{
 				lock (@object)
@@ -243,8 +243,8 @@ internal static class Class520
 				return false;
 			}
 			Class891.smethod_4185().method_2187(smethod_2338);
-			Class896.sproperty_11.method_2214(smethod_2340);
-			Class900.sproperty_12.method_2240(smethod_2344);
+			ThreadWorker.sproperty_11.method_2214(smethod_2340);
+			WindowManager.sproperty_12.method_2240(smethod_2344);
 			smethod_2356();
 			smethod_2342();
 			smethod_2349();
@@ -270,8 +270,8 @@ internal static class Class520
 		if (flag)
 		{
 			Class891.smethod_4185().method_2188(smethod_2338);
-			Class896.sproperty_11.method_2215(smethod_2340);
-			Class900.sproperty_12.method_2241(smethod_2344);
+			ThreadWorker.sproperty_11.method_2215(smethod_2340);
+			WindowManager.sproperty_12.method_2241(smethod_2344);
 			smethod_2357();
 			smethod_2342();
 			Class891.smethod_4185().method_2190();
@@ -286,7 +286,7 @@ internal static class Class520
 		smethod_2336();
 	}
 
-	private static void smethod_2338(bool P_0)
+	internal static void smethod_2338(bool P_0)
 	{
 		bool flag;
 		string text;
@@ -297,13 +297,13 @@ internal static class Class520
 			text = @string;
 			flag2 = bool_2;
 		}
-		if (!flag || Class896.sproperty_11.method_2210() || Class726.smethod_3517() || !Class900.sproperty_12.method_2244())
+		if (!flag || ThreadWorker.sproperty_11.method_2210() || Class726.smethod_3517() || !WindowManager.sproperty_12.method_2244())
 		{
 			return;
 		}
 		if (bool_5)
 		{
-			int num = Class103.smethod_969();
+			int num = ClientCore.smethod_969();
 			if (num >= 0 && num < array.Length && !array[num])
 			{
 				smethod_2346();
@@ -350,7 +350,7 @@ internal static class Class520
 		}
 	}
 
-	private static void smethod_2339()
+	internal static void smethod_2339()
 	{
 		if (Interlocked.Exchange(ref int_0, 1) != 0)
 		{
@@ -373,7 +373,7 @@ internal static class Class520
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3911(), 264, StringDecryptor.Decode_3912());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3911(), 264, StringDecryptor.Decode_3912());
 			}
 			finally
 			{
@@ -386,19 +386,19 @@ internal static class Class520
 		});
 	}
 
-	private static void smethod_2340(bool P_0)
+	internal static void smethod_2340(bool P_0)
 	{
 		if (P_0)
 		{
 			smethod_2346();
 		}
-		else if (Class900.sproperty_12.method_2244() && Class891.smethod_4185().method_2185())
+		else if (WindowManager.sproperty_12.method_2244() && Class891.smethod_4185().method_2185())
 		{
 			smethod_2338(true);
 		}
 	}
 
-	private static void smethod_2341(Struct389 P_0)
+	internal static void smethod_2341(Struct389 P_0)
 	{
 		lock (@object)
 		{
@@ -411,10 +411,10 @@ internal static class Class520
 		smethod_2343();
 	}
 
-	private static void smethod_2342()
+	internal static void smethod_2342()
 	{
 		bool flag;
-		Class175 @class;
+		ResourceRegistry @class;
 		lock (@object)
 		{
 			flag = @bool && bool_2;
@@ -466,9 +466,9 @@ internal static class Class520
 		}
 	}
 
-	private static void smethod_2343()
+	internal static void smethod_2343()
 	{
-		if (Class896.sproperty_11.method_2210() || Class726.smethod_3517() || !Class900.sproperty_12.method_2244() || !Class891.smethod_4185().method_2185())
+		if (ThreadWorker.sproperty_11.method_2210() || Class726.smethod_3517() || !WindowManager.sproperty_12.method_2244() || !Class891.smethod_4185().method_2185())
 		{
 			return;
 		}
@@ -492,7 +492,7 @@ internal static class Class520
 				{
 					return;
 				}
-				double_1 = num;
+				double_1 = default!;
 				if (text == StringDecryptor.Decode_1193() && bool_7)
 				{
 					double_0 = 0.0;
@@ -519,7 +519,7 @@ internal static class Class520
 		}
 	}
 
-	private static void smethod_2344(bool P_0)
+	internal static void smethod_2344(bool P_0)
 	{
 		if (!P_0)
 		{
@@ -531,7 +531,7 @@ internal static class Class520
 		}
 	}
 
-	private static bool smethod_2345()
+	internal static bool smethod_2345()
 	{
 		if (Class843.smethod_3938())
 		{
@@ -548,7 +548,7 @@ internal static class Class520
 		return false;
 	}
 
-	private static void smethod_2346()
+	internal static void smethod_2346()
 	{
 		lock (@object)
 		{
@@ -559,7 +559,7 @@ internal static class Class520
 		Class843.smethod_3937(false);
 	}
 
-	private static bool smethod_2347()
+	internal static bool smethod_2347()
 	{
 		if (bool_6)
 		{
@@ -568,9 +568,9 @@ internal static class Class520
 		return true;
 	}
 
-	private static double smethod_2348()
+	internal static double smethod_2348()
 	{
-		string text = Class103.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
+		string text = ClientCore.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
 		if (text.Contains(StringDecryptor.Decode_578()))
 		{
 			return 0.625;
@@ -599,7 +599,7 @@ internal static class Class520
 		return 0.5;
 	}
 
-	private static void smethod_2349()
+	internal static void smethod_2349()
 	{
 		string text;
 		bool flag;
@@ -622,14 +622,14 @@ internal static class Class520
 		}
 	}
 
-	private static void smethod_2350()
+	internal static void smethod_2350()
 	{
 		cancellationTokenSource?.Cancel();
 		task = null;
 		cancellationTokenSource = null;
 	}
 
-	private static async Task smethod_2351(CancellationToken P_0)
+	internal static async Task smethod_2351(CancellationToken P_0)
 	{
 		double num = smethod_2355();
 		bool flag = true;
@@ -665,7 +665,7 @@ internal static class Class520
 					await Task.Delay(10, P_0).ConfigureAwait(continueOnCapturedContext: false);
 					continue;
 				}
-				if (Class843.smethod_3938() || Class896.sproperty_11.method_2210() || !Class900.sproperty_12.method_2244())
+				if (Class843.smethod_3938() || ThreadWorker.sproperty_11.method_2210() || !WindowManager.sproperty_12.method_2244())
 				{
 					smethod_2346();
 					num = smethod_2355();
@@ -686,7 +686,7 @@ internal static class Class520
 				{
 					goto IL_03bc;
 				}
-				int num3 = Class103.smethod_969();
+				int num3 = ClientCore.smethod_969();
 				if (num3 < 0 || num3 >= array.Length || array[num3])
 				{
 					goto IL_03bc;
@@ -742,7 +742,7 @@ internal static class Class520
 		}
 	}
 
-	private static void smethod_2352()
+	internal static void smethod_2352()
 	{
 		if (!Class843.smethod_3938() && !Class964.smethod_4587() && (!bool_6 || Class884.smethod_4135(true, array_0)))
 		{
@@ -753,7 +753,7 @@ internal static class Class520
 			string text2;
 			lock (@object)
 			{
-				text = string_0;
+				text = CardId;
 				flag = bool_4;
 				num = double_2;
 				num2 = @double;
@@ -765,28 +765,28 @@ internal static class Class520
 			{
 				Class843.smethod_3942(true);
 				Class843.smethod_3949();
-				Class856.smethod_4015(2);
+				MemoryPool.smethod_4015(2);
 				smethod_2353(true, flag, num, num4);
-				Class856.smethod_4015(4);
+				MemoryPool.smethod_4015(4);
 				Class843.smethod_3942(false);
 			}
 			else if (text == StringDecryptor.Decode_966())
 			{
 				Class843.smethod_3942(true);
 				Class843.smethod_3949();
-				Class856.smethod_4015(8);
+				MemoryPool.smethod_4015(8);
 				smethod_2353(false, flag, num, num4);
-				Class856.smethod_4015(16);
+				MemoryPool.smethod_4015(16);
 				Class843.smethod_3942(false);
 			}
 			else
 			{
-				Class856.smethod_4018(text);
+				MemoryPool.smethod_4018(text);
 			}
 		}
 	}
 
-	private static void smethod_2353(bool P_0, bool P_1, double P_2, double P_3)
+	internal static void smethod_2353(bool P_0, bool P_1, double P_2, double P_3)
 	{
 		if (P_1)
 		{
@@ -798,7 +798,7 @@ internal static class Class520
 		}
 	}
 
-	private static string smethod_2354(string P_0)
+	internal static string smethod_2354(string P_0)
 	{
 		if (!string.IsNullOrWhiteSpace(P_0))
 		{
@@ -807,12 +807,12 @@ internal static class Class520
 		return StringDecryptor.Decode_965();
 	}
 
-	private static double smethod_2355()
+	internal static double smethod_2355()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}
 
-	private static void smethod_2356()
+	internal static void smethod_2356()
 	{
 		lock (@object)
 		{
@@ -830,13 +830,13 @@ internal static class Class520
 		}
 	}
 
-	private static void smethod_2357()
+	internal static void smethod_2357()
 	{
 		class943.method_2333();
 	}
 
 	internal static void smethod_2358()
 	{
-		smethod_2334(Class975.smethod_4609(StringDecryptor.Decode_217()), Class975.smethod_4605());
+		smethod_2334(NotificationState.smethod_4609(StringDecryptor.Decode_217()), NotificationState.smethod_4605());
 	}
 }

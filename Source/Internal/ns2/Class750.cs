@@ -18,7 +18,7 @@ namespace ns2;
 
 internal static class Class750
 {
-	private struct Struct339
+	internal struct Struct339
 	{
 		public float @float;
 
@@ -29,25 +29,25 @@ internal static class Class750
 		public Int32Rect? nullable_1;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static double @double = 32.0;
+	internal static double @double = 32.0;
 
-	private static double double_0 = 12.0;
+	internal static double double_0 = 12.0;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2 = true;
+	internal static bool bool_2 = true;
 
-	private static bool bool_3 = true;
+	internal static bool bool_3 = true;
 
-	private const double double_1 = 0.55;
+	internal const double double_1 = 0.55;
 
-	private static readonly List<Struct339> list_1 = new List<Struct339>();
+	internal static readonly List<Struct339> list_1 = new List<Struct339>();
 
-	private static readonly Dictionary<string, string> dictionary_2 = new Dictionary<string, string>();
+	internal static readonly Dictionary<string, string> dictionary_2 = new Dictionary<string, string>();
 
 	[SpecialName]
 	public static bool smethod_3599()
@@ -60,8 +60,8 @@ internal static class Class750
 		if (P_0 && !@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1291(), true);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1291(), true);
+			HashHelper.smethod_2391();
 		}
 		else if (!P_0 && @bool)
 		{
@@ -70,10 +70,10 @@ internal static class Class750
 			{
 				list_1.Clear();
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1291(), false);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1291(), false);
+			HashHelper.smethod_2391();
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1291(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1291(), P_0);
 		return true;
 	}
 
@@ -98,19 +98,19 @@ internal static class Class750
 		if (@struct.HasValue)
 		{
 			Struct214 valueOrDefault = @struct.GetValueOrDefault();
-			List<Class103.Struct28> list = Class103.smethod_196();
-			bool flag = bool_2 && Class103.smethod_248();
+			List<ClientCore.Struct28> list = ClientCore.smethod_196();
+			bool flag = bool_2 && ClientCore.smethod_248();
 			lock (list_1)
 			{
 				list_1.Clear();
-				foreach (Class103.Struct28 item in list)
+				foreach (ClientCore.Struct28 item in list)
 				{
-					Class103.Struct27? struct2 = item.method_354();
+					ClientCore.Struct27? struct2 = item.method_354();
 					if (!struct2.HasValue)
 					{
 						continue;
 					}
-					Class103.Struct27 valueOrDefault2 = struct2.GetValueOrDefault();
+					ClientCore.Struct27 valueOrDefault2 = struct2.GetValueOrDefault();
 					double num = (double)item.method_344() + 0.55;
 					double num2 = valueOrDefault.method_1383(item.method_342(), num, item.method_346());
 					if (!(num2 > @double) && valueOrDefault.method_1384(item.method_342(), num, item.method_346(), out var num3, out var float_))
@@ -118,7 +118,7 @@ internal static class Class750
 						string text = smethod_3604((valueOrDefault2.method_332().Length > 0) ? valueOrDefault2.method_332() : valueOrDefault2.method_330());
 						if (bool_0 && valueOrDefault2.method_334() > 1)
 						{
-							string text2 = text;
+							string text2 = default!;
 							DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(2, 1);
 							defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_1388());
 							defaultInterpolatedStringHandler.AppendFormatted(valueOrDefault2.method_334());
@@ -126,7 +126,7 @@ internal static class Class750
 						}
 						if (bool_1)
 						{
-							string text3 = text;
+							string text3 = default!;
 							DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(4, 1);
 							defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_368());
 							defaultInterpolatedStringHandler.AppendFormatted(num2, StringDecryptor.Decode_1048());
@@ -134,7 +134,7 @@ internal static class Class750
 							text = text3 + defaultInterpolatedStringHandler.ToStringAndClear();
 						}
 						Int32Rect? nullable_ = null;
-						if (flag && Class103.smethod_666(valueOrDefault2.method_330(), valueOrDefault2.method_332(), out var value))
+						if (flag && ClientCore.smethod_666(valueOrDefault2.method_330(), valueOrDefault2.method_332(), out var value))
 						{
 							nullable_ = value;
 						}
@@ -229,7 +229,7 @@ internal static class Class750
 			int num = text.IndexOf(':');
 			if (num >= 0)
 			{
-				string text2 = text;
+				string text2 = value;
 				int num2 = num + 1;
 				text = text2.Substring(num2, text2.Length - num2);
 			}
@@ -239,11 +239,11 @@ internal static class Class750
 			{
 				dictionary_2.Clear();
 			}
-			return dictionary_2[P_0] = text;
+			return dictionary_2[P_0] = value;
 		}
 	}
 
-	private static void smethod_3605()
+	internal static void smethod_3605()
 	{
 		lock (list_1)
 		{
@@ -254,6 +254,6 @@ internal static class Class750
 	internal static void smethod_3606()
 	{
 		Class751 @class = Class751.smethod_3607();
-		smethod_3601(Class975.smethod_4609(StringDecryptor.Decode_1892()), @class.property_337, @class.property_338, @class.property_339, @class.property_340, @class.property_341, @class.property_342);
+		smethod_3601(NotificationState.smethod_4609(StringDecryptor.Decode_1892()), @class.property_337, @class.property_338, @class.property_339, @class.property_340, @class.property_341, @class.property_342);
 	}
 }

@@ -17,7 +17,7 @@ namespace ns0;
 internal static class Class279
 {
 	[CompilerGenerated]
-	private static class Class280
+	internal static class Class280
 	{
 		public static Func<string, bool> func_2;
 
@@ -26,7 +26,7 @@ internal static class Class279
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class281
+	internal sealed class Class281
 	{
 		public static readonly Class281 class281 = new Class281();
 
@@ -77,9 +77,9 @@ internal static class Class279
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
 	public static void smethod_1507()
 	{
@@ -94,21 +94,21 @@ internal static class Class279
 		try
 		{
 			Class7.sproperty_0?.method_26();
-			Class103.smethod_185();
-			Class988.smethod_4625().method_2475();
+			ClientCore.smethod_185();
+			ConcurrentQueue.smethod_4625().method_2475();
 			Class955.smethod_4550();
-			Class173.smethod_1203();
-			Class103.smethod_156();
-			Class103.smethod_187();
-			Class103.smethod_191();
+			BitHelper.smethod_1203();
+			ClientCore.smethod_156();
+			ClientCore.smethod_187();
+			ClientCore.smethod_191();
 			try
 			{
-				Class848.smethod_3998();
+				UtilityHelper.smethod_3998();
 			}
 			catch
 			{
 			}
-			Class848.smethod_3994();
+			UtilityHelper.smethod_3994();
 			try
 			{
 				Class874.smethod_4087();
@@ -116,10 +116,10 @@ internal static class Class279
 			catch
 			{
 			}
-			Class856.smethod_4014();
+			MemoryPool.smethod_4014();
 			try
 			{
-				Class937.smethod_4310(IntPtr.Zero);
+				ProcessManager.smethod_4310(IntPtr.Zero);
 			}
 			catch
 			{
@@ -140,7 +140,7 @@ internal static class Class279
 			}
 			try
 			{
-				Class532.smethod_2392();
+				HashHelper.smethod_2392();
 			}
 			catch
 			{
@@ -194,7 +194,7 @@ internal static class Class279
 		}
 	}
 
-	private static void smethod_1508()
+	internal static void smethod_1508()
 	{
 		try
 		{
@@ -202,14 +202,14 @@ internal static class Class279
 			GC.WaitForPendingFinalizers();
 			GC.Collect(GC.MaxGeneration, GCCollectionMode.Aggressive, blocking: true, compacting: true);
 			using Process process = Process.GetCurrentProcess();
-			Class937.smethod_4375(process.Handle, new IntPtr(-1), new IntPtr(-1));
+			ProcessManager.smethod_4375(process.Handle, new IntPtr(-1), new IntPtr(-1));
 		}
 		catch
 		{
 		}
 	}
 
-	private static (List<string> Files, List<string> Dirs) smethod_1509()
+	internal static (List<string> Files, List<string> Dirs) smethod_1509()
 	{
 		HashSet<string> hashSet = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 		HashSet<string> hashSet2 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -248,7 +248,7 @@ internal static class Class279
 				smethod_1510(hashSet, directoryName2, Path.GetFileName(text2) + StringDecryptor.Decode_982());
 			}
 		}
-		hashSet.Add(Class103.smethod_181());
+		hashSet.Add(ClientCore.smethod_181());
 		foreach (string item in hashSet3)
 		{
 			hashSet.Add(Path.Combine(item, StringDecryptor.Decode_7()));
@@ -277,7 +277,7 @@ internal static class Class279
 		return (Files: hashSet.Where((string P_0) => !string.IsNullOrWhiteSpace(P_0)).ToList(), Dirs: hashSet2.Where((string P_0) => !string.IsNullOrWhiteSpace(P_0)).ToList());
 	}
 
-	private static void smethod_1510(HashSet<string> P_0, string P_1, string P_2)
+	internal static void smethod_1510(HashSet<string> P_0, string P_1, string P_2)
 	{
 		try
 		{
@@ -295,7 +295,7 @@ internal static class Class279
 		}
 	}
 
-	private static void smethod_1511(List<string> P_0, List<string> P_1)
+	internal static void smethod_1511(List<string> P_0, List<string> P_1)
 	{
 		foreach (string item in P_0)
 		{
@@ -325,7 +325,7 @@ internal static class Class279
 		}
 	}
 
-	private static void smethod_1512(List<string> P_0, List<string> P_1)
+	internal static void smethod_1512(List<string> P_0, List<string> P_1)
 	{
 		try
 		{

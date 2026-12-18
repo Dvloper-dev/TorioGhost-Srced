@@ -6,16 +6,16 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns4;
 
-internal sealed class Class1053(bool, string) : IEquatable<Class1053>
+internal sealed class Class1053(bool P_0, string P_1) : IEquatable<Class1053>
 {
 	[CompilerGenerated]
-	private readonly bool @bool;
+	internal bool @bool = P_0;
 
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string = P_1;
 
 	[CompilerGenerated]
-	private Type property_451
+	internal Type property_451
 	{
 		[CompilerGenerated]
 		get
@@ -24,12 +24,6 @@ internal sealed class Class1053(bool, string) : IEquatable<Class1053>
 		}
 	}
 
-	public Class1053(bool P_0, string P_1)
-	{
-		@bool = P_0;
-		@string = P_1;
-		base._002Ector();
-	}
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -80,7 +74,7 @@ internal sealed class Class1053(bool, string) : IEquatable<Class1053>
 	}
 
 	[CompilerGenerated]
-	private bool method_2656(StringBuilder P_0)
+	internal bool method_2656(StringBuilder P_0)
 	{
 		RuntimeHelpers.EnsureSufficientExecutionStack();
 		P_0.Append(StringDecryptor.Decode_3325());
@@ -125,7 +119,7 @@ internal sealed class Class1053(bool, string) : IEquatable<Class1053>
 	{
 		if ((object)this != P_0)
 		{
-			if ((object)P_0 != null && property_451 == P_0.property_451 && EqualityComparer<bool>.Default.Equals(P_0, P_0.P_0))
+			if ((object)P_0 != null && property_451 == P_0.property_451)
 			{
 				return EqualityComparer<string>.Default.Equals(@string, P_0.@string);
 			}
@@ -137,15 +131,9 @@ internal sealed class Class1053(bool, string) : IEquatable<Class1053>
 	[CompilerGenerated]
 	public Class1053 method_2657()
 	{
-		return new Class1053(this);
+		return this;
 	}
 
-	[CompilerGenerated]
-	private Class1053(Class1053 P_0)
-	{
-		@bool = P_0.@bool;
-		@string = P_0.@string;
-	}
 
 	[CompilerGenerated]
 	public void method_2658(out bool P_0, out string P_1)

@@ -36,27 +36,27 @@ namespace TorioClient.GUI.ClickGui;
 
 public class DropdownClickGui : UserControl, IComponentConnector
 {
-	private readonly Dictionary<string, CategoryPanelControl> _moduleToPanel = new Dictionary<string, CategoryPanelControl>();
+	internal Dictionary<string, CategoryPanelControl> _moduleToPanel = new Dictionary<string, CategoryPanelControl>();
 
 	public const double GlassCornerRadius = 8.0;
 
-	private const double HubBaseScale = 1.12;
+	internal const double HubBaseScale = 1.12;
 
-	private TextBlock? _languageText;
+	internal TextBlock? _languageText;
 
-	private bool _locHooked;
+	internal bool _locHooked;
 
-	private StackPanel? _hubCard;
+	internal StackPanel? _hubCard;
 
-	private Border? _accentPreview;
+	internal Border? _accentPreview;
 
-	private TextBox? _accentHexBox;
+	internal TextBox? _accentHexBox;
 
-	private bool _updatingAccentUi;
+	internal bool _updatingAccentUi;
 
-	private const double HubControlHeight = 26.0;
+	internal const double HubControlHeight = 26.0;
 
-	private static readonly string[] AccentPresets = new string[15]
+	internal static readonly string[] AccentPresets = new string[15]
 	{
 		StringDecryptor.Decode_851(),
 		StringDecryptor.Decode_2784(),
@@ -75,21 +75,21 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		StringDecryptor.Decode_869()
 	};
 
-	private const double AccentSwatchSize = 22.0;
+	internal const double AccentSwatchSize = 22.0;
 
-	private readonly List<(Border Swatch, string Hex)> _accentSwatches = new List<(Border, string)>();
+	internal List<(Border Swatch, string Hex)> _accentSwatches = new List<(Border, string)>();
 
-	private Border? _accentCustomButton;
+	internal Border? _accentCustomButton;
 
-	private AccentColorPicker? _accentPicker;
+	internal AccentColorPicker? _accentPicker;
 
-	private FrameworkElement? _accentAnchor;
+	internal FrameworkElement? _accentAnchor;
 
-	private Func<bool>? _closeAccentOnBack;
+	internal Func<bool>? _closeAccentOnBack;
 
-	private bool _hiddenWhileOpen;
+	internal bool _hiddenWhileOpen;
 
-	private static readonly (string KeyName, string DisplayName)[] ExtraKeybinds = new(string, string)[12]
+	internal static readonly (string KeyName, string DisplayName)[] ExtraKeybinds = new(string, string)[12]
 	{
 		(StringDecryptor.Decode_1186(), StringDecryptor.Decode_2797()),
 		(StringDecryptor.Decode_1187(), StringDecryptor.Decode_2798()),
@@ -105,17 +105,17 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		(StringDecryptor.Decode_75(), StringDecryptor.Decode_2810())
 	};
 
-	private const double TopBarGap = 8.0;
+	internal const double TopBarGap = 8.0;
 
-	private Class7? _config;
+	internal Class7? _config;
 
-	private string? _hubTabBeforeHide;
+	internal string? _hubTabBeforeHide;
 
-	private bool _hubHighlightPlaced;
+	internal bool _hubHighlightPlaced;
 
-	private CosmeticsView? _hubCosmetics;
+	internal CosmeticsView? _hubCosmetics;
 
-	private string? _hubTab;
+	internal string? _hubTab;
 
 	internal Canvas PanelsCanvas;
 
@@ -211,13 +211,13 @@ public class DropdownClickGui : UserControl, IComponentConnector
 
 	internal ContentControl HubPopupHost;
 
-	private bool _contentLoaded;
+	internal bool _contentLoaded;
 
 	public TextBox SearchBox => SearchInputBox;
 
 	public bool SuppressNextOpenAnimation { get; set; }
 
-	private static IEnumerable<(string KeyName, string DisplayName)> KnownKeybinds => (from m in ModuleCatalog.All
+	internal static IEnumerable<(string KeyName, string DisplayName)> KnownKeybinds => (from m in ModuleCatalog.All
 		where m.Key != ModuleKey.None
 		select (KeyName: m.KeyName, Name: m.Name)).Concat(ExtraKeybinds);
 
@@ -246,20 +246,20 @@ public class DropdownClickGui : UserControl, IComponentConnector
 	public DropdownClickGui()
 	{
 		InitializeComponent();
-		Class885.smethod_4162(CombatPanel.CategoryTitleText, StringDecryptor.Decode_2713());
+		VectorHelper.smethod_4162(CombatPanel.CategoryTitleText, StringDecryptor.Decode_2713());
 		CombatPanel.CategoryIconSource = new BitmapImage(new Uri(StringDecryptor.Decode_2714()));
-		Class885.smethod_4162(MovementPanel.CategoryTitleText, StringDecryptor.Decode_2715());
+		VectorHelper.smethod_4162(MovementPanel.CategoryTitleText, StringDecryptor.Decode_2715());
 		MovementPanel.CategoryIconSource = new BitmapImage(new Uri(StringDecryptor.Decode_2716()));
-		Class885.smethod_4162(VisualPanel.CategoryTitleText, StringDecryptor.Decode_2717());
+		VectorHelper.smethod_4162(VisualPanel.CategoryTitleText, StringDecryptor.Decode_2717());
 		VisualPanel.CategoryIconSource = new BitmapImage(new Uri(StringDecryptor.Decode_2718()));
-		Class885.smethod_4162(UtilityPanel.CategoryTitleText, StringDecryptor.Decode_2719());
+		VectorHelper.smethod_4162(UtilityPanel.CategoryTitleText, StringDecryptor.Decode_2719());
 		UtilityPanel.CategoryIconSource = new BitmapImage(new Uri(StringDecryptor.Decode_2720()));
-		Class885.smethod_4162(ClientPanel.CategoryTitleText, StringDecryptor.Decode_2721());
+		VectorHelper.smethod_4162(ClientPanel.CategoryTitleText, StringDecryptor.Decode_2721());
 		ClientPanel.CategoryIconSource = new BitmapImage(new Uri(StringDecryptor.Decode_2722()));
 		if (!_locHooked)
 		{
 			_locHooked = true;
-			Class885.smethod_4144(OnLanguageChanged);
+			VectorHelper.smethod_4144(OnLanguageChanged);
 		}
 		CombatPanel.ModuleToggled += OnPanelModuleToggled;
 		MovementPanel.ModuleToggled += OnPanelModuleToggled;
@@ -499,7 +499,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return num;
 	}
 
-	private void FitCornersSoon()
+	internal void FitCornersSoon()
 	{
 		base.Dispatcher.BeginInvoke(new Action(Fit), DispatcherPriority.Loaded);
 		DispatcherTimer later = new DispatcherTimer
@@ -522,7 +522,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private bool FitCorner(Border? elem, double px)
+	internal bool FitCorner(Border? elem, double px)
 	{
 		if (elem == null || elem.ActualWidth <= 0.0)
 		{
@@ -545,7 +545,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return false;
 	}
 
-	private void HubOverlay_SizeChanged(object sender, SizeChangedEventArgs e)
+	internal void HubOverlay_SizeChanged(object sender, SizeChangedEventArgs e)
 	{
 		double width = e.NewSize.Width;
 		double height = e.NewSize.Height;
@@ -680,7 +680,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return (byte)num != 0;
 	}
 
-	private void OnPanelModuleResetRequested(string moduleId)
+	internal void OnPanelModuleResetRequested(string moduleId)
 	{
 		if (_config != null)
 		{
@@ -723,7 +723,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 				AddModule(panel, moduleInfo.Id, cfg, value);
 				continue;
 			}
-			Func<Class1029> settings = moduleInfo.Settings;
+			Func<SettingBase> settings = moduleInfo.Settings;
 			if (settings != null)
 			{
 				AddModule(panel, moduleInfo.Id, cfg, delegate(StackPanel s)
@@ -737,18 +737,18 @@ public class DropdownClickGui : UserControl, IComponentConnector
 			}
 		}
 		ClientPanel.AddButtonItem(StringDecryptor.Decode_2725(), ResetPanelPositions);
-		(string Code, string Name)[] langs = Class885.array;
+		(string Code, string Name)[] langs = VectorHelper.array;
 		_languageText = ClientPanel.AddButtonItem(LanguageRowText(), delegate
 		{
-			Class885.smethod_4147(langs[(LangIndex() + 1) % langs.Length].Code);
+			VectorHelper.smethod_4147(langs[(LangIndex() + 1) % langs.Length].Code);
 		}, null, delegate(StackPanel s)
 		{
 			s.Children.Add(ClientPanel.CreateComboSetting(StringDecryptor.Decode_2727(), Array.ConvertAll(langs, ((string Code, string Name) l) => l.Name), LangIndex(), delegate(int idx)
 			{
-				Class885.smethod_4147(langs[idx].Code);
+				VectorHelper.smethod_4147(langs[idx].Code);
 			}, StringDecryptor.Decode_2333(), StringDecryptor.Decode_2999(), (object v) => Array.FindIndex(langs, ((string Code, string Name) l) => l.Code == v as string)));
 		});
-		Class885.smethod_4159(_languageText);
+		VectorHelper.smethod_4159(_languageText);
 		ClientPanel.AddButtonItem(StringDecryptor.Decode_2726(), delegate
 		{
 			this.SelfDestructRequested?.Invoke();
@@ -768,19 +768,19 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		{
 			array[num].SortModulesAlphabetically();
 		}
-		Class885.smethod_4163(this);
+		VectorHelper.smethod_4163(this);
 		int LangIndex()
 		{
-			return Math.Max(0, Array.FindIndex(langs, ((string Code, string Name) l) => l.Code == Class885.smethod_4142()));
+			return Math.Max(0, Array.FindIndex(langs, ((string Code, string Name) l) => l.Code == VectorHelper.smethod_4142()));
 		}
 	}
 
-	private static string LanguageRowText()
+	internal static string LanguageRowText()
 	{
-		return Class885.smethod_4148(StringDecryptor.Decode_2727()) + StringDecryptor.Decode_1054() + Class885.smethod_4151(Class885.smethod_4142());
+		return VectorHelper.smethod_4148(StringDecryptor.Decode_2727()) + StringDecryptor.Decode_1054() + VectorHelper.smethod_4151(VectorHelper.smethod_4142());
 	}
 
-	private void OnLanguageChanged()
+	internal void OnLanguageChanged()
 	{
 		if (base.Dispatcher.CheckAccess())
 		{
@@ -792,7 +792,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 		void Run()
 		{
-			Class885.smethod_4163(this);
+			VectorHelper.smethod_4163(this);
 			if (_languageText != null)
 			{
 				_languageText.Text = LanguageRowText();
@@ -800,7 +800,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void AddHubSection(string title)
+	internal void AddHubSection(string title)
 	{
 		StackPanel stackPanel = new StackPanel();
 		stackPanel.Children.Add(new TextBlock
@@ -825,12 +825,12 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		_hubCard = stackPanel;
 	}
 
-	private void AddHubRow(UIElement row)
+	internal void AddHubRow(UIElement row)
 	{
 		_hubCard?.Children.Add(row);
 	}
 
-	private void BuildHubSettings(Class7 cfg)
+	internal void BuildHubSettings(Class7 cfg)
 	{
 		AddHubSection(StringDecryptor.Decode_2728());
 		AddHubRow(HubSegmented(StringDecryptor.Decode_2729(), new string[2]
@@ -890,7 +890,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}, StringDecryptor.Decode_2333(), StringDecryptor.Decode_2752()));
 	}
 
-	private static Grid HubRowFrame(string label, UIElement control)
+	internal static Grid HubRowFrame(string label, UIElement control)
 	{
 		Grid obj = new Grid
 		{
@@ -925,7 +925,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return obj;
 	}
 
-	private UIElement HubToggle(string label, bool initial, Action<bool> onChanged, string section, string key)
+	internal UIElement HubToggle(string label, bool initial, Action<bool> onChanged, string section, string key)
 	{
 		bool updating = false;
 		CheckBox cb = new CheckBox
@@ -956,7 +956,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2755(), 553, StringDecryptor.Decode_3809());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2755(), 553, StringDecryptor.Decode_3809());
 			}
 			finally
 			{
@@ -966,7 +966,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return HubRowFrame(label, cb);
 	}
 
-	private UIElement HubSegmented(string label, string[] options, int initial, Action<int> onChanged, string section, string key, Func<object, int> valueToIndex)
+	internal UIElement HubSegmented(string label, string[] options, int initial, Action<int> onChanged, string section, string key, Func<object, int> valueToIndex)
 	{
 		StackPanel stackPanel = new StackPanel
 		{
@@ -1024,7 +1024,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2755(), 607, StringDecryptor.Decode_3810());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2755(), 607, StringDecryptor.Decode_3810());
 			}
 		});
 		return HubRowFrame(label, control);
@@ -1047,7 +1047,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private UIElement HubScaleSlider(string label, double min, double max, double step, double initial, Action<double> onCommitted, string section, string key, Func<double, double> valueMapper)
+	internal UIElement HubScaleSlider(string label, double min, double max, double step, double initial, Action<double> onCommitted, string section, string key, Func<double, double> valueMapper)
 	{
 		TextBlock value = new TextBlock
 		{
@@ -1107,8 +1107,8 @@ public class DropdownClickGui : UserControl, IComponentConnector
 			{
 				double num = Math.Clamp(valueMapper(Convert.ToDouble(v)), min, max);
 				updating = true;
-				slider.Value = num;
-				committed = num;
+				slider.Value = default!;
+				committed = default!;
 				TextBlock textBlock2 = value;
 				DefaultInterpolatedStringHandler defaultInterpolatedStringHandler2 = new DefaultInterpolatedStringHandler(1, 1);
 				defaultInterpolatedStringHandler2.AppendFormatted(num, StringDecryptor.Decode_1093());
@@ -1117,7 +1117,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2755(), 653, StringDecryptor.Decode_3811());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2755(), 653, StringDecryptor.Decode_3811());
 			}
 			finally
 			{
@@ -1142,7 +1142,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private UIElement BuildAccentPicker(Class7 cfg)
+	internal UIElement BuildAccentPicker(Class7 cfg)
 	{
 		StackPanel stackPanel = new StackPanel
 		{
@@ -1245,7 +1245,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return stackPanel;
 	}
 
-	private static Border NewAccentCell(Brush fill)
+	internal static Border NewAccentCell(Brush fill)
 	{
 		Border cell = new Border
 		{
@@ -1275,7 +1275,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return cell;
 	}
 
-	private static Brush ColorWheelBrush()
+	internal static Brush ColorWheelBrush()
 	{
 		DrawingGroup drawingGroup = new DrawingGroup();
 		for (int i = 0; i < 36; i++)
@@ -1300,7 +1300,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return drawingBrush;
 	}
 
-	private void OpenAccentPicker(FrameworkElement anchor, Class7 cfg)
+	internal void OpenAccentPicker(FrameworkElement anchor, Class7 cfg)
 	{
 		Color color;
 		try
@@ -1383,7 +1383,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void CloseAccentPicker()
+	internal void CloseAccentPicker()
 	{
 		if (HubPopupLayer != null && HubPopupLayer.Visibility == Visibility.Visible)
 		{
@@ -1392,13 +1392,13 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void HubPopupLayer_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void HubPopupLayer_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		e.Handled = true;
 		CloseAccentPicker();
 	}
 
-	private void CommitAccent(string? hex, Class7 cfg)
+	internal void CommitAccent(string? hex, Class7 cfg)
 	{
 		if (!_updatingAccentUi)
 		{
@@ -1428,7 +1428,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 			}
 			if (_accentHexBox != null && !_accentHexBox.IsKeyboardFocused)
 			{
-				_accentHexBox.Text = text;
+				_accentHexBox.Text = default!;
 			}
 			bool flag = false;
 			foreach (var accentSwatch in _accentSwatches)
@@ -1449,7 +1449,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private static void SetAccentCellSelected(Border cell, bool on)
+	internal static void SetAccentCellSelected(Border cell, bool on)
 	{
 		cell.BorderBrush = (on ? Brushes.White : new SolidColorBrush(Color.FromArgb(38, byte.MaxValue, byte.MaxValue, byte.MaxValue)));
 		cell.BorderThickness = new Thickness((!on) ? 1 : 2);
@@ -1502,11 +1502,11 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_2755(), 913, StringDecryptor.Decode_2756());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2755(), 913, StringDecryptor.Decode_2756());
 		}
 	}
 
-	private void OnSettingChanged(string section, string key, object value, Class7 cfg)
+	internal void OnSettingChanged(string section, string key, object value, Class7 cfg)
 	{
 		cfg.method_46(section, key, value);
 		this.ModuleSettingChanged?.Invoke(section, key, value);
@@ -1525,12 +1525,12 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return null;
 	}
 
-	private static bool IsGuiKey(string name)
+	internal static bool IsGuiKey(string name)
 	{
 		return name.Equals(StringDecryptor.Decode_2053(), StringComparison.OrdinalIgnoreCase);
 	}
 
-	private static IEnumerable<(string KeyName, string Display)> KeyClashes(Class7 cfg, string currentName, string candidateKey)
+	internal static IEnumerable<(string KeyName, string Display)> KeyClashes(Class7 cfg, string currentName, string candidateKey)
 	{
 		if (string.IsNullOrWhiteSpace(candidateKey) || candidateKey.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
@@ -1576,13 +1576,13 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void OnKeybindChanged(string keybindName, string newKey, Class7 cfg)
+	internal void OnKeybindChanged(string keybindName, string newKey, Class7 cfg)
 	{
 		cfg.method_32(keybindName, newKey);
 		this.ModuleKeybindChanged?.Invoke(keybindName, newKey);
 	}
 
-	private CategoryPanelControl? PanelFor(ModuleCategory category)
+	internal CategoryPanelControl? PanelFor(ModuleCategory category)
 	{
 		return category switch
 		{
@@ -1594,7 +1594,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		};
 	}
 
-	private Dictionary<string, Action<StackPanel>?> ClickGuiRows(Class7 cfg)
+	internal Dictionary<string, Action<StackPanel>?> ClickGuiRows(Class7 cfg)
 	{
 		return new Dictionary<string, Action<StackPanel>>
 		{
@@ -1671,7 +1671,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		};
 	}
 
-	private void AddModule(CategoryPanelControl panel, string id, Class7 cfg, Action<StackPanel>? buildSettings = null)
+	internal void AddModule(CategoryPanelControl panel, string id, Class7 cfg, Action<StackPanel>? buildSettings = null)
 	{
 		ModuleInfo info = ModuleCatalog.Find(id) ?? throw new ArgumentException(StringDecryptor.Decode_2757() + id);
 		string id2 = info.Id;
@@ -1712,7 +1712,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void OnPanelModuleToggled(string moduleId, bool newState)
+	internal void OnPanelModuleToggled(string moduleId, bool newState)
 	{
 		string arg = ModuleCatalog.StateKeyOf(ModuleCatalog.Normalize(moduleId));
 		this.ModuleStateToggled?.Invoke(arg, newState);
@@ -1740,7 +1740,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private double TopBarClearance(double left, double width)
+	internal double TopBarClearance(double left, double width)
 	{
 		double actualWidth = TopBarHost.ActualWidth;
 		if (actualWidth <= 0.0 || PanelsCanvas.ActualWidth <= 0.0)
@@ -1755,7 +1755,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		return 0.0;
 	}
 
-	private void KeepPanelsClearOfTopBar()
+	internal void KeepPanelsClearOfTopBar()
 	{
 		CategoryPanelControl[] array = new CategoryPanelControl[5] { CombatPanel, MovementPanel, VisualPanel, UtilityPanel, ClientPanel };
 		for (int i = 0; i < array.Length; i++)
@@ -1814,7 +1814,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		this.PanelBoundsChanged?.Invoke();
 	}
 
-	private void OnPanelPositionOrStateChanged()
+	internal void OnPanelPositionOrStateChanged()
 	{
 		if (_config != null)
 		{
@@ -1822,7 +1822,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void OnPanelCollapsedChanged(bool _)
+	internal void OnPanelCollapsedChanged(bool _)
 	{
 		if (_config != null)
 		{
@@ -1830,7 +1830,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private static void LoadPanelPos(Class7 cfg, string panelName, CategoryPanelControl panel, double defaultX, double defaultY)
+	internal static void LoadPanelPos(Class7 cfg, string panelName, CategoryPanelControl panel, double defaultX, double defaultY)
 	{
 		double num = cfg.method_42(StringDecryptor.Decode_2763(), panelName + StringDecryptor.Decode_2567(), defaultX);
 		double num2 = cfg.method_42(StringDecryptor.Decode_2763(), panelName + StringDecryptor.Decode_2568(), defaultY);
@@ -1862,7 +1862,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		SavePanelPos(cfg, StringDecryptor.Decode_2762(), ClientPanel);
 	}
 
-	private static void SavePanelPos(Class7 cfg, string panelName, CategoryPanelControl panel)
+	internal static void SavePanelPos(Class7 cfg, string panelName, CategoryPanelControl panel)
 	{
 		double left = Canvas.GetLeft(panel);
 		double top = Canvas.GetTop(panel);
@@ -1877,7 +1877,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		cfg.method_46(StringDecryptor.Decode_2763(), panelName + StringDecryptor.Decode_2764(), panel.IsCollapsed);
 	}
 
-	private void SearchInputBox_TextChanged(object sender, TextChangedEventArgs e)
+	internal void SearchInputBox_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		string text = SearchInputBox.Text;
 		SearchPlaceholder.Visibility = ((!string.IsNullOrEmpty(text)) ? Visibility.Collapsed : Visibility.Visible);
@@ -1885,7 +1885,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		PerformSearch(text);
 	}
 
-	private void SearchInputBox_KeyDown(object sender, KeyEventArgs e)
+	internal void SearchInputBox_KeyDown(object sender, KeyEventArgs e)
 	{
 		if (e.Key == Key.Return)
 		{
@@ -1904,7 +1904,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void PerformSearch(string query)
+	internal void PerformSearch(string query)
 	{
 		CombatPanel.FilterModules(query);
 		MovementPanel.FilterModules(query);
@@ -1914,7 +1914,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		this.PanelBoundsChanged?.Invoke();
 	}
 
-	private void SearchClearButton_Click(object sender, RoutedEventArgs e)
+	internal void SearchClearButton_Click(object sender, RoutedEventArgs e)
 	{
 		SearchInputBox.Text = string.Empty;
 		SearchInputBox.Focus();
@@ -1931,7 +1931,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		UpdateTopBarHubButtons(null);
 	}
 
-	private void SetHubBackgroundHidden(bool hidden)
+	internal void SetHubBackgroundHidden(bool hidden)
 	{
 		Visibility visibility = (hidden ? Visibility.Hidden : Visibility.Visible);
 		if (PanelsCanvas != null)
@@ -1944,7 +1944,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void TopBarHubButton_Click(object sender, RoutedEventArgs e)
+	internal void TopBarHubButton_Click(object sender, RoutedEventArgs e)
 	{
 		string text = ((sender == TopBarFriendsButton) ? StringDecryptor.Decode_222() : ((sender == TopBarConfigButton) ? StringDecryptor.Decode_65() : ((sender == TopBarSettingsButton) ? StringDecryptor.Decode_2765() : StringDecryptor.Decode_1633())));
 		bool flag = HubOverlay.Visibility == Visibility.Visible;
@@ -1967,7 +1967,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void OpenHub(string tab)
+	internal void OpenHub(string tab)
 	{
 		HubFlyout.BeginAnimation(UIElement.OpacityProperty, null);
 		HubBackdrop.BeginAnimation(UIElement.OpacityProperty, null);
@@ -1981,7 +1981,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		FitCornersSoon();
 	}
 
-	private void RestoreHubAfterShow(bool animate)
+	internal void RestoreHubAfterShow(bool animate)
 	{
 		string hubTabBeforeHide = _hubTabBeforeHide;
 		_hubTabBeforeHide = null;
@@ -1996,7 +1996,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void PlayHubPopAnimation()
+	internal void PlayHubPopAnimation()
 	{
 		TimeSpan timeSpan = TimeSpan.FromMilliseconds(260L, 0L);
 		BackEase easingFunction = new BackEase
@@ -2032,7 +2032,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		scaleTransform.BeginAnimation(ScaleTransform.ScaleYProperty, doubleAnimation);
 	}
 
-	private void TorioIcon_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void TorioIcon_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		if (Random.Shared.NextDouble() < 0.01)
 		{
@@ -2040,19 +2040,19 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void BackToModernButton_Click(object sender, RoutedEventArgs e)
+	internal void BackToModernButton_Click(object sender, RoutedEventArgs e)
 	{
 		CloseFlyouts();
 		this.SwitchToModernRequested?.Invoke();
 	}
 
-	private void EditHudButton_Click(object sender, RoutedEventArgs e)
+	internal void EditHudButton_Click(object sender, RoutedEventArgs e)
 	{
 		CloseFlyouts();
 		this.EditHudRequested?.Invoke();
 	}
 
-	private void UpdateTopBarHubButtons(string? openTab)
+	internal void UpdateTopBarHubButtons(string? openTab)
 	{
 		if (TopBarCosmeticsButton != null)
 		{
@@ -2072,13 +2072,13 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void HubCloseButton_Click(object sender, RoutedEventArgs e)
+	internal void HubCloseButton_Click(object sender, RoutedEventArgs e)
 	{
 		CloseFlyouts();
 		this.PanelBoundsChanged?.Invoke();
 	}
 
-	private void MoveHubTabHighlight(string tab)
+	internal void MoveHubTabHighlight(string tab)
 	{
 		int num = ((tab == StringDecryptor.Decode_222()) ? 1 : ((tab == StringDecryptor.Decode_65()) ? 2 : ((tab == StringDecryptor.Decode_2765()) ? 3 : 0)));
 		double num2 = num * 42;
@@ -2102,12 +2102,12 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void HubTab_Click(object sender, RoutedEventArgs e)
+	internal void HubTab_Click(object sender, RoutedEventArgs e)
 	{
 		ShowHubTab((sender == HubTabFriends) ? StringDecryptor.Decode_222() : ((sender == HubTabConfig) ? StringDecryptor.Decode_65() : ((sender == HubTabSettings) ? StringDecryptor.Decode_2765() : StringDecryptor.Decode_1633())));
 	}
 
-	private void ShowHubTab(string tab)
+	internal void ShowHubTab(string tab)
 	{
 		if (tab != StringDecryptor.Decode_222() && tab != StringDecryptor.Decode_65() && tab != StringDecryptor.Decode_2765())
 		{
@@ -2146,14 +2146,14 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		this.PanelBoundsChanged?.Invoke();
 	}
 
-	private void HubBackdrop_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void HubBackdrop_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		CloseFlyouts();
 		this.PanelBoundsChanged?.Invoke();
 		e.Handled = true;
 	}
 
-	private void PowerButton_Click(object sender, RoutedEventArgs e)
+	internal void PowerButton_Click(object sender, RoutedEventArgs e)
 	{
 		this.PowerButtonClicked?.Invoke();
 	}
@@ -2322,17 +2322,17 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void ImportProfileButton_Click(object sender, RoutedEventArgs e)
+	internal void ImportProfileButton_Click(object sender, RoutedEventArgs e)
 	{
 		this.ProfileActionRequested?.Invoke(StringDecryptor.Decode_2778(), null);
 	}
 
-	private void ReloadProfileButton_Click(object sender, RoutedEventArgs e)
+	internal void ReloadProfileButton_Click(object sender, RoutedEventArgs e)
 	{
 		this.ProfileActionRequested?.Invoke(StringDecryptor.Decode_2779(), null);
 	}
 
-	private void OpenConfigFolderButton_Click(object sender, RoutedEventArgs e)
+	internal void OpenConfigFolderButton_Click(object sender, RoutedEventArgs e)
 	{
 		this.ProfileActionRequested?.Invoke(StringDecryptor.Decode_2780(), null);
 	}
@@ -2357,12 +2357,12 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void CreateProfileButton_Click(object sender, RoutedEventArgs e)
+	internal void CreateProfileButton_Click(object sender, RoutedEventArgs e)
 	{
 		PerformCreateProfile();
 	}
 
-	private void PerformCreateProfile()
+	internal void PerformCreateProfile()
 	{
 		if (_config == null)
 		{
@@ -2391,7 +2391,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void NewProfileInputBox_TextChanged(object sender, TextChangedEventArgs e)
+	internal void NewProfileInputBox_TextChanged(object sender, TextChangedEventArgs e)
 	{
 		NewProfilePlaceholder.Visibility = ((!string.IsNullOrEmpty(NewProfileInputBox.Text)) ? Visibility.Collapsed : Visibility.Visible);
 	}
@@ -2423,7 +2423,7 @@ public class DropdownClickGui : UserControl, IComponentConnector
 		}
 	}
 
-	private void SyncHubSearchClearScale()
+	internal void SyncHubSearchClearScale()
 	{
 		if (HubSearchHost.Content is PlayerSearchPanel playerSearchPanel)
 		{

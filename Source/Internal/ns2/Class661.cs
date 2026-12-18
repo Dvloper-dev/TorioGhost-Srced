@@ -8,19 +8,19 @@ namespace ns2;
 internal static class Class661
 {
 	[CompilerGenerated]
-	private static float? nullable_1;
+	internal static float? nullable_1;
 
-	private static readonly float[] array = new float[3] { 0f, -0.3f, -1.22f };
+	internal static readonly float[] array = new float[3] { 0f, -0.3f, -1.22f };
 
-	private static float @float = float.NaN;
+	internal static float @float = float.NaN;
 
-	private static long @long;
-
-	[CompilerGenerated]
-	private static float? nullable_1_0;
+	internal static long @long;
 
 	[CompilerGenerated]
-	private static bool @bool;
+	internal static float? nullable_1_0;
+
+	[CompilerGenerated]
+	internal static bool @bool;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -31,7 +31,7 @@ internal static class Class661
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3130(float? P_0)
+	internal static void smethod_3130(float? P_0)
 	{
 		nullable_1 = P_0;
 	}
@@ -45,7 +45,7 @@ internal static class Class661
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3132(float? P_0)
+	internal static void smethod_3132(float? P_0)
 	{
 		nullable_1_0 = P_0;
 	}
@@ -59,7 +59,7 @@ internal static class Class661
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3134(bool P_0)
+	internal static void smethod_3134(bool P_0)
 	{
 		@bool = P_0;
 	}
@@ -68,15 +68,15 @@ internal static class Class661
 	{
 		P_0 = (P_1 = default(Vector3));
 		P_2 = 0f;
-		nint num = Class665.smethod_3166();
+		nint num = StringHelper.smethod_3166();
 		if (num == IntPtr.Zero)
 		{
 			return false;
 		}
-		Class103.Struct26? @struct = Class103.smethod_193(num);
+		ClientCore.Struct26? @struct = ClientCore.smethod_193(num);
 		if (@struct.HasValue)
 		{
-			Class103.Struct26 valueOrDefault = @struct.GetValueOrDefault();
+			ClientCore.Struct26 valueOrDefault = @struct.GetValueOrDefault();
 			float x = valueOrDefault.method_322().X;
 			float y = valueOrDefault.method_322().Y;
 			float z = valueOrDefault.method_322().Z;
@@ -98,12 +98,12 @@ internal static class Class661
 	{
 		smethod_3132(null);
 		smethod_3134(false);
-		nint num = Class665.smethod_3166();
+		nint num = StringHelper.smethod_3166();
 		if (num == IntPtr.Zero)
 		{
 			return null;
 		}
-		Class103.Struct26? @struct = Class103.smethod_193(num);
+		ClientCore.Struct26? @struct = ClientCore.smethod_193(num);
 		float y2;
 		float y3;
 		float y4;
@@ -111,7 +111,7 @@ internal static class Class661
 		int num6;
 		if (@struct.HasValue)
 		{
-			Class103.Struct26 valueOrDefault = @struct.GetValueOrDefault();
+			ClientCore.Struct26 valueOrDefault = @struct.GetValueOrDefault();
 			float x = valueOrDefault.method_322().X;
 			float y = valueOrDefault.method_322().Y;
 			float z = valueOrDefault.method_322().Z;
@@ -136,7 +136,7 @@ internal static class Class661
 			smethod_3134(Math.Abs(y2 - y3) < 0.0001f && Math.Abs(y4) < 0.0001f);
 			if (!(num3 < 1f))
 			{
-				ulong? num5 = Class665.smethod_3167();
+				ulong? num5 = StringHelper.smethod_3167();
 				if (num5.HasValue)
 				{
 					ulong valueOrDefault2 = num5.GetValueOrDefault();

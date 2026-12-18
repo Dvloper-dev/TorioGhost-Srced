@@ -9,13 +9,13 @@ namespace TorioClient.GUI;
 
 internal static class GlassIcon
 {
-	private const string IconUri = "pack://application:,,,/TorioClient;component/Resources/Images/icon.png";
+	internal const string IconUri = "pack://application:,,,/TorioClient;component/Resources/Images/icon.png";
 
-	private static BitmapSource? _original;
+	internal static BitmapSource? _original;
 
-	private static BitmapSource? _solid;
+	internal static BitmapSource? _solid;
 
-	private static Color _solidAccent;
+	internal static Color _solidAccent;
 
 	public static BitmapSource Original => _original ?? (_original = Load());
 
@@ -29,14 +29,14 @@ internal static class GlassIcon
 		return _solid;
 	}
 
-	private static BitmapSource Load()
+	internal static BitmapSource Load()
 	{
 		BitmapImage bitmapImage = new BitmapImage(new Uri(StringDecryptor.Decode_2054(), UriKind.Absolute));
 		bitmapImage.Freeze();
 		return bitmapImage;
 	}
 
-	private static BitmapSource MakeIcon(BitmapSource src, Color accent, double tileOpacity, double rimOpacity)
+	internal static BitmapSource MakeIcon(BitmapSource src, Color accent, double tileOpacity, double rimOpacity)
 	{
 		FormatConvertedBitmap formatConvertedBitmap = new FormatConvertedBitmap(src, PixelFormats.Bgra32, null, 0.0);
 		int pixelWidth = formatConvertedBitmap.PixelWidth;

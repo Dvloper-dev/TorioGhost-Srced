@@ -5,16 +5,16 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("nojumpdelay")]
-internal sealed class Class370 : Class1029
+[SettingCategoryAttribute("nojumpdelay")]
+internal sealed class Class370 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class370 class370 = new Class370();
+	internal static readonly Class370 class370 = new Class370();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3602();
+	internal string @string = StringDecryptor.Decode_3602();
 
-	[Class1041("mode", "Mode", new string[] { "Memory", "Legit" }, 276, Values = new string[] { "memory", "legit" })]
+	[SettingChoice("mode", "Mode", new string[] { "Memory", "Legit" }, 276, Values = new string[] { "memory", "legit" })]
 	public string property_109
 	{
 		[CompilerGenerated]
@@ -25,7 +25,7 @@ internal sealed class Class370 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 

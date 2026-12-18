@@ -5,10 +5,10 @@ using ns2;
 
 namespace ns20;
 
-internal sealed class Freecam : Class959
+internal sealed class Freecam : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Freecam class725 = new Freecam();
+	internal static readonly Freecam class725 = new Freecam();
 
 	[SpecialName]
 	[CompilerGenerated]

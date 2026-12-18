@@ -10,25 +10,25 @@ namespace ns0;
 internal sealed class Class171 : IEquatable<Class171>
 {
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
 	[CompilerGenerated]
-	private readonly int int_1;
+	internal int int_1;
 
 	[CompilerGenerated]
-	private readonly int int_2;
+	internal int int_2;
 
 	[CompilerGenerated]
-	private readonly int int_3;
+	internal int int_3;
 
 	[CompilerGenerated]
-	private readonly uint @uint;
+	internal uint @uint;
 
 	[CompilerGenerated]
-	private Type property_10
+	internal Type property_10
 	{
 		[CompilerGenerated]
 		get
@@ -46,7 +46,6 @@ internal sealed class Class171 : IEquatable<Class171>
 		int_2 = P_3;
 		int_3 = P_4;
 		@uint = P_5;
-		base._002Ector();
 	}
 
 	[SpecialName]
@@ -148,7 +147,7 @@ internal sealed class Class171 : IEquatable<Class171>
 	}
 
 	[CompilerGenerated]
-	private bool method_834(StringBuilder P_0)
+	internal bool method_834(StringBuilder P_0)
 	{
 		Class1082.smethod_4843(232865115L);
 		RuntimeHelpers.EnsureSufficientExecutionStack();
@@ -242,11 +241,11 @@ internal sealed class Class171 : IEquatable<Class171>
 	[CompilerGenerated]
 	public Class171 method_835()
 	{
-		return new Class171(this);
+		return this;
 	}
 
 	[CompilerGenerated]
-	private Class171(Class171 P_0)
+	internal Class171(Class171 P_0)
 	{
 		@int = P_0.@int;
 		int_0 = P_0.int_0;
@@ -272,7 +271,7 @@ internal sealed class Class171 : IEquatable<Class171>
 		P_5 = method_832();
 	}
 
-	private static string smethod_1199(byte[] P_0, byte P_1)
+	internal static string smethod_1199(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

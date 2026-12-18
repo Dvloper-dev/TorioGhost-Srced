@@ -4,13 +4,13 @@ using System.Runtime.CompilerServices;
 namespace ns4;
 
 [AttributeUsage(AttributeTargets.Property, AllowMultiple = true)]
-internal sealed class Class1050(string, params object[] values) : Attribute()
+internal sealed class SettingValues(string P_0, params object[] values) : Attribute()
 {
 	[CompilerGenerated]
-	private readonly string @string = P_0;
+	internal string @string = P_0;
 
 	[CompilerGenerated]
-	private readonly object[] array = values;
+	internal object[] array = values;
 
 	[SpecialName]
 	[CompilerGenerated]

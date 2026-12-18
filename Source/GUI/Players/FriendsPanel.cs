@@ -12,21 +12,21 @@ namespace TorioClient.GUI.Players;
 
 internal sealed class FriendsPanel : StackPanel
 {
-	private readonly WrapPanel _cards = new WrapPanel
+	internal WrapPanel _cards = new WrapPanel
 	{
 		Orientation = Orientation.Horizontal,
 		Margin = new Thickness(-3.0, 0.0, -3.0, 0.0)
 	};
 
-	private readonly Button _clear;
+	internal Button _clear;
 
-	private readonly double _cardWidth;
+	internal double _cardWidth;
 
-	private readonly Dictionary<string, Action> _nameUpdaters = new Dictionary<string, Action>(StringComparer.OrdinalIgnoreCase);
+	internal Dictionary<string, Action> _nameUpdaters = new Dictionary<string, Action>(StringComparer.OrdinalIgnoreCase);
 
-	private bool _live;
+	internal bool _live;
 
-	private static bool _savingOnChange;
+	internal static bool _savingOnChange;
 
 	public static UIElement CreateSafe(double cardWidth = 196.0)
 	{
@@ -80,7 +80,7 @@ internal sealed class FriendsPanel : StackPanel
 		Rebuild();
 	}
 
-	private void Live(bool on)
+	internal void Live(bool on)
 	{
 		if (on != _live)
 		{
@@ -100,17 +100,17 @@ internal sealed class FriendsPanel : StackPanel
 		}
 	}
 
-	private void OnFriendsChanged()
+	internal void OnFriendsChanged()
 	{
 		Ui(Rebuild);
 	}
 
-	private void OnNearbyChanged()
+	internal void OnNearbyChanged()
 	{
 		Ui(UpdateNames);
 	}
 
-	private void OnFaceChanged(string name)
+	internal void OnFaceChanged(string name)
 	{
 		if (Class841.smethod_3928().method_2069(name))
 		{
@@ -118,7 +118,7 @@ internal sealed class FriendsPanel : StackPanel
 		}
 	}
 
-	private void Ui(Action a)
+	internal void Ui(Action a)
 	{
 		if (base.Dispatcher.CheckAccess())
 		{
@@ -151,14 +151,14 @@ internal sealed class FriendsPanel : StackPanel
 		});
 	}
 
-	private static void Save()
+	internal static void Save()
 	{
 		Class7 @class = Class7.smethod_1();
 		@class.method_20(StringDecryptor.Decode_222(), StringDecryptor.Decode_223(), Class841.smethod_3928().method_2078());
 		@class.method_20(StringDecryptor.Decode_222(), StringDecryptor.Decode_224(), Class841.smethod_3928().method_2077());
 	}
 
-	private void Rebuild()
+	internal void Rebuild()
 	{
 		_cards.Children.Clear();
 		_nameUpdaters.Clear();
@@ -176,7 +176,7 @@ internal sealed class FriendsPanel : StackPanel
 		}
 	}
 
-	private FrameworkElement CardFor(string name)
+	internal FrameworkElement CardFor(string name)
 	{
 		Grid grid = new Grid();
 		grid.ColumnDefinitions.Add(new ColumnDefinition
@@ -251,7 +251,7 @@ internal sealed class FriendsPanel : StackPanel
 		}
 	}
 
-	private void UpdateNames()
+	internal void UpdateNames()
 	{
 		foreach (Action value in _nameUpdaters.Values)
 		{

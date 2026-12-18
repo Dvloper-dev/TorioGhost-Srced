@@ -6,13 +6,13 @@ namespace ns0;
 public class Class196
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly Enum7 enum7;
+	internal Enum7 enum7;
 
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[SpecialName]
 	[CompilerGenerated]

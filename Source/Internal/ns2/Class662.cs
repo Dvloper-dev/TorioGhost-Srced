@@ -12,7 +12,7 @@ internal static class Class662
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class663
+	internal sealed class Class663
 	{
 		public static readonly Class663 class663 = new Class663();
 
@@ -31,24 +31,24 @@ internal static class Class662
 		}
 	}
 
-	private const int @int = 512;
+	internal const int @int = 512;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<nint, (float[]? M, long At)> dictionary_2 = new Dictionary<nint, (float[], long)>();
+	internal static readonly Dictionary<nint, (float[]? M, long At)> dictionary_2 = new Dictionary<nint, (float[], long)>();
 
-	private static readonly long @long = Stopwatch.Frequency * 3 / 1000;
+	internal static readonly long @long = Stopwatch.Frequency * 3 / 1000;
 
 	[SpecialName]
-	private static int smethod_3137()
+	internal static int smethod_3137()
 	{
-		return 232 + Class103.smethod_373();
+		return 232 + ClientCore.smethod_373();
 	}
 
 	[SpecialName]
-	private static int smethod_3138()
+	internal static int smethod_3138()
 	{
-		return 56 + Class103.smethod_373();
+		return 56 + ClientCore.smethod_373();
 	}
 
 	public static bool smethod_3139(long P_0)
@@ -67,7 +67,7 @@ internal static class Class662
 		if (num > 0)
 		{
 			List<List<(nint, string)>> list2 = list;
-			int index = num;
+			int index = default!;
 			List<(nint, string)> value = list[num];
 			List<(nint, string)> value2 = list[0];
 			list[0] = value;
@@ -82,10 +82,10 @@ internal static class Class662
 		}
 	}
 
-	private static List<List<(nint Bone, string Name)>> smethod_3141(nint P_0)
+	internal static List<List<(nint Bone, string Name)>> smethod_3141(nint P_0)
 	{
 		List<List<(nint, string)>> list = new List<List<(nint, string)>>();
-		byte[] array = Class103.smethod_160(P_0 + 8, 16);
+		byte[] array = ClientCore.smethod_160(P_0 + 8, 16);
 		if (array == null)
 		{
 			return list;
@@ -96,12 +96,12 @@ internal static class Class662
 		{
 			return list;
 		}
-		byte[] array2 = Class103.smethod_160((nint)num, 8);
+		byte[] array2 = ClientCore.smethod_160((nint)num, 8);
 		long num3 = ((array2 == null) ? 0 : BitConverter.ToInt64(array2, 0));
 		int num4 = 0;
 		while (num3 != num && smethod_3139(num3) && num4 <= num2)
 		{
-			byte[] array3 = Class103.smethod_160((nint)num3, 40);
+			byte[] array3 = ClientCore.smethod_160((nint)num3, 40);
 			if (array3 == null)
 			{
 				break;
@@ -135,7 +135,7 @@ internal static class Class662
 	public static List<string> smethod_3142(nint P_0, int P_1 = 8)
 	{
 		List<string> list = new List<string>();
-		byte[] array = Class103.smethod_160(P_0 + 8, 16);
+		byte[] array = ClientCore.smethod_160(P_0 + 8, 16);
 		if (array == null)
 		{
 			list.Add(StringDecryptor.Decode_1528());
@@ -153,7 +153,7 @@ internal static class Class662
 		{
 			return list;
 		}
-		byte[] array2 = Class103.smethod_160((nint)num, 8);
+		byte[] array2 = ClientCore.smethod_160((nint)num, 8);
 		long num2 = ((array2 == null) ? 0 : BitConverter.ToInt64(array2, 0));
 		for (int i = 0; i < P_1; i++)
 		{
@@ -165,7 +165,7 @@ internal static class Class662
 			{
 				break;
 			}
-			byte[] array3 = Class103.smethod_160((nint)num2, 48);
+			byte[] array3 = ClientCore.smethod_160((nint)num2, 48);
 			if (array3 == null)
 			{
 				defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(18, 1);
@@ -205,11 +205,11 @@ internal static class Class662
 
 	public static string? smethod_3143(nint P_0)
 	{
-		byte[] array = Class103.smethod_160(P_0 + 16, 8);
+		byte[] array = ClientCore.smethod_160(P_0 + 16, 8);
 		long num = ((array == null) ? 0 : BitConverter.ToInt64(array, 0));
 		if (smethod_3139(num))
 		{
-			byte[] array2 = Class103.smethod_160((nint)num, 32);
+			byte[] array2 = ClientCore.smethod_160((nint)num, 32);
 			if (array2 != null)
 			{
 				int i;
@@ -222,7 +222,7 @@ internal static class Class662
 				}
 			}
 		}
-		return Class103.smethod_591(P_0 + 16);
+		return ClientCore.smethod_591(P_0 + 16);
 	}
 
 	public static float[]? smethod_3144(nint P_0)
@@ -255,16 +255,16 @@ internal static class Class662
 		return null;
 	}
 
-	private static float[]? smethod_3145(nint P_0)
+	internal static float[]? smethod_3145(nint P_0)
 	{
-		byte[] array = Class103.smethod_160(P_0 + smethod_3138(), 64);
+		byte[] array = ClientCore.smethod_160(P_0 + smethod_3138(), 64);
 		for (int i = 0; i < 2; i++)
 		{
 			if (array == null)
 			{
 				break;
 			}
-			byte[] array2 = Class103.smethod_160(P_0 + smethod_3138(), 64);
+			byte[] array2 = ClientCore.smethod_160(P_0 + smethod_3138(), 64);
 			if (array2 == null || array2.AsSpan().SequenceEqual(array))
 			{
 				break;

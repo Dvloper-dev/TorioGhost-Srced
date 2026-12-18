@@ -18,7 +18,7 @@ namespace ns2;
 
 internal static class Class676
 {
-	private struct Struct311
+	internal struct Struct311
 	{
 		public Vector4 vector4;
 
@@ -29,15 +29,15 @@ internal static class Class676
 		public float @float;
 	}
 
-	private readonly struct Struct312
+	internal struct Struct312
 	{
-		public readonly int @int;
+		public int @int;
 
-		public readonly int int_0;
+		public int int_0;
 
-		public readonly Class691? class691;
+		public Class691? class691;
 
-		public readonly bool @bool;
+		public bool @bool;
 
 		public Struct312(int P_0, int P_1, Class691? P_2, bool P_3)
 		{
@@ -48,95 +48,95 @@ internal static class Class676
 		}
 	}
 
-	private sealed class Class677 : IDisposable
+	internal sealed class Class677 : IDisposable
 	{
-		public readonly ID3D11Device iD3D11Device;
+		public ID3D11Device iD3D11Device;
 
-		public readonly ID2D1DeviceContext iD2D1DeviceContext;
+		public ID2D1DeviceContext iD2D1DeviceContext;
 
-		public readonly int @int;
+		public int @int;
 
-		private readonly ID3D11DeviceContext1 iD3D11DeviceContext1;
+		internal ID3D11DeviceContext1 iD3D11DeviceContext1;
 
-		private readonly ID3DDeviceContextState iD3DDeviceContextState;
+		internal ID3DDeviceContextState iD3DDeviceContextState;
 
-		private readonly ID3D11VertexShader iD3D11VertexShader;
+		internal ID3D11VertexShader iD3D11VertexShader;
 
-		private readonly ID3D11PixelShader iD3D11PixelShader;
+		internal ID3D11PixelShader iD3D11PixelShader;
 
-		private readonly ID3D11InputLayout iD3D11InputLayout;
+		internal ID3D11InputLayout iD3D11InputLayout;
 
-		private readonly ID3D11BlendState iD3D11BlendState;
+		internal ID3D11BlendState iD3D11BlendState;
 
-		private readonly ID3D11BlendState iD3D11BlendState_0;
+		internal ID3D11BlendState iD3D11BlendState_0;
 
-		private readonly ID3D11DepthStencilState iD3D11DepthStencilState;
+		internal ID3D11DepthStencilState iD3D11DepthStencilState;
 
-		private readonly ID3D11DepthStencilState iD3D11DepthStencilState_0;
+		internal ID3D11DepthStencilState iD3D11DepthStencilState_0;
 
-		private readonly ID3D11RasterizerState iD3D11RasterizerState;
+		internal ID3D11RasterizerState iD3D11RasterizerState;
 
-		private readonly ID3D11SamplerState iD3D11SamplerState;
+		internal ID3D11SamplerState iD3D11SamplerState;
 
-		private ID3D11Buffer? iD3D11Buffer;
+		internal ID3D11Buffer? iD3D11Buffer;
 
-		private int int_0;
+		internal int int_0;
 
-		private Struct311[] array = new Struct311[4096];
+		internal Struct311[] array = new Struct311[4096];
 
-		private int int_1;
+		internal int int_1;
 
-		private readonly List<Struct312> list_1 = new List<Struct312>(16);
+		internal List<Struct312> list_1 = new List<Struct312>(16);
 
-		private const int int_2 = 1024;
+		internal const int int_2 = 1024;
 
-		private const int int_3 = 704;
+		internal const int int_3 = 704;
 
-		private int int_4;
+		internal int int_4;
 
-		private int int_5;
+		internal int int_5;
 
-		private int int_6;
+		internal int int_6;
 
-		private int int_7;
+		internal int int_7;
 
-		private int int_8;
+		internal int int_8;
 
-		private int int_9;
+		internal int int_9;
 
-		private ulong @ulong;
+		internal ulong @ulong;
 
-		private float @float;
+		internal float @float;
 
-		private float float_0;
+		internal float float_0;
 
-		private ID3D11Texture2D? iD3D11Texture2D;
+		internal ID3D11Texture2D? iD3D11Texture2D;
 
-		private ID3D11Texture2D? iD3D11Texture2D_0;
+		internal ID3D11Texture2D? iD3D11Texture2D_0;
 
-		private ID3D11Texture2D? iD3D11Texture2D_1;
+		internal ID3D11Texture2D? iD3D11Texture2D_1;
 
-		private ID3D11RenderTargetView? iD3D11RenderTargetView;
+		internal ID3D11RenderTargetView? iD3D11RenderTargetView;
 
-		private ID3D11DepthStencilView? iD3D11DepthStencilView;
+		internal ID3D11DepthStencilView? iD3D11DepthStencilView;
 
-		private ID2D1Bitmap1? iD2D1Bitmap1;
+		internal ID2D1Bitmap1? iD2D1Bitmap1;
 
-		private readonly Dictionary<Class691, (ID3D11Texture2D Tex, ID3D11ShaderResourceView Srv, long Used)> dictionary_2 = new Dictionary<Class691, (ID3D11Texture2D, ID3D11ShaderResourceView, long)>();
+		internal Dictionary<Class691, (ID3D11Texture2D Tex, ID3D11ShaderResourceView Srv, long Used)> dictionary_2 = new Dictionary<Class691, (ID3D11Texture2D, ID3D11ShaderResourceView, long)>();
 
-		private long @long;
+		internal long @long;
 
-		private long long_0;
+		internal long long_0;
 
-		private const long long_1 = 30000L;
+		internal const long long_1 = 30000L;
 
-		private readonly List<int> list_1_0 = new List<int>(2048);
+		internal List<int> list_1_0 = new List<int>(2048);
 
-		private readonly List<int> list_1_1 = new List<int>(1024);
+		internal List<int> list_1_1 = new List<int>(1024);
 
-		private readonly Dictionary<Class691, List<int>> dictionary_2_0 = new Dictionary<Class691, List<int>>();
+		internal Dictionary<Class691, List<int>> dictionary_2_0 = new Dictionary<Class691, List<int>>();
 
-		private readonly List<Class691> list_1_2 = new List<Class691>();
+		internal List<Class691> list_1_2 = new List<Class691>();
 
 		public Class677(ID3D11Device P_0, ID2D1DeviceContext P_1)
 		{
@@ -228,7 +228,7 @@ internal static class Class676
 			return true;
 		}
 
-		private void method_1764(DirectRenderContext P_0, float P_1, int P_2, int P_3)
+		internal void method_1764(DirectRenderContext P_0, float P_1, int P_2, int P_3)
 		{
 			int num = Math.Min(int_4, int_8 - P_2);
 			int num2 = Math.Min(int_5, int_9 - P_3);
@@ -269,7 +269,7 @@ internal static class Class676
 			P_0.DrawBitmap(iD2D1Bitmap1, new RectangleF((float)(int_6 + P_2) / P_1, (float)(int_7 + P_3) / P_1, (float)num / P_1, (float)num2 / P_1), new RectangleF(0f, 0f, num, num2));
 		}
 
-		private void method_1765(List<Struct294> P_0, float P_1)
+		internal void method_1765(List<Struct294> P_0, float P_1)
 		{
 			int num = (int_8 + int_4 - 1) / int_4;
 			int num2 = (int_9 + int_5 - 1) / int_5;
@@ -309,7 +309,7 @@ internal static class Class676
 			}
 		}
 
-		private bool method_1766(List<Struct294> P_0, float P_1, int P_2, int P_3)
+		internal bool method_1766(List<Struct294> P_0, float P_1, int P_2, int P_3)
 		{
 			list_1_0.Clear();
 			list_1_1.Clear();
@@ -363,7 +363,7 @@ internal static class Class676
 			return int_1 > 0;
 		}
 
-		private bool method_1767(List<Struct294> P_0, float P_1, int P_2, int P_3)
+		internal bool method_1767(List<Struct294> P_0, float P_1, int P_2, int P_3)
 		{
 			Vector2 value = new Vector2(float.MaxValue);
 			Vector2 value2 = new Vector2(float.MinValue);
@@ -393,7 +393,7 @@ internal static class Class676
 			{
 				return false;
 			}
-			int_6 = num;
+			int_6 = default!;
 			int_7 = num2;
 			int_8 = num3 - num;
 			int_9 = num4 - num2;
@@ -402,7 +402,7 @@ internal static class Class676
 			return true;
 		}
 
-		private void method_1768(List<Struct294> P_0, List<int> P_1, Class691? tex, bool P_3, float P_4, float P_5)
+		internal void method_1768(List<Struct294> P_0, List<int> P_1, Class691? tex, bool P_3, float P_4, float P_5)
 		{
 			if (P_1.Count == 0)
 			{
@@ -448,17 +448,17 @@ internal static class Class676
 			list_1.Add(new Struct312(num2, int_1 - num2, tex, P_3));
 		}
 
-		private static ulong smethod_3228(Vector4 P_0)
+		internal static ulong smethod_3228(Vector4 P_0)
 		{
 			return Vector128.Narrow(Vector128.ConvertToInt32(Vector128.Clamp(P_0.AsVector128() * 32767.5f, Vector128<float>.Zero, Vector128.Create(65535f))).AsUInt32(), Vector128<uint>.Zero).AsUInt64().ToScalar();
 		}
 
-		private static Vector4 smethod_3229(Vector4 P_0, float P_1)
+		internal static Vector4 smethod_3229(Vector4 P_0, float P_1)
 		{
 			return new Vector4(P_0.X * P_1, P_0.Y * P_1, P_0.Z * P_1, P_0.W);
 		}
 
-		private void method_1769(Vector2 P_0, float P_1, Vector4 P_2, Vector2 P_3, float P_4, float P_5, float P_6, float P_7)
+		internal void method_1769(Vector2 P_0, float P_1, Vector4 P_2, Vector2 P_3, float P_4, float P_5, float P_6, float P_7)
 		{
 			if (!(P_1 > 0.0001f))
 			{
@@ -473,7 +473,7 @@ internal static class Class676
 			reference.@float = P_5;
 		}
 
-		private unsafe void method_1770()
+		internal unsafe void method_1770()
 		{
 			int num = Marshal.SizeOf<Struct311>();
 			if (iD3D11Buffer == null || int_0 < int_1)
@@ -496,7 +496,7 @@ internal static class Class676
 			}
 		}
 
-		private void method_1771(int P_0, int P_1)
+		internal void method_1771(int P_0, int P_1)
 		{
 			int num = Math.Min(1024, P_0);
 			int num2 = Math.Min(704, P_1);
@@ -505,7 +505,7 @@ internal static class Class676
 				return;
 			}
 			method_1775();
-			int_4 = num;
+			int_4 = default!;
 			int_5 = num2;
 			iD3D11Texture2D_1 = iD3D11Device.CreateTexture2D(new Texture2DDescription(Format.B8G8R8A8_UNorm, (uint)num, (uint)num2, 1u, 1u, BindFlags.ShaderResource | BindFlags.RenderTarget));
 			ID3D11Texture2D resource = iD3D11Texture2D_1;
@@ -521,7 +521,7 @@ internal static class Class676
 			iD2D1Bitmap1 = iD2D1DeviceContext.CreateBitmapFromDxgiSurface(surface, new BitmapProperties1(new PixelFormat(Format.B8G8R8A8_UNorm, Vortice.DCommon.AlphaMode.Premultiplied), 96f, 96f, BitmapOptions.None));
 		}
 
-		private ID3D11ShaderResourceView method_1772(Class691 P_0)
+		internal ID3D11ShaderResourceView method_1772(Class691 P_0)
 		{
 			ref(ID3D11Texture2D, ID3D11ShaderResourceView, long) valueRefOrNullRef = ref CollectionsMarshal.GetValueRefOrNullRef(dictionary_2, P_0);
 			if (!Unsafe.IsNullRef(in valueRefOrNullRef))
@@ -550,7 +550,7 @@ internal static class Class676
 			}
 		}
 
-		private void method_1773()
+		internal void method_1773()
 		{
 			foreach (var value in dictionary_2.Values)
 			{
@@ -561,7 +561,7 @@ internal static class Class676
 			dictionary_2.Clear();
 		}
 
-		private void method_1774()
+		internal void method_1774()
 		{
 			long_0 = @long;
 			list_1_2.Clear();
@@ -600,7 +600,7 @@ internal static class Class676
 			list_1_2.Clear();
 		}
 
-		private void method_1775()
+		internal void method_1775()
 		{
 			if (iD2D1Bitmap1 != null)
 			{
@@ -641,16 +641,16 @@ internal static class Class676
 	}
 
 	[CompilerGenerated]
-	private static bool @bool = true;
+	internal static bool @bool = true;
 
-	private static volatile bool bool_0;
+	internal static volatile bool bool_0;
 
 	[ThreadStatic]
-	private static Class677? class677;
+	internal static Class677? class677;
 
-	private const float @float = 0.01f;
+	internal const float @float = 0.01f;
 
-	private const string @string = "\r\nTexture2D tex : register(t0);\r\nSamplerState smp : register(s0);\r\nstruct VSIn { float4 pos : POSITION; float4 col : COLOR; float2 uv : TEXCOORD0; float mode : TEXCOORD1; };\r\nstruct PSIn { float4 pos : SV_Position; float4 col : COLOR; float2 uv : TEXCOORD0; nointerpolation float mode : TEXCOORD1; };\r\nPSIn VS(VSIn i) { PSIn o; o.pos = i.pos; o.col = i.col * 2; o.uv = i.uv; o.mode = i.mode; return o; }\r\nfloat4 PS(PSIn i) : SV_Target\r\n{\r\n    if (i.mode > 2.5) return float4(0, 0, 0, 0);\r\n    if (i.mode > 1.5)\r\n    {\r\n        float f = saturate(i.uv.x);\r\n        f = f * f * (3 - 2 * f);\r\n        if (f < 0.004) discard;\r\n        return i.col * f;\r\n    }\r\n    if (i.mode > 0.5) return float4(tex.Sample(smp, i.uv).rgb * i.col.x, 1);\r\n    return saturate(i.col);\r\n}";
+	internal const string @string = "\r\nTexture2D tex : register(t0);\r\nSamplerState smp : register(s0);\r\nstruct VSIn { float4 pos : POSITION; float4 col : COLOR; float2 uv : TEXCOORD0; float mode : TEXCOORD1; };\r\nstruct PSIn { float4 pos : SV_Position; float4 col : COLOR; float2 uv : TEXCOORD0; nointerpolation float mode : TEXCOORD1; };\r\nPSIn VS(VSIn i) { PSIn o; o.pos = i.pos; o.col = i.col * 2; o.uv = i.uv; o.mode = i.mode; return o; }\r\nfloat4 PS(PSIn i) : SV_Target\r\n{\r\n    if (i.mode > 2.5) return float4(0, 0, 0, 0);\r\n    if (i.mode > 1.5)\r\n    {\r\n        float f = saturate(i.uv.x);\r\n        f = f * f * (3 - 2 * f);\r\n        if (f < 0.004) discard;\r\n        return i.col * f;\r\n    }\r\n    if (i.mode > 0.5) return float4(tex.Sample(smp, i.uv).rgb * i.col.x, 1);\r\n    return saturate(i.col);\r\n}";
 
 	[SpecialName]
 	[CompilerGenerated]

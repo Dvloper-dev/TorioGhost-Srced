@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class Timer : Class959
+internal sealed class Timer : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Timer class381 = new Timer();
+	internal static readonly Timer class381 = new Timer();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -10,19 +10,19 @@ namespace ns0;
 public sealed class Class170 : IEquatable<Class170>
 {
 	[CompilerGenerated]
-	private readonly bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private readonly bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private readonly bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private readonly bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private Type property_9
+	internal Type property_9
 	{
 		[CompilerGenerated]
 		get
@@ -117,7 +117,7 @@ public sealed class Class170 : IEquatable<Class170>
 	}
 
 	[CompilerGenerated]
-	private bool method_790(StringBuilder P_0)
+	internal bool method_790(StringBuilder P_0)
 	{
 		RuntimeHelpers.EnsureSufficientExecutionStack();
 		P_0.Append(smethod_1196(new byte[21]
@@ -207,11 +207,11 @@ public sealed class Class170 : IEquatable<Class170>
 	[CompilerGenerated]
 	public Class170 method_791()
 	{
-		return new Class170(this);
+		return this;
 	}
 
 	[CompilerGenerated]
-	private Class170(Class170 P_0)
+	internal Class170(Class170 P_0)
 	{
 		@bool = P_0.@bool;
 		bool_0 = P_0.bool_0;
@@ -223,7 +223,7 @@ public sealed class Class170 : IEquatable<Class170>
 	{
 	}
 
-	private static string smethod_1196(byte[] P_0, byte P_1)
+	internal static string smethod_1196(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

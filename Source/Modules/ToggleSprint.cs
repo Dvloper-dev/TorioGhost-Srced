@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class ToggleSprint : Class959
+internal sealed class ToggleSprint : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ToggleSprint class377 = new ToggleSprint();
+	internal static readonly ToggleSprint class377 = new ToggleSprint();
 
 	[SpecialName]
 	[CompilerGenerated]

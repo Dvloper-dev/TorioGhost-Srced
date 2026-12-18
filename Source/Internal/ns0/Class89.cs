@@ -17,7 +17,7 @@ namespace ns0;
 
 public class Class89
 {
-	private sealed class Class90
+	internal sealed class Class90
 	{
 		public byte[] array = Array.Empty<byte>();
 
@@ -32,7 +32,7 @@ public class Class89
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class91
+	internal sealed class Class91
 	{
 		public static readonly Class91 class91 = new Class91();
 
@@ -52,7 +52,7 @@ public class Class89
 	}
 
 	[CompilerGenerated]
-	private sealed class Class92
+	internal sealed class Class92
 	{
 		public string @string;
 
@@ -70,7 +70,7 @@ public class Class89
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, smethod_115(new byte[31]
+				MemoryManager.smethod_4230(ex, smethod_115(new byte[31]
 				{
 					201, 203, 214, 252, 238, 236, 243, 239, 245, 195,
 					238, 196, 214, 212, 203, 215, 205, 239, 199, 198,
@@ -80,7 +80,7 @@ public class Class89
 			}
 		}
 
-		private static string smethod_115(byte[] P_0, byte P_1)
+		internal static string smethod_115(byte[] P_0, byte P_1)
 		{
 			for (int i = 0; i < P_0.Length; i++)
 			{
@@ -91,7 +91,7 @@ public class Class89
 	}
 
 	[CompilerGenerated]
-	private sealed class Class93
+	internal sealed class Class93
 	{
 		public Class89 class89;
 
@@ -103,130 +103,130 @@ public class Class89
 		}
 	}
 
-	private static Class89? class89;
+	internal static Class89? class89;
 
-	private readonly object @object;
+	internal object @object;
 
-	private Class88 class88;
+	internal Class88 class88;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private Thread? thread;
+	internal Thread? thread;
 
-	private volatile bool bool_0;
+	internal volatile bool bool_0;
 
-	private volatile bool bool_1;
+	internal volatile bool bool_1;
 
 	[CompilerGenerated]
-	private Action<bool>? action_1;
+	internal Action<bool>? action_1;
 
-	private int @int;
+	internal int @int;
 
-	private int int_0;
+	internal int int_0;
 
-	private int int_1;
+	internal int int_1;
 
-	private int int_2;
+	internal int int_2;
 
-	private int int_3;
+	internal int int_3;
 
-	private int int_4;
+	internal int int_4;
 
-	private long @long;
+	internal long @long;
 
-	private long long_0;
+	internal long long_0;
 
-	private long long_1;
+	internal long long_1;
 
-	private long long_2;
+	internal long long_2;
 
-	private long long_3;
+	internal long long_3;
 
-	private bool bool_2;
+	internal bool bool_2;
 
-	private bool bool_3;
+	internal bool bool_3;
 
-	private bool bool_4;
+	internal bool bool_4;
 
-	private int int_5;
+	internal int int_5;
 
-	private long long_4;
+	internal long long_4;
 
-	private readonly Queue<Class90> queue_1;
+	internal Queue<Class90> queue_1;
 
-	private readonly Queue<Class90> queue_1_0;
+	internal Queue<Class90> queue_1_0;
 
-	private readonly Queue<Class90> queue_1_1;
+	internal Queue<Class90> queue_1_1;
 
-	private readonly Queue<Class90> queue_1_2;
+	internal Queue<Class90> queue_1_2;
 
-	private nint nint;
+	internal nint nint;
 
-	private int int_6;
+	internal int int_6;
 
-	private readonly List<Action> list_1;
+	internal List<Action> list_1;
 
-	private long long_5;
+	internal long long_5;
 
-	private long long_6;
+	internal long long_6;
 
-	private long long_7;
+	internal long long_7;
 
-	private long long_8;
+	internal long long_8;
 
-	private long long_9;
+	internal long long_9;
 
-	private long long_10;
+	internal long long_10;
 
-	private long long_11;
+	internal long long_11;
 
-	private long long_12;
+	internal long long_12;
 
-	private string? @string;
+	internal string? @string;
 
-	private string? string_0;
+	internal string? CardId;
 
-	private int int_7;
+	internal int int_7;
 
-	private volatile bool bool_5;
+	internal volatile bool bool_5;
 
-	private readonly Queue<(int Index, long Time, bool Held)> queue_1_3;
+	internal Queue<(int Index, long Time, bool Held)> queue_1_3;
 
-	private int int_8;
+	internal int int_8;
 
-	private int int_9;
+	internal int int_9;
 
-	private nint nint_0;
+	internal nint nint_0;
 
-	private bool bool_6;
+	internal bool bool_6;
 
-	private int int_10;
+	internal int int_10;
 
-	private long long_13;
+	internal long long_13;
 
-	private long long_14;
+	internal long long_14;
 
-	private int? nullable_1;
+	internal int? nullable_1;
 
-	private const long long_15 = 50L;
+	internal const long long_15 = 50L;
 
-	private long long_16;
+	internal long long_16;
 
-	private bool bool_7;
+	internal bool bool_7;
 
-	private bool bool_8;
+	internal bool bool_8;
 
-	private const long long_17 = 100L;
+	internal const long long_17 = 100L;
 
-	private long long_18;
+	internal long long_18;
 
-	private bool bool_9;
+	internal bool bool_9;
 
 	public const int int_11 = 50;
 
 	public const int int_12 = 5000;
 
-	private readonly Random random;
+	internal Random random;
 
 	[SpecialName]
 	public static Class89 smethod_107()
@@ -289,9 +289,9 @@ public class Class89
 		Class1070.smethod_4814(1952809180L);
 		lock (@object)
 		{
-			if (!Class103.smethod_971())
+			if (!ClientCore.smethod_971())
 			{
-				if (!Class103.smethod_975())
+				if (!ClientCore.smethod_975())
 				{
 					return;
 				}
@@ -355,7 +355,7 @@ public class Class89
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, smethod_114(new byte[31]
+			MemoryManager.smethod_4230(ex, smethod_114(new byte[31]
 			{
 				45, 47, 58, 16, 2, 0, 23, 11, 17, 39,
 				50, 24, 10, 8, 239, 243, 233, 203, 235, 234,
@@ -366,21 +366,21 @@ public class Class89
 		thread = null;
 		lock (@object)
 		{
-			if (Class103.smethod_971())
+			if (ClientCore.smethod_971())
 			{
-				Class103.smethod_983(0);
-				Class103.smethod_910(false);
-				Class103.smethod_737(2, false);
-				Class103.smethod_737(4, false);
-				Class103.smethod_737(8, false);
-				Class103.smethod_737(32, false);
-				Class103.smethod_737(64, false);
-				Class103.smethod_738(false);
-				(int, int)? tuple = Class103.smethod_729();
+				ClientCore.smethod_983(0);
+				ClientCore.smethod_910(false);
+				ClientCore.smethod_737(2, false);
+				ClientCore.smethod_737(4, false);
+				ClientCore.smethod_737(8, false);
+				ClientCore.smethod_737(32, false);
+				ClientCore.smethod_737(64, false);
+				ClientCore.smethod_738(false);
+				(int, int)? tuple = ClientCore.smethod_729();
 				if (tuple.HasValue)
 				{
 					int item = tuple.GetValueOrDefault().Item1;
-					Class103.smethod_730(item);
+					ClientCore.smethod_730(item);
 				}
 				while (queue_1.Count > 0 && method_303(queue_1.Peek()))
 				{
@@ -389,7 +389,7 @@ public class Class89
 				method_304(queue_1_0);
 				method_304(queue_1_1);
 				method_305();
-				Class103.smethod_981();
+				ClientCore.smethod_981();
 			}
 			bool_1 = false;
 		}
@@ -516,16 +516,16 @@ public class Class89
 		}
 	}
 
-	private void method_291()
+	internal void method_291()
 	{
 		Class1068.smethod_4809(1575172391L);
 		try
 		{
-			Class937.smethod_4392(1u);
+			ProcessManager.smethod_4392(1u);
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, smethod_114(new byte[31]
+			MemoryManager.smethod_4230(ex, smethod_114(new byte[31]
 			{
 				254, 254, 237, 193, 209, 209, 200, 218, 194, 246,
 				229, 201, 217, 217, 192, 194, 218, 250, 220, 219,
@@ -547,29 +547,29 @@ public class Class89
 			catch (Exception ex2)
 			{
 				string text = ex2.ToString();
-				if (text != string_0)
+				if (text != CardId)
 				{
-					string_0 = text;
+					CardId = default!;
 				}
 			}
 			Thread.Sleep(1);
 		}
 	}
 
-	private void method_292(long P_0)
+	internal void method_292(long P_0)
 	{
-		if (!Class103.smethod_971())
+		if (!ClientCore.smethod_971())
 		{
 			bool_1 = false;
 			return;
 		}
-		nint num = Class103.smethod_972();
+		nint num = ClientCore.smethod_972();
 		Class88 @class = class88;
-		if (Class103.smethod_160(num + 4096, 4) == null)
+		if (ClientCore.smethod_160(num + 4096, 4) == null)
 		{
 			if (++int_6 > 500)
 			{
-				Class103.smethod_981();
+				ClientCore.smethod_981();
 				bool_1 = false;
 				queue_1.Clear();
 				queue_1_0.Clear();
@@ -625,8 +625,8 @@ public class Class89
 		{
 			long_2 = P_0;
 		}
-		bool flag4 = @class.method_227() == 1 && Class103.smethod_717();
-		bool flag5 = Class103.smethod_717();
+		bool flag4 = @class.method_227() == 1 && ClientCore.smethod_717();
+		bool flag5 = ClientCore.smethod_717();
 		bool flag6 = flag4 && flag3;
 		bool flag7 = flag || (@class.method_223() && (@class.method_225() == 0 || @class.method_225() == 2));
 		bool flag8 = @class.method_261() && !flag7;
@@ -637,9 +637,9 @@ public class Class89
 		}
 		if (flag8)
 		{
-			Class103.smethod_735();
+			ClientCore.smethod_735();
 		}
-		int? num4 = Class103.smethod_733();
+		int? num4 = ClientCore.smethod_733();
 		int num6;
 		if (num4.HasValue)
 		{
@@ -657,10 +657,10 @@ public class Class89
 		IL_02b0:
 		bool flag9 = (byte)num6 != 0;
 		nullable_1 = num4;
-		Class103.smethod_737(16, flag6);
-		Class103.smethod_737(4, flag3 && flag5 && !flag4);
-		Class103.smethod_737(8, flag8 && Class103.smethod_717());
-		if (Class103.smethod_717())
+		ClientCore.smethod_737(16, flag6);
+		ClientCore.smethod_737(4, flag3 && flag5 && !flag4);
+		ClientCore.smethod_737(8, flag8 && ClientCore.smethod_717());
+		if (ClientCore.smethod_717())
 		{
 			method_293(P_0, (flag3 && flag5) || flag6, @class, flag8, flag6);
 		}
@@ -739,7 +739,7 @@ public class Class89
 		}
 		bool flag11 = method_294(P_0, @class, flag8, flag9);
 		bool flag12 = flag11 && method_295(P_0);
-		Class103.smethod_910((flag10 || bool_5) && Class103.smethod_906());
+		ClientCore.smethod_910((flag10 || bool_5) && ClientCore.smethod_906());
 		bool flag13 = (@class.method_237() && bool_4) || flag11;
 		int num12 = 0;
 		if (flag4 && @class.method_223() && @class.method_225() == 0 && @class.method_229() > 0)
@@ -760,11 +760,11 @@ public class Class89
 		}
 		method_305();
 		bool flag14 = flag || flag2;
-		Class103.smethod_737(2, flag14 && flag5);
+		ClientCore.smethod_737(2, flag14 && flag5);
 		int num15 = (int)(0x10u | (flag3 ? 1u : 0u) | (uint)((flag14 && !flag5) ? 2 : 0) | (uint)((flag13 || num12 > 0) ? 4 : 0)) | (@bool ? 8 : 0);
 		if (num15 != int_4)
 		{
-			Class103.smethod_983(num15);
+			ClientCore.smethod_983(num15);
 			int_4 = num15;
 			DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(36, 9);
 			defaultInterpolatedStringHandler.AppendLiteral(smethod_114(new byte[3] { 112, 103, 52 }, 18));
@@ -792,12 +792,12 @@ public class Class89
 			}
 			else
 			{
-				@string = text;
+				@string = default!;
 			}
 		}
 	}
 
-	private static int smethod_108(Class88 P_0)
+	internal static int smethod_108(Class88 P_0)
 	{
 		Class1068.smethod_4811(475507718L);
 		if (P_0.method_259() <= 0)
@@ -807,10 +807,10 @@ public class Class89
 		return P_0.method_259();
 	}
 
-	private void method_293(long P_0, bool P_1, Class88 P_2, bool P_3, bool P_4)
+	internal void method_293(long P_0, bool P_1, Class88 P_2, bool P_3, bool P_4)
 	{
 		Class1085.smethod_4848(461275381L);
-		(int, int)? tuple = Class103.smethod_729();
+		(int, int)? tuple = ClientCore.smethod_729();
 		if (!tuple.HasValue)
 		{
 			return;
@@ -818,10 +818,10 @@ public class Class89
 		(int, int) valueOrDefault = tuple.GetValueOrDefault();
 		int item = valueOrDefault.Item1;
 		int item2 = valueOrDefault.Item2;
-		nint num = Class103.smethod_718();
+		nint num = ClientCore.smethod_718();
 		if (num != nint_0)
 		{
-			nint_0 = num;
+			nint_0 = default!;
 			queue_1_3.Clear();
 			int_8 = (int_9 = item2);
 			int_10 = -1;
@@ -829,10 +829,10 @@ public class Class89
 		while (int_8 < item)
 		{
 			int num2 = int_8++;
-			int num3 = Class103.smethod_731(num2);
+			int num3 = ClientCore.smethod_731(num2);
 			bool flag = num3 == 18 || num3 == 111;
 			queue_1_3.Enqueue((num2, P_0, !flag));
-			if (P_3 && int_10 < 0 && Class103.smethod_732(num2))
+			if (P_3 && int_10 < 0 && ClientCore.smethod_732(num2))
 			{
 				if (method_296(P_0, P_2))
 				{
@@ -843,7 +843,7 @@ public class Class89
 				}
 				else
 				{
-					Class103.smethod_738(false);
+					ClientCore.smethod_738(false);
 				}
 			}
 		}
@@ -883,17 +883,17 @@ public class Class89
 			else
 			{
 				int_10 = -1;
-				Class103.smethod_738(false);
+				ClientCore.smethod_738(false);
 			}
 		}
 		if (num5 != int_9)
 		{
 			int_9 = num5;
-			Class103.smethod_730(num5);
+			ClientCore.smethod_730(num5);
 		}
 	}
 
-	private bool method_294(long P_0, Class88 P_1, bool P_2, bool P_3)
+	internal bool method_294(long P_0, Class88 P_1, bool P_2, bool P_3)
 	{
 		Class1080.smethod_4839(1783276273L);
 		if (!P_2)
@@ -908,11 +908,11 @@ public class Class89
 		return P_0 < long_14;
 	}
 
-	private bool method_295(long P_0)
+	internal bool method_295(long P_0)
 	{
 		Class1076.smethod_4828(984767810L);
-		bool flag = (Class937.smethod_4325(1) & 0x8000) != 0;
-		bool flag2 = Class103.smethod_1002();
+		bool flag = (ProcessManager.smethod_4325(1) & 0x8000) != 0;
+		bool flag2 = ClientCore.smethod_1002();
 		if ((flag && !bool_7) || (flag2 && !bool_8))
 		{
 			if (P_0 >= long_16)
@@ -921,12 +921,12 @@ public class Class89
 			}
 			long_16 = P_0 + 50;
 		}
-		bool_7 = flag;
+		bool_7 = default!;
 		bool_8 = flag2;
 		return P_0 < long_16;
 	}
 
-	private bool method_296(long P_0, Class88 P_1)
+	internal bool method_296(long P_0, Class88 P_1)
 	{
 		if (P_0 < long_18)
 		{
@@ -937,7 +937,7 @@ public class Class89
 		return bool_9;
 	}
 
-	private bool method_297(Class88 P_0)
+	internal bool method_297(Class88 P_0)
 	{
 		Class1067.smethod_4808(950449911L);
 		if (P_0.method_271() < 100)
@@ -947,7 +947,7 @@ public class Class89
 		return true;
 	}
 
-	private int method_298(Class88 P_0)
+	internal int method_298(Class88 P_0)
 	{
 		if (false)
 		{
@@ -957,7 +957,7 @@ public class Class89
 		return Math.Clamp((P_0.method_269() && P_0.method_267() > P_0.method_265()) ? random.Next(P_0.method_265(), P_0.method_267() + 1) : P_0.method_263(), 50, 5000);
 	}
 
-	private void method_299(bool P_0)
+	internal void method_299(bool P_0)
 	{
 		Class1063.smethod_4797(1491619570L);
 		bool_4 = P_0;
@@ -967,15 +967,15 @@ public class Class89
 		});
 	}
 
-	private static nint smethod_109(nint P_0, int P_1, int P_2, int P_3)
+	internal static nint smethod_109(nint P_0, int P_1, int P_2, int P_3)
 	{
 		Class1077.smethod_4832(1438765525L);
 		return P_0 + P_1 + (P_3 & (P_2 - 1)) * 2048;
 	}
 
-	private static byte[]? smethod_110(nint P_0)
+	internal static byte[]? smethod_110(nint P_0)
 	{
-		byte[] array = Class103.smethod_160(P_0, 96);
+		byte[] array = ClientCore.smethod_160(P_0, 96);
 		if (array == null || BitConverter.ToInt32(array, 0) != 1)
 		{
 			return null;
@@ -985,7 +985,7 @@ public class Class89
 		{
 			num = 0;
 		}
-		byte[] array2 = ((num > 0) ? Class103.smethod_160(P_0 + 96, num) : Array.Empty<byte>());
+		byte[] array2 = ((num > 0) ? ClientCore.smethod_160(P_0 + 96, num) : Array.Empty<byte>());
 		if (array2 == null)
 		{
 			return null;
@@ -996,7 +996,7 @@ public class Class89
 		return array3;
 	}
 
-	private static Class90 smethod_111(byte[] P_0, long P_1)
+	internal static Class90 smethod_111(byte[] P_0, long P_1)
 	{
 		int length = BitConverter.ToInt32(P_0, 4);
 		int length2 = Math.Clamp(BitConverter.ToInt32(P_0, 20), 0, 64);
@@ -1010,7 +1010,7 @@ public class Class89
 		};
 	}
 
-	private void method_300(nint P_0, long P_1)
+	internal void method_300(nint P_0, long P_1)
 	{
 		if (false)
 		{
@@ -1023,7 +1023,7 @@ public class Class89
 			if (array != null)
 			{
 				queue_1.Enqueue(smethod_111(array, P_1));
-				Class103.smethod_164(num, new byte[4]);
+				ClientCore.smethod_164(num, new byte[4]);
 				@int++;
 				long_5++;
 				continue;
@@ -1032,7 +1032,7 @@ public class Class89
 		}
 	}
 
-	private void method_301(nint P_0, bool P_1, int P_2, long P_3)
+	internal void method_301(nint P_0, bool P_1, int P_2, long P_3)
 	{
 		for (int i = 0; i < 256; i++)
 		{
@@ -1052,7 +1052,7 @@ public class Class89
 				{
 					queue_1_2.Enqueue(smethod_111(array, 0L));
 				}
-				Class103.smethod_164(num, new byte[4]);
+				ClientCore.smethod_164(num, new byte[4]);
 				int_1++;
 				long_7++;
 				continue;
@@ -1061,7 +1061,7 @@ public class Class89
 		}
 	}
 
-	private void method_302(nint P_0)
+	internal void method_302(nint P_0)
 	{
 		Class1084.smethod_4847(359339629L);
 		for (int i = 0; i < 64; i++)
@@ -1074,7 +1074,7 @@ public class Class89
 			}
 			string @string = ((BitConverter.ToInt32(array, 8) == 1) ? smethod_114(new byte[4] { 229, 242, 246, 253 }, 182) : smethod_114(new byte[4] { 77, 101, 98, 116 }, 31));
 			byte[] array2 = array.AsSpan(96, BitConverter.ToInt32(array, 4)).ToArray();
-			Class103.smethod_164(num, new byte[4]);
+			ClientCore.smethod_164(num, new byte[4]);
 			int_3++;
 			long_9++;
 			Task.Run(delegate
@@ -1089,7 +1089,7 @@ public class Class89
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, Class92.smethod_115(new byte[31]
+					MemoryManager.smethod_4230(ex, Class92.smethod_115(new byte[31]
 					{
 						201, 203, 214, 252, 238, 236, 243, 239, 245, 195,
 						238, 196, 214, 212, 203, 215, 205, 239, 199, 198,
@@ -1101,32 +1101,32 @@ public class Class89
 		}
 	}
 
-	private bool method_303(Class90 P_0)
+	internal bool method_303(Class90 P_0)
 	{
 		if (false)
 		{
 			_ = 2115319007;
 		}
 		Class1083.smethod_4845(1790604101L);
-		nint num = Class103.smethod_972();
+		nint num = ClientCore.smethod_972();
 		if (num == IntPtr.Zero)
 		{
 			return false;
 		}
 		nint num2 = smethod_109(num, 532480, 64, int_0);
-		byte[] array = Class103.smethod_160(num2, 4);
+		byte[] array = ClientCore.smethod_160(num2, 4);
 		if (array == null || BitConverter.ToInt32(array, 0) != 0)
 		{
 			return false;
 		}
 		smethod_112(num2, P_0);
-		Class103.smethod_164(num2, BitConverter.GetBytes(1));
+		ClientCore.smethod_164(num2, BitConverter.GetBytes(1));
 		int_0++;
 		long_6++;
 		return true;
 	}
 
-	private static void smethod_112(nint P_0, Class90 P_1)
+	internal static void smethod_112(nint P_0, Class90 P_1)
 	{
 		if (false)
 		{
@@ -1139,10 +1139,10 @@ public class Class89
 		BitConverter.GetBytes(P_1.array_0.Length).CopyTo(array, 16);
 		P_1.array_0.CopyTo(array, 20);
 		P_1.array.CopyTo(array, 92);
-		Class103.smethod_164(P_0 + 4, array);
+		ClientCore.smethod_164(P_0 + 4, array);
 	}
 
-	private void method_304(Queue<Class90> P_0)
+	internal void method_304(Queue<Class90> P_0)
 	{
 		Class1055.smethod_4779(2102547077L);
 		while (P_0.Count > 0)
@@ -1151,15 +1151,15 @@ public class Class89
 		}
 	}
 
-	private void method_305()
+	internal void method_305()
 	{
 		Class1075.smethod_4827(1973234123L);
-		if (nint != IntPtr.Zero && Class937.smethod_4370(nint, 0u) == 0)
+		if (nint != IntPtr.Zero && ProcessManager.smethod_4370(nint, 0u) == 0)
 		{
-			Class937.smethod_4365(nint);
+			ProcessManager.smethod_4365(nint);
 			nint = IntPtr.Zero;
 		}
-		nint num = Class103.smethod_972();
+		nint num = ClientCore.smethod_972();
 		if (num == IntPtr.Zero)
 		{
 			return;
@@ -1168,20 +1168,20 @@ public class Class89
 		while (queue_1_2.Count > 0)
 		{
 			nint num2 = smethod_109(num, 1187840, 256, int_2);
-			byte[] array = Class103.smethod_160(num2, 4);
+			byte[] array = ClientCore.smethod_160(num2, 4);
 			if (array == null || BitConverter.ToInt32(array, 0) != 0)
 			{
 				break;
 			}
 			smethod_112(num2, queue_1_2.Dequeue());
-			Class103.smethod_164(num2, BitConverter.GetBytes(1));
+			ClientCore.smethod_164(num2, BitConverter.GetBytes(1));
 			int_2++;
 			long_8++;
 			flag = true;
 		}
 		if (!flag && nint == IntPtr.Zero)
 		{
-			int? num3 = Class103.smethod_982();
+			int? num3 = ClientCore.smethod_982();
 			if (num3.HasValue)
 			{
 				int valueOrDefault = num3.GetValueOrDefault();
@@ -1191,9 +1191,9 @@ public class Class89
 				}
 			}
 		}
-		if (flag && nint == IntPtr.Zero && Class103.smethod_973() != IntPtr.Zero)
+		if (flag && nint == IntPtr.Zero && ClientCore.smethod_973() != IntPtr.Zero)
 		{
-			nint = Class937.smethod_4369(Class103.smethod_180(), IntPtr.Zero, 0u, Class103.smethod_973(), IntPtr.Zero, 0u, out var _);
+			nint = ProcessManager.smethod_4369(ClientCore.smethod_180(), IntPtr.Zero, 0u, ClientCore.smethod_973(), IntPtr.Zero, 0u, out var _);
 			if (nint != IntPtr.Zero)
 			{
 				long_10++;
@@ -1201,7 +1201,7 @@ public class Class89
 		}
 	}
 
-	private static string smethod_113(int P_0)
+	internal static string smethod_113(int P_0)
 	{
 		List<string> list = new List<string>();
 		if ((P_0 & 1) != 0)
@@ -1239,7 +1239,7 @@ public class Class89
 		return smethod_114(new byte[4] { 180, 180, 178, 184 }, 218);
 	}
 
-	private void method_306(long P_0)
+	internal void method_306(long P_0)
 	{
 		Class1063.smethod_4798(1513100698L);
 		if (P_0 - long_12 < 5000)
@@ -1249,7 +1249,7 @@ public class Class89
 		long_12 = P_0;
 		if (class88.method_227() == 1 && class88.method_223())
 		{
-			(int, int)? tuple = Class103.smethod_729();
+			(int, int)? tuple = ClientCore.smethod_729();
 			if (tuple.HasValue)
 			{
 				tuple.GetValueOrDefault();
@@ -1261,12 +1261,12 @@ public class Class89
 		}
 	}
 
-	private void method_307(Action P_0)
+	internal void method_307(Action P_0)
 	{
 		list_1.Add(P_0);
 	}
 
-	private void method_308()
+	internal void method_308()
 	{
 		if (false)
 		{
@@ -1297,7 +1297,7 @@ public class Class89
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, smethod_114(new byte[31]
+				MemoryManager.smethod_4230(ex, smethod_114(new byte[31]
 				{
 					66, 66, 81, 69, 85, 85, 76, 86, 78, 122,
 					105, 77, 93, 93, 68, 94, 70, 102, 64, 95,
@@ -1322,11 +1322,10 @@ public class Class89
 		queue_1_3 = new Queue<(int, long, bool)>();
 		int_10 = -1;
 		random = new Random();
-		base._002Ector();
 	}
 
 	[CompilerGenerated]
-	private void method_309()
+	internal void method_309()
 	{
 		if (false)
 		{
@@ -1346,7 +1345,7 @@ public class Class89
 		}
 	}
 
-	private static string smethod_114(byte[] P_0, byte P_1)
+	internal static string smethod_114(byte[] P_0, byte P_1)
 	{
 		for (int i = 0; i < P_0.Length; i++)
 		{

@@ -6,16 +6,16 @@ namespace ns4;
 public class Class972 : EventArgs
 {
 	[CompilerGenerated]
-	private readonly double @double;
+	internal double @double;
 
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
 	[SpecialName]
 	[CompilerGenerated]

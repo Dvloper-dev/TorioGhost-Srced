@@ -23,48 +23,48 @@ internal static class Class259
 		enum11_1
 	}
 
-	private readonly struct Struct99 : IEquatable<Struct99>
+	internal struct Struct99 : IEquatable<Struct99>
 	{
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		[CompilerGenerated]
-		private readonly string string_0;
+		internal string CardId;
 
 		[CompilerGenerated]
-		private readonly string string_1;
+		internal string string_1;
 
 		[CompilerGenerated]
-		private readonly string string_2;
+		internal string string_2;
 
 		[CompilerGenerated]
-		private readonly string string_3;
+		internal string string_3;
 
 		[CompilerGenerated]
-		private readonly string string_4;
+		internal string string_4;
 
 		[CompilerGenerated]
-		private readonly string string_5;
+		internal string string_5;
 
 		[CompilerGenerated]
-		private readonly string string_6;
+		internal string string_6;
 
 		[CompilerGenerated]
-		private readonly string string_7;
+		internal string string_7;
 
 		[CompilerGenerated]
-		private readonly string string_8;
+		internal string string_8;
 
 		[CompilerGenerated]
-		private readonly string string_9;
+		internal string string_9;
 
 		[CompilerGenerated]
-		private readonly string string_10;
+		internal string string_10;
 
 		public Struct99(string P_0, string P_1, string P_2, string P_3, string P_4, string P_5, string P_6, string P_7, string P_8, string P_9, string P_10, string P_11)
 		{
 			@string = P_0;
-			string_0 = P_1;
+			CardId = P_1;
 			string_1 = P_2;
 			string_2 = P_3;
 			string_3 = P_4;
@@ -95,14 +95,14 @@ internal static class Class259
 		[CompilerGenerated]
 		public string method_999()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_1000(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -260,7 +260,7 @@ internal static class Class259
 		}
 
 		[CompilerGenerated]
-		private bool method_1021(StringBuilder P_0)
+		internal bool method_1021(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3448());
 			P_0.Append((object?)method_997());
@@ -304,7 +304,7 @@ internal static class Class259
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return ((((((((((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_1)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_2)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_3)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_4)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_5)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_6)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_7)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_8)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_9)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_10);
+			return ((((((((((EqualityComparer<string>.Default.GetHashCode(@string) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_1)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_2)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_3)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_4)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_5)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_6)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_7)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_8)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_9)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_10);
 		}
 
 		[CompilerGenerated]
@@ -320,7 +320,7 @@ internal static class Class259
 		[CompilerGenerated]
 		public bool Equals(Struct99 P_0)
 		{
-			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0) && EqualityComparer<string>.Default.Equals(string_1, P_0.string_1) && EqualityComparer<string>.Default.Equals(string_2, P_0.string_2) && EqualityComparer<string>.Default.Equals(string_3, P_0.string_3) && EqualityComparer<string>.Default.Equals(string_4, P_0.string_4) && EqualityComparer<string>.Default.Equals(string_5, P_0.string_5) && EqualityComparer<string>.Default.Equals(string_6, P_0.string_6) && EqualityComparer<string>.Default.Equals(string_7, P_0.string_7) && EqualityComparer<string>.Default.Equals(string_8, P_0.string_8) && EqualityComparer<string>.Default.Equals(string_9, P_0.string_9))
+			if (EqualityComparer<string>.Default.Equals(@string, P_0.@string) && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId) && EqualityComparer<string>.Default.Equals(string_1, P_0.string_1) && EqualityComparer<string>.Default.Equals(string_2, P_0.string_2) && EqualityComparer<string>.Default.Equals(string_3, P_0.string_3) && EqualityComparer<string>.Default.Equals(string_4, P_0.string_4) && EqualityComparer<string>.Default.Equals(string_5, P_0.string_5) && EqualityComparer<string>.Default.Equals(string_6, P_0.string_6) && EqualityComparer<string>.Default.Equals(string_7, P_0.string_7) && EqualityComparer<string>.Default.Equals(string_8, P_0.string_8) && EqualityComparer<string>.Default.Equals(string_9, P_0.string_9))
 			{
 				return EqualityComparer<string>.Default.Equals(string_10, P_0.string_10);
 			}
@@ -346,54 +346,54 @@ internal static class Class259
 	}
 
 	[CompilerGenerated]
-	private static class Class260
+	internal static class Class260
 	{
 		public static EventHandler eventHandler;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class261
+	internal sealed class Class261
 	{
 		public Window window;
 
 		public string @string;
 
-		public string string_0;
+		public string CardId;
 
 		internal void method_1023()
 		{
-			smethod_1416(window, @string, string_0);
+			smethod_1416(window, @string, CardId);
 		}
 	}
 
 	public const string @string = "#ff4081";
 
-	public const string string_0 = "dark";
+	public const string CardId = "dark";
 
 	public const string string_1 = "dark";
 
 	public const string string_2 = "light";
 
-	private static DispatcherTimer? dispatcherTimer;
+	internal static DispatcherTimer? dispatcherTimer;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static Window? window;
+	internal static Window? window;
 
-	private static string string_3 = StringDecryptor.Decode_851();
+	internal static string string_3 = StringDecryptor.Decode_851();
 
-	private static string string_4 = StringDecryptor.Decode_852();
+	internal static string string_4 = StringDecryptor.Decode_852();
 
-	private static Color color = smethod_1424(StringDecryptor.Decode_851());
+	internal static Color color = smethod_1424(StringDecryptor.Decode_851());
 
-	private const double @double = 2500.0;
+	internal const double @double = 2500.0;
 
-	private const double double_0 = 0.55;
+	internal const double double_0 = 0.55;
 
 	[CompilerGenerated]
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private const double double_1 = 2.5;
+	internal const double double_1 = 2.5;
 
 	[SpecialName]
 	public static bool smethod_1403()
@@ -461,7 +461,7 @@ internal static class Class259
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_1411(bool P_0)
+	internal static void smethod_1411(bool P_0)
 	{
 		bool_0 = P_0;
 	}
@@ -528,7 +528,7 @@ internal static class Class259
 		}
 	}
 
-	private static void smethod_1415(object? sender, EventArgs P_1)
+	internal static void smethod_1415(object? sender, EventArgs P_1)
 	{
 		if (!@bool)
 		{
@@ -573,7 +573,7 @@ internal static class Class259
 		{
 			text = StringDecryptor.Decode_851();
 		}
-		string_3 = text;
+		string_3 = default!;
 		string_4 = P_2 ?? StringDecryptor.Decode_852();
 		if (@bool)
 		{
@@ -597,7 +597,7 @@ internal static class Class259
 		}
 	}
 
-	private static void smethod_1417(ResourceDictionary P_0, Struct99 P_1, bool P_2, string P_3)
+	internal static void smethod_1417(ResourceDictionary P_0, Struct99 P_1, bool P_2, string P_3)
 	{
 		if (P_0 == null)
 		{
@@ -675,7 +675,7 @@ internal static class Class259
 		string text = input.Trim();
 		if (text.StartsWith(StringDecryptor.Decode_484(), StringComparison.Ordinal))
 		{
-			string text2 = text;
+			string text2 = default!;
 			text = text2.Substring(1, text2.Length - 1);
 		}
 		if (text.Length == 3)
@@ -709,7 +709,7 @@ internal static class Class259
 		return string.Equals(P_0, StringDecryptor.Decode_876(), StringComparison.OrdinalIgnoreCase);
 	}
 
-	private static Struct99 smethod_1420(Color P_0, bool P_1)
+	internal static Struct99 smethod_1420(Color P_0, bool P_1)
 	{
 		(double, double, double) tuple = Class914.smethod_4223(P_0);
 		Color color = Class914.smethod_4222(tuple.Item1, tuple.Item2, Math.Clamp(tuple.Item3 + 0.14, 0.0, 1.0));
@@ -732,7 +732,7 @@ internal static class Class259
 		return new Struct99(smethod_1425(color3), smethod_1425(color4), smethod_1425(color5), smethod_1425(P_0), smethod_1425(color), smethod_1425(color2), StringDecryptor.Decode_872(), StringDecryptor.Decode_889(), StringDecryptor.Decode_890(), smethod_1425(color6), smethod_1425(color7), smethod_1425(color8));
 	}
 
-	private static bool smethod_1421(Color P_0)
+	internal static bool smethod_1421(Color P_0)
 	{
 		Color color = smethod_1424(StringDecryptor.Decode_851());
 		if (P_0.R == color.R && P_0.G == color.G)
@@ -742,7 +742,7 @@ internal static class Class259
 		return false;
 	}
 
-	private static void smethod_1422(ResourceDictionary P_0, string P_1, string P_2)
+	internal static void smethod_1422(ResourceDictionary P_0, string P_1, string P_2)
 	{
 		Color color = smethod_1424(P_2);
 		if (!P_0.Contains(P_1) || !(P_0[P_1] is SolidColorBrush solidColorBrush) || !(solidColorBrush.Color == color))
@@ -751,7 +751,7 @@ internal static class Class259
 		}
 	}
 
-	private static void smethod_1423(ResourceDictionary P_0, string P_1, object? value)
+	internal static void smethod_1423(ResourceDictionary P_0, string P_1, object? value)
 	{
 		if (!P_0.Contains(P_1) || !object.Equals(P_0[P_1], value))
 		{
@@ -759,17 +759,17 @@ internal static class Class259
 		}
 	}
 
-	private static Color smethod_1424(string P_0)
+	internal static Color smethod_1424(string P_0)
 	{
 		return (Color)ColorConverter.ConvertFromString(P_0);
 	}
 
-	private static string smethod_1425(Color P_0)
+	internal static string smethod_1425(Color P_0)
 	{
 		return FormattableString.Invariant(FormattableStringFactory.Create(StringDecryptor.Decode_891(), P_0.R, P_0.G, P_0.B));
 	}
 
-	private static Color smethod_1426(Color P_0, Color P_1, double P_2)
+	internal static Color smethod_1426(Color P_0, Color P_1, double P_2)
 	{
 		P_2 = Math.Clamp(P_2, 0.0, 1.0);
 		byte r = (byte)Math.Round((double)(int)P_0.R + (double)(P_1.R - P_0.R) * P_2);

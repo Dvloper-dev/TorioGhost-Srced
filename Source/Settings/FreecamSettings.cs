@@ -4,16 +4,16 @@ using ns4;
 
 namespace ns13;
 
-[Class1036("freecam")]
-internal sealed class Class731 : Class1029
+[SettingCategoryAttribute("freecam")]
+internal sealed class Class731 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class731 class731 = new Class731();
+	internal static readonly Class731 class731 = new Class731();
 
 	[CompilerGenerated]
-	private double @double = 10.0;
+	internal double @double = 10.0;
 
-	[Class1039("speed", "Speed", 1.0, 50.0, 335, Unit = " blocks/s")]
+	[SettingRange("speed", "Speed", 1.0, 50.0, 335, Unit = " blocks/s")]
 	public double property_329
 	{
 		[CompilerGenerated]
@@ -24,7 +24,7 @@ internal sealed class Class731 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 

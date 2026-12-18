@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class Coordinates : Class959
+internal sealed class Coordinates : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Coordinates class576 = new Coordinates();
+	internal static readonly Coordinates class576 = new Coordinates();
 
 	[SpecialName]
 	[CompilerGenerated]

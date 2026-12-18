@@ -27,7 +27,7 @@ internal static class Class718
 		enum33_6
 	}
 
-	private struct Struct326
+	internal struct Struct326
 	{
 		public (float X1, float Y1, float X2, float Y2)[] array;
 
@@ -40,18 +40,18 @@ internal static class Class718
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct327
+	internal struct Struct327
 	{
 		public IReadOnlyCollection<string> iReadOnlyCollection_1;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool[] array = new bool[8] { true, true, true, true, true, false, false, false };
+	internal static bool[] array = new bool[8] { true, true, true, true, true, false, false, false };
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.Ordinal)
+	internal static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.Ordinal)
 	{
 		StringDecryptor.Decode_1766(),
 		StringDecryptor.Decode_1767(),
@@ -94,7 +94,7 @@ internal static class Class718
 		StringDecryptor.Decode_1802()
 	};
 
-	private static readonly HashSet<string> hashSet_1_0 = new HashSet<string>(StringComparer.Ordinal)
+	internal static readonly HashSet<string> hashSet_1_0 = new HashSet<string>(StringComparer.Ordinal)
 	{
 		StringDecryptor.Decode_729(),
 		StringDecryptor.Decode_730(),
@@ -116,7 +116,7 @@ internal static class Class718
 		StringDecryptor.Decode_1815()
 	};
 
-	private static readonly HashSet<string> hashSet_1_1 = new HashSet<string>(StringComparer.Ordinal)
+	internal static readonly HashSet<string> hashSet_1_1 = new HashSet<string>(StringComparer.Ordinal)
 	{
 		StringDecryptor.Decode_1816(),
 		StringDecryptor.Decode_1817(),
@@ -126,7 +126,7 @@ internal static class Class718
 		StringDecryptor.Decode_1821()
 	};
 
-	private static readonly HashSet<string> hashSet_1_2 = new HashSet<string>(StringComparer.Ordinal)
+	internal static readonly HashSet<string> hashSet_1_2 = new HashSet<string>(StringComparer.Ordinal)
 	{
 		StringDecryptor.Decode_237(),
 		StringDecryptor.Decode_1822(),
@@ -151,15 +151,15 @@ internal static class Class718
 		StringDecryptor.Decode_1839()
 	};
 
-	private const string @string = "AABBShapeComponent";
+	internal const string @string = "AABBShapeComponent";
 
-	private const int @int = 32;
+	internal const int @int = 32;
 
-	private const long @long = 1000L;
+	internal const long @long = 1000L;
 
-	private static readonly Dictionary<nint, (double W, double H, long Ms)> dictionary_2 = new Dictionary<nint, (double, double, long)>();
+	internal static readonly Dictionary<nint, (double W, double H, long Ms)> dictionary_2 = new Dictionary<nint, (double, double, long)>();
 
-	private static readonly Dictionary<string, (double W, double H)> dictionary_2_0 = new Dictionary<string, (double, double)>(StringComparer.Ordinal)
+	internal static readonly Dictionary<string, (double W, double H)> dictionary_2_0 = new Dictionary<string, (double, double)>(StringComparer.Ordinal)
 	{
 		[StringDecryptor.Decode_523()] = (0.4, 0.7),
 		[StringDecryptor.Decode_525()] = (0.4, 0.5),
@@ -236,7 +236,7 @@ internal static class Class718
 		[StringDecryptor.Decode_1874()] = (4.0, 4.0)
 	};
 
-	private static readonly Color4[] array_0 = new Color4[8]
+	internal static readonly Color4[] array_0 = new Color4[8]
 	{
 		new Color4(1f, 0.3f, 0.3f),
 		new Color4(0.4f, 0.9f, 0.4f),
@@ -248,21 +248,21 @@ internal static class Class718
 		new Color4(1f, 1f, 1f)
 	};
 
-	private static OverlayGpu.Camera camera;
+	internal static OverlayGpu.Camera camera;
 
-	private static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
+	internal static readonly OverlayGpu.Batch batch = new OverlayGpu.Batch();
 
-	private static readonly List<Struct326> list_1 = new List<Struct326>();
+	internal static readonly List<Struct326> list_1 = new List<Struct326>();
 
-	private static readonly List<Vector2> list_1_0 = new List<Vector2>(24);
+	internal static readonly List<Vector2> list_1_0 = new List<Vector2>(24);
 
-	private static readonly Dictionary<nint, (double X, double Y, double Z, long Ms)> dictionary_2_1 = new Dictionary<nint, (double, double, double, long)>();
+	internal static readonly Dictionary<nint, (double X, double Y, double Z, long Ms)> dictionary_2_1 = new Dictionary<nint, (double, double, double, long)>();
 
-	private const double @double = 0.35;
+	internal const double @double = 0.35;
 
-	private const double double_0 = 4.0;
+	internal const double double_0 = 4.0;
 
-	private static readonly (int A, int B)[] array_1 = new(int, int)[12]
+	internal static readonly (int A, int B)[] array_1 = new(int, int)[12]
 	{
 		(0, 1),
 		(2, 3),
@@ -278,7 +278,7 @@ internal static class Class718
 		(3, 7)
 	};
 
-	private static readonly Dictionary<nint, (double X, double Y, double Z, long Ms)> dictionary_2_2 = new Dictionary<nint, (double, double, double, long)>();
+	internal static readonly Dictionary<nint, (double X, double Y, double Z, long Ms)> dictionary_2_2 = new Dictionary<nint, (double, double, double, long)>();
 
 	[SpecialName]
 	public static bool smethod_3448()
@@ -286,7 +286,7 @@ internal static class Class718
 		return @bool;
 	}
 
-	private static (double W, double H)? smethod_3449(nint P_0, double P_1, double P_2, double P_3)
+	internal static (double W, double H)? smethod_3449(nint P_0, double P_1, double P_2, double P_3)
 	{
 		lock (dictionary_2)
 		{
@@ -294,7 +294,7 @@ internal static class Class718
 		}
 	}
 
-	private static (double W, double H)? smethod_3450(nint P_0, double P_1, double P_2, double P_3)
+	internal static (double W, double H)? smethod_3450(nint P_0, double P_1, double P_2, double P_3)
 	{
 		long tickCount = Environment.TickCount64;
 		if (dictionary_2.TryGetValue(P_0, out (double, double, long) value) && tickCount - value.Item3 < 1000)
@@ -305,7 +305,7 @@ internal static class Class718
 		nint num = Class99.smethod_133(P_0, StringDecryptor.Decode_1763(), 32, false);
 		if (num != IntPtr.Zero)
 		{
-			byte[] array = Class103.smethod_160(num, 32);
+			byte[] array = ClientCore.smethod_160(num, 32);
 			if (array != null)
 			{
 				float num2 = BitConverter.ToSingle(array, 0);
@@ -368,8 +368,8 @@ internal static class Class718
 		if (P_0 && !@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1292(), true);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1292(), true);
+			HashHelper.smethod_2391();
 		}
 		else if (!P_0 && @bool)
 		{
@@ -378,8 +378,8 @@ internal static class Class718
 			{
 				list_1.Clear();
 			}
-			Class532.smethod_2389(StringDecryptor.Decode_1292(), false);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1292(), false);
+			HashHelper.smethod_2391();
 		}
 		return true;
 	}
@@ -391,7 +391,7 @@ internal static class Class718
 		return smethod_3452(P_0);
 	}
 
-	private static (double X, double Y, double Z) smethod_3454(Dictionary<nint, (double X, double Y, double Z, long Ms)> track, in Class103.Struct28 a, long P_2)
+	internal static (double X, double Y, double Z) smethod_3454(Dictionary<nint, (double X, double Y, double Z, long Ms)> track, in ClientCore.Struct28 a, long P_2)
 	{
 		double num = a.method_342();
 		double num2 = a.method_344();
@@ -421,7 +421,7 @@ internal static class Class718
 		return (X: num, Y: num2, Z: num3);
 	}
 
-	private static (double W, double H) smethod_3455(in Class103.Struct28 a, Enum33 P_1)
+	internal static (double W, double H) smethod_3455(in ClientCore.Struct28 a, Enum33 P_1)
 	{
 		(double, double)? tuple = smethod_3449(a.method_338(), a.method_342(), a.method_344(), a.method_346());
 		if (!tuple.HasValue)
@@ -439,7 +439,7 @@ internal static class Class718
 		return tuple.GetValueOrDefault();
 	}
 
-	internal static (double W, double H) smethod_3456(in Class103.Struct28 a, Enum33 P_1)
+	internal static (double W, double H) smethod_3456(in ClientCore.Struct28 a, Enum33 P_1)
 	{
 		return smethod_3455(in a, P_1);
 	}
@@ -467,9 +467,9 @@ internal static class Class718
 	internal static void smethod_3459(in Struct214 proj, double P_1, double P_2, bool[] P_3, List<(float X, float Y, string Name, double Dist)> tags)
 	{
 		long tickCount = Environment.TickCount64;
-		foreach (Class103.Struct28 item7 in Class103.smethod_196())
+		foreach (ClientCore.Struct28 item7 in ClientCore.smethod_196())
 		{
-			Class103.Struct28 a = item7;
+			ClientCore.Struct28 a = item7;
 			Enum33 @enum = smethod_3451(a.method_340());
 			if (@enum != Enum33.enum33_6 && P_3[(int)@enum])
 			{
@@ -497,7 +497,7 @@ internal static class Class718
 		if (@struct.HasValue)
 		{
 			Struct214 valueOrDefault = @struct.GetValueOrDefault();
-			List<Class103.Struct28> list = Class103.smethod_196();
+			List<ClientCore.Struct28> list = ClientCore.smethod_196();
 			long tickCount = Environment.TickCount64;
 			bool flag = bool_0 || Class720.smethod_3473();
 			bool flag2 = !flag && OverlayGpu.Available;
@@ -508,9 +508,9 @@ internal static class Class718
 				{
 					camera = valueOrDefault.method_1382();
 				}
-				foreach (Class103.Struct28 item9 in list)
+				foreach (ClientCore.Struct28 item9 in list)
 				{
-					Class103.Struct28 a = item9;
+					ClientCore.Struct28 a = item9;
 					Enum33 @enum = smethod_3451(a.method_340());
 					if (@enum == Enum33.enum33_6 || !Class718.array[(int)@enum])
 					{

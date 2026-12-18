@@ -3,16 +3,16 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns0;
 
-public class Class195
+public class SettingValue
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly Enum7 enum7;
+	internal Enum7 enum7;
 
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -35,7 +35,7 @@ public class Class195
 		return @int;
 	}
 
-	public Class195(string P_0, Enum7 P_1 = Enum7.enum7, int P_2 = 0)
+	public SettingValue(string P_0, Enum7 P_1 = Enum7.enum7, int P_2 = 0)
 	{
 		@string = P_0;
 		enum7 = P_1;

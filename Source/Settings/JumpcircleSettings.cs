@@ -4,25 +4,25 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("jumpcircle")]
-internal sealed class Class761 : Class1029
+[SettingCategoryAttribute("jumpcircle")]
+internal sealed class Class761 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class761 class761 = new Class761();
+	internal static readonly Class761 class761 = new Class761();
 
 	[CompilerGenerated]
-	private double @double = 1.2;
+	internal double @double = 1.2;
 
 	[CompilerGenerated]
-	private double double_0 = 1.0;
+	internal double double_0 = 1.0;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private int @int = -1;
+	internal int @int = -1;
 
-	[Class1039("radius", "Radius", 0.5, 3.0, 211, Step = 0.1, Format = "F1")]
+	[SettingRange("radius", "Radius", 0.5, 3.0, 211, Step = 0.1, Format = "F1")]
 	public double property_344
 	{
 		[CompilerGenerated]
@@ -33,11 +33,11 @@ internal sealed class Class761 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("duration", "Duration", 0.3, 3.0, 214, Step = 0.1, Format = "F1", Unit = " s")]
+	[SettingRange("duration", "Duration", 0.3, 3.0, 214, Step = 0.1, Format = "F1", Unit = " s")]
 	public double property_345
 	{
 		[CompilerGenerated]
@@ -48,11 +48,11 @@ internal sealed class Class761 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 
-	[Class1038("rainbow", "Rainbow Mode", 217)]
+	[SettingEnum("rainbow", "Rainbow Mode", 217)]
 	public bool property_346
 	{
 		[CompilerGenerated]
@@ -63,12 +63,12 @@ internal sealed class Class761 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 220)]
-	[Class1050("rainbow", new object[] { false })]
+	[SettingColor("color_hue", "Color", 220)]
+	[SettingValues("rainbow", new object[] { false })]
 	public int property_347
 	{
 		[CompilerGenerated]
@@ -79,7 +79,7 @@ internal sealed class Class761 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

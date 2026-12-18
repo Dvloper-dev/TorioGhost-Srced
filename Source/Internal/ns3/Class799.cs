@@ -21,7 +21,7 @@ namespace ns3;
 
 internal static class Class799
 {
-	private struct Struct346
+	internal struct Struct346
 	{
 		public Matrix3x2 matrix3x2;
 
@@ -39,95 +39,95 @@ internal static class Class799
 
 		public bool[]? array_0;
 
-		public Class103.Class107?[]? array_1;
+		public ClientCore.Class107?[]? array_1;
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private static double @double = 12.0;
+	internal static double @double = 12.0;
 
-	private static double double_0 = 100.0;
+	internal static double double_0 = 100.0;
 
-	private static bool bool_2 = true;
+	internal static bool bool_2 = true;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
-	private static bool bool_4 = true;
+	internal static bool bool_4 = true;
 
-	private static bool bool_5 = true;
+	internal static bool bool_5 = true;
 
-	private static bool[] array = new bool[Enum.GetValues<Class718.Enum33>().Length];
+	internal static bool[] array = new bool[Enum.GetValues<Class718.Enum33>().Length];
 
-	private static bool bool_6;
+	internal static bool bool_6;
 
-	private static readonly List<(float X, float Y, string Name, double Dist)> list_1 = new List<(float, float, string, double)>();
+	internal static readonly List<(float X, float Y, string Name, double Dist)> list_1 = new List<(float, float, string, double)>();
 
-	private static readonly Color4 color4 = new Color4(0f, 0f, 0f, 0.85f);
+	internal static readonly Color4 color4 = new Color4(0f, 0f, 0f, 0.85f);
 
-	private static readonly SolidColorBrush solidColorBrush = (SolidColorBrush)new SolidColorBrush(System.Windows.Media.Color.FromArgb(180, 20, 20, 25)).GetAsFrozen();
+	internal static readonly SolidColorBrush solidColorBrush = (SolidColorBrush)new SolidColorBrush(System.Windows.Media.Color.FromArgb(180, 20, 20, 25)).GetAsFrozen();
 
-	private static readonly SolidColorBrush solidColorBrush_0 = (SolidColorBrush)new SolidColorBrush(System.Windows.Media.Color.FromArgb(200, 16, 28, 18)).GetAsFrozen();
+	internal static readonly SolidColorBrush solidColorBrush_0 = (SolidColorBrush)new SolidColorBrush(System.Windows.Media.Color.FromArgb(200, 16, 28, 18)).GetAsFrozen();
 
-	private static readonly SolidColorBrush solidColorBrush_1 = (SolidColorBrush)new SolidColorBrush(System.Windows.Media.Color.FromRgb(85, byte.MaxValue, 85)).GetAsFrozen();
+	internal static readonly SolidColorBrush solidColorBrush_1 = (SolidColorBrush)new SolidColorBrush(System.Windows.Media.Color.FromRgb(85, byte.MaxValue, 85)).GetAsFrozen();
 
-	private static Typeface typeface = new Typeface(new System.Windows.Media.FontFamily(StringDecryptor.Decode_1369()), FontStyles.Normal, FontWeights.SemiBold, FontStretches.Normal);
+	internal static Typeface typeface = new Typeface(new System.Windows.Media.FontFamily(StringDecryptor.Decode_1369()), FontStyles.Normal, FontWeights.SemiBold, FontStretches.Normal);
 
-	private static string @string = StringDecryptor.Decode_1369();
+	internal static string @string = StringDecryptor.Decode_1369();
 
-	private const int @int = 5;
+	internal const int @int = 5;
 
-	private const int int_0 = 4;
+	internal const int int_0 = 4;
 
-	private const double double_1 = 0.35;
+	internal const double double_1 = 0.35;
 
-	private const double double_2 = 0.45;
+	internal const double double_2 = 0.45;
 
-	private const double double_3 = 1.8;
+	internal const double double_3 = 1.8;
 
-	private const double double_4 = 2.0;
+	internal const double double_4 = 2.0;
 
-	private const double double_5 = 8.0;
+	internal const double double_5 = 8.0;
 
-	private const double double_6 = 2.0;
+	internal const double double_6 = 2.0;
 
-	private const double double_7 = 0.4;
+	internal const double double_7 = 0.4;
 
-	private const double double_8 = 8.0;
+	internal const double double_8 = 8.0;
 
-	private const double double_9 = 0.5;
+	internal const double double_9 = 0.5;
 
-	private static readonly Dictionary<Int32Rect, ImageSource> dictionary_2 = new Dictionary<Int32Rect, ImageSource>();
+	internal static readonly Dictionary<Int32Rect, ImageSource> dictionary_2 = new Dictionary<Int32Rect, ImageSource>();
 
-	private static readonly List<Struct346> list_1_0 = new List<Struct346>();
+	internal static readonly List<Struct346> list_1_0 = new List<Struct346>();
 
-	private const long @long = 500L;
+	internal const long @long = 500L;
 
-	private static readonly Dictionary<nint, long> dictionary_2_0 = new Dictionary<nint, long>();
+	internal static readonly Dictionary<nint, long> dictionary_2_0 = new Dictionary<nint, long>();
 
-	private static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
+	internal static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
 
-	private static readonly HashSet<nint> hashSet_1_0 = new HashSet<nint>();
+	internal static readonly HashSet<nint> hashSet_1_0 = new HashSet<nint>();
 
-	private static readonly HashSet<string> hashSet_1_1 = new HashSet<string>();
+	internal static readonly HashSet<string> hashSet_1_1 = new HashSet<string>();
 
-	private static (double X, double Y, double Z)? nullable_1;
+	internal static (double X, double Y, double Z)? nullable_1;
 
-	private const double double_10 = 6.0;
+	internal const double double_10 = 6.0;
 
-	private static readonly HashSet<string> hashSet_1_2 = new HashSet<string>();
+	internal static readonly HashSet<string> hashSet_1_2 = new HashSet<string>();
 
-	private static readonly Regex regex = new Regex(StringDecryptor.Decode_2005(), RegexOptions.Compiled);
+	internal static readonly Regex regex = new Regex(StringDecryptor.Decode_2005(), RegexOptions.Compiled);
 
-	private static readonly Dictionary<string, string> dictionary_2_1 = new Dictionary<string, string>();
+	internal static readonly Dictionary<string, string> dictionary_2_1 = new Dictionary<string, string>();
 
 	[SpecialName]
 	public static nint smethod_3769()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	[SpecialName]
@@ -150,7 +150,7 @@ internal static class Class799
 		return false;
 	}
 
-	private static void smethod_3772(List<(float X, float Y, float Z, nint Ptr, string Name)>? players, double P_1, double P_2, double P_3)
+	internal static void smethod_3772(List<(float X, float Y, float Z, nint Ptr, string Name)>? players, double P_1, double P_2, double P_3)
 	{
 		lock (dictionary_2_0)
 		{
@@ -184,7 +184,7 @@ internal static class Class799
 					dictionary_2_0.Remove(num6);
 				}
 			}
-			Class103.smethod_781(hashSet_1);
+			ClientCore.smethod_781(hashSet_1);
 		}
 	}
 
@@ -196,7 +196,7 @@ internal static class Class799
 			{
 				smethod_3775();
 			}
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1290(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1290(), true);
 		}
 		else
 		{
@@ -204,7 +204,7 @@ internal static class Class799
 			{
 				smethod_3776();
 			}
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1290(), false);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1290(), false);
 		}
 		return true;
 	}
@@ -230,14 +230,14 @@ internal static class Class799
 		return smethod_3773(P_0);
 	}
 
-	private static void smethod_3775()
+	internal static void smethod_3775()
 	{
 		@bool = true;
-		Class532.smethod_2389(StringDecryptor.Decode_1290(), true);
-		Class532.smethod_2391();
+		HashHelper.smethod_2389(StringDecryptor.Decode_1290(), true);
+		HashHelper.smethod_2391();
 	}
 
-	private static void smethod_3776()
+	internal static void smethod_3776()
 	{
 		@bool = false;
 		smethod_3772(null, 0.0, 0.0, 0.0);
@@ -245,8 +245,8 @@ internal static class Class799
 		{
 			list_1_0.Clear();
 		}
-		Class532.smethod_2389(StringDecryptor.Decode_1290(), false);
-		Class532.smethod_2391();
+		HashHelper.smethod_2389(StringDecryptor.Decode_1290(), false);
+		HashHelper.smethod_2391();
 	}
 
 	internal static void smethod_3777()
@@ -255,14 +255,14 @@ internal static class Class799
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			smethod_3772(null, 0.0, 0.0, 0.0);
 			smethod_3785();
 			return;
 		}
-		(int, List<(float, float, float, nint, string)>) tuple2 = Class103.smethod_838(tuple.Value.Item4);
+		(int, List<(float, float, float, nint, string)>) tuple2 = ClientCore.smethod_838(tuple.Value.Item4);
 		List<(float, float, float, nint, string)> list = (bool_5 ? (tuple2.Item2 ?? new List<(float, float, float, nint, string)>()) : new List<(float, float, float, nint, string)>());
 		List<(float, float, float, nint, string)> list2 = list;
 		if (bool_5 && !Class966.smethod_4593())
@@ -275,7 +275,7 @@ internal static class Class799
 				hashSet_1_1.Add(item5.Item5);
 			}
 			list2 = new List<(float, float, float, nint, string)>(list);
-			foreach (var item6 in Class103.smethod_197())
+			foreach (var item6 in ClientCore.smethod_197())
 			{
 				if (hashSet_1_0.Add(item6.Ptr))
 				{
@@ -309,7 +309,7 @@ internal static class Class799
 				double num6 = num3 - valueOrDefault.Item3;
 				if (num4 * num4 + num5 * num5 + num6 * num6 > 10000.0)
 				{
-					Class103.smethod_835();
+					ClientCore.smethod_835();
 				}
 			}
 			nullable_1 = (num, num2, num3);
@@ -334,7 +334,7 @@ internal static class Class799
 				bool flag = !bool_0 && ThirdPersonNametag.smethod_3867();
 				foreach (var item7 in list)
 				{
-					Vector3 vector2 = Class103.smethod_208(item7.Item4, item7.Item1, item7.Item2, item7.Item3);
+					Vector3 vector2 = ClientCore.smethod_208(item7.Item4, item7.Item1, item7.Item2, item7.Item3);
 					double num16 = item7.Item1 + vector2.X;
 					double num17 = item7.Item2 + vector2.Y;
 					double num18 = item7.Item3 + vector2.Z;
@@ -391,15 +391,15 @@ internal static class Class799
 					}
 					Int32Rect?[] array = null;
 					bool[] array2 = null;
-					Class103.Class107[] array3 = null;
-					if (bool_3 && Class103.smethod_248())
+					ClientCore.Class107[] array3 = null;
+					if (bool_3 && ClientCore.smethod_248())
 					{
 						Class83.Class84 @class = Class83.smethod_78(item7.Item4, new Vector3(item7.Item1, item7.Item2, item7.Item3));
 						if (@class != null)
 						{
 							array = new Int32Rect?[5];
 							array2 = new bool[5];
-							array3 = new Class103.Class107[5];
+							array3 = new ClientCore.Class107[5];
 							Class83.Struct24? struct2;
 							for (int i = 0; i < 4; i++)
 							{
@@ -485,7 +485,7 @@ internal static class Class799
 		smethod_3785();
 	}
 
-	private static double smethod_3778(double P_0)
+	internal static double smethod_3778(double P_0)
 	{
 		double num = 8.0 / Math.Max(P_0, 0.1);
 		double num2 = ((num >= 1.0) ? Math.Min(num, 2.0) : Math.Max(Math.Pow(num, 0.4), Math.Clamp(8.0 / @double, 0.5, 1.0)));
@@ -497,19 +497,19 @@ internal static class Class799
 		return Math.Min(num2 * num3, 6.0);
 	}
 
-	private static bool smethod_3779(int P_0, Class83.Struct24 P_1, Int32Rect?[] P_2, bool[] P_3, Class103.Class107?[] blocks)
+	internal static bool smethod_3779(int P_0, Class83.Struct24 P_1, Int32Rect?[] P_2, bool[] P_3, ClientCore.Class107?[] blocks)
 	{
-		if (Class103.smethod_665(P_1.method_210(), P_1.method_212(), P_1.method_218(), out var value))
+		if (ClientCore.smethod_665(P_1.method_210(), P_1.method_212(), P_1.method_218(), out var value))
 		{
 			P_2[P_0] = value;
 			P_3[P_0] = P_1.method_214();
 			return true;
 		}
 		string text = ((P_1.method_210().Length > 0) ? P_1.method_210() : P_1.method_212());
-		Class103.Class107 @class = Class103.smethod_325(P_1.method_216()) ?? Class103.smethod_341(text);
+		ClientCore.Class107 @class = ClientCore.smethod_325(P_1.method_216()) ?? ClientCore.smethod_341(text);
 		if ((object)@class != null)
 		{
-			blocks[P_0] = @class;
+			blocks[P_0] = default!;
 			if (hashSet_1_2.Count < 128)
 			{
 				hashSet_1_2.Add(text + StringDecryptor.Decode_2004());
@@ -519,7 +519,7 @@ internal static class Class799
 		return false;
 	}
 
-	private static (double Size, double Pad, double[] Xs, double Y) smethod_3780(double P_0, double P_1, double P_2, double P_3)
+	internal static (double Size, double Pad, double[] Xs, double Y) smethod_3780(double P_0, double P_1, double P_2, double P_3)
 	{
 		double num = Math.Round(P_2 + 2.0 * P_3);
 		double item = Math.Max(1.0, Math.Round(1.5 * P_3));
@@ -536,7 +536,7 @@ internal static class Class799
 		return (Size: num, Pad: item, Xs: array, Y: Math.Floor(P_1 - 2.0 * P_3 - num));
 	}
 
-	private static ID2D1Bitmap? smethod_3781(ID2D1DeviceContext P_0)
+	internal static ID2D1Bitmap? smethod_3781(ID2D1DeviceContext P_0)
 	{
 		return Class529.smethod_2372(P_0);
 	}
@@ -564,7 +564,7 @@ internal static class Class799
 		}
 	}
 
-	private static void smethod_3783(DirectRenderContext P_0, Color4 P_1, Color4 P_2, Color4 P_3, Color4 P_4, Color4 P_5)
+	internal static void smethod_3783(DirectRenderContext P_0, Color4 P_1, Color4 P_2, Color4 P_3, Color4 P_4, Color4 P_5)
 	{
 		ID2D1DeviceContext deviceContext = P_0.DeviceContext;
 		Matrix3x2 transform = deviceContext.Transform;
@@ -636,8 +636,8 @@ internal static class Class799
 								continue;
 							}
 						}
-						Class103.Class107?[]? array_ = item5.array_1;
-						Class103.Class107 @class = ((array_ != null) ? array_[i] : null);
+						ClientCore.Class107?[]? array_ = item5.array_1;
+						ClientCore.Class107 @class = ((array_ != null) ? array_[i] : null);
 						if ((object)@class != null)
 						{
 							float num11 = num9 - num10 * 2f;
@@ -654,7 +654,7 @@ internal static class Class799
 		}
 	}
 
-	private static string smethod_3784(string P_0)
+	internal static string smethod_3784(string P_0)
 	{
 		if (dictionary_2_1.TryGetValue(P_0, out string value))
 		{
@@ -668,7 +668,7 @@ internal static class Class799
 		return dictionary_2_1[P_0] = (string.IsNullOrEmpty(text) ? P_0 : text);
 	}
 
-	private static void smethod_3785()
+	internal static void smethod_3785()
 	{
 		lock (list_1_0)
 		{
@@ -679,6 +679,6 @@ internal static class Class799
 	internal static void smethod_3786()
 	{
 		Class800 @class = Class800.smethod_3787();
-		smethod_3774(Class975.smethod_4609(StringDecryptor.Decode_314()), @class.property_385, @class.property_386, @class.property_392, @class.property_393, @class.property_389, @class.property_387, @class.property_391, @class.property_390, @class.property_388);
+		smethod_3774(NotificationState.smethod_4609(StringDecryptor.Decode_314()), @class.property_385, @class.property_386, @class.property_392, @class.property_393, @class.property_389, @class.property_387, @class.property_391, @class.property_390, @class.property_388);
 	}
 }

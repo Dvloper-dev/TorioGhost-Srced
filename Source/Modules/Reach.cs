@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class Reach : Class959
+internal sealed class Reach : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Reach class486 = new Reach();
+	internal static readonly Reach class486 = new Reach();
 
 	[SpecialName]
 	[CompilerGenerated]

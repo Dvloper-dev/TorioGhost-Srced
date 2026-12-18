@@ -9,31 +9,31 @@ namespace ns1;
 
 internal static class Class564
 {
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
 	[CompilerGenerated]
-	private static double @double = 64.0;
+	internal static double @double = 64.0;
 
 	[CompilerGenerated]
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
 	[CompilerGenerated]
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
 	[CompilerGenerated]
-	private static bool bool_2 = true;
+	internal static bool bool_2 = true;
 
 	[CompilerGenerated]
-	private static bool bool_3 = true;
+	internal static bool bool_3 = true;
 
 	[CompilerGenerated]
-	private static bool bool_4 = false;
+	internal static bool bool_4 = false;
 
 	[CompilerGenerated]
-	private static int @int = 0;
+	internal static int @int = 0;
 
 	[CompilerGenerated]
-	private static bool bool_5 = true;
+	internal static bool bool_5 = true;
 
 	[SpecialName]
 	public static bool smethod_2521()
@@ -166,8 +166,8 @@ internal static class Class564
 	{
 		@bool = P_0;
 		Class565.smethod_2595();
-		Class532.smethod_2389(StringDecryptor.Decode_1356(), P_0);
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1356(), P_0);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1356(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1356(), P_0);
 		return true;
 	}
 
@@ -185,6 +185,6 @@ internal static class Class564
 		smethod_2535(@class.property_285);
 		smethod_2537(@class.property_283);
 		smethod_2533(@class.property_284);
-		smethod_2540(Class975.smethod_4609(StringDecryptor.Decode_147()), @class.property_282);
+		smethod_2540(NotificationState.smethod_4609(StringDecryptor.Decode_147()), @class.property_282);
 	}
 }

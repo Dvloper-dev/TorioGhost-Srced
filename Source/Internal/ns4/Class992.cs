@@ -13,7 +13,7 @@ internal static class Class992
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class993
+	internal sealed class Class993
 	{
 		public static readonly Class993 class993 = new Class993();
 
@@ -25,16 +25,15 @@ internal static class Class992
 		}
 	}
 
-	private const uint @uint = 4096u;
+	internal const uint @uint = 4096u;
 
-	private const uint uint_0 = 131072u;
+	internal const uint uint_0 = 131072u;
 
-	private const long @long = 4194304L;
+	internal const long @long = 4194304L;
 
-	[LibraryImport("kernel32.dll")]
 	[GeneratedCode("Microsoft.Interop.LibraryImportGenerator", "9.0.12.36511")]
 	[SkipLocalsInit]
-	private unsafe static uint smethod_4626(uint P_0, [Out] nint[] P_1)
+	internal unsafe static uint smethod_4626(uint P_0, [Out] nint[] P_1)
 	{
 		uint result;
 		fixed (nint* ptr = &ArrayMarshaller<nint, nint>.ManagedToUnmanagedIn.GetPinnableReference(P_1))
@@ -57,9 +56,9 @@ internal static class Class992
 		Dictionary<nint, long> dictionary = new Dictionary<nint, long>();
 		nint num = -1;
 		nint num2 = 0;
-		nuint num3 = (nuint)Marshal.SizeOf<Class937.Struct406>();
-		Class937.Struct406 @struct;
-		while (Class937.smethod_4374(num, num2, out @struct, num3) != 0)
+		nuint num3 = (nuint)Marshal.SizeOf<ProcessManager.Struct406>();
+		ProcessManager.Struct406 @struct;
+		while (ProcessManager.smethod_4374(num, num2, out @struct, num3) != 0)
 		{
 			if (@struct.uint_0 == 4096 && @struct.uint_2 == 131072)
 			{

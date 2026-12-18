@@ -16,13 +16,13 @@ namespace ns1;
 internal static class Class359
 {
 	[CompilerGenerated]
-	private static class Class360
+	internal static class Class360
 	{
 		public static Action<Struct389> action_1;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class361
+	internal sealed class Class361
 	{
 		public CancellationToken cancellationToken;
 
@@ -51,7 +51,7 @@ internal static class Class359
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3905(), 287, StringDecryptor.Decode_3906());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3905(), 287, StringDecryptor.Decode_3906());
 				}
 				try
 				{
@@ -64,39 +64,39 @@ internal static class Class359
 		}
 	}
 
-	private static Class175? class175;
+	internal static ResourceRegistry? class175;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static string @string = StringDecryptor.Decode_1132();
+	internal static string @string = StringDecryptor.Decode_1132();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static int @int;
+	internal static int @int;
 
-	private static double @double;
+	internal static double @double;
 
-	private const double double_0 = 1.5;
+	internal const double double_0 = 1.5;
 
-	private static int int_0 = 100;
+	internal static int int_0 = 100;
 
-	private static double double_1 = 90.0;
+	internal static double double_1 = 90.0;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private const int int_1 = 15;
+	internal const int int_1 = 15;
 
-	private const long @long = 120L;
+	internal const long @long = 120L;
 
-	private static long long_0 = -4611686018427387904L;
+	internal static long long_0 = -4611686018427387904L;
 
-	private static volatile bool bool_2;
+	internal static volatile bool bool_2;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	public static Class175? sproperty_7 => class175;
+	public static ResourceRegistry? sproperty_7 => class175;
 
 	[SpecialName]
 	public static string smethod_1781()
@@ -136,7 +136,7 @@ internal static class Class359
 		}
 	}
 
-	public static bool smethod_1787(bool P_0, Class175? scanResults, string P_2, int P_3 = 100, double P_4 = 90.0, bool P_5 = false, bool P_6 = true)
+	public static bool smethod_1787(bool P_0, ResourceRegistry? scanResults, string P_2, int P_3 = 100, double P_4 = 90.0, bool P_5 = false, bool P_6 = true)
 	{
 		lock (@object)
 		{
@@ -149,7 +149,7 @@ internal static class Class359
 		}
 		if (P_0)
 		{
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1130(), StringDecryptor.Decode_0());
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1130(), StringDecryptor.Decode_0());
 			return smethod_1788();
 		}
 		smethod_1789();
@@ -162,7 +162,7 @@ internal static class Class359
 		{
 			return true;
 		}
-		Class175 @class;
+		ResourceRegistry @class;
 		lock (@object)
 		{
 			@class = class175;
@@ -177,11 +177,11 @@ internal static class Class359
 			Class902.sproperty_13.method_2261(smethod_1791);
 			return false;
 		}
-		Class896.sproperty_11.method_2219();
+		ThreadWorker.sproperty_11.method_2219();
 		Class891.smethod_4185().method_2189();
-		if (!Class103.smethod_644() && @class.method_862(Class197.class195_11.method_931()))
+		if (!ClientCore.smethod_644() && @class.method_862(ClassRegistry.class195_11.method_931()))
 		{
-			Class103.smethod_647(@class);
+			ClientCore.smethod_647(@class);
 		}
 		smethod_1793();
 		lock (@object)
@@ -216,12 +216,12 @@ internal static class Class359
 		Class902.sproperty_13.method_2268();
 	}
 
-	private static void smethod_1791(Struct389 P_0)
+	internal static void smethod_1791(Struct389 P_0)
 	{
 		smethod_1792();
 	}
 
-	private static async Task smethod_1792()
+	internal static async Task smethod_1792()
 	{
 		try
 		{
@@ -241,7 +241,7 @@ internal static class Class359
 					@int = 0;
 				}
 				@int++;
-				@double = num;
+				@double = default!;
 				text = @string;
 				num2 = double_1;
 				flag = bool_1;
@@ -251,7 +251,7 @@ internal static class Class359
 					flag2 = false;
 				}
 			}
-			if (flag && Class103.smethod_649())
+			if (flag && ClientCore.smethod_649())
 			{
 				flag2 = false;
 			}
@@ -259,21 +259,21 @@ internal static class Class359
 			{
 				flag2 = false;
 			}
-			if (!flag2 || Class953.sproperty_16.method_2350() == IntPtr.Zero || !Class900.sproperty_12.method_2244() || Class896.sproperty_11.method_2210() || Class103.smethod_226() || AirJump.smethod_1588().method_2364() || (int_0 < 100 && Random.Shared.Next(0, 100) >= int_0))
+			if (!flag2 || Class953.sproperty_16.method_2350() == IntPtr.Zero || !WindowManager.sproperty_12.method_2244() || ThreadWorker.sproperty_11.method_2210() || ClientCore.smethod_226() || AirJump.smethod_1588().method_2364() || (int_0 < 100 && Random.Shared.Next(0, 100) >= int_0))
 			{
 				return;
 			}
 			if (num2 < 180.0)
 			{
-				(float, float, float, nint)? tuple = Class103.smethod_690();
-				(float, float)? tuple2 = Class103.smethod_691();
+				(float, float, float, nint)? tuple = ClientCore.smethod_690();
+				(float, float)? tuple2 = ClientCore.smethod_691();
 				if (tuple.HasValue && tuple2.HasValue)
 				{
 					float item = tuple.Value.Item1;
 					float item2 = tuple.Value.Item2;
 					float item3 = tuple.Value.Item3;
 					float item4 = tuple2.Value.Item1;
-					List<(float, float, float, nint, string)> item5 = Class103.smethod_836(tuple.Value.Item4).Entities;
+					List<(float, float, float, nint, string)> item5 = ClientCore.smethod_836(tuple.Value.Item4).Entities;
 					if (item5 == null || item5.Count <= 0)
 					{
 						return;
@@ -285,7 +285,7 @@ internal static class Class359
 						double num4 = item6.Item2 - item2;
 						double num5 = item6.Item3 - item3;
 						double num6 = num3 * num3 + num4 * num4 + num5 * num5;
-						if (!(num6 < 0.001) && !(num6 > 64.0) && Math.Abs(Class936.smethod_4270(Class936.smethod_4267(Math.Atan2(0.0 - num3, num5)) - (double)item4)) <= num2 / 2.0)
+						if (!(num6 < 0.001) && !(num6 > 64.0) && Math.Abs(AimCalculator.smethod_4270(AimCalculator.smethod_4267(Math.Atan2(0.0 - num3, num5)) - (double)item4)) <= num2 / 2.0)
 						{
 							flag3 = true;
 							break;
@@ -297,12 +297,12 @@ internal static class Class359
 					}
 				}
 			}
-			short num7 = Class848.smethod_4012(text);
+			short num7 = UtilityHelper.smethod_4012(text);
 			if (num7 == 0)
 			{
 				return;
 			}
-			Class848.smethod_4003(num7, false);
+			UtilityHelper.smethod_4003(num7, false);
 			int num8 = 0;
 			while (num8 < 150)
 			{
@@ -313,14 +313,14 @@ internal static class Class359
 					break;
 				}
 			}
-			Class848.smethod_4003(num7, true);
+			UtilityHelper.smethod_4003(num7, true);
 		}
 		catch (Exception)
 		{
 		}
 	}
 
-	private static void smethod_1793()
+	internal static void smethod_1793()
 	{
 		cancellationTokenSource?.Cancel();
 		CancellationToken cancellationToken = (cancellationTokenSource = new CancellationTokenSource()).Token;
@@ -349,7 +349,7 @@ internal static class Class359
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3905(), 287, StringDecryptor.Decode_3906());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3905(), 287, StringDecryptor.Decode_3906());
 				}
 				try
 				{
@@ -362,7 +362,7 @@ internal static class Class359
 		});
 	}
 
-	private static double smethod_1794()
+	internal static double smethod_1794()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}
@@ -370,6 +370,6 @@ internal static class Class359
 	internal static void smethod_1795()
 	{
 		Class362 @class = Class362.smethod_1796();
-		smethod_1787(Class975.smethod_4609(StringDecryptor.Decode_1131()), Class975.smethod_4605(), Class975.smethod_4610(StringDecryptor.Decode_77()), @class.property_105, @class.property_106, @class.property_107, @class.property_108);
+		smethod_1787(NotificationState.smethod_4609(StringDecryptor.Decode_1131()), NotificationState.smethod_4605(), NotificationState.smethod_4610(StringDecryptor.Decode_77()), @class.property_105, @class.property_106, @class.property_107, @class.property_108);
 	}
 }

@@ -26,10 +26,10 @@ internal static class Class304
 
 	internal static void smethod_1586()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
 			Class305 @class = Class305.smethod_1587();
-			smethod_1583(Class975.smethod_4609(StringDecryptor.Decode_109()), (float)@class.property_85, @class.property_84, (float)@class.property_86.method_2637(), (float)@class.property_86.method_2639());
+			smethod_1583(NotificationState.smethod_4609(StringDecryptor.Decode_109()), (float)@class.property_85, @class.property_84, (float)@class.property_86.method_2637(), (float)@class.property_86.method_2639());
 		}
 	}
 }

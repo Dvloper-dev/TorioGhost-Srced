@@ -18,14 +18,14 @@ namespace ns1;
 public static class Class396
 {
 	[CompilerGenerated]
-	private static class Class397
+	internal static class Class397
 	{
 		public static Action<nint> action_1;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class398
+	internal sealed class Class398
 	{
 		public static readonly Class398 class398 = new Class398();
 
@@ -68,12 +68,12 @@ public static class Class396
 
 		internal bool method_1185()
 		{
-			return Class900.sproperty_12.method_2244();
+			return WindowManager.sproperty_12.method_2244();
 		}
 
 		internal bool method_1186()
 		{
-			return Class896.sproperty_11.method_2210();
+			return ThreadWorker.sproperty_11.method_2210();
 		}
 
 		internal bool method_1187()
@@ -102,7 +102,7 @@ public static class Class396
 	}
 
 	[CompilerGenerated]
-	private sealed class Class399
+	internal sealed class Class399
 	{
 		public CancellationToken cancellationToken;
 
@@ -113,7 +113,7 @@ public static class Class396
 	}
 
 	[CompilerGenerated]
-	private sealed class Class400
+	internal sealed class Class400
 	{
 		public CancellationToken cancellationToken;
 
@@ -134,7 +134,7 @@ public static class Class396
 	}
 
 	[CompilerGenerated]
-	private sealed class Class401
+	internal sealed class Class401
 	{
 		public bool @bool;
 
@@ -152,7 +152,7 @@ public static class Class396
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct149
+	internal struct Struct149
 	{
 		public List<(nint Ptr, double ChDist)> list_1;
 
@@ -160,7 +160,7 @@ public static class Class396
 	}
 
 	[CompilerGenerated]
-	private sealed class Class402
+	internal sealed class Class402
 	{
 		public nint nint;
 
@@ -170,237 +170,237 @@ public static class Class396
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static double @double = 5.0;
+	internal static double @double = 5.0;
 
-	private static double double_0 = 10.0;
+	internal static double double_0 = 10.0;
 
-	private static double double_1 = 6.0;
+	internal static double double_1 = 6.0;
 
-	private static double double_2 = 1.0;
+	internal static double double_2 = 1.0;
 
-	private static bool @bool = true;
+	internal static bool @bool = true;
 
-	private static double double_3 = 1.8;
+	internal static double double_3 = 1.8;
 
-	private static bool bool_0 = false;
+	internal static bool bool_0 = false;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3 = false;
+	internal static bool bool_3 = false;
 
-	private static bool bool_4 = true;
+	internal static bool bool_4 = true;
 
-	private static bool bool_5 = true;
+	internal static bool bool_5 = true;
 
-	private static bool bool_6 = false;
+	internal static bool bool_6 = false;
 
-	private static string @string = StringDecryptor.Decode_0();
+	internal static string @string = StringDecryptor.Decode_0();
 
-	private static bool bool_7 = false;
+	internal static bool bool_7 = false;
 
-	private static readonly bool[] array = new bool[9];
+	internal static readonly bool[] array = new bool[9];
 
-	private static bool bool_8 = false;
+	internal static bool bool_8 = false;
 
-	private static string[] array_0 = Array.Empty<string>();
+	internal static string[] array_0 = Array.Empty<string>();
 
-	private static bool bool_9 = false;
+	internal static bool bool_9 = false;
 
-	private static string string_0 = StringDecryptor.Decode_1162();
+	internal static string CardId = StringDecryptor.Decode_1162();
 
-	private static double double_4 = 10.0;
+	internal static double double_4 = 10.0;
 
-	private static double double_5;
+	internal static double double_5;
 
-	private static double double_6;
+	internal static double double_6;
 
-	private static double double_7;
+	internal static double double_7;
 
-	private static double double_8;
+	internal static double double_8;
 
-	private static Func<bool>? func_1;
+	internal static Func<bool>? func_1;
 
-	private static Func<bool>? func_1_0;
+	internal static Func<bool>? func_1_0;
 
-	private static Func<bool>? func_1_1;
+	internal static Func<bool>? func_1_1;
 
-	private static Func<bool>? func_1_2;
+	internal static Func<bool>? func_1_2;
 
-	private static readonly Class404 class404 = new Class404();
+	internal static readonly Class404 class404 = new Class404();
 
-	private static readonly object object_0 = new object();
+	internal static readonly object object_0 = new object();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static Task? task;
+	internal static Task? task;
 
-	private static volatile bool bool_10;
+	internal static volatile bool bool_10;
 
-	private static volatile bool bool_11;
+	internal static volatile bool bool_11;
 
-	private static readonly object object_1 = new object();
+	internal static readonly object object_1 = new object();
 
-	private static double double_9;
+	internal static double double_9;
 
-	private static double double_10;
+	internal static double double_10;
 
-	private static double double_11;
+	internal static double double_11;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static double double_12;
+	internal static double double_12;
 
-	private static readonly object object_2 = new object();
+	internal static readonly object object_2 = new object();
 
-	private static double double_13;
+	internal static double double_13;
 
-	private static double double_14;
+	internal static double double_14;
 
-	private static double double_15;
+	internal static double double_15;
 
-	private static float @float;
+	internal static float @float;
 
-	private static float float_0;
+	internal static float float_0;
 
-	private static readonly object object_3 = new object();
+	internal static readonly object object_3 = new object();
 
-	private static double double_16 = 110.0;
+	internal static double double_16 = 110.0;
 
-	private static double double_17 = 100.0;
+	internal static double double_17 = 100.0;
 
-	private static readonly object object_4 = new object();
+	internal static readonly object object_4 = new object();
 
-	private static double double_18;
+	internal static double double_18;
 
-	private static double double_19;
+	internal static double double_19;
 
-	private static double double_20;
+	internal static double double_20;
 
-	private static List<(double X, double Y, double Z, nint Ptr, string Tag)> list_1 = new List<(double, double, double, nint, string)>();
+	internal static List<(double X, double Y, double Z, nint Ptr, string Tag)> list_1 = new List<(double, double, double, nint, string)>();
 
-	private static readonly object object_5 = new object();
+	internal static readonly object object_5 = new object();
 
-	private static (double Sx, double Sy, double Dist)? nullable_1;
+	internal static (double Sx, double Sy, double Dist)? nullable_1;
 
-	private static (double X, double Y, double Z)? nullable_1_0;
+	internal static (double X, double Y, double Z)? nullable_1_0;
 
-	private const long @long = 3000L;
+	internal const long @long = 3000L;
 
-	private const long long_0 = 500L;
+	internal const long long_0 = 500L;
 
-	private const long long_1 = 350L;
+	internal const long long_1 = 350L;
 
-	private const double double_21 = 1.6;
+	internal const double double_21 = 1.6;
 
-	private const double double_22 = 0.35;
+	internal const double double_22 = 0.35;
 
-	private static nint nint_0;
+	internal static nint nint_0;
 
-	private static nint nint_1;
+	internal static nint nint_1;
 
-	private static long long_2;
+	internal static long long_2;
 
-	private static long long_3;
+	internal static long long_3;
 
-	private static bool bool_12;
+	internal static bool bool_12;
 
-	private static bool bool_13;
+	internal static bool bool_13;
 
-	private static (int W, int H)? nullable_1_1;
+	internal static (int W, int H)? nullable_1_1;
 
-	private static int @int;
+	internal static int @int;
 
-	private static double double_23;
+	internal static double double_23;
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static double double_24 = 1.0;
+	internal static double double_24 = 1.0;
 
-	private static double double_25 = double.NaN;
+	internal static double double_25 = double.NaN;
 
-	private static double double_26;
+	internal static double double_26;
 
-	private static double double_27;
+	internal static double double_27;
 
-	private static double double_28;
+	internal static double double_28;
 
-	private static double double_29 = 0.0;
+	internal static double double_29 = 0.0;
 
-	private static readonly Random random = new Random(10567261);
+	internal static readonly Random random = new Random(10567261);
 
-	private static float float_1 = 0f;
+	internal static float float_1 = 0f;
 
-	private static float float_2 = 0f;
+	internal static float float_2 = 0f;
 
-	private static float float_3 = float.NaN;
+	internal static float float_3 = float.NaN;
 
-	private static int int_1 = -1;
+	internal static int int_1 = -1;
 
-	private static float float_4 = float.NaN;
+	internal static float float_4 = float.NaN;
 
-	private static double double_30 = 0.0;
+	internal static double double_30 = 0.0;
 
-	private static readonly object object_6 = new object();
+	internal static readonly object object_6 = new object();
 
-	private static nint nint_2;
+	internal static nint nint_2;
 
-	private static bool bool_14;
+	internal static bool bool_14;
 
-	private static long long_4 = 0L;
+	internal static long long_4 = 0L;
 
-	private static bool bool_15 = false;
+	internal static bool bool_15 = false;
 
-	private static double double_31;
+	internal static double double_31;
 
-	private static double double_32;
+	internal static double double_32;
 
-	private static double double_33;
+	internal static double double_33;
 
-	private static double double_34;
+	internal static double double_34;
 
-	private static double double_35;
+	internal static double double_35;
 
-	private static double double_36;
+	internal static double double_36;
 
-	private static double double_37;
+	internal static double double_37;
 
-	private static double double_38;
+	internal static double double_38;
 
-	private const double double_39 = 0.21;
+	internal const double double_39 = 0.21;
 
-	private const double double_40 = 0.62;
+	internal const double double_40 = 0.62;
 
-	private const double double_41 = 3.0;
+	internal const double double_41 = 3.0;
 
-	private const double double_42 = 0.4;
+	internal const double double_42 = 0.4;
 
-	private const double double_43 = 0.8;
+	internal const double double_43 = 0.8;
 
-	private const double double_44 = 1.3;
+	internal const double double_44 = 1.3;
 
-	private const double double_45 = 0.04;
+	internal const double double_45 = 0.04;
 
-	private const double double_46 = 4.0;
+	internal const double double_46 = 4.0;
 
-	private const double double_47 = 0.08;
+	internal const double double_47 = 0.08;
 
-	private const double double_48 = 0.2;
+	internal const double double_48 = 0.2;
 
-	private const long long_5 = 50L;
+	internal const long long_5 = 50L;
 
-	private static bool bool_16;
+	internal static bool bool_16;
 
-	private static float float_5 = float.NaN;
+	internal static float float_5 = float.NaN;
 
-	private static float float_6 = float.NaN;
+	internal static float float_6 = float.NaN;
 
-	private static int int_2 = -1;
+	internal static int int_2 = -1;
 
-	private const double double_49 = 0.0002;
+	internal const double double_49 = 0.0002;
 
 	internal static (double Pull, double Bend, double Friction, double Activation) smethod_1901(double P_0)
 	{
@@ -408,7 +408,7 @@ public static class Class396
 		return (Pull: 0.15 + 1.05 * num, Bend: 0.08 + 0.62 * num, Friction: 0.1 + 0.6 * num, Activation: 0.15 - 0.12 * num);
 	}
 
-	private static double smethod_1902(double P_0)
+	internal static double smethod_1902(double P_0)
 	{
 		return Math.Pow(Math.Clamp((P_0 - 1.0) / 29.0, 0.0, 1.0), 1.15);
 	}
@@ -425,11 +425,11 @@ public static class Class396
 		nullable_1 = null;
 	}
 
-	public static bool smethod_1904(Class175 P_0)
+	public static bool smethod_1904(ResourceRegistry P_0)
 	{
-		smethod_1905(P_0.method_862(Class197.class195_20.method_931()) ? P_0.method_861(Class197.class195_20.method_931()) : IntPtr.Zero);
+		smethod_1905(P_0.method_862(ClassRegistry.class195_20.method_931()) ? P_0.method_861(ClassRegistry.class195_20.method_931()) : IntPtr.Zero);
 		smethod_1907();
-		return Class103.sproperty_2?.method_789() ?? false;
+		return ClientCore.sproperty_2?.method_789() ?? false;
 	}
 
 	public static void smethod_1905(nint P_0)
@@ -440,7 +440,7 @@ public static class Class396
 		}
 	}
 
-	private static nint smethod_1906()
+	internal static nint smethod_1906()
 	{
 		lock (object_6)
 		{
@@ -448,7 +448,7 @@ public static class Class396
 		}
 	}
 
-	private static void smethod_1907()
+	internal static void smethod_1907()
 	{
 		if (!bool_14)
 		{
@@ -494,7 +494,7 @@ public static class Class396
 			bool_8 = P_19;
 			array_0 = allowedItems ?? Array.Empty<string>();
 			string text = (aimMode ?? StringDecryptor.Decode_1162()).Trim().ToLowerInvariant();
-			string_0 = (text.Contains(StringDecryptor.Decode_308()) ? StringDecryptor.Decode_308() : (text.Contains(StringDecryptor.Decode_1163()) ? StringDecryptor.Decode_1163() : StringDecryptor.Decode_1162()));
+			CardId = (text.Contains(StringDecryptor.Decode_308()) ? StringDecryptor.Decode_308() : (text.Contains(StringDecryptor.Decode_1163()) ? StringDecryptor.Decode_1163() : StringDecryptor.Decode_1162()));
 			double_4 = Math.Clamp(P_23, 1.0, 30.0);
 			(double Pull, double Bend, double Friction, double Activation) tuple = smethod_1901(double_4);
 			double_5 = tuple.Pull;
@@ -519,12 +519,12 @@ public static class Class396
 		if (P_0)
 		{
 			Class874.smethod_4086();
-			if (string_0 == StringDecryptor.Decode_1163())
+			if (CardId == StringDecryptor.Decode_1163())
 			{
 				Class877.smethod_4097();
 			}
-			double value = ((string_0 == StringDecryptor.Decode_308()) ? double_0 : ((string_0 == StringDecryptor.Decode_1163()) ? double_4 : @double));
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1164(), $"{Math.Round(value, 1)}");
+			double value = ((CardId == StringDecryptor.Decode_308()) ? double_0 : ((CardId == StringDecryptor.Decode_1163()) ? double_4 : @double));
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1164(), $"{Math.Round(value, 1)}");
 			smethod_1914();
 		}
 		else
@@ -534,7 +534,7 @@ public static class Class396
 		smethod_1916();
 	}
 
-	private static double smethod_1911(double P_0, double P_1)
+	internal static double smethod_1911(double P_0, double P_1)
 	{
 		if (double.IsNaN(P_0) || double.IsInfinity(P_0))
 		{
@@ -547,7 +547,7 @@ public static class Class396
 		return Math.Max(0.0, Math.Min(1.0, P_0));
 	}
 
-	private static float smethod_1912(float P_0, float P_1, float P_2, float P_3, float P_4)
+	internal static float smethod_1912(float P_0, float P_1, float P_2, float P_3, float P_4)
 	{
 		float num = Math.Abs(P_0);
 		if (num < 1E-06f)
@@ -569,7 +569,7 @@ public static class Class396
 		}
 		if (num4 > num)
 		{
-			num4 = num;
+			num4 = default!;
 		}
 		float num8 = 0.05f + (1f - P_3) * 0.25f;
 		if (num4 > num8)
@@ -655,7 +655,7 @@ public static class Class396
 		smethod_1916();
 	}
 
-	private static void smethod_1916()
+	internal static void smethod_1916()
 	{
 		bool flag;
 		lock (@object)
@@ -676,7 +676,7 @@ public static class Class396
 		}
 	}
 
-	private static void smethod_1917(CancellationToken P_0)
+	internal static void smethod_1917(CancellationToken P_0)
 	{
 		Thread thread = new Thread((ThreadStart)delegate
 		{
@@ -710,14 +710,14 @@ public static class Class396
 		obj.Join();
 	}
 
-	private static void smethod_1918(CancellationToken P_0)
+	internal static void smethod_1918(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested)
 		{
-			(float, float)? tuple = Class103.smethod_691();
+			(float, float)? tuple = ClientCore.smethod_691();
 			if (tuple.HasValue)
 			{
-				(float, float, float)? tuple2 = Class936.smethod_4262(tuple.Value.Item1, tuple.Value.Item2);
+				(float, float, float)? tuple2 = AimCalculator.smethod_4262(tuple.Value.Item1, tuple.Value.Item2);
 				if (tuple2.HasValue)
 				{
 					lock (object_2)
@@ -735,7 +735,7 @@ public static class Class396
 		}
 	}
 
-	private static void smethod_1919(CancellationToken P_0)
+	internal static void smethod_1919(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested)
 		{
@@ -743,7 +743,7 @@ public static class Class396
 			double num2 = smethod_1925();
 			if (smethod_1925() - double_23 >= 3.5)
 			{
-				Class103.smethod_835();
+				ClientCore.smethod_835();
 				double_23 = smethod_1925();
 			}
 			bool flag;
@@ -761,7 +761,7 @@ public static class Class396
 				var (num4, source) = Class964.smethod_4589(num3, StringDecryptor.Decode_190());
 				if (int_0 >= 30 && (double)num4 < (double)int_0 * 0.25)
 				{
-					Class103.smethod_835();
+					ClientCore.smethod_835();
 					double_23 = smethod_1925();
 				}
 				int_0 = num4;
@@ -784,7 +784,7 @@ public static class Class396
 		}
 	}
 
-	private static void smethod_1920(CancellationToken P_0)
+	internal static void smethod_1920(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested)
 		{
@@ -799,17 +799,17 @@ public static class Class396
 			bool flag6 = false;
 			lock (@object)
 			{
-				if (bool_1 && Class103.smethod_285() && (bool_2 || !(Class103.smethod_656() ?? StringDecryptor.Decode_0()).Contains(StringDecryptor.Decode_578(), StringComparison.OrdinalIgnoreCase)))
+				if (bool_1 && ClientCore.smethod_285() && (bool_2 || !(ClientCore.smethod_656() ?? StringDecryptor.Decode_0()).Contains(StringDecryptor.Decode_578(), StringComparison.OrdinalIgnoreCase)))
 				{
 					flag3 = true;
 				}
-				if (bool_3 && Class884.smethod_4137(Class103.smethod_656() ?? StringDecryptor.Decode_0()))
+				if (bool_3 && Class884.smethod_4137(ClientCore.smethod_656() ?? StringDecryptor.Decode_0()))
 				{
 					flag4 = true;
 				}
 				if (bool_7)
 				{
-					int num3 = Class103.smethod_969();
+					int num3 = ClientCore.smethod_969();
 					if (num3 >= 0 && num3 < array.Length && !array[num3])
 					{
 						flag5 = true;
@@ -853,7 +853,7 @@ public static class Class396
 			(int W, int H) value = nullable_1_1.Value;
 			int item = value.W;
 			int item2 = value.H;
-			(float, float, float, nint)? tuple2 = Class103.smethod_690();
+			(float, float, float, nint)? tuple2 = ClientCore.smethod_690();
 			if (tuple2.HasValue)
 			{
 				double num4 = smethod_1925();
@@ -893,7 +893,7 @@ public static class Class396
 				}
 				bool_10 = true;
 			}
-			float? num12 = Class103.smethod_507();
+			float? num12 = ClientCore.smethod_507();
 			if (num12.HasValue && num12.Value >= 20f && num12.Value <= 160f)
 			{
 				lock (object_3)
@@ -961,7 +961,7 @@ public static class Class396
 			bool flag13;
 			lock (@object)
 			{
-				text = string_0;
+				text = CardId;
 				num19 = double_0;
 				flag13 = bool_0;
 			}
@@ -980,19 +980,19 @@ public static class Class396
 					}
 					double num23 = num21 - 1.62 + 1.62;
 					(double, double, double) value2 = nullable_1_0.Value;
-					(float Pitch, float Yaw) tuple3 = Class907.smethod_4204(num20, num23, num22, value2.Item1, value2.Item2, value2.Item3);
+					(float Pitch, float Yaw) tuple3 = TimerHelper.smethod_4204(num20, num23, num22, value2.Item1, value2.Item2, value2.Item3);
 					float item3 = tuple3.Pitch;
 					float item4 = tuple3.Yaw;
 					float num24 = (float)(6.0 + 60.0 * Math.Clamp(num14, 0.05, 1.0));
 					float num25 = 1f - MathF.Exp((0f - num24) * (float)num);
-					if (Class907.smethod_4205(item3, item4, num25, !flag12))
+					if (TimerHelper.smethod_4205(item3, item4, num25, !flag12))
 					{
 						bool_13 = true;
 					}
 				}
 				else if (bool_13)
 				{
-					Class907.smethod_4208();
+					TimerHelper.smethod_4208();
 					bool_13 = false;
 				}
 				smethod_1924(Math.Max(0.0, num - (smethod_1925() - num2)));
@@ -1000,13 +1000,13 @@ public static class Class396
 			}
 			if (bool_13)
 			{
-				Class907.smethod_4208();
+				TimerHelper.smethod_4208();
 				bool_13 = false;
 			}
-			int num26 = Class103.smethod_823();
-			if (text == StringDecryptor.Decode_308() && Class103.smethod_387())
+			int num26 = ClientCore.smethod_823();
+			if (text == StringDecryptor.Decode_308() && ClientCore.smethod_387())
 			{
-				if ((!flag13 || flag10) && Class103.smethod_388() && nullable_1.HasValue && nullable_1_0.HasValue && Class103.smethod_402(out var num27, out var num28, out var num29))
+				if ((!flag13 || flag10) && ClientCore.smethod_388() && nullable_1.HasValue && nullable_1_0.HasValue && ClientCore.smethod_402(out var num27, out var num28, out var num29))
 				{
 					if (num29 != int_1)
 					{
@@ -1018,13 +1018,13 @@ public static class Class396
 					else
 					{
 						num26 = num29;
-						float? num30 = Class103.smethod_161(num27);
-						float? num31 = Class103.smethod_161(num28);
+						float? num30 = ClientCore.smethod_161(num27);
+						float? num31 = ClientCore.smethod_161(num28);
 						if (num30.HasValue && num31.HasValue && float.IsFinite(num30.Value) && float.IsFinite(num31.Value))
 						{
 							if (float.IsFinite(float_3) && float.IsFinite(float_4))
 							{
-								float num32 = Math.Abs(Class936.smethod_4271(num30.Value - float_3));
+								float num32 = Math.Abs(AimCalculator.smethod_4271(num30.Value - float_3));
 								float num33 = Math.Abs(num31.Value - float_4);
 								if (num32 > 1.2f || num33 > 1.2f)
 								{
@@ -1050,11 +1050,11 @@ public static class Class396
 							float num39 = (float)nullable_1_0.Value.X;
 							float num40 = (float)nullable_1_0.Value.Y;
 							float num41 = (float)nullable_1_0.Value.Z;
-							(float Yaw, float Pitch) tuple4 = Class936.smethod_4256(num34, num38, num36, num39, num40, num41, num26);
+							(float Yaw, float Pitch) tuple4 = AimCalculator.smethod_4256(num34, num38, num36, num39, num40, num41, num26);
 							float item5 = tuple4.Yaw;
 							float item6 = tuple4.Pitch;
-							float val = Class936.smethod_4274((float)(num34 - (double)num39), (float)(num38 - (double)num40), (float)(num36 - (double)num41));
-							float num42 = Class936.smethod_4271(num30.Value - item5);
+							float val = AimCalculator.smethod_4274((float)(num34 - (double)num39), (float)(num38 - (double)num40), (float)(num36 - (double)num41));
+							float num42 = AimCalculator.smethod_4271(num30.Value - item5);
 							float num43 = num31.Value - item6;
 							float num44 = ((double_29 > 0.0 && num16 - double_29 <= 0.05) ? ((float)(num16 - double_29)) : ((float)num));
 							double_29 = num16;
@@ -1070,18 +1070,18 @@ public static class Class396
 							float num49 = Math.Min(val2, num48 * 0.25f) * (float)Math.Sqrt(Math.Max(0f, 1f - num47 * num47)) * 1.732f;
 							float_1 = float_1 * num47 + ((float)random.NextDouble() * 2f - 1f) * num49;
 							float_2 = float_2 * num47 + ((float)random.NextDouble() * 2f - 1f) * num49;
-							float num50 = Class936.smethod_4271(num42 + float_1);
+							float num50 = AimCalculator.smethod_4271(num42 + float_1);
 							num43 = Math.Clamp(num43 + float_2, -MathF.PI / 2f, MathF.PI / 2f);
 							float num51 = smethod_1912(num50, num44, num45, num46, (float)random.NextDouble());
 							float num52 = (flag12 ? smethod_1912(num43, num44, num45, num46, (float)random.NextDouble()) : 0f);
-							float num53 = Class936.smethod_4271(num30.Value + num51);
+							float num53 = AimCalculator.smethod_4271(num30.Value + num51);
 							float num54 = ((num26 != 1 && num26 != 2) ? Math.Clamp(num31.Value + num52, -1.5393804f, 1.5393804f) : Math.Clamp(num31.Value + num52, 0.05f, 3.0915928f));
 							if (float.IsFinite(num53) && float.IsFinite(num54))
 							{
-								Class103.smethod_167(num27, num53);
+								ClientCore.smethod_167(num27, num53);
 								if (flag12)
 								{
-									Class103.smethod_167(num28, num54);
+									ClientCore.smethod_167(num28, num54);
 								}
 								float_3 = num53;
 								float_4 = (flag12 ? num54 : num31.Value);
@@ -1101,7 +1101,7 @@ public static class Class396
 			else if (text == StringDecryptor.Decode_1163())
 			{
 				bool flag14 = flag && !flag2 && (!flag13 || flag10);
-				if (!Class103.smethod_387() || !smethod_1931(flag14, flag12, num16))
+				if (!ClientCore.smethod_387() || !smethod_1931(flag14, flag12, num16))
 				{
 					smethod_1929(nullable_1, item, item2, flag14, flag12, num16);
 				}
@@ -1116,21 +1116,21 @@ public static class Class396
 		}
 	}
 
-	private static double smethod_1921()
+	internal static double smethod_1921()
 	{
 		return 1.0 / 240.0;
 	}
 
-	private static double smethod_1922()
+	internal static double smethod_1922()
 	{
 		return Math.Max(1.0, Math.Min(2.5, 0.6));
 	}
 
-	private static (int W, int H)? smethod_1923()
+	internal static (int W, int H)? smethod_1923()
 	{
 		try
 		{
-			Process process = Class937.smethod_4407();
+			Process process = ProcessManager.smethod_4407();
 			if (process == null)
 			{
 				return null;
@@ -1140,11 +1140,11 @@ public static class Class396
 			{
 				return null;
 			}
-			if (!Class937.smethod_4304(mainWindowHandle))
+			if (!ProcessManager.smethod_4304(mainWindowHandle))
 			{
 				return null;
 			}
-			Class937.smethod_4306(mainWindowHandle, out var @struct);
+			ProcessManager.smethod_4306(mainWindowHandle, out var @struct);
 			int num = @struct.method_2316();
 			int num2 = @struct.method_2317();
 			if (num > 0 && num2 > 0)
@@ -1159,7 +1159,7 @@ public static class Class396
 		}
 	}
 
-	private static void smethod_1924(double P_0)
+	internal static void smethod_1924(double P_0)
 	{
 		if (!(P_0 <= 0.0))
 		{
@@ -1175,7 +1175,7 @@ public static class Class396
 		}
 	}
 
-	private static double smethod_1925()
+	internal static double smethod_1925()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}
@@ -1184,14 +1184,14 @@ public static class Class396
 	{
 		Class403 class403 = Class403.smethod_1936();
 		double value = ((class403.property_123 == StringDecryptor.Decode_308()) ? class403.property_125 : ((class403.property_123 == StringDecryptor.Decode_1163()) ? class403.property_126 : class403.property_124));
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_1164(), $"{Math.Round(value, 1)}");
-		if (Class975.smethod_4605() != null && !(Class103.sproperty_2 == null) && Class103.sproperty_2.method_789())
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1164(), $"{Math.Round(value, 1)}");
+		if (NotificationState.smethod_4605() != null && !(ClientCore.sproperty_2 == null) && ClientCore.sproperty_2.method_789())
 		{
-			bool @bool = Class975.smethod_4609(StringDecryptor.Decode_190());
+			bool @bool = NotificationState.smethod_4609(StringDecryptor.Decode_190());
 			Func<bool> func_1 = () => Class843.smethod_3946() || Class843.smethod_3951(150.0);
-			Class896.sproperty_11.method_2219();
-			_ = Class900.sproperty_12;
-			string @string = Class975.smethod_4607() ?? StringDecryptor.Decode_0();
+			ThreadWorker.sproperty_11.method_2219();
+			_ = WindowManager.sproperty_12;
+			string @string = NotificationState.smethod_4607() ?? StringDecryptor.Decode_0();
 			Task.Run(delegate
 			{
 				smethod_1910(@bool, class403.property_124, class403.property_127, 1.0, class403.property_128, class403.property_129, class403.property_130, func_1, @string, Class398.class398.method_1185, Class398.class398.method_1186, Class398.class398.method_1187, class403.property_131 != StringDecryptor.Decode_275(), class403.property_131 == StringDecryptor.Decode_281(), class403.property_132, class403.property_133, class403.property_134, class403.property_136.method_2643(), class403.property_136.method_2645(), class403.property_137.method_2651(), class403.property_137.method_2655(), class403.property_123, class403.property_125, class403.property_126);
@@ -1199,20 +1199,20 @@ public static class Class396
 		}
 	}
 
-	private static double smethod_1927(double P_0, double P_1, double P_2)
+	internal static double smethod_1927(double P_0, double P_1, double P_2)
 	{
 		double num = Math.Clamp((P_2 - P_0) / (P_1 - P_0), 0.0, 1.0);
 		return num * num * (3.0 - 2.0 * num);
 	}
 
-	private static void smethod_1928()
+	internal static void smethod_1928()
 	{
 		double_31 = (double_32 = 0.0);
 		double_36 = (double_37 = (double_38 = 0.0));
 		double_34 = 0.0;
 	}
 
-	private static void smethod_1929((double Sx, double Sy, double Dist)? target, int P_1, int P_2, bool P_3, bool P_4, double P_5)
+	internal static void smethod_1929((double Sx, double Sy, double Dist)? target, int P_1, int P_2, bool P_3, bool P_4, double P_5)
 	{
 		(int Dx, int Dy) tuple = Class877.smethod_4098();
 		int item = tuple.Dx;
@@ -1265,12 +1265,12 @@ public static class Class396
 			{
 				double_31 -= num10;
 				double_32 -= num11;
-				Class856.smethod_4015(1, num10, num11);
+				MemoryPool.smethod_4015(1, num10, num11);
 			}
 		}
 	}
 
-	private static (double X, double Y)? smethod_1930(double P_0, double P_1, double P_2, double P_3, double P_4, double P_5, double P_6, double P_7)
+	internal static (double X, double Y)? smethod_1930(double P_0, double P_1, double P_2, double P_3, double P_4, double P_5, double P_6, double P_7)
 	{
 		double num;
 		double num2;
@@ -1338,9 +1338,9 @@ public static class Class396
 		return (num27, num28);
 	}
 
-	private static bool smethod_1931(bool P_0, bool P_1, double P_2)
+	internal static bool smethod_1931(bool P_0, bool P_1, double P_2)
 	{
-		if (!Class103.smethod_388() || !Class103.smethod_402(out var num, out var num2, out var num3))
+		if (!ClientCore.smethod_388() || !ClientCore.smethod_402(out var num, out var num2, out var num3))
 		{
 			return false;
 		}
@@ -1352,8 +1352,8 @@ public static class Class396
 			bool_16 = true;
 			double_35 = 0.0;
 		}
-		float? num5 = Class103.smethod_161(num);
-		float? num6 = Class103.smethod_161(num2);
+		float? num5 = ClientCore.smethod_161(num);
+		float? num6 = ClientCore.smethod_161(num2);
 		if (num5.HasValue)
 		{
 			float valueOrDefault = num5.GetValueOrDefault();
@@ -1367,7 +1367,7 @@ public static class Class396
 					bool flag = num3 != int_2 || float.IsNaN(float_5);
 					if (!flag)
 					{
-						num7 = Class936.smethod_4271(valueOrDefault - float_5);
+						num7 = AimCalculator.smethod_4271(valueOrDefault - float_5);
 						num8 = valueOrDefault2 - float_6;
 						if (Math.Abs(num7) > 1.2 || Math.Abs(num8) > 1.2)
 						{
@@ -1399,11 +1399,11 @@ public static class Class396
 					}
 					double num12 = num10 - 1.62 + 1.62;
 					(double, double, double) value = nullable_1_0.Value;
-					(float Yaw, float Pitch) tuple = Class936.smethod_4256(num9, num12, num11, (float)value.Item1, (float)value.Item2, (float)value.Item3, num3);
+					(float Yaw, float Pitch) tuple = AimCalculator.smethod_4256(num9, num12, num11, (float)value.Item1, (float)value.Item2, (float)value.Item3, num3);
 					float item = tuple.Yaw;
 					float item2 = tuple.Pitch;
-					double x = Math.Max(0.5, Class936.smethod_4274((float)(num9 - value.Item1), (float)(num12 - value.Item2), (float)(num11 - value.Item3)));
-					double num13 = Class936.smethod_4271(item - valueOrDefault);
+					double x = Math.Max(0.5, AimCalculator.smethod_4274((float)(num9 - value.Item1), (float)(num12 - value.Item2), (float)(num11 - value.Item3)));
+					double num13 = AimCalculator.smethod_4271(item - valueOrDefault);
 					double num14 = (P_1 ? (item2 - valueOrDefault2) : 0f);
 					double num15 = Math.Atan2(0.3, x);
 					double num16 = Math.Atan2(0.9, x);
@@ -1411,7 +1411,7 @@ public static class Class396
 					if (tuple2.HasValue)
 					{
 						(double, double) valueOrDefault3 = tuple2.GetValueOrDefault();
-						float num17 = Class936.smethod_4271(valueOrDefault + (float)valueOrDefault3.Item1);
+						float num17 = AimCalculator.smethod_4271(valueOrDefault + (float)valueOrDefault3.Item1);
 						float value2 = valueOrDefault2 + (float)valueOrDefault3.Item2;
 						bool flag3 = (uint)(num3 - 1) <= 1u;
 						value2 = (flag3 ? Math.Clamp(value2, 0.05f, 3.0915928f) : Math.Clamp(value2, -1.5393804f, 1.5393804f));
@@ -1419,10 +1419,10 @@ public static class Class396
 						{
 							return true;
 						}
-						Class103.smethod_167(num, num17);
+						ClientCore.smethod_167(num, num17);
 						if (P_1)
 						{
-							Class103.smethod_167(num2, value2);
+							ClientCore.smethod_167(num2, value2);
 						}
 						float_5 = num17;
 						if (P_1)
@@ -1438,7 +1438,7 @@ public static class Class396
 		return true;
 	}
 
-	private static (double Sx, double Sy, double Dist)? smethod_1932(List<(double X, double Y, double Z, nint Ptr, string Tag)> entities, int P_1, int P_2)
+	internal static (double Sx, double Sy, double Dist)? smethod_1932(List<(double X, double Y, double Z, nint Ptr, string Tag)> entities, int P_1, int P_2)
 	{
 		if (!bool_10 || !bool_11)
 		{
@@ -1497,12 +1497,12 @@ public static class Class396
 		double num13 = 1.62;
 		double num14 = num2 - num13 + 1.62;
 		double num15 = num3;
-		double num16 = num;
+		double num16 = value;
 		double num17 = num14;
 		double num18 = num15;
 		float num19 = num5;
 		float num20 = num6;
-		int num21 = Class103.smethod_823();
+		int num21 = ClientCore.smethod_823();
 		(double X, double Y, double Z, float Yaw, float Pitch) tuple = Class940.smethod_4489(num, num14, num15, num5, num6, num21);
 		num16 = tuple.X;
 		num17 = tuple.Y;
@@ -1526,7 +1526,7 @@ public static class Class396
 			double item = entity.X;
 			double item2 = entity.Y;
 			double item3 = entity.Z;
-			double num29 = Class936.smethod_4273(item - num, item2 - num2, item3 - num3);
+			double num29 = AimCalculator.smethod_4273(item - num, item2 - num2, item3 - num3);
 			var (num30, num31) = Class964.smethod_4590(entity.Ptr);
 			if (num29 - Math.Max(0.0, num30 - 0.6) * 0.5 > num8 || (Class440.smethod_2095() && item2 > num2 + 0.3 && (!Class440.smethod_2097() || !(num29 <= 5.0))))
 			{
@@ -1571,7 +1571,7 @@ public static class Class396
 		return (tuple4.Item1, tuple4.Item2, tuple4.Item3);
 	}
 
-	private static int smethod_1933(List<(nint Ptr, double ChDist)> targets, long P_1)
+	internal static int smethod_1933(List<(nint Ptr, double ChDist)> targets, long P_1)
 	{
 		Struct149 @struct = default(Struct149);
 		@struct.list_1 = targets;

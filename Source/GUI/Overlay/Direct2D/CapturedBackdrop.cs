@@ -50,59 +50,59 @@ internal sealed class CapturedBackdrop
 		}
 	}
 
-	private delegate nint WndProc(nint hwnd, uint message, nint w, nint l);
+	internal delegate nint WndProc(nint hwnd, uint message, nint w, nint l);
 
-	private sealed class Gpu : IDisposable
+	internal sealed class Gpu : IDisposable
 	{
-		private ID3D11Device _device;
+		internal ID3D11Device _device;
 
-		private ID3D11DeviceContext _context;
+		internal ID3D11DeviceContext _context;
 
-		private IDXGISwapChain1? _chain;
+		internal IDXGISwapChain1? _chain;
 
-		private IDCompositionDevice? _composition;
+		internal IDCompositionDevice? _composition;
 
-		private IDCompositionTarget? _target;
+		internal IDCompositionTarget? _target;
 
-		private IDCompositionVisual? _visual;
+		internal IDCompositionVisual? _visual;
 
-		private ID3D11VertexShader? _vs;
+		internal ID3D11VertexShader? _vs;
 
-		private ID3D11PixelShader? _ps;
+		internal ID3D11PixelShader? _ps;
 
-		private ID3D11SamplerState? _sampler;
+		internal ID3D11SamplerState? _sampler;
 
-		private ID3D11BlendState? _blend;
+		internal ID3D11BlendState? _blend;
 
-		private ID3D11RasterizerState? _raster;
+		internal ID3D11RasterizerState? _raster;
 
-		private ID3D11Buffer? _numbers;
+		internal ID3D11Buffer? _numbers;
 
-		private ID3D11Query? _finished;
+		internal ID3D11Query? _finished;
 
-		private int _chainWidth;
+		internal int _chainWidth;
 
-		private int _chainHeight;
+		internal int _chainHeight;
 
-		private readonly ID3D11Texture2D?[] _textures = new ID3D11Texture2D[3];
+		internal ID3D11Texture2D?[] _textures = new ID3D11Texture2D[3];
 
-		private readonly ID3D11ShaderResourceView?[] _views = new ID3D11ShaderResourceView[3];
+		internal ID3D11ShaderResourceView?[] _views = new ID3D11ShaderResourceView[3];
 
-		private readonly nint[] _handles = new nint[3];
+		internal nint[] _handles = new nint[3];
 
-		private (int Width, int Height, int Format) _source;
+		internal (int Width, int Height, int Format) _source;
 
-		private int _generation;
+		internal int _generation;
 
-		private int _reading = -1;
+		internal int _reading = -1;
 
-		private long _readingWritten;
+		internal long _readingWritten;
 
-		private long _before;
+		internal long _before;
 
-		private bool _paused;
+		internal bool _paused;
 
-		private bool _handlesOpen;
+		internal bool _handlesOpen;
 
 		public bool HasFrame => _reading >= 0;
 
@@ -145,17 +145,17 @@ internal sealed class CapturedBackdrop
 
 		public bool TakeFrame()
 		{
-			Class103.smethod_871(_reading);
-			Class103.Struct41? @struct = Class103.smethod_864();
+			ClientCore.smethod_871(_reading);
+			ClientCore.Struct41? @struct = ClientCore.smethod_864();
 			if (@struct.HasValue)
 			{
-				Class103.Struct41 valueOrDefault = @struct.GetValueOrDefault();
+				ClientCore.Struct41 valueOrDefault = @struct.GetValueOrDefault();
 				if (valueOrDefault.method_596() > 1 && valueOrDefault.method_598() > 1)
 				{
-					Class103.Struct42? struct2 = Class103.smethod_872();
+					ClientCore.Struct42? struct2 = ClientCore.smethod_872();
 					if (struct2.HasValue)
 					{
-						Class103.Struct42 valueOrDefault2 = struct2.GetValueOrDefault();
+						ClientCore.Struct42 valueOrDefault2 = struct2.GetValueOrDefault();
 						(int, int, int) source = _source;
 						int num = valueOrDefault.method_596();
 						int num2 = valueOrDefault.method_598();
@@ -169,7 +169,7 @@ internal sealed class CapturedBackdrop
 							LetGo();
 							_before = 0L;
 							_paused = false;
-							_generation = Class103.smethod_873(_handles);
+							_generation = ClientCore.smethod_873(_handles);
 							_handlesOpen = _generation != 0;
 							return false;
 						}
@@ -179,7 +179,7 @@ internal sealed class CapturedBackdrop
 						}
 						if (_handlesOpen)
 						{
-							Class103.smethod_874();
+							ClientCore.smethod_874();
 							_handlesOpen = false;
 						}
 						if (valueOrDefault2.method_618() != 0)
@@ -212,11 +212,11 @@ internal sealed class CapturedBackdrop
 							return false;
 						}
 						WaitGpu();
-						Class103.smethod_871(num4);
-						struct2 = Class103.smethod_872();
+						ClientCore.smethod_871(num4);
+						struct2 = ClientCore.smethod_872();
 						if (struct2.HasValue)
 						{
-							Class103.Struct42 valueOrDefault3 = struct2.GetValueOrDefault();
+							ClientCore.Struct42 valueOrDefault3 = struct2.GetValueOrDefault();
 							if (valueOrDefault3.method_614() == _generation && valueOrDefault3.method_620()[num4] == valueOrDefault2.method_620()[num4])
 							{
 								_reading = num4;
@@ -232,7 +232,7 @@ internal sealed class CapturedBackdrop
 			return false;
 		}
 
-		private void LetGo()
+		internal void LetGo()
 		{
 			_reading = -1;
 			_readingWritten = 0L;
@@ -248,7 +248,7 @@ internal sealed class CapturedBackdrop
 			}
 		}
 
-		private void MakeTextures(int width, int height, int format)
+		internal void MakeTextures(int width, int height, int format)
 		{
 			FreeTextures();
 			for (int i = 0; i < _textures.Length; i++)
@@ -272,12 +272,12 @@ internal sealed class CapturedBackdrop
 			_source = (Width: width, Height: height, Format: format);
 		}
 
-		private void FreeTextures()
+		internal void FreeTextures()
 		{
 			LetGo();
 			if (_handlesOpen)
 			{
-				Class103.smethod_874();
+				ClientCore.smethod_874();
 				_handlesOpen = false;
 			}
 			_generation = 0;
@@ -290,7 +290,7 @@ internal sealed class CapturedBackdrop
 				_textures[i] = null;
 				if (_handles[i] != IntPtr.Zero)
 				{
-					Class937.smethod_4365(_handles[i]);
+					ProcessManager.smethod_4365(_handles[i]);
 				}
 				_handles[i] = IntPtr.Zero;
 			}
@@ -368,7 +368,7 @@ internal sealed class CapturedBackdrop
 			_chain.Present(1u, PresentFlags.None).CheckError();
 		}
 
-		private void MakeChain(int width, int height)
+		internal void MakeChain(int width, int height)
 		{
 			if (_chain != null)
 			{
@@ -398,7 +398,7 @@ internal sealed class CapturedBackdrop
 			_chainHeight = height;
 		}
 
-		private void WaitGpu()
+		internal void WaitGpu()
 		{
 			if (_reading >= 0)
 			{
@@ -414,7 +414,7 @@ internal sealed class CapturedBackdrop
 		{
 			if (_generation != 0)
 			{
-				Class103.smethod_873(null);
+				ClientCore.smethod_873(null);
 			}
 			FreeTextures();
 			_finished?.Dispose();
@@ -433,45 +433,45 @@ internal sealed class CapturedBackdrop
 		}
 	}
 
-	private const string ClassName = "TorioCapturedBackdrop";
+	internal const string ClassName = "TorioCapturedBackdrop";
 
-	private const int WaitMs = 400;
+	internal const int WaitMs = 400;
 
-	private const int IdleFreeMs = 20000;
+	internal const int IdleFreeMs = 20000;
 
-	private static WndProc? _wndProc;
+	internal static WndProc? _wndProc;
 
-	private static bool _registered;
+	internal static bool _registered;
 
-	private readonly object _lock = new object();
+	internal object _lock = new object();
 
-	private readonly AutoResetEvent _changed = new AutoResetEvent(initialState: false);
+	internal AutoResetEvent _changed = new AutoResetEvent(initialState: false);
 
-	private readonly Thread _thread;
+	internal Thread _thread;
 
-	private nint _hwnd;
+	internal nint _hwnd;
 
-	private (int Left, int Top, int Width, int Height) _placed;
+	internal (int Left, int Top, int Width, int Height) _placed;
 
-	private bool _hidden = true;
+	internal bool _hidden = true;
 
-	private bool _wanted;
+	internal bool _wanted;
 
-	private bool _ready;
+	internal bool _ready;
 
-	private bool _stop;
+	internal bool _stop;
 
-	private long _wantedAt;
+	internal long _wantedAt;
 
-	private int _width;
+	internal int _width;
 
-	private int _height;
+	internal int _height;
 
-	private int _dim;
+	internal int _dim;
 
-	private Panel[] _panels = Array.Empty<Panel>();
+	internal Panel[] _panels = Array.Empty<Panel>();
 
-	private int _version;
+	internal int _version;
 
 	public volatile bool Failed;
 
@@ -483,21 +483,21 @@ internal sealed class CapturedBackdrop
 	{
 		if (!_registered)
 		{
-			_wndProc = Class937.smethod_4322;
-			Class937.Struct397 @struct = new Class937.Struct397
+			_wndProc = ProcessManager.smethod_4322;
+			ProcessManager.Struct397 @struct = new ProcessManager.Struct397
 			{
 				nint = Marshal.GetFunctionPointerForDelegate(_wndProc),
-				nint_0 = Class937.smethod_4351(null),
-				string_0 = StringDecryptor.Decode_2501()
+				nint_0 = ProcessManager.smethod_4351(null),
+				CardId = StringDecryptor.Decode_2501()
 			};
-			Class937.smethod_4320(ref @struct);
+			ProcessManager.smethod_4320(ref @struct);
 			_registered = true;
 		}
-		_hwnd = Class937.smethod_4321(136839328u, StringDecryptor.Decode_2501(), StringDecryptor.Decode_0(), 2147483648u, 0, 0, 100, 100, IntPtr.Zero, IntPtr.Zero, Class937.smethod_4351(null), IntPtr.Zero);
-		Class937.smethod_4318(_hwnd, 0u, byte.MaxValue, 2u);
+		_hwnd = ProcessManager.smethod_4321(136839328u, StringDecryptor.Decode_2501(), StringDecryptor.Decode_0(), 2147483648u, 0, 0, 100, 100, IntPtr.Zero, IntPtr.Zero, ProcessManager.smethod_4351(null), IntPtr.Zero);
+		ProcessManager.smethod_4318(_hwnd, 0u, byte.MaxValue, 2u);
 		if (streamProtect)
 		{
-			Class937.smethod_4288(_hwnd, 17u);
+			ProcessManager.smethod_4288(_hwnd, 17u);
 		}
 		_thread = new Thread(Run)
 		{
@@ -545,12 +545,12 @@ internal sealed class CapturedBackdrop
 		if (placed.Item1 != tuple.Item1 || placed.Item2 != tuple.Item2 || placed.Item3 != tuple.Item3 || placed.Item4 != tuple.Item4)
 		{
 			_placed = game;
-			Class937.smethod_4289(_hwnd, above, game.Left, game.Top, game.Width, game.Height, 16u);
+			ProcessManager.smethod_4289(_hwnd, above, game.Left, game.Top, game.Width, game.Height, 16u);
 		}
 		if (ready && _hidden)
 		{
-			Class937.smethod_4289(_hwnd, above, 0, 0, 0, 0, 19u);
-			Class937.smethod_4290(_hwnd, 4);
+			ProcessManager.smethod_4289(_hwnd, above, 0, 0, 0, 0, 19u);
+			ProcessManager.smethod_4290(_hwnd, 4);
 			_hidden = false;
 		}
 		return ready || flag;
@@ -565,7 +565,7 @@ internal sealed class CapturedBackdrop
 		if (!_hidden)
 		{
 			_hidden = true;
-			Class937.smethod_4290(_hwnd, 0);
+			ProcessManager.smethod_4290(_hwnd, 0);
 		}
 	}
 
@@ -580,12 +580,12 @@ internal sealed class CapturedBackdrop
 		_thread.Join(1000);
 		if (_hwnd != IntPtr.Zero)
 		{
-			Class937.smethod_4315(_hwnd);
+			ProcessManager.smethod_4315(_hwnd);
 		}
 		_hwnd = IntPtr.Zero;
 	}
 
-	private void Run()
+	internal void Run()
 	{
 		Gpu gpu = null;
 		try
@@ -671,7 +671,7 @@ internal sealed class CapturedBackdrop
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_2503(), 175, StringDecryptor.Decode_2504());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_2503(), 175, StringDecryptor.Decode_2504());
 			}
 		}
 	}

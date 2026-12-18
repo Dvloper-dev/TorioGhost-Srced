@@ -8,11 +8,11 @@ using ns0;
 
 namespace ns2;
 
-internal static class Class665
+internal static class StringHelper
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class666
+	internal sealed class Class666
 	{
 		public static readonly Class666 class666 = new Class666();
 
@@ -26,13 +26,13 @@ internal static class Class665
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct308
+	internal struct Struct308
 	{
 		public float[] array;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class667
+	internal sealed class Class667
 	{
 		public string @string;
 
@@ -42,70 +42,70 @@ internal static class Class665
 		}
 	}
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static nint nint_0;
+	internal static nint nint_0;
 
-	private static nint nint_1;
+	internal static nint nint_1;
 
-	private static nint nint_2;
+	internal static nint nint_2;
 
-	private static nint nint_3;
+	internal static nint nint_3;
 
-	private static long @long;
+	internal static long @long;
 
-	private static float @float = 12f;
+	internal static float @float = 12f;
 
-	private static float float_0;
+	internal static float float_0;
 
-	private static float float_1;
+	internal static float float_1;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static readonly Dictionary<nint, (nint Cape, nint Head, nint Root, nint Body, long Ms)> dictionary_2 = new Dictionary<nint, (nint, nint, nint, nint, long)>();
+	internal static readonly Dictionary<nint, (nint Cape, nint Head, nint Root, nint Body, long Ms)> dictionary_2 = new Dictionary<nint, (nint, nint, nint, nint, long)>();
 
-	private const float float_2 = 28f;
+	internal const float float_2 = 28f;
 
-	private static float float_3;
+	internal static float float_3;
 
-	private static int @int;
+	internal static int @int;
 
-	private static float[]? array;
+	internal static float[]? array;
 
-	private static float[]? array_0;
+	internal static float[]? array_0;
 
-	private static int int_0;
+	internal static int int_0;
 
 	public const float float_4 = 0.05859375f;
 
-	private static float float_5;
+	internal static float float_5;
 
-	private const float float_6 = 1.62f;
+	internal const float float_6 = 1.62f;
 
-	private const float float_7 = 0.3f;
+	internal const float float_7 = 0.3f;
 
-	private const float float_8 = 0.4f;
+	internal const float float_8 = 0.4f;
 
-	private static float? nullable_1;
+	internal static float? nullable_1;
 
-	private static float float_9;
+	internal static float float_9;
 
-	private static float float_10;
+	internal static float float_10;
 
-	private static float float_11;
+	internal static float float_11;
 
-	private static float float_12;
+	internal static float float_12;
 
 	[CompilerGenerated]
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private const ulong @ulong = 4294967296uL;
+	internal const ulong @ulong = 4294967296uL;
 
-	private static nint nint_4;
+	internal static nint nint_4;
 
-	private static readonly string[] array_1 = new string[4]
+	internal static readonly string[] array_1 = new string[4]
 	{
 		StringDecryptor.Decode_1393(),
 		StringDecryptor.Decode_1403(),
@@ -113,22 +113,22 @@ internal static class Class665
 		StringDecryptor.Decode_1404()
 	};
 
-	private static readonly nint[] array_2 = new nint[4];
+	internal static readonly nint[] array_2 = new nint[4];
 
-	private static nint nint_5;
+	internal static nint nint_5;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static float[]? array_3;
+	internal static float[]? array_3;
 
 	[CompilerGenerated]
-	private static bool bool_2 = false;
+	internal static bool bool_2 = false;
 
-	private static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
+	internal static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
 
-	private static long long_1;
+	internal static long long_1;
 
-	private static int int_1;
+	internal static int int_1;
 
 	[SpecialName]
 	public static nint smethod_3146()
@@ -152,7 +152,7 @@ internal static class Class665
 	{
 		P_0 = default(Vector3);
 		P_1 = Matrix4x4.Identity;
-		float[] array = Class665.array;
+		float[] array = StringHelper.array;
 		if (array == null || nint == IntPtr.Zero)
 		{
 			return false;
@@ -267,15 +267,15 @@ internal static class Class665
 
 	[SpecialName]
 	[CompilerGenerated]
-	private static void smethod_3164(bool P_0)
+	internal static void smethod_3164(bool P_0)
 	{
 		bool_1 = P_0;
 	}
 
 	[SpecialName]
-	private static int smethod_3165()
+	internal static int smethod_3165()
 	{
-		return Class103.smethod_178(304);
+		return ClientCore.smethod_178(304);
 	}
 
 	[SpecialName]
@@ -295,13 +295,13 @@ internal static class Class665
 		{
 			return null;
 		}
-		byte[] array = Class103.smethod_160(P_0 + smethod_3165(), 8);
+		byte[] array = ClientCore.smethod_160(P_0 + smethod_3165(), 8);
 		long num = ((array == null) ? 0 : BitConverter.ToInt64(array, 0));
 		if (!Class662.smethod_3139(num))
 		{
 			return null;
 		}
-		byte[] array2 = Class103.smethod_160((nint)num, 8);
+		byte[] array2 = ClientCore.smethod_160((nint)num, 8);
 		if (array2 == null)
 		{
 			return null;
@@ -314,7 +314,7 @@ internal static class Class665
 		return num2;
 	}
 
-	private static void smethod_3169(float[] P_0, float P_1)
+	internal static void smethod_3169(float[] P_0, float P_1)
 	{
 		ulong? num = smethod_3167();
 		if (num.HasValue)
@@ -362,7 +362,7 @@ internal static class Class665
 		return Class703.sproperty_9.BodyDeg.X;
 	}
 
-	private static void smethod_3172(ref Vector3 P_0, ref Matrix4x4 P_1)
+	internal static void smethod_3172(ref Vector3 P_0, ref Matrix4x4 P_1)
 	{
 		if (!(float_9 < 0.001f))
 		{
@@ -463,7 +463,7 @@ internal static class Class665
 		float_1 = P_0;
 		P_1 = @float;
 		P_2 = smethod_3176();
-		if (!Class103.smethod_371())
+		if (!ClientCore.smethod_371())
 		{
 			return false;
 		}
@@ -490,11 +490,11 @@ internal static class Class665
 			nint_5 = IntPtr.Zero;
 			@long = Math.Min(@long, tickCount - 800);
 		}
-		float[] array3 = Class665.array;
+		float[] array3 = StringHelper.array;
 		bool flag = array2 != null && array3 != null && smethod_3156() < 0.05f && float_9 < 0.5f && Math.Abs(Math.Asin(Math.Clamp(0f - array2[9], -1f, 1f)) * (180.0 / Math.PI) - (double)P_0) > 25.0 && MathF.Abs(array2[13] - array3[13]) + MathF.Abs(array2[14] - array3[14]) > 3f;
 		if (array2 != null && (array2[0] != -1f || array2[10] != -1f) && !flag)
 		{
-			Class665.array = array2;
+			StringHelper.array = array2;
 			double num = (double)float_3 * (Math.PI / 180.0);
 			float[] array4 = array_0;
 			if (array4 != null)
@@ -557,7 +557,7 @@ internal static class Class665
 	}
 
 	[SpecialName]
-	private static float smethod_3176()
+	internal static float smethod_3176()
 	{
 		if (float_9 <= 0f)
 		{
@@ -595,7 +595,7 @@ internal static class Class665
 		return P_2 + (float)((num5 + num4) * (180.0 / Math.PI));
 	}
 
-	private static float[]? smethod_3178(nint P_0)
+	internal static float[]? smethod_3178(nint P_0)
 	{
 		float[] array = Class662.smethod_3144(P_0);
 		if (array == null || !Class668.smethod_3192(array, null))
@@ -605,16 +605,16 @@ internal static class Class665
 		return array;
 	}
 
-	private static void smethod_3179(float P_0)
+	internal static void smethod_3179(float P_0)
 	{
-		nint num = Class103.smethod_384();
+		nint num = ClientCore.smethod_384();
 		(nint, nint, nint, nint, nint) tuple = default((nint, nint, nint, nint, nint));
 		nint num2 = IntPtr.Zero;
 		List<(nint, nint, nint, nint, nint, nint)> list = new List<(nint, nint, nint, nint, nint, nint)>();
 		long tickCount = Environment.TickCount64;
 		int num3 = 0;
 		int num4 = 0;
-		foreach (var item6 in Class103.smethod_385())
+		foreach (var item6 in ClientCore.smethod_385())
 		{
 			nint item = item6.Map;
 			nint item2 = item6.Actor;
@@ -718,7 +718,7 @@ internal static class Class665
 		bool_2 = P_0;
 	}
 
-	private static void smethod_3182(nint P_0, nint P_1, nint P_2)
+	internal static void smethod_3182(nint P_0, nint P_1, nint P_2)
 	{
 		if (hashSet_1.Count > 256)
 		{
@@ -742,7 +742,7 @@ internal static class Class665
 		smethod_3184(P_0, out var _, out var _, out var _, out var _);
 		if (P_1 != IntPtr.Zero)
 		{
-			byte[] array = Class103.smethod_160(P_1, 8);
+			byte[] array = ClientCore.smethod_160(P_1, 8);
 			if (array != null)
 			{
 				BitConverter.ToInt64(array, 0);
@@ -758,13 +758,13 @@ internal static class Class665
 		}
 	}
 
-	private static bool smethod_3183(nint P_0, nint P_1)
+	internal static bool smethod_3183(nint P_0, nint P_1)
 	{
 		if (P_0 == IntPtr.Zero || P_1 == IntPtr.Zero)
 		{
 			return false;
 		}
-		byte[] array = Class103.smethod_160(P_0, 8);
+		byte[] array = ClientCore.smethod_160(P_0, 8);
 		if (array != null)
 		{
 			return BitConverter.ToInt64(array, 0) == P_1;
@@ -772,7 +772,7 @@ internal static class Class665
 		return false;
 	}
 
-	private static bool smethod_3184(nint P_0, out nint P_1, out nint P_2, out nint P_3, out nint P_4)
+	internal static bool smethod_3184(nint P_0, out nint P_1, out nint P_2, out nint P_3, out nint P_4)
 	{
 		P_1 = (P_2 = (P_3 = (P_4 = IntPtr.Zero)));
 		bool flag = false;
@@ -780,11 +780,11 @@ internal static class Class665
 		{
 			if (P_1 == IntPtr.Zero && text.Equals(StringDecryptor.Decode_1454(), StringComparison.OrdinalIgnoreCase))
 			{
-				P_1 = num;
+				P_1 = default!;
 			}
 			else if (P_2 == IntPtr.Zero && text.Equals(StringDecryptor.Decode_1390(), StringComparison.OrdinalIgnoreCase))
 			{
-				P_2 = num;
+				P_2 = default!;
 			}
 			else if (text.Equals(StringDecryptor.Decode_1542(), StringComparison.OrdinalIgnoreCase))
 			{
@@ -792,11 +792,11 @@ internal static class Class665
 			}
 			else if (P_3 == IntPtr.Zero && text.Equals(StringDecryptor.Decode_1392(), StringComparison.OrdinalIgnoreCase))
 			{
-				P_3 = num;
+				P_3 = default!;
 			}
 			else if (P_4 == IntPtr.Zero && text.Equals(StringDecryptor.Decode_1391(), StringComparison.OrdinalIgnoreCase))
 			{
-				P_4 = num;
+				P_4 = default!;
 			}
 		}
 		if (!flag && P_1 == IntPtr.Zero)

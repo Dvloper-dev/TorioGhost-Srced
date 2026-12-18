@@ -53,11 +53,11 @@ internal sealed class Class668
 
 	public const float float_0 = 1.62f;
 
-	private const double @double = 0.05;
+	internal const double @double = 0.05;
 
-	private const long @long = 400L;
+	internal const long @long = 400L;
 
-	private static readonly string[] array = new string[9]
+	internal static readonly string[] array = new string[9]
 	{
 		StringDecryptor.Decode_1390(),
 		StringDecryptor.Decode_1391(),
@@ -70,14 +70,14 @@ internal sealed class Class668
 		StringDecryptor.Decode_1404()
 	};
 
-	private readonly Dictionary<nint, Class669> dictionary_2 = new Dictionary<nint, Class669>();
+	internal Dictionary<nint, Class669> dictionary_2 = new Dictionary<nint, Class669>();
 
 	[CompilerGenerated]
-	private static bool @bool = false;
+	internal static bool @bool = false;
 
-	private long long_0;
+	internal long long_0;
 
-	private static readonly string[] array_0 = new string[6]
+	internal static readonly string[] array_0 = new string[6]
 	{
 		StringDecryptor.Decode_1390(),
 		StringDecryptor.Decode_1391(),
@@ -87,23 +87,23 @@ internal sealed class Class668
 		StringDecryptor.Decode_1404()
 	};
 
-	private static readonly ConcurrentDictionary<nint, (float[] M, long Ms)> concurrentDictionary_2 = new ConcurrentDictionary<nint, (float[], long)>();
+	internal static readonly ConcurrentDictionary<nint, (float[] M, long Ms)> concurrentDictionary_2 = new ConcurrentDictionary<nint, (float[], long)>();
 
-	private static readonly ConcurrentDictionary<nint, long> concurrentDictionary_2_0 = new ConcurrentDictionary<nint, long>();
+	internal static readonly ConcurrentDictionary<nint, long> concurrentDictionary_2_0 = new ConcurrentDictionary<nint, long>();
 
 	public static readonly Dictionary<string, nint> dictionary_2_0 = new Dictionary<string, nint>();
 
-	private const int @int = 4;
+	internal const int @int = 4;
 
-	private static readonly long long_1 = Stopwatch.Frequency * 4 / 1000;
+	internal static readonly long long_1 = Stopwatch.Frequency * 4 / 1000;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<nint, (Dictionary<string, nint> Bones, long Ms)> dictionary_2_1 = new Dictionary<nint, (Dictionary<string, nint>, long)>();
+	internal static readonly Dictionary<nint, (Dictionary<string, nint> Bones, long Ms)> dictionary_2_1 = new Dictionary<nint, (Dictionary<string, nint>, long)>();
 
-	private static long long_2;
+	internal static long long_2;
 
-	private static int int_0;
+	internal static int int_0;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -123,7 +123,7 @@ internal sealed class Class668
 	{
 		List<(nint, Class669)> list = new List<(nint, Class669)>();
 		long tickCount = Environment.TickCount64;
-		List<(nint, nint)> list2 = Class103.smethod_385();
+		List<(nint, nint)> list2 = ClientCore.smethod_385();
 		HashSet<nint> hashSet = new HashSet<nint>();
 		foreach (var entity in entities)
 		{
@@ -170,7 +170,7 @@ internal sealed class Class668
 			int num3 = smethod_3190(dictionary);
 			if (num3 != 0 && (value2.nint == IntPtr.Zero || num3 > value2.@int || tickCount - value2.@long > 1000))
 			{
-				value2.nint = num;
+				value2.nint = default!;
 				value2.@int = num3;
 				value2.dictionary_2 = dictionary;
 				value2.long_1 = tickCount;
@@ -204,7 +204,7 @@ internal sealed class Class668
 			{
 				continue;
 			}
-			smethod_3188(value4, new Vector3(entity4.X, entity4.Y - 1.62f, entity4.Z), P_1, Class103.smethod_208(entity4.Ptr, entity4.X, entity4.Y, entity4.Z));
+			smethod_3188(value4, new Vector3(entity4.X, entity4.Y - 1.62f, entity4.Z), P_1, ClientCore.smethod_208(entity4.Ptr, entity4.X, entity4.Y, entity4.Z));
 			if (value4.dictionary_2 == null || tickCount - value4.long_1 > 3000)
 			{
 				Dictionary<string, nint> dictionary2 = method_1742(value4.nint, tickCount);
@@ -245,7 +245,7 @@ internal sealed class Class668
 		return list;
 	}
 
-	private static void smethod_3188(Class669 P_0, Vector3 P_1, double P_2, Vector3 P_3)
+	internal static void smethod_3188(Class669 P_0, Vector3 P_1, double P_2, Vector3 P_3)
 	{
 		if (!P_0.@bool || Vector3.DistanceSquared(P_1, P_0.vector3) > 64f)
 		{
@@ -278,13 +278,13 @@ internal sealed class Class668
 		if (MathF.Sqrt(P_0.vector3_2.X * P_0.vector3_2.X + P_0.vector3_2.Z * P_0.vector3_2.Z) > 0.6f)
 		{
 			float num3 = (float)(Math.Atan2(0f - P_0.vector3_2.X, P_0.vector3_2.Z) * (180.0 / Math.PI));
-			P_0.@float = Class936.smethod_4269(P_0.@float + Class936.smethod_4269(num3 - P_0.@float) * (float)(1.0 - Math.Exp((0.0 - num2) * 8.0)));
+			P_0.@float = AimCalculator.smethod_4269(P_0.@float + AimCalculator.smethod_4269(num3 - P_0.@float) * (float)(1.0 - Math.Exp((0.0 - num2) * 8.0)));
 		}
 	}
 
-	private static void smethod_3189(Class669 P_0, nint P_1, double P_2)
+	internal static void smethod_3189(Class669 P_0, nint P_1, double P_2)
 	{
-		(float, float)? tuple = Class103.smethod_845(P_1);
+		(float, float)? tuple = ClientCore.smethod_845(P_1);
 		if (!tuple.HasValue || P_0.dictionary_2 == null || !P_0.dictionary_2.TryGetValue(StringDecryptor.Decode_1390(), out var value))
 		{
 			return;
@@ -299,10 +299,10 @@ internal sealed class Class668
 			P_0.float_0 = tuple.Value.Item1;
 			P_0.double_1 = P_2;
 		}
-		float num = (float)Class103.Class104.smethod_1159();
-		float num2 = Class936.smethod_4269(tuple.Value.Item2);
-		float num3 = Class936.smethod_4269(tuple.Value.Item1);
-		float num4 = Class936.smethod_4269(num2 + Class936.smethod_4269(num3 - num2) * num);
+		float num = (float)ClientCore.Class104.smethod_1159();
+		float num2 = AimCalculator.smethod_4269(tuple.Value.Item2);
+		float num3 = AimCalculator.smethod_4269(tuple.Value.Item1);
+		float num4 = AimCalculator.smethod_4269(num2 + AimCalculator.smethod_4269(num3 - num2) * num);
 		double num5 = 0.0;
 		if (P_0.dictionary_2.TryGetValue(StringDecryptor.Decode_1391(), out var value2))
 		{
@@ -313,10 +313,10 @@ internal sealed class Class668
 			}
 		}
 		float num6 = (float)(Math.Atan2((double)array[1] * Math.Sin(num5) - (double)array[2] * Math.Cos(num5), array[0]) * (180.0 / Math.PI));
-		P_0.@float = Class936.smethod_4269(num4 - num6);
+		P_0.@float = AimCalculator.smethod_4269(num4 - num6);
 	}
 
-	private static int smethod_3190(Dictionary<string, nint> P_0)
+	internal static int smethod_3190(Dictionary<string, nint> P_0)
 	{
 		int num = 0;
 		string[] array = array_0;
@@ -489,7 +489,7 @@ internal sealed class Class668
 		}
 	}
 
-	private static void smethod_3195(nint P_0)
+	internal static void smethod_3195(nint P_0)
 	{
 		lock (@object)
 		{
@@ -497,7 +497,7 @@ internal sealed class Class668
 		}
 	}
 
-	private static Dictionary<string, nint> smethod_3196(nint P_0)
+	internal static Dictionary<string, nint> smethod_3196(nint P_0)
 	{
 		Dictionary<string, nint> dictionary = new Dictionary<string, nint>(StringComparer.OrdinalIgnoreCase);
 		foreach (var (value, text) in Class662.smethod_3140(P_0))

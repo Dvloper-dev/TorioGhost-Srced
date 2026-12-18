@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("mongraal_resolution")]
-internal sealed class Class784 : Class1029
+[SettingCategoryAttribute("mongraal_resolution")]
+internal sealed class Class784 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class784 class784 = new Class784();
+	internal static readonly Class784 class784 = new Class784();
 
 	[CompilerGenerated]
-	private double @double = 1.0;
+	internal double @double = 1.0;
 
 	[CompilerGenerated]
-	private double double_0 = 1.0;
+	internal double double_0 = 1.0;
 
-	[Class1039("fov_x", "FovX Multiplier", 0.5, 2.0, 70, Step = 0.01, Format = "F2", Unit = "x")]
+	[SettingRange("fov_x", "FovX Multiplier", 0.5, 2.0, 70, Step = 0.01, Format = "F2", Unit = "x")]
 	public double property_380
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class784 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1039("fov_y", "FovY Multiplier", 0.5, 2.0, 73, Step = 0.01, Format = "F2", Unit = "x")]
+	[SettingRange("fov_y", "FovY Multiplier", 0.5, 2.0, 73, Step = 0.01, Format = "F2", Unit = "x")]
 	public double property_381
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class784 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			double_0 = num;
+			double_0 = value;
 		}
 	}
 

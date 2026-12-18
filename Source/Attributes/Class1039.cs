@@ -6,31 +6,31 @@ using ns4;
 namespace ns17;
 
 [AttributeUsage(AttributeTargets.Property)]
-internal sealed class Class1039 : Class1037
+internal sealed class SettingRange : SettingAttributeBase
 {
 	[CompilerGenerated]
-	private readonly double @double;
+	internal double @double;
 
 	[CompilerGenerated]
-	private readonly double double_0;
+	internal double double_0;
 
 	[CompilerGenerated]
-	private double double_1;
+	internal double double_1;
 
 	[CompilerGenerated]
-	private double double_2;
+	internal double double_2;
 
 	[CompilerGenerated]
-	private string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private string string_0;
+	internal string CardId;
 
 	[CompilerGenerated]
-	private string? string_1;
+	internal string? string_1;
 
 	[CompilerGenerated]
-	private string? string_2;
+	internal string? string_2;
 
 	public double Step
 	{
@@ -42,7 +42,7 @@ internal sealed class Class1039 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			double_1 = num;
+			double_1 = value;
 		}
 	}
 
@@ -56,7 +56,7 @@ internal sealed class Class1039 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			double_2 = num;
+			double_2 = value;
 		}
 	}
 
@@ -70,7 +70,7 @@ internal sealed class Class1039 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
@@ -79,12 +79,12 @@ internal sealed class Class1039 : Class1037
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 
@@ -98,7 +98,7 @@ internal sealed class Class1039 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			string_1 = text;
+			string_1 = value;
 		}
 	}
 
@@ -112,19 +112,18 @@ internal sealed class Class1039 : Class1037
 		[CompilerGenerated]
 		set
 		{
-			string_2 = text;
+			string_2 = value;
 		}
 	}
 
-	public Class1039(string P_0, string P_1, double P_2, double P_3, [CallerLineNumber] int line = 0)
+	public SettingRange(string P_0, string P_1, double P_2, double P_3, [CallerLineNumber] int line = 0)
 	{
 		@double = P_2;
 		double_0 = P_3;
 		double_1 = 1.0;
 		double_2 = 1.0;
 		@string = StringDecryptor.Decode_1093();
-		string_0 = StringDecryptor.Decode_0();
-		base._002Ector(P_0, P_1, line);
+		CardId = StringDecryptor.Decode_0();
 	}
 
 	[SpecialName]

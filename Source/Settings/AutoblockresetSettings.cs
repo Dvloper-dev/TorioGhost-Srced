@@ -5,19 +5,19 @@ using ns4;
 
 namespace ns8;
 
-[Class1036("autoblockreset")]
-internal sealed class Class316 : Class1029
+[SettingCategoryAttribute("autoblockreset")]
+internal sealed class Class316 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class316 class316 = new Class316();
+	internal static readonly Class316 class316 = new Class316();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_308();
+	internal string @string = StringDecryptor.Decode_308();
 
 	[CompilerGenerated]
-	private int @int = 100;
+	internal int @int = 100;
 
-	[Class1041("mode", "Mode", new string[] { "Camera", "Silent" }, 335, Values = new string[] { "camera", "silent" })]
+	[SettingChoice("mode", "Mode", new string[] { "Camera", "Silent" }, 335, Values = new string[] { "camera", "silent" })]
 	public string property_87
 	{
 		[CompilerGenerated]
@@ -28,11 +28,11 @@ internal sealed class Class316 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1039("chance", "Chance", 0.0, 100.0, 338, Unit = "%")]
+	[SettingRange("chance", "Chance", 0.0, 100.0, 338, Unit = "%")]
 	public int property_88
 	{
 		[CompilerGenerated]
@@ -43,7 +43,7 @@ internal sealed class Class316 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

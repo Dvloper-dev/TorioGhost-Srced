@@ -15,7 +15,7 @@ namespace ns1;
 
 internal static class Class479
 {
-	private sealed class Class480
+	internal sealed class Class480
 	{
 		public nint nint;
 
@@ -29,14 +29,14 @@ internal static class Class479
 	}
 
 	[CompilerGenerated]
-	private static class Class481
+	internal static class Class481
 	{
 		public static Action action;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class482
+	internal sealed class Class482
 	{
 		public static readonly Class482 class482 = new Class482();
 
@@ -50,9 +50,9 @@ internal static class Class479
 				{
 					await Task.Delay(40).ConfigureAwait(continueOnCapturedContext: false);
 				}
-				if (smethod_2221() && Class103.smethod_823() == 0)
+				if (smethod_2221() && ClientCore.smethod_823() == 0)
 				{
-					(float, float, float, nint)? tuple = Class103.smethod_690();
+					(float, float, float, nint)? tuple = ClientCore.smethod_690();
 					if (tuple.HasValue && smethod_2236(tuple.Value.Item1, tuple.Value.Item2, tuple.Value.Item3, tuple.Value.Item4))
 					{
 						break;
@@ -65,7 +65,7 @@ internal static class Class479
 	}
 
 	[CompilerGenerated]
-	private sealed class Class483
+	internal sealed class Class483
 	{
 		public CancellationToken cancellationToken;
 
@@ -75,25 +75,25 @@ internal static class Class479
 		}
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static bool @bool = false;
+	internal static bool @bool = false;
 
-	private static string @string = StringDecryptor.Decode_966();
+	internal static string @string = StringDecryptor.Decode_966();
 
-	private static double @double = 8.0;
+	internal static double @double = 8.0;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static long @long = 0L;
+	internal static long @long = 0L;
 
-	private static long long_0 = 0L;
+	internal static long long_0 = 0L;
 
-	private static readonly Dictionary<nint, Class480> dictionary_2 = new Dictionary<nint, Class480>();
+	internal static readonly Dictionary<nint, Class480> dictionary_2 = new Dictionary<nint, Class480>();
 
-	private static long long_1 = 0L;
+	internal static long long_1 = 0L;
 
-	private const long long_2 = 10000L;
+	internal const long long_2 = 10000L;
 
 	[SpecialName]
 	public static bool smethod_2221()
@@ -114,7 +114,7 @@ internal static class Class479
 		}
 		if (P_0)
 		{
-			Class988 @class = Class988.smethod_4625();
+			ConcurrentQueue @class = ConcurrentQueue.smethod_4625();
 			string text = StringDecryptor.Decode_1244();
 			DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(1, 1);
 			defaultInterpolatedStringHandler.AppendFormatted(@double, StringDecryptor.Decode_1048());
@@ -139,7 +139,7 @@ internal static class Class479
 		}
 		if (!string.IsNullOrWhiteSpace(text) && !string.Equals(text, StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
-			Class848.smethod_3990(new Class847(StringDecryptor.Decode_1245(), text, smethod_2227));
+			UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_1245(), text, smethod_2227));
 		}
 	}
 
@@ -161,14 +161,14 @@ internal static class Class479
 		}
 	}
 
-	private static void smethod_2226()
+	internal static void smethod_2226()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_1245());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_1245());
 	}
 
-	private static void smethod_2227()
+	internal static void smethod_2227()
 	{
-		if (smethod_2221() && !Class896.sproperty_11.method_2210() && !Class726.smethod_3517() && Class900.sproperty_12.method_2244() && Class103.smethod_823() == 0 && (Class103.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_0()).Contains(StringDecryptor.Decode_1205()))
+		if (smethod_2221() && !ThreadWorker.sproperty_11.method_2210() && !Class726.smethod_3517() && WindowManager.sproperty_12.method_2244() && ClientCore.smethod_823() == 0 && (ClientCore.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_0()).Contains(StringDecryptor.Decode_1205()))
 		{
 			smethod_2232();
 		}
@@ -176,13 +176,13 @@ internal static class Class479
 
 	public static void smethod_2228()
 	{
-		if (smethod_2221() && Class103.smethod_823() == 0)
+		if (smethod_2221() && ClientCore.smethod_823() == 0)
 		{
 			smethod_2232();
 		}
 	}
 
-	private static void smethod_2229(nint P_0)
+	internal static void smethod_2229(nint P_0)
 	{
 		long tickCount = Environment.TickCount64;
 		if (tickCount - long_1 < 100)
@@ -190,7 +190,7 @@ internal static class Class479
 			return;
 		}
 		long_1 = tickCount;
-		List<(float, float, float, nint, string)> item = Class103.smethod_836(P_0).Entities;
+		List<(float, float, float, nint, string)> item = ClientCore.smethod_836(P_0).Entities;
 		lock (dictionary_2)
 		{
 			if (item != null)
@@ -208,7 +208,7 @@ internal static class Class479
 						continue;
 					}
 					int num = smethod_2230(item2.Item4, item2.Item1, item2.Item2, item2.Item3);
-					byte[] array = Class103.smethod_160(item2.Item4, 8);
+					byte[] array = ClientCore.smethod_160(item2.Item4, 8);
 					if (num != 0 && array != null)
 					{
 						dictionary_2[item2.Item4] = new Class480
@@ -241,9 +241,9 @@ internal static class Class479
 		}
 	}
 
-	private static int smethod_2230(nint P_0, float P_1, float P_2, float P_3)
+	internal static int smethod_2230(nint P_0, float P_1, float P_2, float P_3)
 	{
-		byte[] array = Class103.smethod_160(P_0 + 1344, 160);
+		byte[] array = ClientCore.smethod_160(P_0 + 1344, 160);
 		if (array == null)
 		{
 			return 0;
@@ -258,7 +258,7 @@ internal static class Class479
 		return 0;
 	}
 
-	private static List<(float X, float Y, float Z, nint Ptr, string Name)> smethod_2231(nint P_0)
+	internal static List<(float X, float Y, float Z, nint Ptr, string Name)> smethod_2231(nint P_0)
 	{
 		List<(float, float, float, nint, string)> list = new List<(float, float, float, nint, string)>();
 		HashSet<nint> hashSet = new HashSet<nint>();
@@ -282,18 +282,18 @@ internal static class Class479
 				{
 					continue;
 				}
-				byte[] array = Class103.smethod_160(value.nint, 8);
+				byte[] array = ClientCore.smethod_160(value.nint, 8);
 				if (array == null || (nint)BitConverter.ToInt64(array, 0) != value.nint_0)
 				{
 					continue;
 				}
-				byte[] array2 = Class103.smethod_160(value.nint + value.@int, 12);
+				byte[] array2 = ClientCore.smethod_160(value.nint + value.@int, 12);
 				if (array2 != null)
 				{
 					float num = BitConverter.ToSingle(array2, 0);
 					float num2 = BitConverter.ToSingle(array2, 4);
 					float num3 = BitConverter.ToSingle(array2, 8);
-					if (Class936.smethod_4263(num, num2, num3))
+					if (AimCalculator.smethod_4263(num, num2, num3))
 					{
 						hashSet.Add(value.nint);
 						list.Add((num, num2, num3, value.nint, value.@string));
@@ -304,7 +304,7 @@ internal static class Class479
 		}
 	}
 
-	private static void smethod_2232()
+	internal static void smethod_2232()
 	{
 		long timestamp = Stopwatch.GetTimestamp();
 		if (long_0 <= 0 || !((double)(timestamp - long_0) / (double)Stopwatch.Frequency < 1.2))
@@ -313,7 +313,7 @@ internal static class Class479
 		}
 	}
 
-	private static void smethod_2233()
+	internal static void smethod_2233()
 	{
 		smethod_2234();
 		cancellationTokenSource = new CancellationTokenSource();
@@ -324,14 +324,14 @@ internal static class Class479
 		}, cancellationToken);
 	}
 
-	private static void smethod_2234()
+	internal static void smethod_2234()
 	{
 		cancellationTokenSource?.Cancel();
 		cancellationTokenSource?.Dispose();
 		cancellationTokenSource = null;
 	}
 
-	private static void smethod_2235(CancellationToken P_0)
+	internal static void smethod_2235(CancellationToken P_0)
 	{
 		double num = double.NaN;
 		double num2 = double.NaN;
@@ -341,11 +341,11 @@ internal static class Class479
 			try
 			{
 				Thread.Sleep(5);
-				if (!smethod_2221() || Class896.sproperty_11.method_2210() || Class726.smethod_3517() || !Class900.sproperty_12.method_2244())
+				if (!smethod_2221() || ThreadWorker.sproperty_11.method_2210() || Class726.smethod_3517() || !WindowManager.sproperty_12.method_2244())
 				{
 					continue;
 				}
-				(float, float, float, nint)? tuple = Class103.smethod_690();
+				(float, float, float, nint)? tuple = ClientCore.smethod_690();
 				if (!tuple.HasValue)
 				{
 					num = double.NaN;
@@ -391,11 +391,11 @@ internal static class Class479
 							{
 								await Task.Delay(40).ConfigureAwait(continueOnCapturedContext: false);
 							}
-							if (!smethod_2221() || Class103.smethod_823() != 0)
+							if (!smethod_2221() || ClientCore.smethod_823() != 0)
 							{
 								break;
 							}
-							(float, float, float, nint)? tuple2 = Class103.smethod_690();
+							(float, float, float, nint)? tuple2 = ClientCore.smethod_690();
 							if (tuple2.HasValue && smethod_2236(tuple2.Value.Item1, tuple2.Value.Item2, tuple2.Value.Item3, tuple2.Value.Item4))
 							{
 								break;
@@ -417,12 +417,12 @@ internal static class Class479
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_1247(), 370, StringDecryptor.Decode_1248());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_1247(), 370, StringDecryptor.Decode_1248());
 			}
 		}
 	}
 
-	private static bool smethod_2236(double P_0, double P_1, double P_2, nint P_3)
+	internal static bool smethod_2236(double P_0, double P_1, double P_2, nint P_3)
 	{
 		double num;
 		lock (@object)
@@ -459,18 +459,18 @@ internal static class Class479
 		return true;
 	}
 
-	private static void smethod_2237(double P_0, double P_1, double P_2, double P_3, double P_4, double P_5)
+	internal static void smethod_2237(double P_0, double P_1, double P_2, double P_3, double P_4, double P_5)
 	{
-		var (num, num2) = Class936.smethod_4256(P_3, P_4 + 1.62, P_5, P_0, P_1 + 1.2, P_2);
+		var (num, num2) = AimCalculator.smethod_4256(P_3, P_4 + 1.62, P_5, P_0, P_1 + 1.2, P_2);
 		if (float.IsFinite(num) && float.IsFinite(num2))
 		{
-			Class103.smethod_407(num);
-			Class103.smethod_409(num2);
+			ClientCore.smethod_407(num);
+			ClientCore.smethod_409(num2);
 		}
 	}
 
 	internal static void smethod_2238()
 	{
-		smethod_2222(Class975.smethod_4609(StringDecryptor.Decode_1246()), Class975.smethod_4610(StringDecryptor.Decode_86()), Class484.smethod_2239().property_229);
+		smethod_2222(NotificationState.smethod_4609(StringDecryptor.Decode_1246()), NotificationState.smethod_4610(StringDecryptor.Decode_86()), Class484.smethod_2239().property_229);
 	}
 }

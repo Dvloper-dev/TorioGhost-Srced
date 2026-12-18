@@ -10,11 +10,11 @@ using ns4;
 
 namespace ns19;
 
-internal sealed class FakeLag : Class959
+internal sealed class FakeLag : BaseModule
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class250
+	internal sealed class Class250
 	{
 		public static readonly Class250 class250 = new Class250();
 
@@ -27,11 +27,11 @@ internal sealed class FakeLag : Class959
 	}
 
 	[CompilerGenerated]
-	private static readonly FakeLag class249 = new FakeLag();
+	internal static readonly FakeLag class249 = new FakeLag();
 
-	private bool @bool;
+	internal bool @bool;
 
-	private bool bool_0;
+	internal bool bool_0;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -74,7 +74,7 @@ internal sealed class FakeLag : Class959
 			}
 			@class.method_238(true);
 			Class89.smethod_107().method_281(@class);
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_2342(), true);
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_2342(), true);
 			Class723.smethod_3510();
 		}
 		else
@@ -94,10 +94,10 @@ internal sealed class FakeLag : Class959
 		}
 		Class89.smethod_107().method_286(false);
 		Class89.smethod_107().method_283(false, false);
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_2342(), false);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_2342(), false);
 	}
 
-	private void method_992(Struct389 P_0)
+	internal void method_992(Struct389 P_0)
 	{
 		if (method_2364() && @bool)
 		{

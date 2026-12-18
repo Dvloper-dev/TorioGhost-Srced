@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("keybindlist")]
-internal sealed class Class766 : Class1029
+[SettingCategoryAttribute("keybindlist")]
+internal sealed class Class766 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class766 class766 = new Class766();
+	internal static readonly Class766 class766 = new Class766();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private int @int = -1;
+	internal int @int = -1;
 
-	[Class1038("active_only", "Active Only", 191)]
+	[SettingEnum("active_only", "Active Only", 191)]
 	public bool property_349
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class766 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1040("color_hue", "Color", 194)]
+	[SettingColor("color_hue", "Color", 194)]
 	public int property_350
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class766 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

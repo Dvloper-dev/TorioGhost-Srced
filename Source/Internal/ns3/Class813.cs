@@ -19,7 +19,7 @@ internal static class Class813
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class814
+	internal sealed class Class814
 	{
 		public static readonly Class814 class814 = new Class814();
 
@@ -36,8 +36,8 @@ internal static class Class813
 
 		internal System.Windows.Size method_2035()
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_2012());
 			return new System.Windows.Size((double)(25f + float_2) * num, 22.0 * num);
 		}
@@ -48,29 +48,29 @@ internal static class Class813
 		}
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static int @int = 0;
+	internal static int @int = 0;
 
-	private static int int_0 = 5;
+	internal static int int_0 = 5;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private const string @string = "potcounter";
+	internal const string @string = "potcounter";
 
-	private const long @long = 100L;
+	internal const long @long = 100L;
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static volatile int int_1 = -1;
+	internal static volatile int int_1 = -1;
 
-	private const float @float = 22f;
+	internal const float @float = 22f;
 
-	private const float float_0 = 3f;
+	internal const float float_0 = 3f;
 
-	private const float float_1 = 13f;
+	internal const float float_1 = 13f;
 
-	private static volatile float float_2 = 16f;
+	internal static volatile float float_2 = 16f;
 
 	[SpecialName]
 	public static bool smethod_3827()
@@ -87,8 +87,8 @@ internal static class Class813
 			IsEnabled = () => @bool,
 			GetSize = delegate
 			{
-				(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-				(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+				(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+				(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 				double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_2012());
 				return new System.Windows.Size((double)(25f + float_2) * num, 22.0 * num);
 			},
@@ -105,10 +105,10 @@ internal static class Class813
 			int_1 = -1;
 			long_0 = 0L;
 			@bool = P_0;
-			Class532.smethod_2389(StringDecryptor.Decode_1310(), P_0);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1310(), P_0);
+			HashHelper.smethod_2391();
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1310(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1310(), P_0);
 		return true;
 	}
 
@@ -140,7 +140,7 @@ internal static class Class813
 				num += @struct.method_803();
 			}
 		}
-		Struct77? struct2 = Class103.smethod_607();
+		Struct77? struct2 = ClientCore.smethod_607();
 		if (struct2.HasValue)
 		{
 			Struct77 valueOrDefault = struct2.GetValueOrDefault();
@@ -152,7 +152,7 @@ internal static class Class813
 		smethod_3831(num);
 	}
 
-	private static void smethod_3831(int P_0)
+	internal static void smethod_3831(int P_0)
 	{
 		if (P_0 != int_1)
 		{
@@ -183,12 +183,12 @@ internal static class Class813
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		float num2 = (float)((double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0));
 		float num3 = (float)((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0));
 		float num4 = (float)(HudLayout.ResScale(num3) * HudLayout.GetScale(StringDecryptor.Decode_2012()));
@@ -215,7 +215,7 @@ internal static class Class813
 			ID2D1Bitmap iD2D1Bitmap = Class529.smethod_2372(P_0.DeviceContext);
 			bool flag = @int == 1;
 			string text2 = (flag ? StringDecryptor.Decode_1252() : StringDecryptor.Decode_922());
-			if (iD2D1Bitmap != null && Class103.smethod_248() && Class103.smethod_665(StringDecryptor.Decode_1319() + text2, text2, (!flag) ? 22 : 0, out var int32Rect))
+			if (iD2D1Bitmap != null && ClientCore.smethod_248() && ClientCore.smethod_665(StringDecryptor.Decode_1319() + text2, text2, (!flag) ? 22 : 0, out var int32Rect))
 			{
 				P_0.DrawBitmap(iD2D1Bitmap, new RectangleF(num8, num9, num5, num5), new RectangleF(int32Rect.X, int32Rect.Y, int32Rect.Width, int32Rect.Height), (num < 0) ? 0.4f : 1f);
 			}
@@ -235,6 +235,6 @@ internal static class Class813
 		int_0 = (int)Math.Round(@class.property_402);
 		bool_0 = @class.property_403;
 		long_0 = 0L;
-		smethod_3829(Class975.smethod_4609(StringDecryptor.Decode_2012()));
+		smethod_3829(NotificationState.smethod_4609(StringDecryptor.Decode_2012()));
 	}
 }

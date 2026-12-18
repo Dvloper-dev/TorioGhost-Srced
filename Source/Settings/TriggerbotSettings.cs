@@ -7,35 +7,35 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("triggerbot")]
-internal sealed class Class523 : Class1029
+[SettingCategoryAttribute("triggerbot")]
+internal sealed class Class523 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class523 class523 = new Class523();
+	internal static readonly Class523 class523 = new Class523();
 
-	private const double @double = 1.0;
+	internal const double @double = 1.0;
 
-	private const double double_0 = 50.0;
-
-	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_1193();
+	internal const double double_0 = 50.0;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal string @string = StringDecryptor.Decode_1193();
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(13.4, 13.4);
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private Class1052 class1052 = new Class1052(false, new bool[9]);
+	internal Struct444 struct444 = new Struct444(13.4, 13.4);
 
 	[CompilerGenerated]
-	private Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3605());
+	internal Class1052 class1052 = new Class1052(false, new bool[9]);
 
-	[Class1041("mode", "Mode", new string[] { "Bedrock", "Java" }, 732, Values = new string[] { "bedrock", "java" })]
+	[CompilerGenerated]
+	internal Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3605());
+
+	[SettingChoice("mode", "Mode", new string[] { "Bedrock", "Java" }, 732, Values = new string[] { "bedrock", "java" })]
 	public string property_255
 	{
 		[CompilerGenerated]
@@ -46,12 +46,12 @@ internal sealed class Class523 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1038("first_hit_only", "First Hit Only", 735)]
-	[Class1050("mode", new object[] { "bedrock" })]
+	[SettingEnum("first_hit_only", "First Hit Only", 735)]
+	[SettingValues("mode", new object[] { "bedrock" })]
 	public bool property_256
 	{
 		[CompilerGenerated]
@@ -62,11 +62,11 @@ internal sealed class Class523 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("hitselect", "Hit Select", 738)]
+	[SettingEnum("hitselect", "Hit Select", 738)]
 	public bool property_257
 	{
 		[CompilerGenerated]
@@ -77,13 +77,13 @@ internal sealed class Class523 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1045("cps_min", "cps_max", "Auto CPS", 1.0, 50.0, 742, Step = 0.1, Format = "F1")]
-	[Class1050("mode", new object[] { "bedrock" })]
-	[Class1050("first_hit_only", new object[] { false })]
+	[SettingRange3("cps_min", "cps_max", "Auto CPS", 1.0, 50.0, 742, Step = 0.1, Format = "F1")]
+	[SettingValues("mode", new object[] { "bedrock" })]
+	[SettingValues("first_hit_only", new object[] { false })]
 	public Struct444 property_258
 	{
 		[CompilerGenerated]
@@ -94,11 +94,11 @@ internal sealed class Class523 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1047("slot_check", "slots", "Slot Check", 746)]
+	[SettingSlots("slot_check", "slots", "Slot Check", 746)]
 	public Class1052 property_259
 	{
 		[CompilerGenerated]
@@ -109,11 +109,11 @@ internal sealed class Class523 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1052 = @class;
+			class1052 = value;
 		}
 	}
 
-	[Class1048("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 749)]
+	[SettingFilter("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 749)]
 	public Class1053 property_260
 	{
 		[CompilerGenerated]
@@ -124,7 +124,7 @@ internal sealed class Class523 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1053 = @class;
+			class1053 = value;
 		}
 	}
 

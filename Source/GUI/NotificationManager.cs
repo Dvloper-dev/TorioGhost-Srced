@@ -15,7 +15,7 @@ namespace TorioClient.GUI;
 
 public static class NotificationManager
 {
-	private sealed class Toast
+	internal sealed class Toast
 	{
 		public string Key = StringDecryptor.Decode_0();
 
@@ -40,45 +40,45 @@ public static class NotificationManager
 
 	public const string HudId = "notifications";
 
-	private const double AreaWidth = 450.0;
+	internal const double AreaWidth = 450.0;
 
-	private const double AreaHeight = 120.0;
+	internal const double AreaHeight = 120.0;
 
-	private const float CardHeight = 42f;
+	internal const float CardHeight = 42f;
 
-	private const float CardMinWidth = 200f;
+	internal const float CardMinWidth = 200f;
 
-	private const float CardMaxWidth = 440f;
+	internal const float CardMaxWidth = 440f;
 
-	private const float CardGap = 6f;
+	internal const float CardGap = 6f;
 
-	private const float Radius = 8f;
+	internal const float Radius = 8f;
 
-	private const float PadX = 16f;
+	internal const float PadX = 16f;
 
-	private const float FontSize = 14f;
+	internal const float FontSize = 14f;
 
-	private const string Font = "Segoe UI";
+	internal const string Font = "Segoe UI";
 
-	private const double InSeconds = 0.32;
+	internal const double InSeconds = 0.32;
 
-	private const double OutSeconds = 0.24;
+	internal const double OutSeconds = 0.24;
 
-	private static readonly List<Toast> _toasts = new List<Toast>();
+	internal static readonly List<Toast> _toasts = new List<Toast>();
 
-	private static readonly object _lock = new object();
+	internal static readonly object _lock = new object();
 
-	private static readonly Stopwatch _clock = Stopwatch.StartNew();
+	internal static readonly Stopwatch _clock = Stopwatch.StartNew();
 
-	private static bool _hostWired;
+	internal static bool _hostWired;
 
-	private static readonly Color4 ErrorColor = new Color4(1f, 0.32f, 0.36f);
+	internal static readonly Color4 ErrorColor = new Color4(1f, 0.32f, 0.36f);
 
 	public static bool NotificationsEnabled { get; set; } = true;
 
 	public static bool RainbowMode => NotificationSettings.Instance.Rainbow;
 
-	private static double Now => _clock.Elapsed.TotalSeconds;
+	internal static double Now => _clock.Elapsed.TotalSeconds;
 
 	public static void RegisterHud()
 	{
@@ -96,17 +96,17 @@ public static class NotificationManager
 		});
 	}
 
-	private static double AreaScale()
+	internal static double AreaScale()
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		double screenH = ((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0)));
 		return Math.Max(0.2, HudLayout.ResScale(screenH) * HudLayout.GetScale(StringDecryptor.Decode_158()));
 	}
 
 	public static void ShowNotification(string message, double durationSeconds = 3.0, bool bypassChecks = false, bool force = false)
 	{
-		if ((NotificationsEnabled || force) && !string.IsNullOrWhiteSpace(message) && (bypassChecks || (Class905.sproperty_14.method_2281() == 1 && !Class896.sproperty_11.method_2210() && Class900.sproperty_12.method_2244())))
+		if ((NotificationsEnabled || force) && !string.IsNullOrWhiteSpace(message) && (bypassChecks || (DisposableResource.sproperty_14.method_2281() == 1 && !ThreadWorker.sproperty_11.method_2210() && WindowManager.sproperty_12.method_2244())))
 		{
 			(Application.Current?.Dispatcher)?.BeginInvoke((Action)delegate
 			{
@@ -128,7 +128,7 @@ public static class NotificationManager
 
 	internal static bool ShouldRender()
 	{
-		if (!Class900.sproperty_12.method_2244())
+		if (!WindowManager.sproperty_12.method_2244())
 		{
 			return false;
 		}
@@ -146,7 +146,7 @@ public static class NotificationManager
 		}
 	}
 
-	private static void WireHost()
+	internal static void WireHost()
 	{
 		if (!_hostWired)
 		{
@@ -156,7 +156,7 @@ public static class NotificationManager
 		}
 	}
 
-	private static void Enqueue(string message, double durationSeconds)
+	internal static void Enqueue(string message, double durationSeconds)
 	{
 		RegisterHud();
 		WireHost();
@@ -172,7 +172,7 @@ public static class NotificationManager
 			{
 				toast.Tag = item;
 				toast.Body = item2;
-				toast.IsError = flag;
+				toast.IsError = default!;
 				toast.Accent = (flag ? ErrorColor : ReadAccent());
 				toast.FitScale = -1f;
 				double now = Now;
@@ -199,7 +199,7 @@ public static class NotificationManager
 		DirectOverlayEngine.Notifications.Start();
 	}
 
-	private static (string Tag, string Body) Split(string message)
+	internal static (string Tag, string Body) Split(string message)
 	{
 		message = message.Trim();
 		if (message.StartsWith('['))
@@ -224,7 +224,7 @@ public static class NotificationManager
 		return (Tag: StringDecryptor.Decode_0(), Body: message);
 	}
 
-	private static Color4 ReadAccent()
+	internal static Color4 ReadAccent()
 	{
 		Window window = Application.Current?.MainWindow;
 		if (window != null && window.TryFindResource(StringDecryptor.Decode_856()) is SolidColorBrush { Color: var color } solidColorBrush)
@@ -234,37 +234,37 @@ public static class NotificationManager
 		return new Color4(1f, 0.25f, 0.5f);
 	}
 
-	private static Color4 Rainbow(double offset)
+	internal static Color4 Rainbow(double offset)
 	{
 		System.Windows.Media.Color color = Class914.smethod_4221(offset);
 		return new Color4((float)(int)color.R / 255f, (float)(int)color.G / 255f, (float)(int)color.B / 255f);
 	}
 
-	private static float EaseOutCubic(double t)
+	internal static float EaseOutCubic(double t)
 	{
 		t = Math.Clamp(t, 0.0, 1.0);
 		return (float)(1.0 - Math.Pow(1.0 - t, 3.0));
 	}
 
-	private static float EaseInCubic(double t)
+	internal static float EaseInCubic(double t)
 	{
 		t = Math.Clamp(t, 0.0, 1.0);
 		return (float)(t * t * t);
 	}
 
-	private static Color4 WithAlpha(Color4 c, float a)
+	internal static Color4 WithAlpha(Color4 c, float a)
 	{
 		return new Color4(c.R, c.G, c.B, c.A * a);
 	}
 
-	private static void Render(DirectRenderContext ctx)
+	internal static void Render(DirectRenderContext ctx)
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			return;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		float num = (float)((double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0));
 		float num2 = (float)((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0));
 		double num3 = Math.Max(0.2, HudLayout.ResScale(num2) * HudLayout.GetScale(StringDecryptor.Decode_158()));
@@ -310,7 +310,7 @@ public static class NotificationManager
 		}
 	}
 
-	private static void DrawToast(DirectRenderContext ctx, Toast t, float s, float areaX, float areaW, int column, float visible, double age, int index)
+	internal static void DrawToast(DirectRenderContext ctx, Toast t, float s, float areaX, float areaW, int column, float visible, double age, int index)
 	{
 		if (visible <= 0.001f)
 		{
@@ -329,12 +329,12 @@ public static class NotificationManager
 			{
 				while (text.Length > 1 && ctx.MeasureText(text + StringDecryptor.Decode_2438(), fontSize).Width > num3)
 				{
-					string text2 = text;
+					string text2 = default!;
 					text = text2.Substring(0, text2.Length - 1);
 				}
 				text = text.TrimEnd() + StringDecryptor.Decode_2438();
 			}
-			t.FittedBody = text;
+			t.FittedBody = default!;
 			t.FitScale = s;
 		}
 		float item = ctx.MeasureText(t.FittedBody, fontSize).Width;

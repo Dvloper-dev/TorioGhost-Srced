@@ -95,7 +95,7 @@ public static class Class16
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_342(), 73, StringDecryptor.Decode_343());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_342(), 73, StringDecryptor.Decode_343());
 		}
 		return null;
 	}

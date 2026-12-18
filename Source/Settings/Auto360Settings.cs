@@ -6,22 +6,22 @@ using ns4;
 
 namespace ns6;
 
-[Class1036("auto360")]
-internal sealed class Class209 : Class1029
+[SettingCategoryAttribute("auto360")]
+internal sealed class Class209 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class209 class209 = new Class209();
+	internal static readonly Class209 class209 = new Class209();
 
 	[CompilerGenerated]
-	private int @int = 20;
+	internal int @int = 20;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(0.085, 0.085);
+	internal Struct444 struct444 = new Struct444(0.085, 0.085);
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_2654();
+	internal string @string = StringDecryptor.Decode_2654();
 
-	[Class1039("sensitivity", "Sensitivity", 1.0, 20.0, 212)]
+	[SettingRange("sensitivity", "Sensitivity", 1.0, 20.0, 212)]
 	public int property_33
 	{
 		[CompilerGenerated]
@@ -32,11 +32,11 @@ internal sealed class Class209 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1045("min_pulse", "max_pulse", "Sticky Aim Pulse", 0.01, 0.5, 216, Step = 0.001, Scale = 1000.0, Unit = " ms")]
+	[SettingRange3("min_pulse", "max_pulse", "Sticky Aim Pulse", 0.01, 0.5, 216, Step = 0.001, Scale = 1000.0, Unit = " ms")]
 	public Struct444 property_34
 	{
 		[CompilerGenerated]
@@ -47,11 +47,11 @@ internal sealed class Class209 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1041("direction", "Direction", new string[] { "Right", "Left", "Alternate", "Random" }, 219, Values = new string[] { "Right", "Left", "Alternate", "Random" })]
+	[SettingChoice("direction", "Direction", new string[] { "Right", "Left", "Alternate", "Random" }, 219, Values = new string[] { "Right", "Left", "Alternate", "Random" })]
 	public string property_35
 	{
 		[CompilerGenerated]
@@ -62,7 +62,7 @@ internal sealed class Class209 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 

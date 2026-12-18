@@ -16,16 +16,16 @@ namespace ns1;
 
 internal static class Class513
 {
-	private sealed class Class514(HashSet<nint>, Dictionary<nint, Color4>) : IEquatable<Class514>
+	internal sealed class Class514(HashSet<nint> P_0, Dictionary<nint, Color4> P_1) : IEquatable<Class514>
 	{
 		[CompilerGenerated]
-		private readonly HashSet<nint> hashSet_1;
+		internal HashSet<nint> hashSet_1 = P_0;
 
 		[CompilerGenerated]
-		private readonly Dictionary<nint, Color4> dictionary_2;
+		internal Dictionary<nint, Color4> dictionary_2 = P_1;
 
 		[CompilerGenerated]
-		private Type property_249
+		internal Type property_249
 		{
 			[CompilerGenerated]
 			get
@@ -34,12 +34,6 @@ internal static class Class513
 			}
 		}
 
-		public Class514(HashSet<nint> P_0, Dictionary<nint, Color4> P_1)
-		{
-			hashSet_1 = P_0;
-			dictionary_2 = P_1;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -84,7 +78,7 @@ internal static class Class513
 		}
 
 		[CompilerGenerated]
-		private bool method_1371(StringBuilder P_0)
+		internal bool method_1371(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_3649());
@@ -127,7 +121,7 @@ internal static class Class513
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_249 == P_0.property_249 && EqualityComparer<HashSet<nint>>.Default.Equals(P_0, P_0.P_0))
+				if ((object)P_0 != null && property_249 == P_0.property_249)
 				{
 					return EqualityComparer<Dictionary<nint, Color4>>.Default.Equals(dictionary_2, P_0.dictionary_2);
 				}
@@ -139,15 +133,9 @@ internal static class Class513
 		[CompilerGenerated]
 		public Class514 method_1372()
 		{
-			return new Class514(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class514(Class514 P_0)
-		{
-			hashSet_1 = P_0.hashSet_1;
-			dictionary_2 = P_0.dictionary_2;
-		}
 
 		[CompilerGenerated]
 		public void method_1373(out HashSet<nint> P_0, out Dictionary<nint, Color4> P_1)
@@ -159,7 +147,7 @@ internal static class Class513
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class515
+	internal sealed class Class515
 	{
 		public static readonly Class515 class515 = new Class515();
 
@@ -172,7 +160,7 @@ internal static class Class513
 	}
 
 	[CompilerGenerated]
-	private sealed class Class516
+	internal sealed class Class516
 	{
 		public int @int;
 
@@ -184,13 +172,13 @@ internal static class Class513
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct210
+	internal struct Struct210
 	{
 		public Vector3? nullable_1;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class517
+	internal sealed class Class517
 	{
 		public CancellationTokenSource cancellationTokenSource;
 
@@ -200,23 +188,23 @@ internal static class Class513
 		}
 	}
 
-	private const int @int = 250;
+	internal const int @int = 250;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static volatile bool bool_0 = true;
+	internal static volatile bool bool_0 = true;
 
-	private static volatile bool bool_1 = true;
+	internal static volatile bool bool_1 = true;
 
-	private static readonly Class514 class514 = new Class514(new HashSet<nint>(), new Dictionary<nint, Color4>());
+	internal static readonly Class514 class514 = new Class514(new HashSet<nint>(), new Dictionary<nint, Color4>());
 
-	private static volatile Class514 class514_0 = class514;
+	internal static volatile Class514 class514_0 = class514;
 
-	private const double @double = 8.0;
+	internal const double @double = 8.0;
 
 	public static bool smethod_2321(bool P_0)
 	{
@@ -246,17 +234,17 @@ internal static class Class513
 				thread.Start();
 			}
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1274(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1274(), P_0);
 		if (!P_0)
 		{
-			Class988.smethod_4625().method_2473(StringDecryptor.Decode_1274(), StringDecryptor.Decode_0());
+			ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1274(), StringDecryptor.Decode_0());
 		}
 		return true;
 	}
 
 	internal static void smethod_2322()
 	{
-		smethod_2321(Class975.smethod_4609(StringDecryptor.Decode_1275()));
+		smethod_2321(NotificationState.smethod_4609(StringDecryptor.Decode_1275()));
 	}
 
 	public static bool smethod_2323(nint P_0)
@@ -279,16 +267,16 @@ internal static class Class513
 		{
 			return false;
 		}
-		nint num = Class103.smethod_202();
+		nint num = ClientCore.smethod_202();
 		if (num != IntPtr.Zero)
 		{
 			return hashSet.Contains(num);
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (tuple.HasValue)
 		{
 			(float, float, float, nint) valueOrDefault = tuple.GetValueOrDefault();
-			(float, float)? tuple2 = Class103.smethod_691();
+			(float, float)? tuple2 = ClientCore.smethod_691();
 			if (tuple2.HasValue)
 			{
 				(float, float) valueOrDefault2 = tuple2.GetValueOrDefault();
@@ -304,7 +292,7 @@ internal static class Class513
 				double num11 = double.MaxValue;
 				bool result = false;
 				{
-					foreach (var item in Class103.smethod_838(valueOrDefault.Item4).Entities)
+					foreach (var item in ClientCore.smethod_838(valueOrDefault.Item4).Entities)
 					{
 						double num12 = (double)item.X - num3;
 						double num13 = (double)item.Z - num5;
@@ -332,7 +320,7 @@ internal static class Class513
 		return value;
 	}
 
-	private static void smethod_2326(CancellationToken P_0)
+	internal static void smethod_2326(CancellationToken P_0)
 	{
 		Class510 @class = new Class510();
 		int num = -1;
@@ -342,8 +330,8 @@ internal static class Class513
 		{
 			Interlocked.Increment(ref @int);
 		};
-		Class905.sproperty_14.method_2283(action);
-		Class905.sproperty_14.method_2285(action);
+		DisposableResource.sproperty_14.method_2283(action);
+		DisposableResource.sproperty_14.method_2285(action);
 		try
 		{
 			while (!P_0.IsCancellationRequested)
@@ -357,7 +345,7 @@ internal static class Class513
 						@class.method_1359();
 						smethod_2328(class514, P_0);
 					}
-					if (Class905.sproperty_14.method_2281() == 1)
+					if (DisposableResource.sproperty_14.method_2281() == 1)
 					{
 						smethod_2327(@class, P_0);
 					}
@@ -365,24 +353,24 @@ internal static class Class513
 					if (enum2 != @enum && !P_0.IsCancellationRequested)
 					{
 						@enum = enum2;
-						Class988.smethod_4625().method_2473(StringDecryptor.Decode_1274(), (enum2 == Enum17.enum17) ? StringDecryptor.Decode_0() : enum2.ToString());
+						ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1274(), (enum2 == Enum17.enum17) ? StringDecryptor.Decode_0() : enum2.ToString());
 					}
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_1276(), 129, StringDecryptor.Decode_1277());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1276(), 129, StringDecryptor.Decode_1277());
 				}
 				P_0.WaitHandle.WaitOne(250);
 			}
 		}
 		finally
 		{
-			Class905.sproperty_14.method_2284(action);
-			Class905.sproperty_14.method_2286(action);
+			DisposableResource.sproperty_14.method_2284(action);
+			DisposableResource.sproperty_14.method_2286(action);
 		}
 	}
 
-	private static void smethod_2327(Class510 P_0, CancellationToken P_1)
+	internal static void smethod_2327(Class510 P_0, CancellationToken P_1)
 	{
 		nint num = Class953.sproperty_16.method_2350();
 		if ((long)num < 65536L)
@@ -390,23 +378,23 @@ internal static class Class513
 			return;
 		}
 		Struct210 @struct = default(Struct210);
-		@struct.nullable_1 = Class103.smethod_193(num)?.method_316();
+		@struct.nullable_1 = ClientCore.smethod_193(num)?.method_316();
 		Dictionary<nint, Struct209> dictionary = new Dictionary<nint, Struct209>();
-		foreach (Class103.Struct28 item in Class103.smethod_196())
+		foreach (ClientCore.Struct28 item in ClientCore.smethod_196())
 		{
 			if (item.method_340() == StringDecryptor.Decode_237() && item.method_338() != num)
 			{
 				dictionary[item.method_338()] = smethod_2329(item.method_338(), smethod_2331(item.method_342(), item.method_344(), item.method_346(), ref @struct));
 			}
 		}
-		foreach (var item2 in Class103.smethod_197())
+		foreach (var item2 in ClientCore.smethod_197())
 		{
 			if (item2.Ptr != num && !dictionary.ContainsKey(item2.Ptr))
 			{
 				dictionary[item2.Ptr] = smethod_2329(item2.Ptr, smethod_2331(item2.X, item2.Y, item2.Z, ref @struct));
 			}
 		}
-		if (!Class103.smethod_1010(num).HasValue)
+		if (!ClientCore.smethod_1010(num).HasValue)
 		{
 			return;
 		}
@@ -429,7 +417,7 @@ internal static class Class513
 		smethod_2328(new Class514(hashSet, dictionary2), P_1);
 	}
 
-	private static void smethod_2328(Class514 P_0, CancellationToken P_1)
+	internal static void smethod_2328(Class514 P_0, CancellationToken P_1)
 	{
 		lock (@object)
 		{
@@ -440,7 +428,7 @@ internal static class Class513
 		}
 	}
 
-	private static Struct209 smethod_2329(nint P_0, float P_1)
+	internal static Struct209 smethod_2329(nint P_0, float P_1)
 	{
 		Class518 @class = Class518.smethod_2332();
 		Struct208? @struct = null;
@@ -449,7 +437,7 @@ internal static class Class513
 		string text = StringDecryptor.Decode_0();
 		bool flag = false;
 		bool flag2 = false;
-		(List<int>, List<(string, string)>, int)? tuple = Class103.smethod_1010(P_0);
+		(List<int>, List<(string, string)>, int)? tuple = ClientCore.smethod_1010(P_0);
 		if (tuple.HasValue)
 		{
 			(List<int>, List<(string, string)>, int) valueOrDefault = tuple.GetValueOrDefault();
@@ -469,7 +457,7 @@ internal static class Class513
 		}
 		if (@class.property_254)
 		{
-			(string Synced, string Copy, string Plain) tuple2 = Class103.smethod_1008(P_0);
+			(string Synced, string Copy, string Plain) tuple2 = ClientCore.smethod_1008(P_0);
 			string item = tuple2.Synced;
 			string item2 = tuple2.Copy;
 			string item3 = tuple2.Plain;
@@ -480,7 +468,7 @@ internal static class Class513
 		return new Struct209(@struct, struct2, struct3, text, P_1, flag, flag2);
 	}
 
-	private static Color4? smethod_2330(Enum17 P_0)
+	internal static Color4? smethod_2330(Enum17 P_0)
 	{
 		return P_0 switch
 		{

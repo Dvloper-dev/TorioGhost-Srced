@@ -13,41 +13,41 @@ using ns18;
 
 namespace ns4;
 
-internal abstract class Class1029
+internal abstract class SettingBase
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class1030
+	internal sealed class Class1030
 	{
 		public static readonly Class1030 class1030 = new Class1030();
 
-		public static Func<PropertyInfo, (PropertyInfo p, Class1037 attr)> func_2;
+		public static Func<PropertyInfo, (PropertyInfo p, SettingAttributeBase attr)> func_2;
 
-		public static Func<(PropertyInfo p, Class1037 attr), bool> func_2_0;
+		public static Func<(PropertyInfo p, SettingAttributeBase attr), bool> func_2_0;
 
-		public static Func<(PropertyInfo p, Class1037 attr), Class1028> func_2_1;
+		public static Func<(PropertyInfo p, SettingAttributeBase attr), Class1028> func_2_1;
 
 		public static Func<Class1028, int> func_2_2;
 
 		public static Func<Class1028, IEnumerable<string>> func_2_3;
 
-		internal (PropertyInfo p, Class1037 attr) method_2574(PropertyInfo P_0)
+		internal (PropertyInfo p, SettingAttributeBase attr) method_2574(PropertyInfo P_0)
 		{
-			return (p: P_0, attr: P_0.GetCustomAttribute<Class1037>());
+			return (p: P_0, attr: P_0.GetCustomAttribute<SettingAttributeBase>());
 		}
 
-		internal bool method_2575((PropertyInfo p, Class1037 attr) x)
+		internal bool method_2575((PropertyInfo p, SettingAttributeBase attr) x)
 		{
 			return x.attr != null;
 		}
 
-		internal Class1028 method_2576((PropertyInfo p, Class1037 attr) x)
+		internal Class1028 method_2576((PropertyInfo p, SettingAttributeBase attr) x)
 		{
 			return new Class1028
 			{
 				property_447 = x.attr,
 				property_448 = x.p,
-				property_449 = x.p.GetCustomAttributes<Class1050>().ToArray()
+				property_449 = x.p.GetCustomAttributes<SettingValues>().ToArray()
 			};
 		}
 
@@ -63,7 +63,7 @@ internal abstract class Class1029
 	}
 
 	[CompilerGenerated]
-	private sealed class Class1031
+	internal sealed class Class1031
 	{
 		public string @string;
 
@@ -74,9 +74,9 @@ internal abstract class Class1029
 	}
 
 	[CompilerGenerated]
-	private sealed class Class1032
+	internal sealed class Class1032
 	{
-		public Class1029 class1029;
+		public SettingBase class1029;
 
 		public string @string;
 
@@ -87,7 +87,7 @@ internal abstract class Class1029
 	}
 
 	[CompilerGenerated]
-	private sealed class Class1033
+	internal sealed class Class1033
 	{
 		public object @object;
 
@@ -98,19 +98,19 @@ internal abstract class Class1029
 	}
 
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly IReadOnlyList<Class1028> iReadOnlyList_1;
+	internal IReadOnlyList<Class1028> iReadOnlyList_1;
 
 	[CompilerGenerated]
-	private Action<string>? action_1;
+	internal Action<string>? action_1;
 
-	public const string string_0 = "*";
+	public const string CardId = "*";
 
-	private Class7? class7;
+	internal Class7? class7;
 
-	private bool @bool;
+	internal bool @bool;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -156,17 +156,17 @@ internal abstract class Class1029
 		while ((object)action != action2);
 	}
 
-	protected Class1029()
+	protected SettingBase()
 	{
-		@string = GetType().GetCustomAttribute<Class1036>()?.method_2584() ?? throw new InvalidOperationException(GetType().Name + StringDecryptor.Decode_3315());
+		@string = GetType().GetCustomAttribute<SettingCategoryAttribute>()?.method_2584() ?? throw new InvalidOperationException(GetType().Name + StringDecryptor.Decode_3315());
 		iReadOnlyList_1 = (from P_0 in GetType().GetProperties(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
-			select (p: P_0, attr: P_0.GetCustomAttribute<Class1037>()) into x
+			select (p: P_0, attr: P_0.GetCustomAttribute<SettingAttributeBase>()) into x
 			where x.attr != null
 			select new Class1028
 			{
 				property_447 = x.attr,
 				property_448 = x.p,
-				property_449 = x.p.GetCustomAttributes<Class1050>().ToArray()
+				property_449 = x.p.GetCustomAttributes<SettingValues>().ToArray()
 			} into P_0
 			orderby P_0.property_447.method_2587()
 			select P_0).ToList();
@@ -269,7 +269,7 @@ internal abstract class Class1029
 		}
 	}
 
-	private void method_2570(string P_0, object P_1)
+	internal void method_2570(string P_0, object P_1)
 	{
 		Class1028 @class = method_2565(P_0);
 		if (@class == null)
@@ -277,7 +277,7 @@ internal abstract class Class1029
 			return;
 		}
 		Class7 class2 = this.class7 ?? Class7.smethod_1();
-		if (@class.property_447 is Class1045 class3 && P_1 is Struct444 @struct)
+		if (@class.property_447 is SettingRange3 class3 && P_1 is Struct444 @struct)
 		{
 			double num = smethod_4764(Math.Min(@struct.method_2637(), @struct.method_2639()), class3.method_2621(), class3.method_2622(), class3.Step);
 			double num2 = smethod_4764(Math.Max(@struct.method_2637(), @struct.method_2639()), class3.method_2621(), class3.method_2622(), class3.Step);
@@ -290,7 +290,7 @@ internal abstract class Class1029
 		}
 		Class1052 class5;
 		Class1052 class8;
-		if (@class.property_447 is Class1047 class4)
+		if (@class.property_447 is SettingSlots class4)
 		{
 			class5 = (Class1052)@class.property_448.GetValue(this);
 			object obj = P_1;
@@ -325,7 +325,7 @@ internal abstract class Class1029
 		}
 		Class1053 class11;
 		Class1053 class14;
-		if (@class.property_447 is Class1048 class10)
+		if (@class.property_447 is SettingFilter class10)
 		{
 			class11 = (Class1053)@class.property_448.GetValue(this);
 			object obj = P_1;
@@ -391,8 +391,8 @@ internal abstract class Class1029
 
 	public bool method_2571(Class1028 P_0)
 	{
-		Class1050[] property_ = P_0.property_449;
-		foreach (Class1050 @class in property_)
+		SettingValues[] property_ = P_0.property_449;
+		foreach (SettingValues @class in property_)
 		{
 			object @object = method_2567(@class.method_2635());
 			if (@object == null || !@class.method_2636().Any((object obj) => smethod_4766(@object, obj)))
@@ -403,22 +403,22 @@ internal abstract class Class1029
 		return true;
 	}
 
-	private object method_2572(Class7 P_0, Class1028 P_1)
+	internal object method_2572(Class7 P_0, Class1028 P_1)
 	{
-		Class1037 property_ = P_1.property_447;
-		if (!(property_ is Class1045 @class))
+		SettingAttributeBase property_ = P_1.property_447;
+		if (!(property_ is SettingRange3 @class))
 		{
-			if (!(property_ is Class1039) && !(property_ is Class1040))
+			if (!(property_ is SettingRange) && !(property_ is SettingColor))
 			{
-				if (!(property_ is Class1041 class2))
+				if (!(property_ is SettingChoice class2))
 				{
-					if (!(property_ is Class1038) && !(property_ is Class1044))
+					if (!(property_ is SettingEnum) && !(property_ is SettingRange2))
 					{
-						if (!(property_ is Class1043))
+						if (!(property_ is SettingOptions))
 						{
-							if (!(property_ is Class1047 class3))
+							if (!(property_ is SettingSlots class3))
 							{
-								if (property_ is Class1048 class4)
+								if (property_ is SettingFilter class4)
 								{
 									return new Class1053(P_0.method_42(method_2561(), class4.method_2585(), false), P_0.method_42<string>(method_2561(), class4.method_2632()) ?? StringDecryptor.Decode_0());
 								}
@@ -451,21 +451,21 @@ internal abstract class Class1029
 		return new Struct444(smethod_4764(Math.Min(val, val2), @class.method_2621(), @class.method_2622(), @class.Step), smethod_4764(Math.Max(val, val2), @class.method_2621(), @class.method_2622(), @class.Step));
 	}
 
-	private static object smethod_4762(Class1028 P_0, object? value)
+	internal static object smethod_4762(Class1028 P_0, object? value)
 	{
 		Type propertyType = P_0.property_448.PropertyType;
-		Class1037 property_ = P_0.property_447;
-		if (!(property_ is Class1039 @class))
+		SettingAttributeBase property_ = P_0.property_447;
+		if (!(property_ is SettingRange @class))
 		{
-			if (!(property_ is Class1040))
+			if (!(property_ is SettingColor))
 			{
-				if (!(property_ is Class1041 class2))
+				if (!(property_ is SettingChoice class2))
 				{
-					if (!(property_ is Class1038))
+					if (!(property_ is SettingEnum))
 					{
-						if (!(property_ is Class1043 class3))
+						if (!(property_ is SettingOptions class3))
 						{
-							if (property_ is Class1044)
+							if (property_ is SettingRange2)
 							{
 								return (value is int num) ? (num == 0) : (value != null && Convert.ToBoolean(value));
 							}
@@ -512,7 +512,7 @@ internal abstract class Class1029
 		return num5;
 	}
 
-	private static bool[] smethod_4763(IEnumerable<bool> P_0)
+	internal static bool[] smethod_4763(IEnumerable<bool> P_0)
 	{
 		bool[] array = new bool[9];
 		int num = 0;
@@ -527,7 +527,7 @@ internal abstract class Class1029
 		return array;
 	}
 
-	private static double smethod_4764(double P_0, double P_1, double P_2, double P_3)
+	internal static double smethod_4764(double P_0, double P_1, double P_2, double P_3)
 	{
 		if (double.IsNaN(P_0))
 		{
@@ -541,12 +541,12 @@ internal abstract class Class1029
 		return Math.Clamp(P_0, P_1, P_2);
 	}
 
-	private static object smethod_4765(double P_0, double P_1)
+	internal static object smethod_4765(double P_0, double P_1)
 	{
 		return (P_1 >= 1.0 && P_1 % 1.0 == 0.0) ? ((double)(int)Math.Round(P_0)) : P_0;
 	}
 
-	private static bool smethod_4766(object P_0, object P_1)
+	internal static bool smethod_4766(object P_0, object P_1)
 	{
 		try
 		{
@@ -559,7 +559,7 @@ internal abstract class Class1029
 	}
 
 	[CompilerGenerated]
-	private (string k, object) method_2573(string P_0)
+	internal (string k, object) method_2573(string P_0)
 	{
 		return (k: P_0, method_2567(P_0));
 	}

@@ -20,9 +20,9 @@ internal static class Class678
 {
 	internal sealed class Class679
 	{
-		public readonly List<string> list_1 = new List<string>();
+		public List<string> list_1 = new List<string>();
 
-		public readonly List<string> list_1_0 = new List<string>();
+		public List<string> list_1_0 = new List<string>();
 
 		public void method_1776(string P_0, double P_1)
 		{
@@ -55,7 +55,7 @@ internal static class Class678
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class680
+	internal sealed class Class680
 	{
 		public static readonly Class680 class680 = new Class680();
 
@@ -72,7 +72,7 @@ internal static class Class678
 	}
 
 	[CompilerGenerated]
-	private sealed class Class681
+	internal sealed class Class681
 	{
 		public bool @bool;
 
@@ -102,33 +102,33 @@ internal static class Class678
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3716(), 126, StringDecryptor.Decode_3311());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3716(), 126, StringDecryptor.Decode_3311());
 			}
 		}
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct313
+	internal struct Struct313
 	{
 		public byte[] array;
 	}
 
-	private const string @string = "cosmetics_debug.txt";
+	internal const string @string = "cosmetics_debug.txt";
 
-	private const string string_0 = "cosmetics_log.csv";
+	internal const string CardId = "cosmetics_log.csv";
 
-	private const int @int = 120;
+	internal const int @int = 120;
 
-	private const double @double = 5.0;
+	internal const double @double = 5.0;
 
-	private const double double_0 = 2.0;
+	internal const double double_0 = 2.0;
 
-	private const double double_1 = 0.5;
+	internal const double double_1 = 0.5;
 
-	private const double double_2 = 2.0;
+	internal const double double_2 = 2.0;
 
-	private const long @long = 83886080L;
+	internal const long @long = 83886080L;
 
 	public static readonly bool @bool = File.Exists(Path.Combine(AppContext.BaseDirectory, StringDecryptor.Decode_1644()));
 
@@ -148,29 +148,29 @@ internal static class Class678
 
 	public static Vector3 vector3_1;
 
-	private static readonly Stopwatch stopwatch = Stopwatch.StartNew();
+	internal static readonly Stopwatch stopwatch = Stopwatch.StartNew();
 
-	private static readonly Queue<(double T, string Row)> queue_1 = new Queue<(double, string)>();
+	internal static readonly Queue<(double T, string Row)> queue_1 = new Queue<(double, string)>();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Task task = Task.CompletedTask;
+	internal static Task task = Task.CompletedTask;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static int int_0;
+	internal static int int_0;
 
-	private static double double_3 = -1.0;
+	internal static double double_3 = -1.0;
 
-	private static double double_4 = -1.0;
+	internal static double double_4 = -1.0;
 
-	private static double double_5;
+	internal static double double_5;
 
-	private static double double_6;
+	internal static double double_6;
 
-	private static long long_0;
+	internal static long long_0;
 
 	public static void smethod_3230()
 	{
@@ -179,7 +179,7 @@ internal static class Class678
 
 	public static void smethod_3231(Action<Class679> P_0)
 	{
-		smethod_3232(P_0, (Class937.smethod_4325(120) & 0x8000) != 0);
+		smethod_3232(P_0, (ProcessManager.smethod_4325(120) & 0x8000) != 0);
 	}
 
 	internal static void smethod_3232(Action<Class679> P_0, bool P_1)
@@ -248,7 +248,7 @@ internal static class Class678
 		}
 	}
 
-	private static void smethod_3234(List<string> P_0, bool P_1 = false)
+	internal static void smethod_3234(List<string> P_0, bool P_1 = false)
 	{
 		if (P_0.Count == 0)
 		{
@@ -280,7 +280,7 @@ internal static class Class678
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3716(), 126, StringDecryptor.Decode_3311());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3716(), 126, StringDecryptor.Decode_3311());
 				}
 			}, TaskScheduler.Default);
 		}
@@ -289,9 +289,9 @@ internal static class Class678
 	public static bool smethod_3235(out Vector3 P_0, out Vector3 P_1)
 	{
 		P_0 = (P_1 = default(Vector3));
-		nint num = Class103.smethod_502();
+		nint num = ClientCore.smethod_502();
 		Struct313 @struct = default(Struct313);
-		@struct.array = ((num == IntPtr.Zero) ? null : Class103.smethod_160(num + 416, 64));
+		@struct.array = ((num == IntPtr.Zero) ? null : ClientCore.smethod_160(num + 416, 64));
 		if (@struct.array == null)
 		{
 			return false;

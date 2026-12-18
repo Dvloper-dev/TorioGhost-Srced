@@ -10,7 +10,7 @@ internal static class Class692
 {
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct322
+	internal struct Struct322
 	{
 		public float @float;
 

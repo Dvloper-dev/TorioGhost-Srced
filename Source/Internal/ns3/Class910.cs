@@ -9,7 +9,7 @@ namespace ns3;
 internal static class Class910
 {
 	[CompilerGenerated]
-	private sealed class Class911
+	internal sealed class Class911
 	{
 		public Action action;
 
@@ -21,7 +21,7 @@ internal static class Class910
 	}
 
 	[CompilerGenerated]
-	private sealed class Class912
+	internal sealed class Class912
 	{
 		public Action action;
 
@@ -62,7 +62,7 @@ internal static class Class910
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_3062(), 25, StringDecryptor.Decode_2504());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3062(), 25, StringDecryptor.Decode_2504());
 			}
 		}
 	}

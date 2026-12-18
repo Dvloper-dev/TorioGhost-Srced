@@ -18,7 +18,7 @@ namespace ns0;
 
 internal static class Class269
 {
-	private enum Enum12
+	internal enum Enum12
 	{
 		enum12,
 		enum12_0,
@@ -26,14 +26,14 @@ internal static class Class269
 	}
 
 	[CompilerGenerated]
-	private static class Class270
+	internal static class Class270
 	{
 		public static Action<bool> action_1;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class271
+	internal sealed class Class271
 	{
 		public static readonly Class271 class271 = new Class271();
 
@@ -68,7 +68,7 @@ internal static class Class269
 				Interlocked.Exchange(ref @int, 0);
 				try
 				{
-					Class103.smethod_630(-1);
+					ClientCore.smethod_630(-1);
 				}
 				catch
 				{
@@ -93,7 +93,7 @@ internal static class Class269
 	}
 
 	[CompilerGenerated]
-	private sealed class Class272
+	internal sealed class Class272
 	{
 		public (int X, int Y, int Z, Enum6 Type, double Distance) valueTuple_5;
 
@@ -121,7 +121,7 @@ internal static class Class269
 	}
 
 	[CompilerGenerated]
-	private sealed class Class273
+	internal sealed class Class273
 	{
 		public uint @uint;
 
@@ -129,22 +129,22 @@ internal static class Class269
 
 		internal bool method_1042()
 		{
-			if (Class907.smethod_4203(class272.@float, class272.float_0) && Class103.smethod_942() != @uint)
+			if (TimerHelper.smethod_4203(class272.@float, class272.float_0) && ClientCore.smethod_942() != @uint)
 			{
-				return Class907.smethod_4209();
+				return TimerHelper.smethod_4209();
 			}
 			return false;
 		}
 	}
 
 	[CompilerGenerated]
-	private sealed class Class274
+	internal sealed class Class274
 	{
 		public (int X, int Y, int Z, Enum6 Type, double Distance) valueTuple_5;
 
 		internal bool method_1043()
 		{
-			Struct75? @struct = Class103.smethod_589();
+			Struct75? @struct = ClientCore.smethod_589();
 			if (@struct.HasValue && @struct.Value.method_792() && @struct.Value.int_0 == valueTuple_5.X && @struct.Value.int_1 == valueTuple_5.Y)
 			{
 				return @struct.Value.int_2 == valueTuple_5.Z;
@@ -155,14 +155,14 @@ internal static class Class269
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct107
+	internal struct Struct107
 	{
 		public long @long;
 	}
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct108
+	internal struct Struct108
 	{
 		public double @double;
 
@@ -174,7 +174,7 @@ internal static class Class269
 	}
 
 	[CompilerGenerated]
-	private sealed class Class275
+	internal sealed class Class275
 	{
 		public CancellationToken cancellationToken;
 
@@ -184,47 +184,47 @@ internal static class Class269
 		}
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static int @int = 0;
+	internal static int @int = 0;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static readonly object @object = new object();
-
-	[CompilerGenerated]
-	private static string @string = StringDecryptor.Decode_960();
+	internal static readonly object @object = new object();
 
 	[CompilerGenerated]
-	private static int int_0 = 0;
+	internal static string @string = StringDecryptor.Decode_960();
 
 	[CompilerGenerated]
-	private static double @double = 4.5;
+	internal static int int_0 = 0;
 
 	[CompilerGenerated]
-	private static bool bool_0 = true;
+	internal static double @double = 4.5;
 
 	[CompilerGenerated]
-	private static bool bool_1 = true;
+	internal static bool bool_0 = true;
 
 	[CompilerGenerated]
-	private static bool bool_2 = false;
+	internal static bool bool_1 = true;
 
 	[CompilerGenerated]
-	private static double double_0 = 270.0;
+	internal static bool bool_2 = false;
 
 	[CompilerGenerated]
-	private static bool bool_3 = false;
+	internal static double double_0 = 270.0;
 
 	[CompilerGenerated]
-	private static bool bool_4 = false;
+	internal static bool bool_3 = false;
 
 	[CompilerGenerated]
-	private static double double_1 = 360.0;
+	internal static bool bool_4 = false;
 
-	private static string string_0 = StringDecryptor.Decode_965();
+	[CompilerGenerated]
+	internal static double double_1 = 360.0;
 
-	private static readonly (int X, int Y, int Z)[] array = new(int, int, int)[6]
+	internal static string CardId = StringDecryptor.Decode_965();
+
+	internal static readonly (int X, int Y, int Z)[] array = new(int, int, int)[6]
 	{
 		(1, 0, 0),
 		(-1, 0, 0),
@@ -234,13 +234,13 @@ internal static class Class269
 		(0, 0, -1)
 	};
 
-	private const double double_2 = 0.3;
+	internal const double double_2 = 0.3;
 
-	private const int int_1 = 4;
+	internal const int int_1 = 4;
 
-	private const int int_2 = 50;
+	internal const int int_2 = 50;
 
-	private static CancellationTokenSource? cancellationTokenSource_0;
+	internal static CancellationTokenSource? cancellationTokenSource_0;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -409,7 +409,7 @@ internal static class Class269
 		}
 		if (P_7)
 		{
-			Class907.smethod_4201();
+			TimerHelper.smethod_4201();
 		}
 		if (@bool)
 		{
@@ -420,12 +420,12 @@ internal static class Class269
 	public static void smethod_1471()
 	{
 		@bool = true;
-		Class896.sproperty_11.method_2215(smethod_1479);
-		Class896.sproperty_11.method_2214(smethod_1479);
-		Class103.smethod_289();
-		Class103.smethod_453();
+		ThreadWorker.sproperty_11.method_2215(smethod_1479);
+		ThreadWorker.sproperty_11.method_2214(smethod_1479);
+		ClientCore.smethod_289();
+		ClientCore.smethod_453();
 		Class874.smethod_4086();
-		string_0 = smethod_1475();
+		CardId = smethod_1475();
 		smethod_1474();
 		smethod_1496();
 	}
@@ -433,10 +433,10 @@ internal static class Class269
 	public static void smethod_1472()
 	{
 		@bool = false;
-		Class896.sproperty_11.method_2215(smethod_1479);
+		ThreadWorker.sproperty_11.method_2215(smethod_1479);
 		smethod_1478();
 		smethod_1496();
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_961(), StringDecryptor.Decode_0());
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_961(), StringDecryptor.Decode_0());
 		Class549.smethod_2454(StringDecryptor.Decode_961(), null);
 	}
 
@@ -449,14 +449,14 @@ internal static class Class269
 				smethod_1478();
 				NotificationManager.ShowNotification(StringDecryptor.Decode_962(), 1.0);
 			}
-			else if (!Class896.sproperty_11.method_2210() && Class900.sproperty_12.method_2244() && Class905.sproperty_14.method_2281() == 1)
+			else if (!ThreadWorker.sproperty_11.method_2210() && WindowManager.sproperty_12.method_2244() && DisposableResource.sproperty_14.method_2281() == 1)
 			{
 				smethod_1480();
 			}
 		}
 	}
 
-	private static void smethod_1474()
+	internal static void smethod_1474()
 	{
 		string text;
 		lock (@object)
@@ -464,11 +464,11 @@ internal static class Class269
 			text = smethod_1448();
 		}
 		Enum6 @enum = smethod_1481(text);
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_961(), text);
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_961(), text);
 		Class549.smethod_2454(StringDecryptor.Decode_961(), (@enum == Enum6.enum6) ? ((Color?)null) : Class565.smethod_2590(@enum));
 	}
 
-	private static string smethod_1475()
+	internal static string smethod_1475()
 	{
 		try
 		{
@@ -479,14 +479,14 @@ internal static class Class269
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_963(), 130, StringDecryptor.Decode_964());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_963(), 130, StringDecryptor.Decode_964());
 		}
 		return StringDecryptor.Decode_965();
 	}
 
-	private static bool smethod_1476()
+	internal static bool smethod_1476()
 	{
-		string text = string_0.ToLowerInvariant();
+		string text = CardId.ToLowerInvariant();
 		if (!(text == StringDecryptor.Decode_965()))
 		{
 			if (text == StringDecryptor.Decode_966())
@@ -498,40 +498,40 @@ internal static class Class269
 		return Class874.smethod_4077();
 	}
 
-	private static void smethod_1477(bool P_0)
+	internal static void smethod_1477(bool P_0)
 	{
-		string text = string_0.ToLowerInvariant();
+		string text = CardId.ToLowerInvariant();
 		if (!(text == StringDecryptor.Decode_965()))
 		{
 			if (!(text == StringDecryptor.Decode_966()))
 			{
 				if (text == StringDecryptor.Decode_967())
 				{
-					Class856.smethod_4015(P_0 ? 32 : 64);
+					MemoryPool.smethod_4015(P_0 ? 32 : 64);
 					return;
 				}
-				short num = Class848.smethod_4012(string_0);
+				short num = UtilityHelper.smethod_4012(CardId);
 				if (num != 0)
 				{
-					Class856.smethod_4017(num, P_0);
+					MemoryPool.smethod_4017(num, P_0);
 				}
 				else
 				{
-					Class856.smethod_4015(P_0 ? 2 : 4);
+					MemoryPool.smethod_4015(P_0 ? 2 : 4);
 				}
 			}
 			else
 			{
-				Class856.smethod_4015(P_0 ? 8 : 16);
+				MemoryPool.smethod_4015(P_0 ? 8 : 16);
 			}
 		}
 		else
 		{
-			Class856.smethod_4015(P_0 ? 2 : 4);
+			MemoryPool.smethod_4015(P_0 ? 2 : 4);
 		}
 	}
 
-	private static void smethod_1478()
+	internal static void smethod_1478()
 	{
 		cancellationTokenSource?.Cancel();
 		cancellationTokenSource?.Dispose();
@@ -543,14 +543,14 @@ internal static class Class269
 		Interlocked.Exchange(ref @int, 0);
 		try
 		{
-			Class103.smethod_630(-1);
+			ClientCore.smethod_630(-1);
 		}
 		catch
 		{
 		}
 	}
 
-	private static void smethod_1479(bool P_0)
+	internal static void smethod_1479(bool P_0)
 	{
 		if (P_0 && @int != 0)
 		{
@@ -583,7 +583,7 @@ internal static class Class269
 				Interlocked.Exchange(ref @int, 0);
 				try
 				{
-					Class103.smethod_630(-1);
+					ClientCore.smethod_630(-1);
 				}
 				catch
 				{
@@ -592,7 +592,7 @@ internal static class Class269
 		});
 	}
 
-	private static Enum6 smethod_1481(string P_0)
+	internal static Enum6 smethod_1481(string P_0)
 	{
 		string text = P_0.ToLowerInvariant();
 		if (text.Contains(StringDecryptor.Decode_586()))
@@ -634,14 +634,14 @@ internal static class Class269
 		return Enum6.enum6;
 	}
 
-	private static async Task smethod_1482(CancellationToken P_0)
+	internal static async Task smethod_1482(CancellationToken P_0)
 	{
 		Class272 @class = new Class272();
-		if (!Class900.sproperty_12.method_2244() || Class896.sproperty_11.method_2210() || Class905.sproperty_14.method_2281() != 1)
+		if (!WindowManager.sproperty_12.method_2244() || ThreadWorker.sproperty_11.method_2210() || DisposableResource.sproperty_14.method_2281() != 1)
 		{
 			return;
 		}
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			NotificationManager.ShowNotification(StringDecryptor.Decode_3465(), 1.5);
@@ -654,7 +654,7 @@ internal static class Class269
 		double num5 = num2;
 		double num6 = num3 + 1.62;
 		double num7 = num4;
-		Class103.smethod_289();
+		ClientCore.smethod_289();
 		string text;
 		double num8;
 		bool flag;
@@ -698,11 +698,11 @@ internal static class Class269
 			NotificationManager.ShowNotification(StringDecryptor.Decode_3468() + text + StringDecryptor.Decode_3469(), 2.0);
 			return;
 		}
-		(float Yaw, float Pitch)? orig = Class103.smethod_411();
-		int num11 = Class103.smethod_969();
+		(float Yaw, float Pitch)? orig = ClientCore.smethod_411();
+		int num11 = ClientCore.smethod_969();
 		if (num11 < 0 || num11 > 8)
 		{
-			num11 = Class103.smethod_631();
+			num11 = ClientCore.smethod_631();
 		}
 		float num12 = 0f;
 		float num13 = 0f;
@@ -713,23 +713,23 @@ internal static class Class269
 		@class.valueTuple_3 = default((double, double, double));
 		if (flag4 && aimPoints.Count > 0)
 		{
-			Class272 class272 = @class;
+			Class272 class272 = default!;
 			var (num14, num15, num16) = aimPoints[0];
 			class272.valueTuple_3 = (X: num14, Y: num15, Z: num16);
-			(float, float) tuple3 = Class907.smethod_4204(num5, num6, num7, num14, num15, num16);
+			(float, float) tuple3 = TimerHelper.smethod_4204(num5, num6, num7, num14, num15, num16);
 			class272.@float = tuple3.Item1;
 			class272.float_0 = tuple3.Item2;
-			uint @uint = Class103.smethod_942();
-			if (Class907.smethod_4203(class272.@float, class272.float_0))
+			uint @uint = ClientCore.smethod_942();
+			if (TimerHelper.smethod_4203(class272.@float, class272.float_0))
 			{
-				if (await smethod_1484(() => Class907.smethod_4203(class272.@float, class272.float_0) && Class103.smethod_942() != @uint && Class907.smethod_4209(), 300, P_0).ConfigureAwait(continueOnCapturedContext: false) && class272.method_1040(500))
+				if (await smethod_1484(() => TimerHelper.smethod_4203(class272.@float, class272.float_0) && ClientCore.smethod_942() != @uint && TimerHelper.smethod_4209(), 300, P_0).ConfigureAwait(continueOnCapturedContext: false) && class272.method_1040(500))
 				{
 					flag6 = true;
 					flag5 = true;
 				}
 				else
 				{
-					Class907.smethod_4208();
+					TimerHelper.smethod_4208();
 				}
 			}
 		}
@@ -739,7 +739,7 @@ internal static class Class269
 			double item2 = item4.Item2;
 			double item3 = item4.Item3;
 			P_0.ThrowIfCancellationRequested();
-			var (num17, num18) = Class936.smethod_4256(num5, num6, num7, item, item2, item3);
+			var (num17, num18) = AimCalculator.smethod_4256(num5, num6, num7, item, item2, item3);
 			if (float.IsFinite(num17) && float.IsFinite(num18))
 			{
 				if (flag3)
@@ -748,12 +748,12 @@ internal static class Class269
 				}
 				else
 				{
-					Class103.smethod_412(num17, num18);
+					ClientCore.smethod_412(num17, num18);
 				}
 				(int X, int Y, int Z, Enum6 Type, double Distance) valueTuple_5 = @class.valueTuple_5;
 				if (await smethod_1484(delegate
 				{
-					Struct75? struct3 = Class103.smethod_589();
+					Struct75? struct3 = ClientCore.smethod_589();
 					return struct3.HasValue && struct3.Value.method_792() && struct3.Value.int_0 == valueTuple_5.X && struct3.Value.int_1 == valueTuple_5.Y && struct3.Value.int_2 == valueTuple_5.Z;
 				}, 200, P_0).ConfigureAwait(continueOnCapturedContext: false))
 				{
@@ -783,8 +783,8 @@ internal static class Class269
 		NotificationManager.ShowNotification(defaultInterpolatedStringHandler.ToStringAndClear(), 1.2);
 		if (num11 != num10)
 		{
-			Class103.smethod_630(num10);
-			await Class856.smethod_4018((num10 + 1).ToString(), 10, P_0).ConfigureAwait(continueOnCapturedContext: false);
+			ClientCore.smethod_630(num10);
+			await MemoryPool.smethod_4018((num10 + 1).ToString(), 10, P_0).ConfigureAwait(continueOnCapturedContext: false);
 			await Task.Delay(25, P_0).ConfigureAwait(continueOnCapturedContext: false);
 		}
 		bool flag7 = false;
@@ -793,14 +793,14 @@ internal static class Class269
 		bool flag10 = false;
 		bool flag11 = false;
 		@class.@bool = false;
-		string_0 = smethod_1475();
+		CardId = smethod_1475();
 		smethod_1477(false);
 		try
 		{
 			Struct107 @struct = default(Struct107);
 			@struct.@long = Stopwatch.GetTimestamp();
-			int num19 = Class103.smethod_823();
-			(float Yaw, float Pitch)? tuple5 = Class103.smethod_411();
+			int num19 = ClientCore.smethod_823();
+			(float Yaw, float Pitch)? tuple5 = ClientCore.smethod_411();
 			double num20 = -1.0;
 			Class874.smethod_4086();
 			bool flag12 = smethod_1476();
@@ -812,21 +812,21 @@ internal static class Class269
 				P_0.ThrowIfCancellationRequested();
 				if (flag6)
 				{
-					Class907.smethod_4203(@class.@float, @class.float_0);
+					TimerHelper.smethod_4203(@class.@float, @class.float_0);
 					@class.method_1040(150);
 				}
-				int num23 = Class103.smethod_823();
+				int num23 = ClientCore.smethod_823();
 				if (!flag6 && num23 != num19)
 				{
 					num19 = num23;
 					@class.method_1041(false);
-					Class103.smethod_412(num12, num13);
+					ClientCore.smethod_412(num12, num13);
 					await Task.Delay(35, P_0).ConfigureAwait(continueOnCapturedContext: false);
-					tuple5 = Class103.smethod_411();
+					tuple5 = ClientCore.smethod_411();
 					continue;
 				}
-				string text3 = Class103.smethod_430(@class.valueTuple_5.X, @class.valueTuple_5.Y, @class.valueTuple_5.Z);
-				if (text3 != null && Class103.smethod_446(text3))
+				string text3 = ClientCore.smethod_430(@class.valueTuple_5.X, @class.valueTuple_5.Y, @class.valueTuple_5.Z);
+				if (text3 != null && ClientCore.smethod_446(text3))
 				{
 					flag7 = true;
 					break;
@@ -836,7 +836,7 @@ internal static class Class269
 					flag9 = true;
 					break;
 				}
-				(float, float, float, nint)? tuple6 = Class103.smethod_690();
+				(float, float, float, nint)? tuple6 = ClientCore.smethod_690();
 				if (tuple6.HasValue)
 				{
 					double num24 = tuple6.Value.Item1;
@@ -852,12 +852,12 @@ internal static class Class269
 						break;
 					}
 				}
-				Struct75? struct2 = Class103.smethod_589();
+				Struct75? struct2 = ClientCore.smethod_589();
 				if (flag6 || (struct2.HasValue && struct2.Value.method_792() && struct2.Value.int_0 == @class.valueTuple_5.X && struct2.Value.int_1 == @class.valueTuple_5.Y && struct2.Value.int_2 == @class.valueTuple_5.Z))
 				{
 					num20 = -1.0;
 					@class.method_1041(true);
-					if (!flag13 && Class103.smethod_285())
+					if (!flag13 && ClientCore.smethod_285())
 					{
 						flag13 = true;
 						num21 = -1.0;
@@ -893,7 +893,7 @@ internal static class Class269
 						num20 = smethod_1500(ref @struct);
 					}
 				}
-				(float, float)? tuple7 = Class103.smethod_411();
+				(float, float)? tuple7 = ClientCore.smethod_411();
 				if (!flag6)
 				{
 					if (smethod_1500(ref @struct) < 0.15 || !tuple5.HasValue)
@@ -904,7 +904,7 @@ internal static class Class269
 							tuple5 = tuple7;
 						}
 					}
-					else if (tuple7.HasValue && (Math.Abs(Class936.smethod_4260(tuple7.Value.Item1 - tuple5.Value.Yaw)) > MathF.PI / 45f || Math.Abs(tuple7.Value.Item2 - tuple5.Value.Pitch) > MathF.PI / 45f))
+					else if (tuple7.HasValue && (Math.Abs(AimCalculator.smethod_4260(tuple7.Value.Item1 - tuple5.Value.Yaw)) > MathF.PI / 45f || Math.Abs(tuple7.Value.Item2 - tuple5.Value.Pitch) > MathF.PI / 45f))
 					{
 						flag8 = true;
 						break;
@@ -927,7 +927,7 @@ internal static class Class269
 			if (flag6)
 			{
 				Class976.smethod_4613();
-				Class907.smethod_4208();
+				TimerHelper.smethod_4208();
 			}
 		}
 		if (flag7)
@@ -937,12 +937,12 @@ internal static class Class269
 		await Task.Delay(25, P_0).ConfigureAwait(continueOnCapturedContext: false);
 		if (flag && num11 >= 0 && num11 <= 8 && num11 != num10)
 		{
-			Class103.smethod_630(num11);
-			await Class856.smethod_4018((num11 + 1).ToString(), 10, P_0).ConfigureAwait(continueOnCapturedContext: false);
+			ClientCore.smethod_630(num11);
+			await MemoryPool.smethod_4018((num11 + 1).ToString(), 10, P_0).ConfigureAwait(continueOnCapturedContext: false);
 			await Task.Delay(50, P_0).ConfigureAwait(continueOnCapturedContext: false);
 			try
 			{
-				Class103.smethod_630(-1);
+				ClientCore.smethod_630(-1);
 			}
 			catch
 			{
@@ -952,7 +952,7 @@ internal static class Class269
 		{
 			try
 			{
-				Class103.smethod_630(-1);
+				ClientCore.smethod_630(-1);
 			}
 			catch
 			{
@@ -965,7 +965,7 @@ internal static class Class269
 		NotificationManager.ShowNotification(flag7 ? (StringDecryptor.Decode_3468() + text2 + StringDecryptor.Decode_3479()) : (flag8 ? StringDecryptor.Decode_3478() : (flag9 ? StringDecryptor.Decode_3477() : (flag11 ? StringDecryptor.Decode_3476() : (flag10 ? StringDecryptor.Decode_3475() : (StringDecryptor.Decode_3468() + text2 + StringDecryptor.Decode_3474()))))), 1.5);
 	}
 
-	private static int smethod_1483(int P_0, int P_1, int P_2, double P_3, double P_4, double P_5)
+	internal static int smethod_1483(int P_0, int P_1, int P_2, double P_3, double P_4, double P_5)
 	{
 		double num = P_3 - ((double)P_0 + 0.5);
 		double num2 = P_4 - ((double)P_1 + 0.5);
@@ -992,7 +992,7 @@ internal static class Class269
 		return 4;
 	}
 
-	private static async Task<bool> smethod_1484(Func<bool> P_0, int P_1, CancellationToken P_2)
+	internal static async Task<bool> smethod_1484(Func<bool> P_0, int P_1, CancellationToken P_2)
 	{
 		long num = Environment.TickCount64 + P_1;
 		while (Environment.TickCount64 < num)
@@ -1006,7 +1006,7 @@ internal static class Class269
 		return P_0();
 	}
 
-	private static List<(int X, int Y, int Z, Enum6 Type, double Distance)> smethod_1485(double P_0, double P_1, double P_2, double P_3, Enum6 P_4, out Dictionary<(int X, int Y, int Z), string?> world)
+	internal static List<(int X, int Y, int Z, Enum6 Type, double Distance)> smethod_1485(double P_0, double P_1, double P_2, double P_3, Enum6 P_4, out Dictionary<(int X, int Y, int Z), string?> world)
 	{
 		int num = (int)Math.Ceiling(P_3) + 1;
 		int num2 = (int)Math.Floor(P_0);
@@ -1025,7 +1025,7 @@ internal static class Class269
 		}
 		world = new Dictionary<(int, int, int), string>(list.Count);
 		List<(int, int, int, Enum6, double)> list2 = new List<(int, int, int, Enum6, double)>();
-		foreach (var (key, tuple3) in Class103.smethod_434(list))
+		foreach (var (key, tuple3) in ClientCore.smethod_434(list))
 		{
 			world[key] = tuple3.Item1;
 			if (tuple3.Item1 == null)
@@ -1049,7 +1049,7 @@ internal static class Class269
 		return list2;
 	}
 
-	private static Enum6 smethod_1486(string P_0)
+	internal static Enum6 smethod_1486(string P_0)
 	{
 		string text = P_0.ToLowerInvariant();
 		if (!text.Contains(StringDecryptor.Decode_974()) && !text.Contains(StringDecryptor.Decode_695()))
@@ -1095,7 +1095,7 @@ internal static class Class269
 		return Enum6.enum6;
 	}
 
-	private static bool smethod_1487(List<(int X, int Y, int Z, Enum6 Type, double Distance)> candidates, Dictionary<(int X, int Y, int Z), string?> world, double P_2, double P_3, double P_4, out (int X, int Y, int Z, Enum6 Type, double Distance) chosen, out List<(double X, double Y, double Z)> aimPoints)
+	internal static bool smethod_1487(List<(int X, int Y, int Z, Enum6 Type, double Distance)> candidates, Dictionary<(int X, int Y, int Z), string?> world, double P_2, double P_3, double P_4, out (int X, int Y, int Z, Enum6 Type, double Distance) chosen, out List<(double X, double Y, double Z)> aimPoints)
 	{
 		chosen = default((int, int, int, Enum6, double));
 		aimPoints = new List<(double, double, double)>();
@@ -1127,20 +1127,20 @@ internal static class Class269
 		return false;
 	}
 
-	private static string? smethod_1488(Dictionary<(int X, int Y, int Z), string?> world, int P_1, int P_2, int P_3)
+	internal static string? smethod_1488(Dictionary<(int X, int Y, int Z), string?> world, int P_1, int P_2, int P_3)
 	{
 		if (!world.TryGetValue((P_1, P_2, P_3), out string value))
 		{
-			return Class103.smethod_430(P_1, P_2, P_3);
+			return ClientCore.smethod_430(P_1, P_2, P_3);
 		}
 		return value;
 	}
 
-	private static bool smethod_1489(string? P_0)
+	internal static bool smethod_1489(string? P_0)
 	{
 		if (P_0 != null)
 		{
-			if (!Class103.smethod_446(P_0) && !P_0.Contains(StringDecryptor.Decode_975(), StringComparison.OrdinalIgnoreCase))
+			if (!ClientCore.smethod_446(P_0) && !P_0.Contains(StringDecryptor.Decode_975(), StringComparison.OrdinalIgnoreCase))
 			{
 				return P_0.Contains(StringDecryptor.Decode_976(), StringComparison.OrdinalIgnoreCase);
 			}
@@ -1149,7 +1149,7 @@ internal static class Class269
 		return false;
 	}
 
-	private static List<(double X, double Y, double Z)> smethod_1490(Dictionary<(int X, int Y, int Z), string?> world, int P_1, int P_2, int P_3, double P_4, double P_5, double P_6)
+	internal static List<(double X, double Y, double Z)> smethod_1490(Dictionary<(int X, int Y, int Z), string?> world, int P_1, int P_2, int P_3, double P_4, double P_5, double P_6)
 	{
 		List<(double, double, double, double)> list = new List<(double, double, double, double)>(3);
 		(int, int, int)[] array = Class269.array;
@@ -1176,7 +1176,7 @@ internal static class Class269
 		return list2;
 	}
 
-	private static List<(double X, double Y, double Z)> smethod_1491(int P_0, int P_1, int P_2, double P_3, double P_4, double P_5)
+	internal static List<(double X, double Y, double Z)> smethod_1491(int P_0, int P_1, int P_2, double P_3, double P_4, double P_5)
 	{
 		Struct108 @struct = default(Struct108);
 		@struct.@double = P_3;
@@ -1220,7 +1220,7 @@ internal static class Class269
 		return list;
 	}
 
-	private static Enum12 smethod_1492(Dictionary<(int X, int Y, int Z), string?> world, double P_1, double P_2, double P_3, double P_4, double P_5, double P_6, int P_7, int P_8, int P_9)
+	internal static Enum12 smethod_1492(Dictionary<(int X, int Y, int Z), string?> world, double P_1, double P_2, double P_3, double P_4, double P_5, double P_6, int P_7, int P_8, int P_9)
 	{
 		double num = P_4 - P_1;
 		double num2 = P_5 - P_2;
@@ -1308,7 +1308,7 @@ internal static class Class269
 		return Enum12.enum12_0;
 	}
 
-	private static async Task smethod_1493((float Yaw, float Pitch)? orig, bool P_1, double P_2, CancellationToken P_3)
+	internal static async Task smethod_1493((float Yaw, float Pitch)? orig, bool P_1, double P_2, CancellationToken P_3)
 	{
 		if (orig.HasValue && float.IsFinite(orig.Value.Yaw) && float.IsFinite(orig.Value.Pitch))
 		{
@@ -1318,27 +1318,27 @@ internal static class Class269
 			}
 			else
 			{
-				Class103.smethod_412(orig.Value.Yaw, orig.Value.Pitch);
+				ClientCore.smethod_412(orig.Value.Yaw, orig.Value.Pitch);
 			}
 		}
 	}
 
-	private static async Task smethod_1494(float P_0, float P_1, double P_2, CancellationToken P_3)
+	internal static async Task smethod_1494(float P_0, float P_1, double P_2, CancellationToken P_3)
 	{
-		(float, float)? tuple = Class103.smethod_411();
+		(float, float)? tuple = ClientCore.smethod_411();
 		if (!tuple.HasValue || !float.IsFinite(tuple.Value.Item1) || !float.IsFinite(tuple.Value.Item2))
 		{
-			Class103.smethod_412(P_0, P_1);
+			ClientCore.smethod_412(P_0, P_1);
 			return;
 		}
 		float item = tuple.Value.Item1;
 		float item2 = tuple.Value.Item2;
-		float num = Class936.smethod_4260(P_0 - item);
+		float num = AimCalculator.smethod_4260(P_0 - item);
 		float num2 = P_1 - item2;
 		double num3 = Math.Sqrt(num * num + num2 * num2) * (180.0 / Math.PI);
 		if (num3 < 0.3)
 		{
-			Class103.smethod_412(item + num, P_1);
+			ClientCore.smethod_412(item + num, P_1);
 			return;
 		}
 		double num4 = P_2 * (0.85 + Random.Shared.NextDouble() * 0.3);
@@ -1351,7 +1351,7 @@ internal static class Class269
 			double num7 = Math.Min(1.0, (double)(Stopwatch.GetTimestamp() - timestamp) / num6 / num5);
 			double num8 = num7 * num7 * (3.0 - 2.0 * num7);
 			double num9 = num7 * num7 * num7 * (num7 * (num7 * 6.0 - 15.0) + 10.0);
-			Class103.smethod_412(item + (float)((double)num * num8), item2 + (float)((double)num2 * num9));
+			ClientCore.smethod_412(item + (float)((double)num * num8), item2 + (float)((double)num2 * num9));
 			if (num7 >= 1.0)
 			{
 				break;
@@ -1371,7 +1371,7 @@ internal static class Class269
 		smethod_1496();
 	}
 
-	private static void smethod_1496()
+	internal static void smethod_1496()
 	{
 		bool flag = @bool && smethod_1464();
 		lock (@object)
@@ -1400,7 +1400,7 @@ internal static class Class269
 		}
 	}
 
-	private static void smethod_1497(CancellationToken P_0)
+	internal static void smethod_1497(CancellationToken P_0)
 	{
 		(int, int, int)? tuple = null;
 		long num = 0L;
@@ -1413,12 +1413,12 @@ internal static class Class269
 			num2 = timestamp;
 			try
 			{
-				if (smethod_1469() || !smethod_1476() || Class896.sproperty_11.method_2210() || !Class900.sproperty_12.method_2244() || Class905.sproperty_14.method_2281() != 1)
+				if (smethod_1469() || !smethod_1476() || ThreadWorker.sproperty_11.method_2210() || !WindowManager.sproperty_12.method_2244() || DisposableResource.sproperty_14.method_2281() != 1)
 				{
 					tuple = null;
 					continue;
 				}
-				Struct75? @struct = Class103.smethod_589();
+				Struct75? @struct = ClientCore.smethod_589();
 				bool flag = @struct?.method_794() ?? false;
 				long tickCount = Environment.TickCount64;
 				if (!tuple.HasValue)
@@ -1452,8 +1452,8 @@ internal static class Class269
 				{
 					continue;
 				}
-				(float, float, float, nint)? tuple2 = Class103.smethod_690();
-				(float, float)? tuple3 = Class103.smethod_411();
+				(float, float, float, nint)? tuple2 = ClientCore.smethod_690();
+				(float, float)? tuple3 = ClientCore.smethod_411();
 				if (!tuple2.HasValue || !tuple3.HasValue || !float.IsFinite(tuple3.Value.Item1) || !float.IsFinite(tuple3.Value.Item2))
 				{
 					continue;
@@ -1475,7 +1475,7 @@ internal static class Class269
 					tuple = null;
 					continue;
 				}
-				var (num12, num13) = Class936.smethod_4256(num4, num5, num6, num7, num8, num9);
+				var (num12, num13) = AimCalculator.smethod_4256(num4, num5, num6, num7, num8, num9);
 				if (!float.IsFinite(num12) || !float.IsFinite(num13))
 				{
 					continue;
@@ -1483,11 +1483,11 @@ internal static class Class269
 				double num14 = Math.Atan2(0.3, num10);
 				double val = Math.Sqrt((num7 - num4) * (num7 - num4) + (num9 - num6) * (num9 - num6));
 				double num15 = Math.Atan2(0.3, Math.Max(val, 0.3));
-				double value3 = Class936.smethod_4260(tuple3.Value.Item1 - num12);
+				double value3 = AimCalculator.smethod_4260(tuple3.Value.Item1 - num12);
 				double value4 = tuple3.Value.Item2 - num13;
 				double num16 = (double)num12 + Math.Clamp(value3, 0.0 - num15, num15);
 				double num17 = (double)num13 + Math.Clamp(value4, 0.0 - num14, num14);
-				double num18 = Class936.smethod_4260((float)(num16 - (double)tuple3.Value.Item1));
+				double num18 = AimCalculator.smethod_4260((float)(num16 - (double)tuple3.Value.Item1));
 				double num19 = num17 - (double)tuple3.Value.Item2;
 				double num20 = Math.Sqrt(num18 * num18 + num19 * num19);
 				if (!(num20 < 0.0001))
@@ -1499,20 +1499,20 @@ internal static class Class269
 					}
 					double num22 = num21 * (Math.PI / 180.0) * num3;
 					double num23 = ((num20 <= num22) ? 1.0 : (num22 / num20));
-					Class103.smethod_412((float)((double)tuple3.Value.Item1 + num18 * num23), (float)((double)tuple3.Value.Item2 + num19 * num23));
+					ClientCore.smethod_412((float)((double)tuple3.Value.Item1 + num18 * num23), (float)((double)tuple3.Value.Item2 + num19 * num23));
 				}
 				end_IL_003f:;
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_963(), 926, StringDecryptor.Decode_978());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_963(), 926, StringDecryptor.Decode_978());
 			}
 		}
 	}
 
-	private static bool smethod_1498(int P_0, int P_1, int P_2)
+	internal static bool smethod_1498(int P_0, int P_1, int P_2)
 	{
-		string text = Class103.smethod_430(P_0, P_1, P_2);
+		string text = ClientCore.smethod_430(P_0, P_1, P_2);
 		if (text == null)
 		{
 			return false;
@@ -1540,7 +1540,7 @@ internal static class Class269
 		Class276 @class = Class276.smethod_1502();
 		smethod_1470(@class.property_74, @class.property_81, @class.property_75, @class.property_78, @class.property_79, @class.property_77 < 730, @class.property_77, @class.property_76);
 		smethod_1495(@class.property_73, @class.property_80);
-		if (Class975.smethod_4609(StringDecryptor.Decode_54()))
+		if (NotificationState.smethod_4609(StringDecryptor.Decode_54()))
 		{
 			smethod_1471();
 		}

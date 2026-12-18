@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class DeviceIDSpoofer : Class959
+internal sealed class DeviceIDSpoofer : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly DeviceIDSpoofer class237 = new DeviceIDSpoofer();
+	internal static readonly DeviceIDSpoofer class237 = new DeviceIDSpoofer();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -15,6 +15,6 @@ internal static class Class367
 	internal static void smethod_1815()
 	{
 		NoJumpDelay.smethod_1813(Class370.smethod_1827().property_109);
-		smethod_1814(Class975.smethod_4609(StringDecryptor.Decode_1137()));
+		smethod_1814(NotificationState.smethod_4609(StringDecryptor.Decode_1137()));
 	}
 }

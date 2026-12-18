@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoArmor : Class959
+internal sealed class AutoArmor : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoArmor class210 = new AutoArmor();
+	internal static readonly AutoArmor class210 = new AutoArmor();
 
 	[SpecialName]
 	[CompilerGenerated]

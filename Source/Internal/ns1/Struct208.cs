@@ -6,13 +6,13 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns1;
 
-internal readonly struct Struct208 : IEquatable<Struct208>
+internal struct Struct208 : IEquatable<Struct208>
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly Enum17 enum17;
+	internal Enum17 enum17;
 
 	public Struct208(string P_0, Enum17 P_1)
 	{
@@ -63,7 +63,7 @@ internal readonly struct Struct208 : IEquatable<Struct208>
 	}
 
 	[CompilerGenerated]
-	private bool method_1338(StringBuilder P_0)
+	internal bool method_1338(StringBuilder P_0)
 	{
 		P_0.Append(StringDecryptor.Decode_1260());
 		P_0.Append((object?)method_1334());

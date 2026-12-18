@@ -10,27 +10,27 @@ namespace ns0;
 
 internal static class Class17
 {
-	private const string @string = "@file";
+	internal const string @string = "@file";
 
-	private const string string_0 = "debug_output.txt";
+	internal const string CardId = "debug_output.txt";
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static StreamWriter? streamWriter;
+	internal static StreamWriter? streamWriter;
 
-	private const string string_1 = "debug_log.txt";
+	internal const string string_1 = "debug_log.txt";
 
-	private const long @long = 2000L;
+	internal const long @long = 2000L;
 
-	private static volatile HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+	internal static volatile HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-	private static long long_0 = -4611686018427387904L;
+	internal static long long_0 = -4611686018427387904L;
 
-	private static DateTime dateTime;
+	internal static DateTime dateTime;
 
-	private static int @int;
+	internal static int @int;
 
-	private static bool @bool;
+	internal static bool @bool;
 
 	[Conditional("DEBUG")]
 	public static void smethod_59(string P_0, string P_1)
@@ -44,7 +44,7 @@ internal static class Class17
 	}
 
 	[Conditional("DEBUG")]
-	private static void smethod_61(string P_0, string P_1)
+	internal static void smethod_61(string P_0, string P_1)
 	{
 		Console.WriteLine(StringDecryptor.Decode_363() + P_0 + StringDecryptor.Decode_364() + P_1);
 		smethod_63();
@@ -83,7 +83,7 @@ internal static class Class17
 		return false;
 	}
 
-	private static void smethod_63()
+	internal static void smethod_63()
 	{
 		long tickCount = Environment.TickCount64;
 		if (tickCount - Interlocked.Read(in long_0) < 2000 || Interlocked.Exchange(ref @int, 1) == 1)

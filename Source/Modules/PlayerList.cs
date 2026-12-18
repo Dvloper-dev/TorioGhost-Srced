@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class PlayerList : Class959
+internal sealed class PlayerList : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly PlayerList class804 = new PlayerList();
+	internal static readonly PlayerList class804 = new PlayerList();
 
 	[SpecialName]
 	[CompilerGenerated]

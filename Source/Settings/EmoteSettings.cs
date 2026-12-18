@@ -4,16 +4,16 @@ using ns4;
 
 namespace ns13;
 
-[Class1036("emote")]
-internal sealed class Class709 : Class1029
+[SettingCategoryAttribute("emote")]
+internal sealed class Class709 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class709 class709 = new Class709();
+	internal static readonly Class709 class709 = new Class709();
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1038("cancel_on_move", "Cancel When Moving", 580)]
+	[SettingEnum("cancel_on_move", "Cancel When Moving", 580)]
 	public bool property_316
 	{
 		[CompilerGenerated]
@@ -24,7 +24,7 @@ internal sealed class Class709 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

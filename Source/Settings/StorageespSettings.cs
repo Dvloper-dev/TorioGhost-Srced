@@ -7,28 +7,28 @@ using ns4;
 
 namespace ns11;
 
-[Class1036("storageesp")]
-internal sealed class Class571 : Class1029
+[SettingCategoryAttribute("storageesp")]
+internal sealed class Class571 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class571 class571 = new Class571();
+	internal static readonly Class571 class571 = new Class571();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_3662();
+	internal string @string = StringDecryptor.Decode_3662();
 
 	[CompilerGenerated]
-	private double @double = 64.0;
+	internal double @double = 64.0;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
-	[Class1049("blocks", "Containers", ItemFilterPreset.StorageESP, 1436)]
+	[SettingItems("blocks", "Containers", ItemFilterPreset.StorageESP, 1436)]
 	public string property_281
 	{
 		[CompilerGenerated]
@@ -39,11 +39,11 @@ internal sealed class Class571 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1039("max_distance", "Max Distance", 10.0, 128.0, 1439, Unit = " m")]
+	[SettingRange("max_distance", "Max Distance", 10.0, 128.0, 1439, Unit = " m")]
 	public double property_282
 	{
 		[CompilerGenerated]
@@ -54,11 +54,11 @@ internal sealed class Class571 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("labels", "Distance Labels", 1442)]
+	[SettingEnum("labels", "Distance Labels", 1442)]
 	public bool property_283
 	{
 		[CompilerGenerated]
@@ -69,11 +69,11 @@ internal sealed class Class571 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("tracers", "Tracer Lines", 1445)]
+	[SettingEnum("tracers", "Tracer Lines", 1445)]
 	public bool property_284
 	{
 		[CompilerGenerated]
@@ -84,12 +84,12 @@ internal sealed class Class571 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1041("tracer_origin", "Tracer Origin", new string[] { "Bottom", "Center", "Top" }, 1448)]
-	[Class1050("tracers", new object[] { true })]
+	[SettingChoice("tracer_origin", "Tracer Origin", new string[] { "Bottom", "Center", "Top" }, 1448)]
+	[SettingValues("tracers", new object[] { true })]
 	public int property_285
 	{
 		[CompilerGenerated]
@@ -100,7 +100,7 @@ internal sealed class Class571 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 

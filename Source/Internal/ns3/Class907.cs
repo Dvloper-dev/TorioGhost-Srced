@@ -9,10 +9,10 @@ using ns4;
 
 namespace ns3;
 
-internal static class Class907
+internal static class TimerHelper
 {
 	[CompilerGenerated]
-	private sealed class Class908
+	internal sealed class Class908
 	{
 		public CancellationToken cancellationToken;
 
@@ -23,7 +23,7 @@ internal static class Class907
 	}
 
 	[CompilerGenerated]
-	private sealed class Class909
+	internal sealed class Class909
 	{
 		public CancellationToken cancellationToken;
 
@@ -33,53 +33,53 @@ internal static class Class907
 		}
 	}
 
-	private const int @int = 150;
+	internal const int @int = 150;
 
-	private const int int_0 = 2;
+	internal const int int_0 = 2;
 
-	private const float @float = 60f;
+	internal const float @float = 60f;
 
-	private const int int_1 = 4;
+	internal const int int_1 = 4;
 
-	private const int int_2 = 150;
+	internal const int int_2 = 150;
 
 	public const float float_0 = 66f;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static float float_1;
+	internal static float float_1;
 
-	private static float float_2;
+	internal static float float_2;
 
-	private static long @long;
+	internal static long @long;
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
-	private static string @string = StringDecryptor.Decode_0();
+	internal static string @string = StringDecryptor.Decode_0();
 
-	private const float float_3 = 3f;
+	internal const float float_3 = 3f;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static readonly bool @bool = false;
+	internal static readonly bool @bool = false;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private const float float_4 = 5f;
+	internal const float float_4 = 5f;
 
-	private const int int_3 = 5;
+	internal const int int_3 = 5;
 
-	private const long long_0 = 500L;
+	internal const long long_0 = 500L;
 
-	private static int int_4;
+	internal static int int_4;
 
-	private static long long_1;
+	internal static long long_1;
 
-	private static volatile bool bool_2;
+	internal static volatile bool bool_2;
 
-	private static long long_2;
+	internal static long long_2;
 
 	public static (float Pitch, float Yaw)? sproperty_15
 	{
@@ -110,41 +110,41 @@ internal static class Class907
 		}
 		lock (@object)
 		{
-			return Math.Max(Math.Abs(Class936.smethod_4269(P_1 - float_1)), Math.Abs(P_0 - float_2));
+			return Math.Max(Math.Abs(AimCalculator.smethod_4269(P_1 - float_1)), Math.Abs(P_0 - float_2));
 		}
 	}
 
 	public static bool smethod_4201()
 	{
-		return Class103.smethod_937();
+		return ClientCore.smethod_937();
 	}
 
 	[SpecialName]
 	public static string smethod_4202()
 	{
-		return Class103.smethod_933();
+		return ClientCore.smethod_933();
 	}
 
 	public static bool smethod_4203(float P_0, float P_1)
 	{
-		bool num = Class103.smethod_937();
-		string text = Class103.smethod_933();
+		bool num = ClientCore.smethod_937();
+		string text = ClientCore.smethod_933();
 		if (text != @string)
 		{
-			@string = text;
+			@string = default!;
 		}
 		if (!num)
 		{
 			return false;
 		}
-		if (!Class103.smethod_941(P_0, P_1, 4))
+		if (!ClientCore.smethod_941(P_0, P_1, 4))
 		{
 			return false;
 		}
 		lock (@object)
 		{
 			float_2 = P_0;
-			float_1 = Class936.smethod_4269(P_1);
+			float_1 = AimCalculator.smethod_4269(P_1);
 			Interlocked.Exchange(ref @long, Environment.TickCount64 + 150);
 			if (cancellationTokenSource == null)
 			{
@@ -166,7 +166,7 @@ internal static class Class907
 
 	public static bool smethod_4205(float P_0, float P_1, float P_2, bool P_3 = false)
 	{
-		(float, float)? tuple = ((Class733.smethod_3538() || Class726.smethod_3517()) ? Class103.smethod_692() : Class103.smethod_691());
+		(float, float)? tuple = ((Class733.smethod_3538() || Class726.smethod_3517()) ? ClientCore.smethod_692() : ClientCore.smethod_691());
 		if (!tuple.HasValue)
 		{
 			return false;
@@ -179,13 +179,13 @@ internal static class Class907
 			num2 = (smethod_4199() ? float_1 : tuple.Value.Item1);
 		}
 		P_2 = Math.Clamp(P_2, 0f, 1f);
-		float num3 = Class936.smethod_4269(P_1 - num2);
+		float num3 = AimCalculator.smethod_4269(P_1 - num2);
 		float num4 = P_0 - num;
 		if (Math.Abs(num3) <= 3f && (P_3 || Math.Abs(num4) <= 3f))
 		{
 			P_2 = 1f;
 		}
-		float num5 = Class936.smethod_4269(num2 + num3 * P_2);
+		float num5 = AimCalculator.smethod_4269(num2 + num3 * P_2);
 		return smethod_4203(P_3 ? tuple.Value.Item2 : Math.Clamp(num + num4 * P_2, -89.9f, 89.9f), num5);
 	}
 
@@ -195,7 +195,7 @@ internal static class Class907
 		{
 			return false;
 		}
-		Class103.smethod_578();
+		ClientCore.smethod_578();
 		nint num = Class953.sproperty_16.method_2350();
 		if (!Class99.smethod_136(P_0, num, out var num2))
 		{
@@ -205,18 +205,18 @@ internal static class Class907
 		}
 		_ = nint;
 		nint = P_0;
-		return Class103.smethod_574(num2, (float)P_1, (float)P_2, (float)P_3);
+		return ClientCore.smethod_574(num2, (float)P_1, (float)P_2, (float)P_3);
 	}
 
 	public static void smethod_4207()
 	{
-		Class103.smethod_580();
+		ClientCore.smethod_580();
 	}
 
 	public static void smethod_4208()
 	{
 		Interlocked.Exchange(ref @long, 0L);
-		Class103.smethod_943();
+		ClientCore.smethod_943();
 	}
 
 	[SpecialName]
@@ -231,12 +231,12 @@ internal static class Class907
 		return !bool_0;
 	}
 
-	private static async Task smethod_4211(CancellationToken P_0)
+	internal static async Task smethod_4211(CancellationToken P_0)
 	{
 		nint num = IntPtr.Zero;
 		nint num2 = IntPtr.Zero;
 		nint num3 = IntPtr.Zero;
-		int num4 = Class103.smethod_823();
+		int num4 = ClientCore.smethod_823();
 		(float Yaw, float Pitch)? tuple = null;
 		long num5 = 0L;
 		try
@@ -245,7 +245,7 @@ internal static class Class907
 			{
 				if (bool_2)
 				{
-					int num6 = Class103.smethod_823();
+					int num6 = ClientCore.smethod_823();
 					long tickCount = Environment.TickCount64;
 					if (num6 != num4)
 					{
@@ -257,11 +257,11 @@ internal static class Class907
 					}
 					if (tickCount < num5 && tuple.HasValue)
 					{
-						Class103.smethod_412(tuple.Value.Yaw, tuple.Value.Pitch);
+						ClientCore.smethod_412(tuple.Value.Yaw, tuple.Value.Pitch);
 					}
 					else
 					{
-						(float, float)? tuple2 = Class103.smethod_411();
+						(float, float)? tuple2 = ClientCore.smethod_411();
 						if (tuple2.HasValue)
 						{
 							(float, float) valueOrDefault = tuple2.GetValueOrDefault();
@@ -275,8 +275,8 @@ internal static class Class907
 				nint num7 = Class953.sproperty_16.method_2350();
 				if (num == IntPtr.Zero && num7 != IntPtr.Zero && smethod_4214())
 				{
-					nint num8 = Class103.smethod_163(num7);
-					nint num9 = Class103.smethod_384();
+					nint num8 = ClientCore.smethod_163(num7);
+					nint num9 = ClientCore.smethod_384();
 					if (num8 == IntPtr.Zero || (num9 != IntPtr.Zero && num8 != num9))
 					{
 						DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(45, 2);
@@ -287,18 +287,18 @@ internal static class Class907
 						defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_49());
 						smethod_4213(defaultInterpolatedStringHandler.ToStringAndClear());
 					}
-					else if (Class103.smethod_919(true, num7))
+					else if (ClientCore.smethod_919(true, num7))
 					{
 						num = num7;
 						num2 = num8;
-						Class103.bool_47 = true;
+						ClientCore.bool_47 = true;
 						bool_2 = true;
 						num3 = smethod_4212(num7);
 					}
 				}
 				if (num != IntPtr.Zero)
 				{
-					if (Class953.sproperty_16.method_2350() != num || Class103.smethod_163(num) != num2)
+					if (Class953.sproperty_16.method_2350() != num || ClientCore.smethod_163(num) != num2)
 					{
 						smethod_4213(StringDecryptor.Decode_3837());
 						break;
@@ -310,18 +310,18 @@ internal static class Class907
 						num10 = float_2;
 						num11 = float_1;
 					}
-					Class103.smethod_846(num, num10, num11);
+					ClientCore.smethod_846(num, num10, num11);
 					if (num3 != IntPtr.Zero)
 					{
-						float? num12 = Class103.smethod_161(num3);
+						float? num12 = ClientCore.smethod_161(num3);
 						if (num12.HasValue)
 						{
 							float valueOrDefault2 = num12.GetValueOrDefault();
 							if (float.IsFinite(valueOrDefault2))
 							{
-								float num13 = valueOrDefault2 + Class936.smethod_4269(num11 - valueOrDefault2);
-								Class103.smethod_167(num3, num13);
-								Class103.smethod_167(num3 + 4, num13);
+								float num13 = valueOrDefault2 + AimCalculator.smethod_4269(num11 - valueOrDefault2);
+								ClientCore.smethod_167(num3, num13);
+								ClientCore.smethod_167(num3 + 4, num13);
 							}
 						}
 					}
@@ -340,10 +340,10 @@ internal static class Class907
 			bool_2 = false;
 			if (num != IntPtr.Zero)
 			{
-				Class103.bool_47 = false;
+				ClientCore.bool_47 = false;
 				if (!Class733.smethod_3538())
 				{
-					Class103.smethod_919(false);
+					ClientCore.smethod_919(false);
 				}
 			}
 			bool flag;
@@ -361,12 +361,12 @@ internal static class Class907
 			}
 			if (!flag)
 			{
-				Class103.smethod_943();
+				ClientCore.smethod_943();
 			}
 		}
 	}
 
-	private static nint smethod_4212(nint P_0)
+	internal static nint smethod_4212(nint P_0)
 	{
 		nint num = Class99.smethod_133(P_0, StringDecryptor.Decode_1881(), 8, false);
 		if (num == IntPtr.Zero)
@@ -374,9 +374,9 @@ internal static class Class907
 			smethod_4213(StringDecryptor.Decode_3057());
 			return IntPtr.Zero;
 		}
-		float? num2 = Class103.smethod_161(num);
-		float? num3 = Class103.smethod_845(P_0)?.Yaw;
-		if (!num2.HasValue || !float.IsFinite(num2.Value) || (num3.HasValue && Math.Abs(Class936.smethod_4269(num2.Value - num3.Value)) > 60f))
+		float? num2 = ClientCore.smethod_161(num);
+		float? num3 = ClientCore.smethod_845(P_0)?.Yaw;
+		if (!num2.HasValue || !float.IsFinite(num2.Value) || (num3.HasValue && Math.Abs(AimCalculator.smethod_4269(num2.Value - num3.Value)) > 60f))
 		{
 			DefaultInterpolatedStringHandler defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(72, 3);
 			defaultInterpolatedStringHandler.AppendLiteral(StringDecryptor.Decode_3058());
@@ -392,7 +392,7 @@ internal static class Class907
 		return num;
 	}
 
-	private static void smethod_4213(string P_0)
+	internal static void smethod_4213(string P_0)
 	{
 		long tickCount = Environment.TickCount64;
 		if (tickCount - long_2 >= 2000)
@@ -401,7 +401,7 @@ internal static class Class907
 		}
 	}
 
-	private static bool smethod_4214()
+	internal static bool smethod_4214()
 	{
 		if (bool_0)
 		{
@@ -415,17 +415,17 @@ internal static class Class907
 		{
 			return false;
 		}
-		if (!Class103.smethod_916() && !Class103.smethod_917())
+		if (!ClientCore.smethod_916() && !ClientCore.smethod_917())
 		{
 			return false;
 		}
-		(float, float)? tuple = Class103.smethod_691();
-		(float, float)? tuple2 = Class103.smethod_693();
+		(float, float)? tuple = ClientCore.smethod_691();
+		(float, float)? tuple2 = ClientCore.smethod_693();
 		if (!tuple.HasValue || !tuple2.HasValue)
 		{
 			return false;
 		}
-		float num = Math.Abs(Class936.smethod_4269(tuple2.Value.Item1 - tuple.Value.Item1));
+		float num = Math.Abs(AimCalculator.smethod_4269(tuple2.Value.Item1 - tuple.Value.Item1));
 		float num2 = Math.Abs(tuple2.Value.Item2 - tuple.Value.Item2);
 		if (num > 5f || num2 > 5f)
 		{

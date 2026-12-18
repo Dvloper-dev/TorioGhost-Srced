@@ -7,7 +7,7 @@ namespace ns4;
 
 internal static class Class966
 {
-	private sealed class Class967
+	internal sealed class Class967
 	{
 		public double @double;
 
@@ -28,31 +28,31 @@ internal static class Class966
 		public long long_1 = -1L;
 	}
 
-	private const double @double = 6.0;
+	internal const double @double = 6.0;
 
-	private const double double_0 = 0.5;
+	internal const double double_0 = 0.5;
 
-	private const double double_1 = 2.0;
+	internal const double double_1 = 2.0;
 
-	private const long @long = 700L;
+	internal const long @long = 700L;
 
-	private const long long_0 = 3000L;
+	internal const long long_0 = 3000L;
 
-	private const double double_2 = 1.2;
+	internal const double double_2 = 1.2;
 
-	private const long long_1 = 1000L;
+	internal const long long_1 = 1000L;
 
-	private const double double_3 = 24.0;
+	internal const double double_3 = 24.0;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<nint, Class967> dictionary_2 = new Dictionary<nint, Class967>();
+	internal static readonly Dictionary<nint, Class967> dictionary_2 = new Dictionary<nint, Class967>();
 
-	private static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
+	internal static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
 
-	private static string @string = StringDecryptor.Decode_0();
+	internal static string @string = StringDecryptor.Decode_0();
 
-	private static (float X, float Y, float Z)? nullable_1;
+	internal static (float X, float Y, float Z)? nullable_1;
 
 	[SpecialName]
 	public static bool smethod_4593()
@@ -158,7 +158,7 @@ internal static class Class966
 		}
 	}
 
-	private static void smethod_4597(List<(float X, float Y, float Z, nint Ptr, string Name)> entities, (float X, float Y, float Z) s, long P_2)
+	internal static void smethod_4597(List<(float X, float Y, float Z, nint Ptr, string Name)> entities, (float X, float Y, float Z) s, long P_2)
 	{
 		foreach (var entity in entities)
 		{

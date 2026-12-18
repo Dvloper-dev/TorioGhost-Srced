@@ -28,9 +28,9 @@ internal static class OverlayHelper
 			nint handle = new WindowInteropHelper(window).Handle;
 			if (handle != IntPtr.Zero)
 			{
-				uint num = (uint)((int)((IntPtr)Class937.smethod_4286(handle, -20)).ToInt64() | 0x20 | 0x80000 | 0x80 | 0x8000000);
-				Class937.smethod_4287(handle, -20, new IntPtr(num));
-				Class937.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 55u);
+				uint num = (uint)((int)((IntPtr)ProcessManager.smethod_4286(handle, -20)).ToInt64() | 0x20 | 0x80000 | 0x80 | 0x8000000);
+				ProcessManager.smethod_4287(handle, -20, new IntPtr(num));
+				ProcessManager.smethod_4289(handle, IntPtr.Zero, 0, 0, 0, 0, 55u);
 				ApplyStreamProtection(handle, Class283.smethod_1536());
 			}
 		}
@@ -41,7 +41,7 @@ internal static class OverlayHelper
 		if (hwnd != IntPtr.Zero)
 		{
 			uint num = (enableProtection ? 17u : 0u);
-			Class937.smethod_4288(hwnd, num);
+			ProcessManager.smethod_4288(hwnd, num);
 		}
 	}
 }

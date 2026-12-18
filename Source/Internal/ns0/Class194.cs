@@ -7,15 +7,15 @@ namespace ns0;
 public class Class194
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly Enum7 enum7;
+	internal Enum7 enum7;
 
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
-	private readonly string? string_0;
+	internal string? CardId;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -41,7 +41,6 @@ public class Class194
 	public Class194(string P_0, Enum7 P_1 = Enum7.enum7, int P_2 = 0)
 	{
 		Class1057.smethod_4783(1067170844L);
-		base._002Ector();
 		@string = P_0;
 		enum7 = P_1;
 		@int = P_2;
@@ -50,8 +49,7 @@ public class Class194
 	public Class194(string P_0, string P_1, Enum7 P_2 = Enum7.enum7, int P_3 = 0)
 	{
 		Class1070.smethod_4815(652948418L);
-		this._002Ector(P_0, P_2, P_3);
-		string_0 = P_1;
+		CardId = P_1;
 	}
 
 	[SpecialName]
@@ -61,6 +59,6 @@ public class Class194
 		{
 			_ = 271901505;
 		}
-		return string_0 ?? Class201.smethod_1243(method_927(), StringDecryptor.Decode_503()) ?? StringDecryptor.Decode_0();
+		return CardId ?? Class201.smethod_1243(method_927(), StringDecryptor.Decode_503()) ?? StringDecryptor.Decode_0();
 	}
 }

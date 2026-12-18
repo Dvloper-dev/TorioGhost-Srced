@@ -13,13 +13,13 @@ namespace TorioClient.GUI;
 
 public static class PopupRepositionManager
 {
-	private static readonly HashSet<Popup> _openPopups = new HashSet<Popup>();
+	internal static readonly HashSet<Popup> _openPopups = new HashSet<Popup>();
 
-	private static readonly object _lock = new object();
+	internal static readonly object _lock = new object();
 
-	private static readonly MethodInfo? _repositionMethod = typeof(Popup).GetMethod(StringDecryptor.Decode_2468(), BindingFlags.Instance | BindingFlags.NonPublic);
+	internal static readonly MethodInfo? _repositionMethod = typeof(Popup).GetMethod(StringDecryptor.Decode_2468(), BindingFlags.Instance | BindingFlags.NonPublic);
 
-	private static bool _classHandlerRegistered = false;
+	internal static bool _classHandlerRegistered = false;
 
 	public static void Initialize(Window window)
 	{
@@ -97,7 +97,7 @@ public static class PopupRepositionManager
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_2467(), 86, StringDecryptor.Decode_2468());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_2467(), 86, StringDecryptor.Decode_2468());
 			}
 		}
 	}
@@ -138,7 +138,7 @@ public static class PopupRepositionManager
 		}
 	}
 
-	private static void OnScrollChanged(object sender, ScrollChangedEventArgs e)
+	internal static void OnScrollChanged(object sender, ScrollChangedEventArgs e)
 	{
 		if (Math.Abs(e.VerticalChange) < 0.001 && Math.Abs(e.HorizontalChange) < 0.001)
 		{
@@ -204,7 +204,7 @@ public static class PopupRepositionManager
 		}
 	}
 
-	private static bool IsDescendantOf(DependencyObject? node, DependencyObject? parent)
+	internal static bool IsDescendantOf(DependencyObject? node, DependencyObject? parent)
 	{
 		if (node == null || parent == null)
 		{

@@ -8,7 +8,7 @@ namespace ns2;
 
 internal static class Class620
 {
-	private struct Struct268
+	internal struct Struct268
 	{
 		public Vector3 vector3;
 
@@ -29,13 +29,13 @@ internal static class Class620
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct269
+	internal struct Struct269
 	{
 		public Vector3 vector3;
 	}
 
 	[CompilerGenerated]
-	private sealed class Class621
+	internal sealed class Class621
 	{
 		public Func<Vector3, Vector3> func_2;
 
@@ -74,7 +74,7 @@ internal static class Class620
 	}
 
 	[CompilerGenerated]
-	private sealed class Class622
+	internal sealed class Class622
 	{
 		public Vector3 vector3;
 
@@ -94,17 +94,17 @@ internal static class Class620
 		}
 	}
 
-	private static readonly List<Struct268> list_1 = new List<Struct268>(256);
+	internal static readonly List<Struct268> list_1 = new List<Struct268>(256);
 
-	private static readonly Random random = new Random();
+	internal static readonly Random random = new Random();
 
-	private static double @double = -1.0;
+	internal static double @double = -1.0;
 
-	private static double double_0;
+	internal static double double_0;
 
-	private const float @float = 0.05859375f;
+	internal const float @float = 0.05859375f;
 
-	private static readonly Vector4[] array = new Vector4[5]
+	internal static readonly Vector4[] array = new Vector4[5]
 	{
 		new Vector4(1f, 0.3f, 0.35f, 1f),
 		new Vector4(1f, 0.85f, 0.2f, 1f),
@@ -174,7 +174,7 @@ internal static class Class620
 		{
 			int count = P_0.Count;
 			smethod_2894(P_0, num2);
-			Class627.smethod_2941(P_0, count, P_0.Count, P_3 * Matrix4x4.CreateTranslation(P_2));
+			MathHelper.smethod_2941(P_0, count, P_0.Count, P_3 * Matrix4x4.CreateTranslation(P_2));
 		}
 		else if (@class.method_1837() == Enum31.enum31_0)
 		{
@@ -212,12 +212,12 @@ internal static class Class620
 		}
 	}
 
-	private static float smethod_2887(float P_0)
+	internal static float smethod_2887(float P_0)
 	{
 		return ((float)random.NextDouble() * 2f - 1f) * P_0;
 	}
 
-	private static void smethod_2888(double P_0, double P_1, Func<Struct268> P_2)
+	internal static void smethod_2888(double P_0, double P_1, Func<Struct268> P_2)
 	{
 		double_0 += P_0 * P_1;
 		while (double_0 >= 1.0 && list_1.Count < 256)
@@ -231,7 +231,7 @@ internal static class Class620
 		}
 	}
 
-	private static void smethod_2889(double P_0)
+	internal static void smethod_2889(double P_0)
 	{
 		for (int num = list_1.Count - 1; num >= 0; num--)
 		{
@@ -254,12 +254,12 @@ internal static class Class620
 		}
 	}
 
-	private static void smethod_2890(List<Struct316> P_0, Vector3 P_1, float P_2, float P_3, float P_4, Vector4 P_5, Matrix4x4 P_6)
+	internal static void smethod_2890(List<Struct316> P_0, Vector3 P_1, float P_2, float P_3, float P_4, Vector4 P_5, Matrix4x4 P_6)
 	{
 		Class591.smethod_2706(P_0, P_1, Vector3.TransformNormal(Vector3.UnitX, P_6), Vector3.UnitY, Vector3.TransformNormal(Vector3.UnitZ, P_6), P_2, P_3, P_4, P_5);
 	}
 
-	private static void smethod_2891(List<Struct316> P_0, Vector3 P_1, float P_2)
+	internal static void smethod_2891(List<Struct316> P_0, Vector3 P_1, float P_2)
 	{
 		Vector4 vector = new Vector4(1f, 0.8f, 0.2f, 1f);
 		Vector4 vector2 = new Vector4(0.25f, 0.18f, 0.12f, 1f);
@@ -274,7 +274,7 @@ internal static class Class620
 		}
 	}
 
-	private static void smethod_2892(List<Struct316> P_0, Vector3 P_1, float P_2)
+	internal static void smethod_2892(List<Struct316> P_0, Vector3 P_1, float P_2)
 	{
 		Struct269 @struct = default(Struct269);
 		@struct.vector3 = P_1;
@@ -319,7 +319,7 @@ internal static class Class620
 		}
 	}
 
-	private static void smethod_2893(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, float P_3)
+	internal static void smethod_2893(List<Struct316> P_0, Vector3 P_1, Vector3 P_2, float P_3)
 	{
 		Vector3 vector = P_2 - P_1;
 		Matrix4x4 matrix4x = Matrix4x4.CreateRotationY(MathF.Atan2(vector.X, vector.Z));
@@ -335,7 +335,7 @@ internal static class Class620
 		}
 	}
 
-	private static void smethod_2894(List<Struct316> P_0, float P_1)
+	internal static void smethod_2894(List<Struct316> P_0, float P_1)
 	{
 		Vector4 vector = new Vector4(0.55f, 0.82f, 1f, 0.9f);
 		float num = P_1 * 0.8f % 1f;

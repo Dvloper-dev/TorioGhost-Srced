@@ -14,7 +14,7 @@ internal static class Class739
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class740
+	internal sealed class Class740
 	{
 		public static readonly Class740 class740 = new Class740();
 
@@ -39,15 +39,15 @@ internal static class Class739
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static bool bool_0;
+	internal static bool bool_0;
 
-	private static bool bool_1;
+	internal static bool bool_1;
 
-	private static string @string = StringDecryptor.Decode_55();
+	internal static string @string = StringDecryptor.Decode_55();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
 	public static void smethod_3550(string P_0)
 	{
@@ -55,14 +55,14 @@ internal static class Class739
 		smethod_3551();
 	}
 
-	private static void smethod_3551()
+	internal static void smethod_3551()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_1884());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_1884());
 		if (string.IsNullOrWhiteSpace(@string) || @string.Equals(StringDecryptor.Decode_55(), StringComparison.OrdinalIgnoreCase))
 		{
 			return;
 		}
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_1884(), @string, delegate
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_1884(), @string, delegate
 		{
 			if (!GuiOverlayManager.Instance.OverlayShown && bool_0)
 			{
@@ -98,9 +98,9 @@ internal static class Class739
 		if (!@bool)
 		{
 			@bool = true;
-			Class103.smethod_524();
-			Class103.smethod_525();
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1328(), true);
+			ClientCore.smethod_524();
+			ClientCore.smethod_525();
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1328(), true);
 			cancellationTokenSource = new CancellationTokenSource();
 			Task.Run(() => smethod_3556(cancellationTokenSource.Token));
 		}
@@ -112,20 +112,20 @@ internal static class Class739
 		{
 			@bool = false;
 			cancellationTokenSource?.Cancel();
-			Class103.smethod_527();
-			Class988.smethod_4625().method_2471(StringDecryptor.Decode_1328(), false);
+			ClientCore.smethod_527();
+			ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1328(), false);
 		}
 	}
 
-	private static async Task smethod_3556(CancellationToken P_0)
+	internal static async Task smethod_3556(CancellationToken P_0)
 	{
 		while (!P_0.IsCancellationRequested && @bool)
 		{
 			try
 			{
-				if (Class900.sproperty_12.method_2244() && Class905.sproperty_14.method_2281() == 1)
+				if (WindowManager.sproperty_12.method_2244() && DisposableResource.sproperty_14.method_2281() == 1)
 				{
-					Class103.smethod_526();
+					ClientCore.smethod_526();
 				}
 				await Task.Delay(100, P_0).ConfigureAwait(continueOnCapturedContext: false);
 			}
@@ -135,14 +135,14 @@ internal static class Class739
 			}
 			catch (Exception ex2)
 			{
-				Class918.smethod_4230(ex2, StringDecryptor.Decode_3736(), 116, StringDecryptor.Decode_3737());
+				MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_3736(), 116, StringDecryptor.Decode_3737());
 			}
 		}
 	}
 
 	internal static void smethod_3557()
 	{
-		smethod_3550(Class975.smethod_4610(StringDecryptor.Decode_117()));
-		smethod_3552(Class975.smethod_4609(StringDecryptor.Decode_117()));
+		smethod_3550(NotificationState.smethod_4610(StringDecryptor.Decode_117()));
+		smethod_3552(NotificationState.smethod_4609(StringDecryptor.Decode_117()));
 	}
 }

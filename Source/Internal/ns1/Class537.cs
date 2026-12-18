@@ -17,7 +17,7 @@ namespace ns1;
 
 internal static class Class537
 {
-	private struct Struct215
+	internal struct Struct215
 	{
 		public double @double;
 
@@ -48,7 +48,7 @@ internal static class Class537
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class538
+	internal sealed class Class538
 	{
 		public static readonly Class538 class538 = new Class538();
 
@@ -64,28 +64,28 @@ internal static class Class537
 		}
 	}
 
-	private static bool @bool;
+	internal static bool @bool;
 
 	[CompilerGenerated]
-	private static int @int;
+	internal static int @int;
 
-	private static readonly List<(nint Actor, Vector3 Feet, float Alpha)> list_1 = new List<(nint, Vector3, float)>();
+	internal static readonly List<(nint Actor, Vector3 Feet, float Alpha)> list_1 = new List<(nint, Vector3, float)>();
 
-	private static readonly List<(nint Actor, Vector2[] Hull, float Alpha)> list_1_0 = new List<(nint, Vector2[], float)>();
+	internal static readonly List<(nint Actor, Vector2[] Hull, float Alpha)> list_1_0 = new List<(nint, Vector2[], float)>();
 
-	private static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
+	internal static readonly HashSet<nint> hashSet_1 = new HashSet<nint>();
 
-	private static readonly Vector2[] array = new Vector2[8];
+	internal static readonly Vector2[] array = new Vector2[8];
 
-	private static readonly Dictionary<nint, Struct215> dictionary_2 = new Dictionary<nint, Struct215>();
+	internal static readonly Dictionary<nint, Struct215> dictionary_2 = new Dictionary<nint, Struct215>();
 
-	private static readonly (double X, double Y, double Z)[] array_0 = new(double, double, double)[8];
+	internal static readonly (double X, double Y, double Z)[] array_0 = new(double, double, double)[8];
 
-	private static readonly Point[] array_1 = new Point[8];
+	internal static readonly Point[] array_1 = new Point[8];
 
-	private static readonly bool[] array_2 = new bool[8];
+	internal static readonly bool[] array_2 = new bool[8];
 
-	private static readonly (int A, int B)[] array_3 = new(int, int)[12]
+	internal static readonly (int A, int B)[] array_3 = new(int, int)[12]
 	{
 		(0, 1),
 		(1, 2),
@@ -101,12 +101,12 @@ internal static class Class537
 		(3, 7)
 	};
 
-	private static long @long;
+	internal static long @long;
 
 	[SpecialName]
 	public static nint smethod_2393()
 	{
-		return Class532.smethod_2377();
+		return HashHelper.smethod_2377();
 	}
 
 	[SpecialName]
@@ -154,7 +154,7 @@ internal static class Class537
 		if (@bool)
 		{
 			@bool = true;
-			Class532.smethod_2389(StringDecryptor.Decode_1300(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1300(), true);
 		}
 	}
 
@@ -162,19 +162,19 @@ internal static class Class537
 	{
 		@bool = false;
 		dictionary_2.Clear();
-		Class532.smethod_2389(StringDecryptor.Decode_1300(), false);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1300(), false);
 	}
 
 	public static void smethod_2401()
 	{
-		Class532.smethod_2391();
+		HashHelper.smethod_2391();
 	}
 
 	internal static void smethod_2402()
 	{
 	}
 
-	private static void smethod_2403(List<(float X, float Y, float Z, nint Ptr, string Name)> entities)
+	internal static void smethod_2403(List<(float X, float Y, float Z, nint Ptr, string Name)> entities)
 	{
 		long tickCount = Environment.TickCount64;
 		if (tickCount - @long < 1000)
@@ -198,7 +198,7 @@ internal static class Class537
 		}
 		try
 		{
-			if (!Class900.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown)
+			if (!WindowManager.sproperty_12.method_2244() || GuiOverlayManager.Instance.OverlayShown)
 			{
 				return;
 			}
@@ -206,13 +206,13 @@ internal static class Class537
 			bool num = @class.method_223();
 			bool flag = @class.method_225() == 0;
 			bool flag2 = (num || Class461.smethod_2167()) && flag;
-			bool flag3 = Class103.smethod_717() && ((@class.method_225() == 1 && @class.method_255() && @class.method_257()) || (@class.method_225() == 2 && @class.method_223()));
-			(float, float, float, nint)? tuple = Class103.smethod_690();
+			bool flag3 = ClientCore.smethod_717() && ((@class.method_225() == 1 && @class.method_255() && @class.method_257()) || (@class.method_225() == 2 && @class.method_223()));
+			(float, float, float, nint)? tuple = ClientCore.smethod_690();
 			if (!tuple.HasValue)
 			{
 				return;
 			}
-			List<(float, float, float, nint, string)> item = Class103.smethod_838(tuple.Value.Item4).Entities;
+			List<(float, float, float, nint, string)> item = ClientCore.smethod_838(tuple.Value.Item4).Entities;
 			if (item == null || item.Count == 0)
 			{
 				return;
@@ -470,7 +470,7 @@ internal static class Class537
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1314(), 377, StringDecryptor.Decode_1315());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1314(), 377, StringDecryptor.Decode_1315());
 		}
 	}
 
@@ -485,7 +485,7 @@ internal static class Class537
 		return new Color4((float)(int)color.R / 255f, (float)(int)color.G / 255f, (float)(int)color.B / 255f, P_3);
 	}
 
-	private static void smethod_2406(DirectRenderContext P_0)
+	internal static void smethod_2406(DirectRenderContext P_0)
 	{
 		if (list_1_0.Count == 0)
 		{
@@ -518,7 +518,7 @@ internal static class Class537
 		}
 	}
 
-	private static Vector2[] smethod_2407(Vector2[] P_0)
+	internal static Vector2[] smethod_2407(Vector2[] P_0)
 	{
 		Vector2[] array = (Vector2[])P_0.Clone();
 		Array.Sort(array, (Vector2 vector, Vector2 vector2) => (vector.X == vector2.X) ? vector.Y.CompareTo(vector2.Y) : vector.X.CompareTo(vector2.X));

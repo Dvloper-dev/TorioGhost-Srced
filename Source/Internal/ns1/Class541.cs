@@ -37,7 +37,7 @@ internal static class Class541
 
 	internal static void smethod_2425()
 	{
-		smethod_2422(Class975.smethod_4609(StringDecryptor.Decode_104()));
+		smethod_2422(NotificationState.smethod_4609(StringDecryptor.Decode_104()));
 	}
 
 	internal static void smethod_2426(string P_0)

@@ -8,16 +8,16 @@ namespace ns0;
 
 internal static class Class81
 {
-	public readonly struct Struct23 : IEquatable<Struct23>
+	public struct Struct23 : IEquatable<Struct23>
 	{
 		[CompilerGenerated]
-		private readonly int @int;
+		internal int @int;
 
 		[CompilerGenerated]
-		private readonly Class83.Struct24? nullable_1;
+		internal Class83.Struct24? nullable_1;
 
 		[CompilerGenerated]
-		private readonly int int_0;
+		internal int int_0;
 
 		public Struct23(int P_0, Class83.Struct24? P_1, int P_2)
 		{
@@ -83,7 +83,7 @@ internal static class Class81
 		}
 
 		[CompilerGenerated]
-		private bool method_208(StringBuilder P_0)
+		internal bool method_208(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3417());
 			P_0.Append(method_202().ToString());
@@ -150,21 +150,21 @@ internal static class Class81
 		public Struct23[] array = Array.Empty<Struct23>();
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static int @int = -1;
+	internal static int @int = -1;
 
-	private static int int_0 = -1;
+	internal static int int_0 = -1;
 
-	private static long @long;
+	internal static long @long;
 
-	private const int int_1 = 64;
+	internal const int int_1 = 64;
 
-	private static readonly Dictionary<int, Class82> dictionary_2 = new Dictionary<int, Class82>();
+	internal static readonly Dictionary<int, Class82> dictionary_2 = new Dictionary<int, Class82>();
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static int int_2;
+	internal static int int_2;
 
 	public static (int Window, int Type, long Ms) sproperty_1
 	{
@@ -208,14 +208,14 @@ internal static class Class81
 
 	public static void smethod_70()
 	{
-		nint num = Class103.smethod_712();
+		nint num = ClientCore.smethod_712();
 		if (num == IntPtr.Zero)
 		{
 			return;
 		}
 		if (num != nint)
 		{
-			nint = num;
+			nint = default!;
 			int_2 = 0;
 			lock (@object)
 			{
@@ -225,11 +225,11 @@ internal static class Class81
 		for (int i = 0; i < 16; i++)
 		{
 			nint num2 = num + (int_2 & 0xF) * 10256;
-			byte[] array = Class103.smethod_160(num2, 16);
+			byte[] array = ClientCore.smethod_160(num2, 16);
 			if (array != null && BitConverter.ToInt32(array, 0) == 1)
 			{
-				byte[] array2 = Class103.smethod_160(num2, 10256);
-				Class103.smethod_164(num2, new byte[4]);
+				byte[] array2 = ClientCore.smethod_160(num2, 10256);
+				ClientCore.smethod_164(num2, new byte[4]);
 				int_2++;
 				if (array2 != null)
 				{
@@ -241,7 +241,7 @@ internal static class Class81
 		}
 	}
 
-	private static void smethod_71(byte[] P_0)
+	internal static void smethod_71(byte[] P_0)
 	{
 		int num = P_0[4];
 		int num2 = BitConverter.ToInt32(P_0, 8);

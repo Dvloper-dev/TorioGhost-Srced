@@ -9,7 +9,7 @@ namespace ns3;
 internal sealed class Class897 : IDisposable
 {
 	[CompilerGenerated]
-	private sealed class Class898
+	internal sealed class Class898
 	{
 		public Class897 class897;
 
@@ -22,7 +22,7 @@ internal sealed class Class897 : IDisposable
 	}
 
 	[CompilerGenerated]
-	private sealed class Class899
+	internal sealed class Class899
 	{
 		public int @int;
 
@@ -30,8 +30,8 @@ internal sealed class Class897 : IDisposable
 
 		internal bool method_2237(nint P_0, nint P_1)
 		{
-			Class937.smethod_4300(P_0, out var num);
-			if (num == @int && Class937.smethod_4304(P_0))
+			ProcessManager.smethod_4300(P_0, out var num);
+			if (num == @int && ProcessManager.smethod_4304(P_0))
 			{
 				nint = P_0;
 				return false;
@@ -40,30 +40,30 @@ internal sealed class Class897 : IDisposable
 		}
 	}
 
-	private const int @int = 100;
+	internal const int @int = 100;
 
-	private readonly CancellationTokenSource cancellationTokenSource = new CancellationTokenSource();
+	internal CancellationTokenSource cancellationTokenSource = new CancellationTokenSource();
 
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private readonly Task task;
+	internal Task task;
 
-	private Process? process;
+	internal Process? process;
 
-	private nint nint = IntPtr.Zero;
+	internal nint nint = IntPtr.Zero;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private Class937.Struct393 struct393;
-
-	[CompilerGenerated]
-	private EventHandler? eventHandler;
+	internal ProcessManager.Struct393 struct393;
 
 	[CompilerGenerated]
-	private EventHandler? eventHandler_0;
+	internal EventHandler? eventHandler;
 
 	[CompilerGenerated]
-	private EventHandler<bool>? eventHandler_1;
+	internal EventHandler? eventHandler_0;
+
+	[CompilerGenerated]
+	internal EventHandler<bool>? eventHandler_1;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -224,7 +224,7 @@ internal sealed class Class897 : IDisposable
 			process = null;
 			nint = IntPtr.Zero;
 			@bool = false;
-			struct393 = default(Class937.Struct393);
+			struct393 = default(ProcessManager.Struct393);
 		}
 	}
 
@@ -247,7 +247,7 @@ internal sealed class Class897 : IDisposable
 	}
 
 	[SpecialName]
-	public Class937.Struct393 method_2234()
+	public ProcessManager.Struct393 method_2234()
 	{
 		lock (@object)
 		{
@@ -268,7 +268,7 @@ internal sealed class Class897 : IDisposable
 		cancellationTokenSource.Dispose();
 	}
 
-	private async Task method_2235(int P_0, CancellationToken P_1)
+	internal async Task method_2235(int P_0, CancellationToken P_1)
 	{
 		bool flag = false;
 		bool flag2 = false;
@@ -284,7 +284,7 @@ internal sealed class Class897 : IDisposable
 					{
 						nint = smethod_4192(process);
 						struct393 = smethod_4193(nint);
-						flag4 = (@bool = nint != IntPtr.Zero && struct393.method_2316() > 0 && struct393.method_2317() > 0 && Class937.smethod_4298() == nint);
+						flag4 = (@bool = nint != IntPtr.Zero && struct393.method_2316() > 0 && struct393.method_2317() > 0 && ProcessManager.smethod_4298() == nint);
 					}
 				}
 				if (flag3 && !flag)
@@ -309,23 +309,23 @@ internal sealed class Class897 : IDisposable
 		}
 	}
 
-	private static Process? smethod_4191()
+	internal static Process? smethod_4191()
 	{
-		return Class937.smethod_4407();
+		return ProcessManager.smethod_4407();
 	}
 
-	private static nint smethod_4192(Process P_0)
+	internal static nint smethod_4192(Process P_0)
 	{
 		try
 		{
 			int @int = P_0.Id;
 			nint nint = IntPtr.Zero;
-			Class937.smethod_4316(delegate(nint num, nint num3)
+			ProcessManager.smethod_4316(delegate(nint num, nint num3)
 			{
-				Class937.smethod_4300(num, out var num2);
-				if (num2 == @int && Class937.smethod_4304(num))
+				ProcessManager.smethod_4300(num, out var num2);
+				if (num2 == @int && ProcessManager.smethod_4304(num))
 				{
-					nint = num;
+					nint = default!;
 					return false;
 				}
 				return true;
@@ -338,23 +338,23 @@ internal sealed class Class897 : IDisposable
 		}
 	}
 
-	private static Class937.Struct393 smethod_4193(nint P_0)
+	internal static ProcessManager.Struct393 smethod_4193(nint P_0)
 	{
-		Class937.Struct393 result = default(Class937.Struct393);
+		ProcessManager.Struct393 result = default(ProcessManager.Struct393);
 		if (P_0 == IntPtr.Zero)
 		{
 			return result;
 		}
-		if (!Class937.smethod_4306(P_0, out var @struct) || @struct.method_2316() <= 0 || @struct.method_2317() <= 0)
+		if (!ProcessManager.smethod_4306(P_0, out var @struct) || @struct.method_2316() <= 0 || @struct.method_2317() <= 0)
 		{
 			return result;
 		}
-		Class937.Struct392 struct2 = new Class937.Struct392
+		ProcessManager.Struct392 struct2 = new ProcessManager.Struct392
 		{
 			@int = 0,
 			int_0 = 0
 		};
-		if (!Class937.smethod_4307(P_0, ref struct2))
+		if (!ProcessManager.smethod_4307(P_0, ref struct2))
 		{
 			return result;
 		}

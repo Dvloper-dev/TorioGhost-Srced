@@ -11,27 +11,27 @@ namespace TorioClient.GUI.Hud;
 
 internal static class HudLayout
 {
-	private const string Section = "hud";
+	internal const string Section = "hud";
 
 	public const double EdgeMargin = 8.0;
 
-	private static readonly List<HudElement> _elements = new List<HudElement>();
+	internal static readonly List<HudElement> _elements = new List<HudElement>();
 
-	private static readonly Dictionary<string, (HudAnchor Anchor, double X, double Y)> _preview = new Dictionary<string, (HudAnchor, double, double)>();
+	internal static readonly Dictionary<string, (HudAnchor Anchor, double X, double Y)> _preview = new Dictionary<string, (HudAnchor, double, double)>();
 
-	private static readonly Dictionary<string, double> _previewScale = new Dictionary<string, double>();
+	internal static readonly Dictionary<string, double> _previewScale = new Dictionary<string, double>();
 
 	public const double MinScale = 0.5;
 
 	public const double MaxScale = 3.0;
 
-	private static readonly object _lock = new object();
+	internal static readonly object _lock = new object();
 
-	private static volatile bool _registered;
+	internal static volatile bool _registered;
 
-	private static readonly object _registerLock = new object();
+	internal static readonly object _registerLock = new object();
 
-	private static bool _registering;
+	internal static bool _registering;
 
 	public const double RefHeight = 1080.0;
 
@@ -93,7 +93,7 @@ internal static class HudLayout
 		}
 	}
 
-	private static HudElement? Find(string id)
+	internal static HudElement? Find(string id)
 	{
 		EnsureRegistered();
 		lock (_lock)
@@ -132,8 +132,8 @@ internal static class HudLayout
 		double item2 = tuple.X;
 		double item3 = tuple.Y;
 		double num = ResScale(screenH);
-		item2 *= num;
-		item3 *= num;
+		item2 *= num;;
+		item3 *= num;;
 		int num2 = (int)item % 3;
 		int num3 = (int)item / 3;
 		double value = num2 switch

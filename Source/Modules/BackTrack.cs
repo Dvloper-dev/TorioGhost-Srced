@@ -6,10 +6,10 @@ using ns4;
 
 namespace ns20;
 
-internal sealed class BackTrack : Class959
+internal sealed class BackTrack : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly BackTrack class460 = new BackTrack();
+	internal static readonly BackTrack class460 = new BackTrack();
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -26,13 +26,13 @@ internal sealed class BackTrack : Class959
 	protected override void method_939()
 	{
 		Class461.smethod_2172();
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1227(), true);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1227(), true);
 	}
 
 	protected override void method_940()
 	{
 		Class461.smethod_2173();
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1227(), false);
-		Class988.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1227(), false);
+		ConcurrentQueue.smethod_4625().method_2473(StringDecryptor.Decode_1227(), StringDecryptor.Decode_0());
 	}
 }

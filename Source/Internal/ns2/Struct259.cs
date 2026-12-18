@@ -6,55 +6,55 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns2;
 
-internal readonly struct Struct259 : IEquatable<Struct259>
+internal struct Struct259 : IEquatable<Struct259>
 {
 	[CompilerGenerated]
-	private readonly bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private readonly Enum20 enum20;
+	internal Enum20 enum20;
 
 	[CompilerGenerated]
-	private readonly bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private readonly bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private readonly Enum22 enum22;
+	internal Enum22 enum22;
 
 	[CompilerGenerated]
-	private readonly bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private readonly bool bool_3;
+	internal bool bool_3;
 
 	[CompilerGenerated]
-	private readonly Enum28 enum28;
+	internal Enum28 enum28;
 
 	[CompilerGenerated]
-	private readonly bool bool_4;
+	internal bool bool_4;
 
 	[CompilerGenerated]
-	private readonly bool bool_5;
+	internal bool bool_5;
 
 	[CompilerGenerated]
-	private readonly bool bool_6;
+	internal bool bool_6;
 
 	[CompilerGenerated]
-	private readonly Enum26 enum26;
+	internal Enum26 enum26;
 
 	[CompilerGenerated]
-	private readonly Enum23 enum23;
+	internal Enum23 enum23;
 
 	[CompilerGenerated]
-	private readonly bool bool_7;
+	internal bool bool_7;
 
 	[CompilerGenerated]
-	private readonly bool bool_8;
+	internal bool bool_8;
 
 	[CompilerGenerated]
-	private readonly Enum21 enum21;
+	internal Enum21 enum21;
 
 	public Struct259(bool P_0, Enum20 P_1, bool P_2, bool P_3, Enum22 P_4 = Enum22.enum22, bool P_5 = false, bool P_6 = false, Enum28 P_7 = Enum28.enum28, bool P_8 = false, bool P_9 = false, bool P_10 = false, Enum26 P_11 = Enum26.enum26, Enum23 P_12 = Enum23.enum23, bool P_13 = false, bool P_14 = false, Enum21 P_15 = Enum21.enum21)
 	{
@@ -315,7 +315,7 @@ internal readonly struct Struct259 : IEquatable<Struct259>
 	}
 
 	[CompilerGenerated]
-	private bool method_1568(StringBuilder P_0)
+	internal bool method_1568(StringBuilder P_0)
 	{
 		P_0.Append(StringDecryptor.Decode_1414());
 		P_0.Append(method_1536().ToString());

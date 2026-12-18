@@ -20,7 +20,7 @@ namespace ns1;
 
 internal static class Class565
 {
-	private struct Struct218
+	internal struct Struct218
 	{
 		public Enum6 enum6;
 
@@ -35,7 +35,7 @@ internal static class Class565
 		public bool @bool;
 	}
 
-	private struct Struct219
+	internal struct Struct219
 	{
 		public int @int;
 
@@ -68,7 +68,7 @@ internal static class Class565
 		public int int_2;
 	}
 
-	private struct Struct220
+	internal struct Struct220
 	{
 		public int @int;
 
@@ -107,7 +107,7 @@ internal static class Class565
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class566
+	internal sealed class Class566
 	{
 		public static readonly Class566 class566 = new Class566();
 
@@ -141,7 +141,7 @@ internal static class Class565
 	}
 
 	[CompilerGenerated]
-	private sealed class Class567
+	internal sealed class Class567
 	{
 		public Enum6 enum6;
 
@@ -181,7 +181,7 @@ internal static class Class565
 	}
 
 	[CompilerGenerated]
-	private sealed class Class568
+	internal sealed class Class568
 	{
 		public List<((int X, int Y, int Z) Pos, double DistSq)> list_1;
 
@@ -202,7 +202,7 @@ internal static class Class565
 	}
 
 	[CompilerGenerated]
-	private sealed class Class569
+	internal sealed class Class569
 	{
 		public double @double;
 
@@ -215,7 +215,7 @@ internal static class Class565
 			try
 			{
 				List<(int, int, int, Enum6)> list = new List<(int, int, int, Enum6)>(1024);
-				if (!Class103.smethod_415(@double, double_0, double_1, list))
+				if (!ClientCore.smethod_415(@double, double_0, double_1, list))
 				{
 					long_1 = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() - 1000 + 250;
 				}
@@ -269,201 +269,201 @@ internal static class Class565
 
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct221
+	internal struct Struct221
 	{
 		public Vector3 vector3;
 
 		public Vector3 vector3_0;
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static volatile bool bool_0;
-
-	[CompilerGenerated]
-	private static double @double;
+	internal static volatile bool bool_0;
 
 	[CompilerGenerated]
-	private static bool bool_1;
+	internal static double @double;
 
 	[CompilerGenerated]
-	private static bool bool_2;
+	internal static bool bool_1;
 
 	[CompilerGenerated]
-	private static bool bool_3;
+	internal static bool bool_2;
 
 	[CompilerGenerated]
-	private static bool bool_4;
+	internal static bool bool_3;
 
 	[CompilerGenerated]
-	private static bool bool_5;
+	internal static bool bool_4;
 
 	[CompilerGenerated]
-	private static bool bool_6;
+	internal static bool bool_5;
 
 	[CompilerGenerated]
-	private static bool bool_7;
+	internal static bool bool_6;
 
 	[CompilerGenerated]
-	private static bool bool_8;
+	internal static bool bool_7;
 
 	[CompilerGenerated]
-	private static bool bool_9;
+	internal static bool bool_8;
 
 	[CompilerGenerated]
-	private static bool bool_10;
+	internal static bool bool_9;
 
 	[CompilerGenerated]
-	private static bool bool_11;
+	internal static bool bool_10;
 
 	[CompilerGenerated]
-	private static bool bool_12;
+	internal static bool bool_11;
 
 	[CompilerGenerated]
-	private static bool bool_13;
+	internal static bool bool_12;
 
 	[CompilerGenerated]
-	private static int @int;
+	internal static bool bool_13;
 
 	[CompilerGenerated]
-	private static bool bool_14;
+	internal static int @int;
 
 	[CompilerGenerated]
-	private static bool bool_15;
-
-	private static readonly ConcurrentDictionary<(int X, int Y, int Z), Struct218> concurrentDictionary_2;
-
-	private static readonly List<(int X, int Y, int Z, Enum6 Type)> list_1;
-
-	private static readonly List<(int X, int Y, int Z)> list_1_0;
-
-	private static readonly List<(int X, int Y, int Z)> list_1_1;
-
-	private static readonly object @object;
-
-	private const long @long = 100L;
-
-	private static int int_0;
-
-	private static int int_1;
-
-	private static int int_2;
-
-	private static long long_0;
-
-	private static int int_3;
-
-	private static readonly List<(int X, int Y, int Z, double DistSq)> list_1_2;
-
-	private static readonly List<(int X, int Y, int Z)> list_1_3;
-
-	private static readonly HashSet<(int X, int Y, int Z)> hashSet_1;
-
-	private static int int_4;
-
-	private static long long_1;
-
-	private const long long_2 = 1000L;
-
-	private const long long_3 = 250L;
-
-	private const int int_5 = 2;
-
-	private const double double_0 = 6.0;
-
-	private const long long_4 = 3000L;
+	internal static bool bool_14;
 
 	[CompilerGenerated]
-	private static bool bool_16;
+	internal static bool bool_15;
 
-	private static long long_5;
+	internal static readonly ConcurrentDictionary<(int X, int Y, int Z), Struct218> concurrentDictionary_2;
 
-	private const int int_6 = 200;
+	internal static readonly List<(int X, int Y, int Z, Enum6 Type)> list_1;
 
-	private const int int_7 = 60;
+	internal static readonly List<(int X, int Y, int Z)> list_1_0;
 
-	private static readonly (double X, double Y, double Z)[] array;
+	internal static readonly List<(int X, int Y, int Z)> list_1_1;
 
-	private static readonly (double Vx, double Vy, double Vz)[] array_0;
+	internal static readonly object @object;
 
-	private static readonly (int A, int B, (int X, int Y, int Z) F1, (int X, int Y, int Z) F2)[] array_1;
+	internal const long @long = 100L;
 
-	private static readonly (int A, int B, int C, int D, (int X, int Y, int Z) N)[] array_2;
+	internal static int int_0;
 
-	private static readonly Vector2[] array_3;
+	internal static int int_1;
 
-	private static readonly List<Vector2> list_1_4;
+	internal static int int_2;
 
-	private static readonly Dictionary<(int X, int Y, int Z), Enum6> dictionary_2;
+	internal static long long_0;
 
-	private static readonly Dictionary<System.Windows.Media.Color, List<Vector2>> dictionary_2_0;
+	internal static int int_3;
 
-	private static readonly Dictionary<System.Windows.Media.Color, List<Vector2>> dictionary_2_1;
+	internal static readonly List<(int X, int Y, int Z, double DistSq)> list_1_2;
 
-	private static readonly Dictionary<(Enum6, int, int), string> dictionary_2_2;
+	internal static readonly List<(int X, int Y, int Z)> list_1_3;
 
-	private static readonly Dictionary<(int X, int Y, int Z), (int X, int Y, int Z)> dictionary_2_3;
+	internal static readonly HashSet<(int X, int Y, int Z)> hashSet_1;
 
-	private static readonly Dictionary<(int X, int Y, int Z), int> dictionary_2_4;
+	internal static int int_4;
 
-	private static readonly Stack<(int X, int Y, int Z)> stack_1;
+	internal static long long_1;
 
-	private static readonly List<(int X, int Y, int Z)> list_1_5;
+	internal const long long_2 = 1000L;
 
-	private static readonly (int X, int Y, int Z)[] array_4;
+	internal const long long_3 = 250L;
 
-	private static readonly Dictionary<(int X, int Y, int Z), double> dictionary_2_5;
+	internal const int int_5 = 2;
 
-	private static readonly List<Struct219> list_1_6;
+	internal const double double_0 = 6.0;
 
-	private static readonly List<(Point Start, Point End)> list_1_7;
-
-	private static readonly HashSet<(int X, int Y, int Z)> hashSet_1_0;
-
-	private static readonly List<Struct220> list_1_8;
-
-	private static bool bool_17;
-
-	private static OverlayGpu.Camera camera;
-
-	private static readonly List<(Vector3 A, Vector3 B)> list_1_9;
-
-	private static readonly List<Vector3> list_1_10;
-
-	private static readonly OverlayGpu.Batch batch;
-
-	private const float @float = 1.5f;
-
-	private const float float_0 = 0.22f;
-
-	private static readonly Typeface typeface;
-
-	private static readonly SolidColorBrush solidColorBrush;
-
-	private static readonly Dictionary<Enum6, (Pen BorderPen, Brush FillBrush, Brush TextBrush, string DisplayName)> dictionary_2_6;
+	internal const long long_4 = 3000L;
 
 	[CompilerGenerated]
-	private static bool bool_18;
+	internal static bool bool_16;
 
-	private const long long_6 = 250L;
+	internal static long long_5;
 
-	private static long long_7;
+	internal const int int_6 = 200;
 
-	private static readonly ConcurrentDictionary<(int X, int Y, int Z), (bool Exposed, long CheckedMs)> concurrentDictionary_2_0;
+	internal const int int_7 = 60;
 
-	private static int int_8;
+	internal static readonly (double X, double Y, double Z)[] array;
 
-	private static long long_8;
+	internal static readonly (double Vx, double Vy, double Vz)[] array_0;
 
-	private static volatile bool bool_19;
+	internal static readonly (int A, int B, (int X, int Y, int Z) F1, (int X, int Y, int Z) F2)[] array_1;
 
-	private const long long_9 = 300L;
+	internal static readonly (int A, int B, int C, int D, (int X, int Y, int Z) N)[] array_2;
 
-	private const long long_10 = 2000L;
+	internal static readonly Vector2[] array_3;
 
-	private const long long_11 = 30000L;
+	internal static readonly List<Vector2> list_1_4;
 
-	private const int int_9 = 512;
+	internal static readonly Dictionary<(int X, int Y, int Z), Enum6> dictionary_2;
+
+	internal static readonly Dictionary<System.Windows.Media.Color, List<Vector2>> dictionary_2_0;
+
+	internal static readonly Dictionary<System.Windows.Media.Color, List<Vector2>> dictionary_2_1;
+
+	internal static readonly Dictionary<(Enum6, int, int), string> dictionary_2_2;
+
+	internal static readonly Dictionary<(int X, int Y, int Z), (int X, int Y, int Z)> dictionary_2_3;
+
+	internal static readonly Dictionary<(int X, int Y, int Z), int> dictionary_2_4;
+
+	internal static readonly Stack<(int X, int Y, int Z)> stack_1;
+
+	internal static readonly List<(int X, int Y, int Z)> list_1_5;
+
+	internal static readonly (int X, int Y, int Z)[] array_4;
+
+	internal static readonly Dictionary<(int X, int Y, int Z), double> dictionary_2_5;
+
+	internal static readonly List<Struct219> list_1_6;
+
+	internal static readonly List<(Point Start, Point End)> list_1_7;
+
+	internal static readonly HashSet<(int X, int Y, int Z)> hashSet_1_0;
+
+	internal static readonly List<Struct220> list_1_8;
+
+	internal static bool bool_17;
+
+	internal static OverlayGpu.Camera camera;
+
+	internal static readonly List<(Vector3 A, Vector3 B)> list_1_9;
+
+	internal static readonly List<Vector3> list_1_10;
+
+	internal static readonly OverlayGpu.Batch batch;
+
+	internal const float @float = 1.5f;
+
+	internal const float float_0 = 0.22f;
+
+	internal static readonly Typeface typeface;
+
+	internal static readonly SolidColorBrush solidColorBrush;
+
+	internal static readonly Dictionary<Enum6, (Pen BorderPen, Brush FillBrush, Brush TextBrush, string DisplayName)> dictionary_2_6;
+
+	[CompilerGenerated]
+	internal static bool bool_18;
+
+	internal const long long_6 = 250L;
+
+	internal static long long_7;
+
+	internal static readonly ConcurrentDictionary<(int X, int Y, int Z), (bool Exposed, long CheckedMs)> concurrentDictionary_2_0;
+
+	internal static int int_8;
+
+	internal static long long_8;
+
+	internal static volatile bool bool_19;
+
+	internal const long long_9 = 300L;
+
+	internal const long long_10 = 2000L;
+
+	internal const long long_11 = 30000L;
+
+	internal const int int_9 = 512;
 
 	[SpecialName]
 	public static bool smethod_2542()
@@ -731,7 +731,7 @@ internal static class Class565
 		smethod_2567(hashSet.Contains(StringDecryptor.Decode_1367()) || hashSet.Contains(StringDecryptor.Decode_1368()));
 	}
 
-	private static bool smethod_2579(Enum6 P_0)
+	internal static bool smethod_2579(Enum6 P_0)
 	{
 		if (P_0 - 10 <= Enum6.enum6_2)
 		{
@@ -741,7 +741,7 @@ internal static class Class565
 	}
 
 	[SpecialName]
-	private static double smethod_2580()
+	internal static double smethod_2580()
 	{
 		double num = 0.0;
 		if (@bool)
@@ -778,7 +778,7 @@ internal static class Class565
 		bool_16 = P_0;
 	}
 
-	private static void smethod_2584()
+	internal static void smethod_2584()
 	{
 		dictionary_2_3.Clear();
 		dictionary_2_4.Clear();
@@ -827,7 +827,7 @@ internal static class Class565
 		}
 	}
 
-	private static bool smethod_2585(int P_0, int P_1, int P_2, Enum6 P_3)
+	internal static bool smethod_2585(int P_0, int P_1, int P_2, Enum6 P_3)
 	{
 		if (P_3 != Enum6.enum6_16 && dictionary_2.TryGetValue((P_0, P_1, P_2), out var value))
 		{
@@ -836,7 +836,7 @@ internal static class Class565
 		return false;
 	}
 
-	private static bool smethod_2586(int P_0, int P_1, int P_2, Enum6 P_3, (int X, int Y, int Z) f1, (int X, int Y, int Z) f2)
+	internal static bool smethod_2586(int P_0, int P_1, int P_2, Enum6 P_3, (int X, int Y, int Z) f1, (int X, int Y, int Z) f2)
 	{
 		bool flag = smethod_2585(P_0 + f1.X, P_1 + f1.Y, P_2 + f1.Z, P_3);
 		bool flag2 = smethod_2585(P_0 + f2.X, P_1 + f2.Y, P_2 + f2.Z, P_3);
@@ -945,8 +945,8 @@ internal static class Class565
 		dictionary_2_6 = new Dictionary<Enum6, (Pen, Brush, Brush, string)>();
 		concurrentDictionary_2_0 = new ConcurrentDictionary<(int, int, int), (bool, long)>();
 		smethod_2589();
-		Class905.sproperty_14.method_2283(smethod_2587);
-		Class905.sproperty_14.method_2285(smethod_2587);
+		DisposableResource.sproperty_14.method_2283(smethod_2587);
+		DisposableResource.sproperty_14.method_2285(smethod_2587);
 	}
 
 	public static void smethod_2587()
@@ -969,7 +969,7 @@ internal static class Class565
 		smethod_2587();
 	}
 
-	private static void smethod_2589()
+	internal static void smethod_2589()
 	{
 		smethod_2591(Enum6.enum6_0, System.Windows.Media.Color.FromRgb(0, 229, byte.MaxValue), StringDecryptor.Decode_1370());
 		smethod_2591(Enum6.enum6_1, System.Windows.Media.Color.FromRgb(byte.MaxValue, 61, 0), StringDecryptor.Decode_1371());
@@ -997,7 +997,7 @@ internal static class Class565
 		return solidColorBrush.Color;
 	}
 
-	private static void smethod_2591(Enum6 P_0, System.Windows.Media.Color P_1, string P_2)
+	internal static void smethod_2591(Enum6 P_0, System.Windows.Media.Color P_1, string P_2)
 	{
 		Pen pen = new Pen(new SolidColorBrush(P_1), 1.8);
 		pen.Freeze();
@@ -1012,8 +1012,8 @@ internal static class Class565
 	{
 		@bool = P_0;
 		smethod_2595();
-		Class532.smethod_2389(StringDecryptor.Decode_1294(), P_0);
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1294(), P_0);
+		HashHelper.smethod_2389(StringDecryptor.Decode_1294(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1294(), P_0);
 		return true;
 	}
 
@@ -1035,13 +1035,13 @@ internal static class Class565
 	{
 		if (@bool || Class564.smethod_2521() || smethod_2593())
 		{
-			if (!Class103.smethod_414())
+			if (!ClientCore.smethod_414())
 			{
-				if (!Class103.smethod_304())
+				if (!ClientCore.smethod_304())
 				{
-					Class103.smethod_309();
+					ClientCore.smethod_309();
 				}
-				Class103.smethod_314(true);
+				ClientCore.smethod_314(true);
 			}
 			bool_0 = true;
 			long_1 = 0L;
@@ -1049,7 +1049,7 @@ internal static class Class565
 		else if (bool_0)
 		{
 			bool_0 = false;
-			Class103.smethod_314(false);
+			ClientCore.smethod_314(false);
 			concurrentDictionary_2.Clear();
 			lock (list_1_8)
 			{
@@ -1071,10 +1071,10 @@ internal static class Class565
 	{
 		List<(int, int, int, Enum6, double)> list = new List<(int, int, int, Enum6, double)>();
 		double num = P_3 * P_3;
-		if (Class103.smethod_414())
+		if (ClientCore.smethod_414())
 		{
 			List<(int, int, int, Enum6)> list2 = new List<(int, int, int, Enum6)>(256);
-			if (Class103.smethod_415(P_0, P_2, Math.Max(P_3 + 4.0, 16.0), list2))
+			if (ClientCore.smethod_415(P_0, P_2, Math.Max(P_3 + 4.0, 16.0), list2))
 			{
 				long num2 = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
 				foreach (var item in list2)
@@ -1139,7 +1139,7 @@ internal static class Class565
 		concurrentDictionary_2.TryRemove((P_0, P_1, P_2), out var _);
 	}
 
-	private static void smethod_2600(int P_0, int P_1, int P_2, Enum6 P_3, long P_4)
+	internal static void smethod_2600(int P_0, int P_1, int P_2, Enum6 P_3, long P_4)
 	{
 		concurrentDictionary_2.AddOrUpdate((P_0, P_1, P_2), delegate
 		{
@@ -1172,7 +1172,7 @@ internal static class Class565
 		});
 	}
 
-	private static void smethod_2601(long P_0)
+	internal static void smethod_2601(long P_0)
 	{
 		int num = 0;
 		int num2 = 0;
@@ -1212,15 +1212,15 @@ internal static class Class565
 		}
 	}
 
-	private static void smethod_2602(long P_0)
+	internal static void smethod_2602(long P_0)
 	{
 		lock (@object)
 		{
 			list_1.Clear();
 			list_1_0.Clear();
 			list_1_1.Clear();
-			Class103.smethod_319(list_1, list_1_0);
-			Class103.smethod_311(list_1_1);
+			ClientCore.smethod_319(list_1, list_1_0);
+			ClientCore.smethod_311(list_1_1);
 			foreach (var item2 in list_1)
 			{
 				Enum6 item = item2.Type;
@@ -1240,7 +1240,7 @@ internal static class Class565
 		}
 	}
 
-	private static void smethod_2603((int X, int Y, int Z) pos, string source)
+	internal static void smethod_2603((int X, int Y, int Z) pos, string source)
 	{
 		if (concurrentDictionary_2.TryGetValue(pos, out var value) && !value.@bool)
 		{
@@ -1254,10 +1254,10 @@ internal static class Class565
 		}
 	}
 
-	private static void smethod_2604(double P_0, double P_1, double P_2, long P_3)
+	internal static void smethod_2604(double P_0, double P_1, double P_2, long P_3)
 	{
 		int num = Volatile.Read(in int_0);
-		int num2 = Class103.smethod_302();
+		int num2 = ClientCore.smethod_302();
 		if ((num == int_1 && num2 == int_2) || (num2 == int_2 && P_3 - long_0 < 100))
 		{
 			return;
@@ -1284,8 +1284,8 @@ internal static class Class565
 		{
 			list_1_3.Add((list_1_2[num7].X, list_1_2[num7].Y, list_1_2[num7].Z));
 		}
-		int_3 = Class103.smethod_310(list_1_3, hashSet_1);
-		int_1 = num;
+		int_3 = ClientCore.smethod_310(list_1_3, hashSet_1);
+		int_1 = default!;
 		int_2 = num2;
 		long_0 = P_3;
 	}
@@ -1296,7 +1296,7 @@ internal static class Class565
 		return smethod_2592(P_0);
 	}
 
-	private static bool smethod_2606(Enum6 P_0, string P_1)
+	internal static bool smethod_2606(Enum6 P_0, string P_1)
 	{
 		return P_0 switch
 		{
@@ -1325,7 +1325,7 @@ internal static class Class565
 		{
 			return;
 		}
-		if (Class896.sproperty_11.method_2210())
+		if (ThreadWorker.sproperty_11.method_2210())
 		{
 			lock (list_1_8)
 			{
@@ -1339,7 +1339,7 @@ internal static class Class565
 			return;
 		}
 		Struct214 valueOrDefault = @struct.GetValueOrDefault();
-		(float, float, float, nint)? tuple = Class103.smethod_690();
+		(float, float, float, nint)? tuple = ClientCore.smethod_690();
 		if (!tuple.HasValue)
 		{
 			return;
@@ -1348,29 +1348,29 @@ internal static class Class565
 		double num2 = valueOrDefault.double_0;
 		double double_ = valueOrDefault.double_1;
 		long num3 = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
-		if (Class103.smethod_414())
+		if (ClientCore.smethod_414())
 		{
 			smethod_2612(tuple.Value.Item1, tuple.Value.Item3, num3);
 		}
 		else
 		{
-			if (!Class103.smethod_304())
+			if (!ClientCore.smethod_304())
 			{
-				Class103.smethod_309();
-				Class103.smethod_314(true);
+				ClientCore.smethod_309();
+				ClientCore.smethod_314(true);
 			}
 			smethod_2602(num3);
 		}
 		if (num3 - long_7 >= 250)
 		{
 			long_7 = num3;
-			if (!Class103.smethod_414())
+			if (!ClientCore.smethod_414())
 			{
 				smethod_2601(num3);
 			}
 			smethod_2608(num, num2, double_, num3);
 		}
-		if (!Class103.smethod_414())
+		if (!ClientCore.smethod_414())
 		{
 			smethod_2604(num, num2, double_, num3);
 		}
@@ -1378,7 +1378,7 @@ internal static class Class565
 		smethod_2614(valueOrDefault);
 	}
 
-	private static void smethod_2608(double P_0, double P_1, double P_2, long P_3)
+	internal static void smethod_2608(double P_0, double P_1, double P_2, long P_3)
 	{
 		double num = smethod_2580();
 		double num2 = (num + 32.0) * (num + 32.0);
@@ -1418,7 +1418,7 @@ internal static class Class565
 		}
 	}
 
-	private static bool smethod_2609((int X, int Y, int Z) pos)
+	internal static bool smethod_2609((int X, int Y, int Z) pos)
 	{
 		if (!concurrentDictionary_2_0.TryGetValue(pos, out (bool, long) value))
 		{
@@ -1427,7 +1427,7 @@ internal static class Class565
 		return value.Item1;
 	}
 
-	private static void smethod_2610(double P_0, double P_1, double P_2, long P_3)
+	internal static void smethod_2610(double P_0, double P_1, double P_2, long P_3)
 	{
 		if (!smethod_2576() || !@bool || P_3 - long_8 < 300 || Interlocked.CompareExchange(ref int_8, 1, 0) != 0)
 		{
@@ -1476,7 +1476,7 @@ internal static class Class565
 		});
 	}
 
-	private static void smethod_2611(List<((int X, int Y, int Z) Pos, double DistSq)> due)
+	internal static void smethod_2611(List<((int X, int Y, int Z) Pos, double DistSq)> due)
 	{
 		HashSet<(int, int, int)> hashSet = new HashSet<(int, int, int)>();
 		foreach (var item5 in due)
@@ -1489,7 +1489,7 @@ internal static class Class565
 				hashSet.Add((item.Item1 + tuple.Item1, item.Item2 + tuple.Item2, item.Item3 + tuple.Item3));
 			}
 		}
-		Dictionary<(int, int, int), (string, ulong)> dictionary = Class103.smethod_434(hashSet);
+		Dictionary<(int, int, int), (string, ulong)> dictionary = ClientCore.smethod_434(hashSet);
 		long item2 = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds();
 		int num = 0;
 		foreach (var item6 in due)
@@ -1504,7 +1504,7 @@ internal static class Class565
 				if (dictionary.TryGetValue((item3.Item1 + tuple2.Item1, item3.Item2 + tuple2.Item2, item3.Item3 + tuple2.Item3), out var value) && value.Item1 != null)
 				{
 					flag = true;
-					if (Class103.smethod_447(value.Item1))
+					if (ClientCore.smethod_447(value.Item1))
 					{
 						item4 = true;
 						break;
@@ -1520,7 +1520,7 @@ internal static class Class565
 		bool_19 = num == 0;
 	}
 
-	private static void smethod_2612(double P_0, double P_1, long P_2)
+	internal static void smethod_2612(double P_0, double P_1, long P_2)
 	{
 		if (P_2 - long_1 < 1000 || Interlocked.CompareExchange(ref int_4, 1, 0) != 0)
 		{
@@ -1533,7 +1533,7 @@ internal static class Class565
 			try
 			{
 				List<(int, int, int, Enum6)> list = new List<(int, int, int, Enum6)>(1024);
-				if (!Class103.smethod_415(P_0, P_1, double_1, list))
+				if (!ClientCore.smethod_415(P_0, P_1, double_1, list))
 				{
 					long_1 = DateTimeOffset.UtcNow.ToUnixTimeMilliseconds() - 1000 + 250;
 				}
@@ -1583,7 +1583,7 @@ internal static class Class565
 		});
 	}
 
-	private static bool smethod_2613(Enum6 P_0)
+	internal static bool smethod_2613(Enum6 P_0)
 	{
 		return P_0 switch
 		{
@@ -1606,7 +1606,7 @@ internal static class Class565
 		};
 	}
 
-	private static void smethod_2614(Struct214 P_0)
+	internal static void smethod_2614(Struct214 P_0)
 	{
 		double num = P_0.@double;
 		double num2 = P_0.double_0;
@@ -1955,7 +1955,7 @@ internal static class Class565
 							defaultInterpolatedStringHandler.AppendFormatted(num50);
 							text = defaultInterpolatedStringHandler.ToStringAndClear();
 						}
-						string value8 = text;
+						string value8 = default!;
 						Dictionary<(Enum6, int, int), string> dictionary = dictionary_2_2;
 						defaultInterpolatedStringHandler = new DefaultInterpolatedStringHandler(4, 3);
 						defaultInterpolatedStringHandler.AppendFormatted(value6);
@@ -1990,7 +1990,7 @@ internal static class Class565
 		}
 	}
 
-	private static List<Vector2> smethod_2615(Dictionary<System.Windows.Media.Color, List<Vector2>> P_0, System.Windows.Media.Color P_1)
+	internal static List<Vector2> smethod_2615(Dictionary<System.Windows.Media.Color, List<Vector2>> P_0, System.Windows.Media.Color P_1)
 	{
 		if (!P_0.TryGetValue(P_1, out List<Vector2> value))
 		{
@@ -1999,14 +1999,14 @@ internal static class Class565
 		return value;
 	}
 
-	private static Color4 smethod_2616(System.Windows.Media.Color P_0, float P_1)
+	internal static Color4 smethod_2616(System.Windows.Media.Color P_0, float P_1)
 	{
 		return new Color4((float)(int)P_0.R / 255f, (float)(int)P_0.G / 255f, (float)(int)P_0.B / 255f, P_1);
 	}
 
 	public static void smethod_2617(DirectRenderContext P_0)
 	{
-		if (!bool_0 || Class896.sproperty_11.method_2210())
+		if (!bool_0 || ThreadWorker.sproperty_11.method_2210())
 		{
 			return;
 		}
@@ -2018,10 +2018,10 @@ internal static class Class565
 			}
 			double num = 0.0;
 			double num2 = 0.0;
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 			if (tuple.HasValue)
 			{
-				(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+				(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 				num = (double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0);
 				num2 = (double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0);
 			}
@@ -2074,7 +2074,7 @@ internal static class Class565
 		}
 	}
 
-	private static void smethod_2618(DirectRenderContext P_0)
+	internal static void smethod_2618(DirectRenderContext P_0)
 	{
 		batch.Clear();
 		batch.Cam = camera;
@@ -2106,7 +2106,7 @@ internal static class Class565
 		OverlayGpu.TryDraw(P_0, batch);
 	}
 
-	private static void smethod_2619(DirectRenderContext P_0)
+	internal static void smethod_2619(DirectRenderContext P_0)
 	{
 		foreach (List<Vector2> value3 in dictionary_2_1.Values)
 		{
@@ -2176,7 +2176,7 @@ internal static class Class565
 		smethod_2571(@class.property_279);
 		smethod_2569(@class.property_278);
 		smethod_2577(@class.property_275);
-		smethod_2605(Class975.smethod_4609(StringDecryptor.Decode_102()), @class.property_276);
+		smethod_2605(NotificationState.smethod_4609(StringDecryptor.Decode_102()), @class.property_276);
 	}
 
 	[CompilerGenerated]

@@ -7,34 +7,34 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("autocritical")]
-internal sealed class Class431 : Class1029
+[SettingCategoryAttribute("autocritical")]
+internal sealed class Class431 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class431 class431 = new Class431();
+	internal static readonly Class431 class431 = new Class431();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(3.0, 4.5);
+	internal Struct444 struct444 = new Struct444(3.0, 4.5);
 
 	[CompilerGenerated]
-	private bool bool_1 = true;
+	internal bool bool_1 = true;
 
 	[CompilerGenerated]
-	private int @int = 100;
+	internal int @int = 100;
 
 	[CompilerGenerated]
-	private Class1052 class1052 = new Class1052(false, new bool[9]);
+	internal Class1052 class1052 = new Class1052(false, new bool[9]);
 
 	[CompilerGenerated]
-	private Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3605());
+	internal Class1053 class1053 = new Class1053(false, StringDecryptor.Decode_3605());
 
-	[Class1038("target_mobs", "Target Mobs", 426)]
+	[SettingEnum("target_mobs", "Target Mobs", 426)]
 	public bool property_161
 	{
 		[CompilerGenerated]
@@ -45,11 +45,11 @@ internal sealed class Class431 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1038("auto_jump", "Auto Jump", 429)]
+	[SettingEnum("auto_jump", "Auto Jump", 429)]
 	public bool property_162
 	{
 		[CompilerGenerated]
@@ -60,12 +60,12 @@ internal sealed class Class431 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_0 = flag;
+			bool_0 = value;
 		}
 	}
 
-	[Class1045("jump_range_min", "jump_range_max", "Jump Range", 2.0, 6.0, 433, Step = 0.1, Format = "F1", Unit = " m")]
-	[Class1050("auto_jump", new object[] { true })]
+	[SettingRange3("jump_range_min", "jump_range_max", "Jump Range", 2.0, 6.0, 433, Step = 0.1, Format = "F1", Unit = " m")]
+	[SettingValues("auto_jump", new object[] { true })]
 	public Struct444 property_163
 	{
 		[CompilerGenerated]
@@ -76,12 +76,12 @@ internal sealed class Class431 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1038("only_while_clicking", "Only While Clicking", 436)]
-	[Class1050("auto_jump", new object[] { true })]
+	[SettingEnum("only_while_clicking", "Only While Clicking", 436)]
+	[SettingValues("auto_jump", new object[] { true })]
 	public bool property_164
 	{
 		[CompilerGenerated]
@@ -92,11 +92,11 @@ internal sealed class Class431 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			bool_1 = flag;
+			bool_1 = value;
 		}
 	}
 
-	[Class1039("chance", "Chance", 0.0, 100.0, 439, Unit = "%")]
+	[SettingRange("chance", "Chance", 0.0, 100.0, 439, Unit = "%")]
 	public int property_165
 	{
 		[CompilerGenerated]
@@ -107,11 +107,11 @@ internal sealed class Class431 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1047("slot_check", "slots", "Slot Check", 442)]
+	[SettingSlots("slot_check", "slots", "Slot Check", 442)]
 	public Class1052 property_166
 	{
 		[CompilerGenerated]
@@ -122,11 +122,11 @@ internal sealed class Class431 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1052 = @class;
+			class1052 = value;
 		}
 	}
 
-	[Class1048("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 445)]
+	[SettingFilter("item_check", "allowed_items", "Item Check", ItemFilterPreset.Weapons, 445)]
 	public Class1053 property_167
 	{
 		[CompilerGenerated]
@@ -137,7 +137,7 @@ internal sealed class Class431 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			class1053 = @class;
+			class1053 = value;
 		}
 	}
 

@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class JumpReset : Class959
+internal sealed class JumpReset : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly JumpReset class358 = new JumpReset();
+	internal static readonly JumpReset class358 = new JumpReset();
 
 	[SpecialName]
 	[CompilerGenerated]

@@ -14,56 +14,56 @@ namespace TorioClient.GUI.Cosmetics;
 
 internal static class CosmeticCatalog
 {
-	private static Enum21 _odachiPick = Enum21.enum21_0;
+	internal static Enum21 _odachiPick = Enum21.enum21_0;
 
-	private static readonly Dictionary<string, int> _variantPick = new Dictionary<string, int>();
+	internal static readonly Dictionary<string, int> _variantPick = new Dictionary<string, int>();
 
-	private static ICosmeticsHost Host => CosmeticsService.Host;
+	internal static ICosmeticsHost Host => CosmeticsService.Host;
 
-	private static Class7 Cfg => Host.Config;
+	internal static Class7 Cfg => Host.Config;
 
 	[Cosmetic(210)]
-	private static CosmeticDef CatTailItem()
+	internal static CosmeticDef CatTailItem()
 	{
 		return Toggle(StringDecryptor.Decode_1443(), StringDecryptor.Decode_2569(), CosmeticSlot.Tail, StringDecryptor.Decode_2033(), StringDecryptor.Decode_2570(), Class579.smethod_2670, Enum19.enum19_1);
 	}
 
 	[Cosmetic(180)]
-	private static CosmeticDef DragonWingsItem()
+	internal static CosmeticDef DragonWingsItem()
 	{
 		return WingsItem(Enum20.enum20_2, StringDecryptor.Decode_2571());
 	}
 
 	[Cosmetic(160)]
-	private static CosmeticDef FairyWingsItem()
+	internal static CosmeticDef FairyWingsItem()
 	{
 		return WingsItem(Enum20.enum20_0, StringDecryptor.Decode_2572());
 	}
 
 	[Cosmetic(190)]
-	private static CosmeticDef FlameSwordItem()
+	internal static CosmeticDef FlameSwordItem()
 	{
 		return Toggle(StringDecryptor.Decode_1441(), StringDecryptor.Decode_578(), CosmeticSlot.Sword, StringDecryptor.Decode_2033(), StringDecryptor.Decode_2573(), Class579.smethod_2668, Enum19.enum19_1);
 	}
 
 	[Cosmetic(200)]
-	private static CosmeticDef JetpackItem()
+	internal static CosmeticDef JetpackItem()
 	{
 		return Toggle(StringDecryptor.Decode_1444(), StringDecryptor.Decode_2574(), CosmeticSlot.Jetpack, StringDecryptor.Decode_2033(), StringDecryptor.Decode_2575(), Class579.smethod_2671, Enum19.enum19_1);
 	}
 
 	[Cosmetic(170)]
-	private static CosmeticDef MiniAngelWingsItem()
+	internal static CosmeticDef MiniAngelWingsItem()
 	{
 		return WingsItem(Enum20.enum20_1, StringDecryptor.Decode_2576());
 	}
 
-	private static Enum21 OdachiWorn()
+	internal static Enum21 OdachiWorn()
 	{
 		return Class602.smethod_2792(Class615.smethod_2875().property_291);
 	}
 
-	private static Enum21 OdachiShown()
+	internal static Enum21 OdachiShown()
 	{
 		Enum21 @enum = OdachiWorn();
 		if (@enum == Enum21.enum21)
@@ -73,14 +73,14 @@ internal static class CosmeticCatalog
 		return @enum;
 	}
 
-	private static void SetOdachi(Enum21 look)
+	internal static void SetOdachi(Enum21 look)
 	{
 		Class615.smethod_2875().method_2569(StringDecryptor.Decode_2577(), Class602.smethod_2793(look));
 		Activate(StringDecryptor.Decode_1454());
 	}
 
 	[Cosmetic(195)]
-	private static CosmeticDef OdachiItem()
+	internal static CosmeticDef OdachiItem()
 	{
 		CosmeticDef cosmeticDef = new CosmeticDef();
 		cosmeticDef.Id = StringDecryptor.Decode_1442();
@@ -123,19 +123,19 @@ internal static class CosmeticCatalog
 	}
 
 	[Cosmetic(156)]
-	private static CosmeticDef AuroraCapeItem()
+	internal static CosmeticDef AuroraCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_13, StringDecryptor.Decode_2581());
 	}
 
 	[Cosmetic(140)]
-	private static CosmeticDef BoopDuckCapeItem()
+	internal static CosmeticDef BoopDuckCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_4, StringDecryptor.Decode_2582());
 	}
 
 	[Cosmetic(151)]
-	private static CosmeticDef CamoCapeItem()
+	internal static CosmeticDef CamoCapeItem()
 	{
 		return CapeVariantsItem(StringDecryptor.Decode_2583(), StringDecryptor.Decode_2584(), new(Enum22, string)[3]
 		{
@@ -146,19 +146,19 @@ internal static class CosmeticCatalog
 	}
 
 	[Cosmetic(130)]
-	private static CosmeticDef CitronCapeItem()
+	internal static CosmeticDef CitronCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_3, StringDecryptor.Decode_2588());
 	}
 
 	[Cosmetic(157)]
-	private static CosmeticDef GalaxyCapeItem()
+	internal static CosmeticDef GalaxyCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_14, StringDecryptor.Decode_2589());
 	}
 
 	[Cosmetic(100)]
-	private static CosmeticDef Gr3njaCapeItem()
+	internal static CosmeticDef Gr3njaCapeItem()
 	{
 		return CapeVariantsItem(StringDecryptor.Decode_1518(), StringDecryptor.Decode_2590(), new(Enum22, string)[3]
 		{
@@ -169,31 +169,31 @@ internal static class CosmeticCatalog
 	}
 
 	[Cosmetic(158)]
-	private static CosmeticDef KoiPondCapeItem()
+	internal static CosmeticDef KoiPondCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_15, StringDecryptor.Decode_2594());
 	}
 
 	[Cosmetic(155)]
-	private static CosmeticDef MatrixCapeItem()
+	internal static CosmeticDef MatrixCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_12, StringDecryptor.Decode_2595());
 	}
 
 	[Cosmetic(160)]
-	private static CosmeticDef NeonCityCapeItem()
+	internal static CosmeticDef NeonCityCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_16, StringDecryptor.Decode_2596());
 	}
 
 	[Cosmetic(90)]
-	private static CosmeticDef TorioCapeItem()
+	internal static CosmeticDef TorioCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22, StringDecryptor.Decode_2597());
 	}
 
 	[Cosmetic(154)]
-	private static CosmeticDef ToriSakuraCapeItem()
+	internal static CosmeticDef ToriSakuraCapeItem()
 	{
 		return CapeVariantsItem(StringDecryptor.Decode_2598(), StringDecryptor.Decode_2599(), new(Enum22, string)[2]
 		{
@@ -203,36 +203,36 @@ internal static class CosmeticCatalog
 	}
 
 	[Cosmetic(150)]
-	private static CosmeticDef YesSirDaddyCapeItem()
+	internal static CosmeticDef YesSirDaddyCapeItem()
 	{
 		return CapeDesignItem(Enum22.enum22_5, StringDecryptor.Decode_2602());
 	}
 
 	[Cosmetic(300)]
-	private static CosmeticDef CatFootprintsItem()
+	internal static CosmeticDef CatFootprintsItem()
 	{
 		return Prints(Enum23.enum23_1, StringDecryptor.Decode_2603());
 	}
 
 	[Cosmetic(290)]
-	private static CosmeticDef DuckFootprintsItem()
+	internal static CosmeticDef DuckFootprintsItem()
 	{
 		return Prints(Enum23.enum23_0, StringDecryptor.Decode_2604());
 	}
 
 	[Cosmetic(320)]
-	private static CosmeticDef EmotePropsItem()
+	internal static CosmeticDef EmotePropsItem()
 	{
 		return Toggle(StringDecryptor.Decode_2605(), StringDecryptor.Decode_2606(), CosmeticSlot.EmoteProps, StringDecryptor.Decode_2607(), StringDecryptor.Decode_2608(), Class579.smethod_2683, Enum19.enum19, side: false, colorable: false);
 	}
 
 	[Cosmetic(310)]
-	private static CosmeticDef MagicCircleItem()
+	internal static CosmeticDef MagicCircleItem()
 	{
 		return Toggle(StringDecryptor.Decode_1451(), StringDecryptor.Decode_2609(), CosmeticSlot.MagicCircle, StringDecryptor.Decode_2607(), StringDecryptor.Decode_2610(), Class579.smethod_2678, Enum19.enum19_1);
 	}
 
-	private static CosmeticDef ModuleEffect(string module, CosmeticSlot slot, string name, Action<List<Struct316>, double, Vector3> build, Class1029 settings)
+	internal static CosmeticDef ModuleEffect(string module, CosmeticSlot slot, string name, Action<List<Struct316>, double, Vector3> build, SettingBase settings)
 	{
 		return new CosmeticDef
 		{
@@ -256,115 +256,115 @@ internal static class CosmeticCatalog
 	}
 
 	[Cosmetic(320)]
-	private static CosmeticDef JumpCircleItem()
+	internal static CosmeticDef JumpCircleItem()
 	{
 		return ModuleEffect(StringDecryptor.Decode_1897(), CosmeticSlot.JumpCircle, StringDecryptor.Decode_2222(), Class579.smethod_2679, Class761.smethod_3627());
 	}
 
 	[Cosmetic(330)]
-	private static CosmeticDef PlayerTrailItem()
+	internal static CosmeticDef PlayerTrailItem()
 	{
 		return ModuleEffect(StringDecryptor.Decode_2011(), CosmeticSlot.PlayerTrail, StringDecryptor.Decode_2220(), Class579.smethod_2681, Class811.smethod_3825());
 	}
 
 	[Cosmetic(340)]
-	private static CosmeticDef HitParticlesItem()
+	internal static CosmeticDef HitParticlesItem()
 	{
 		return ModuleEffect(StringDecryptor.Decode_1890(), CosmeticSlot.HitParticles, StringDecryptor.Decode_2224(), Class579.smethod_2682, Class748.smethod_3597());
 	}
 
 	[Cosmetic(50)]
-	private static CosmeticDef CatEarsItem()
+	internal static CosmeticDef CatEarsItem()
 	{
 		return Hat(Enum27.enum27_3, StringDecryptor.Decode_2612());
 	}
 
 	[Cosmetic(10)]
-	private static CosmeticDef ChinaHatItem()
+	internal static CosmeticDef ChinaHatItem()
 	{
 		return Hat(Enum27.enum27, StringDecryptor.Decode_2613(), rainbow: true);
 	}
 
 	[Cosmetic(270)]
-	private static CosmeticDef FoxMaskItem()
+	internal static CosmeticDef FoxMaskItem()
 	{
 		return Face(Enum26.enum26_0, StringDecryptor.Decode_2614());
 	}
 
 	[Cosmetic(60)]
-	private static CosmeticDef Gr3njaHatItem()
+	internal static CosmeticDef Gr3njaHatItem()
 	{
 		return Hat(Enum27.enum27_4, StringDecryptor.Decode_2615());
 	}
 
 	[Cosmetic(40)]
-	private static CosmeticDef HaloItem()
+	internal static CosmeticDef HaloItem()
 	{
 		return Hat(Enum27.enum27_2, StringDecryptor.Decode_2616());
 	}
 
 	[Cosmetic(30)]
-	private static CosmeticDef PoopItem()
+	internal static CosmeticDef PoopItem()
 	{
 		return Hat(Enum27.enum27_1, StringDecryptor.Decode_2617());
 	}
 
 	[Cosmetic(20)]
-	private static CosmeticDef RubberDuckItem()
+	internal static CosmeticDef RubberDuckItem()
 	{
 		return Hat(Enum27.enum27_0, StringDecryptor.Decode_2618());
 	}
 
 	[Cosmetic(70)]
-	private static CosmeticDef TorioBandanaItem()
+	internal static CosmeticDef TorioBandanaItem()
 	{
 		return Hat(Enum27.enum27_5, StringDecryptor.Decode_2619());
 	}
 
 	[Cosmetic(80)]
-	private static CosmeticDef TurkeyHatItem()
+	internal static CosmeticDef TurkeyHatItem()
 	{
 		return Hat(Enum27.enum27_6, StringDecryptor.Decode_2620());
 	}
 
 	[Cosmetic(85)]
-	private static CosmeticDef UshankaHatItem()
+	internal static CosmeticDef UshankaHatItem()
 	{
 		return Hat(Enum27.enum27_7, StringDecryptor.Decode_2621());
 	}
 
 	[Cosmetic(280)]
-	private static CosmeticDef VrGogglesItem()
+	internal static CosmeticDef VrGogglesItem()
 	{
 		return Face(Enum26.enum26_1, StringDecryptor.Decode_2622());
 	}
 
 	[Cosmetic(220)]
-	private static CosmeticDef Gr3njaBuddyItem()
+	internal static CosmeticDef Gr3njaBuddyItem()
 	{
 		return Toggle(StringDecryptor.Decode_1409(), StringDecryptor.Decode_2623(), CosmeticSlot.Buddy, StringDecryptor.Decode_2624(), StringDecryptor.Decode_2625(), Class579.smethod_2684, Enum19.enum19_0, side: true, colorable: false);
 	}
 
 	[Cosmetic(240)]
-	private static CosmeticDef Gr3njaCatItem()
+	internal static CosmeticDef Gr3njaCatItem()
 	{
 		return Toggle(StringDecryptor.Decode_1407(), StringDecryptor.Decode_2626(), CosmeticSlot.GroundCat, StringDecryptor.Decode_2624(), StringDecryptor.Decode_2627(), Class579.smethod_2674, Enum19.enum19_1, side: false, colorable: false);
 	}
 
 	[Cosmetic(250)]
-	private static CosmeticDef PitBullItem()
+	internal static CosmeticDef PitBullItem()
 	{
 		return Toggle(StringDecryptor.Decode_1408(), StringDecryptor.Decode_2628(), CosmeticSlot.Dog, StringDecryptor.Decode_2624(), StringDecryptor.Decode_2629(), Class579.smethod_2675, Enum19.enum19_0, side: true, colorable: false);
 	}
 
 	[Cosmetic(260)]
-	private static CosmeticDef SlimeItem()
+	internal static CosmeticDef SlimeItem()
 	{
 		return Cube(Enum28.enum28_0, StringDecryptor.Decode_2630(), side: true);
 	}
 
 	[Cosmetic(230)]
-	private static CosmeticDef TorioPetItem()
+	internal static CosmeticDef TorioPetItem()
 	{
 		return Toggle(StringDecryptor.Decode_1406(), StringDecryptor.Decode_2631(), CosmeticSlot.TorioPet, StringDecryptor.Decode_2624(), StringDecryptor.Decode_2632(), Class579.smethod_2673, Enum19.enum19_0, side: true);
 	}
@@ -386,22 +386,22 @@ internal static class CosmeticCatalog
 		return list;
 	}
 
-	private static void Activate(string module)
+	internal static void Activate(string module)
 	{
 		CosmeticsService.Activate(module);
 	}
 
-	private static Enum27 CurrentHat()
+	internal static Enum27 CurrentHat()
 	{
 		return Class637.smethod_3008(Class639.smethod_3032().property_303);
 	}
 
-	private static Enum22 CurrentDesign()
+	internal static Enum22 CurrentDesign()
 	{
 		return Class608.smethod_2851(Class615.smethod_2875().property_288);
 	}
 
-	private static CosmeticDef Hat(Enum27 type, string name, bool rainbow = false)
+	internal static CosmeticDef Hat(Enum27 type, string name, bool rainbow = false)
 	{
 		CosmeticDef cosmeticDef = new CosmeticDef();
 		cosmeticDef.Id = StringDecryptor.Decode_1507() + Class637.smethod_3009(type);
@@ -462,7 +462,7 @@ internal static class CosmeticCatalog
 		return cosmeticDef;
 	}
 
-	private static bool ChinaWorn()
+	internal static bool ChinaWorn()
 	{
 		if (Class639.smethod_3032().property_309)
 		{
@@ -471,7 +471,7 @@ internal static class CosmeticCatalog
 		return false;
 	}
 
-	private static CosmeticDef CapeDesignItem(Enum22 design, string name)
+	internal static CosmeticDef CapeDesignItem(Enum22 design, string name)
 	{
 		return new CosmeticDef
 		{
@@ -496,7 +496,7 @@ internal static class CosmeticCatalog
 		};
 	}
 
-	private static CosmeticDef CapeVariantsItem(string id, string name, (Enum22 Design, string Label)[] designs)
+	internal static CosmeticDef CapeVariantsItem(string id, string name, (Enum22 Design, string Label)[] designs)
 	{
 		return new CosmeticDef
 		{
@@ -549,7 +549,7 @@ internal static class CosmeticCatalog
 		}
 	}
 
-	private static CosmeticDef WingsItem(Enum20 type, string name)
+	internal static CosmeticDef WingsItem(Enum20 type, string name)
 	{
 		return new CosmeticDef
 		{
@@ -574,7 +574,7 @@ internal static class CosmeticCatalog
 		};
 	}
 
-	private static CosmeticDef Toggle(string id, string key, CosmeticSlot slot, string category, string name, Action<List<Struct316>, double, Vector3> build, Enum19 framing, bool side = false, bool colorable = true)
+	internal static CosmeticDef Toggle(string id, string key, CosmeticSlot slot, string category, string name, Action<List<Struct316>, double, Vector3> build, Enum19 framing, bool side = false, bool colorable = true)
 	{
 		return new CosmeticDef
 		{
@@ -600,7 +600,7 @@ internal static class CosmeticCatalog
 		};
 	}
 
-	private static CosmeticDef Cube(Enum28 type, string name, bool side = false)
+	internal static CosmeticDef Cube(Enum28 type, string name, bool side = false)
 	{
 		return new CosmeticDef
 		{
@@ -626,7 +626,7 @@ internal static class CosmeticCatalog
 		};
 	}
 
-	private static CosmeticDef Choice(string id, string key, string value, CosmeticSlot slot, string category, string name, Action<List<Struct316>, double, Vector3> build, Enum19 framing, Action? beforeEquip = null)
+	internal static CosmeticDef Choice(string id, string key, string value, CosmeticSlot slot, string category, string name, Action<List<Struct316>, double, Vector3> build, Enum19 framing, Action? beforeEquip = null)
 	{
 		return new CosmeticDef
 		{
@@ -652,7 +652,7 @@ internal static class CosmeticCatalog
 		};
 	}
 
-	private static void TakeOffBandana()
+	internal static void TakeOffBandana()
 	{
 		if (Host.IsModuleOn(StringDecryptor.Decode_1456()) && CurrentHat() == Enum27.enum27_5)
 		{
@@ -660,12 +660,12 @@ internal static class CosmeticCatalog
 		}
 	}
 
-	private static CosmeticDef Face(Enum26 type, string name)
+	internal static CosmeticDef Face(Enum26 type, string name)
 	{
 		return Choice(StringDecryptor.Decode_1449() + Class640.smethod_3034(type), StringDecryptor.Decode_2637(), Class640.smethod_3034(type), CosmeticSlot.Face, StringDecryptor.Decode_2633(), name, Class579.smethod_2676(type), Enum19.enum19, TakeOffBandana);
 	}
 
-	private static CosmeticDef Prints(Enum23 type, string name)
+	internal static CosmeticDef Prints(Enum23 type, string name)
 	{
 		return Choice(StringDecryptor.Decode_1450() + Class608.smethod_2830(type), StringDecryptor.Decode_2638(), Class608.smethod_2830(type), CosmeticSlot.Footprints, StringDecryptor.Decode_2607(), name, Class579.smethod_2677(type), Enum19.enum19_1);
 	}

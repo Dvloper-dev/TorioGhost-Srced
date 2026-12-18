@@ -11,13 +11,13 @@ namespace ns3;
 
 internal static class Class753
 {
-	private sealed class Class754
+	internal sealed class Class754
 	{
 		public int @int;
 
 		public nint nint;
 
-		public Class103.Struct34 struct34;
+		public ClientCore.Struct34 struct34;
 
 		public bool @bool;
 
@@ -45,7 +45,7 @@ internal static class Class753
 	}
 
 	[CompilerGenerated]
-	private sealed class Class755
+	internal sealed class Class755
 	{
 		public CancellationTokenSource cancellationTokenSource;
 
@@ -55,51 +55,51 @@ internal static class Class753
 		}
 	}
 
-	private const int @int = 10;
+	internal const int @int = 10;
 
-	private const int int_0 = 30;
+	internal const int int_0 = 30;
 
-	private const int int_1 = 500;
+	internal const int int_1 = 500;
 
-	private const int int_2 = 1000;
+	internal const int int_2 = 1000;
 
-	private const int int_3 = 300;
+	internal const int int_3 = 300;
 
-	private const int int_4 = 20;
+	internal const int int_4 = 20;
 
-	private const float @float = 0.0001f;
+	internal const float @float = 0.0001f;
 
-	private const float float_0 = 0.02f;
+	internal const float float_0 = 0.02f;
 
-	private const float float_1 = 0.03f;
+	internal const float float_1 = 0.03f;
 
-	private const float float_2 = 0.05f;
+	internal const float float_2 = 0.05f;
 
-	private const float float_3 = -0.105f;
+	internal const float float_3 = -0.105f;
 
-	private const float float_4 = 0f;
+	internal const float float_4 = 0f;
 
-	private const float float_5 = 100f;
+	internal const float float_5 = 100f;
 
-	private const float float_6 = 0.06f;
+	internal const float float_6 = 0.06f;
 
-	private const float float_7 = 0.25f;
+	internal const float float_7 = 0.25f;
 
-	private const float float_8 = 1E+09f;
+	internal const float float_8 = 1E+09f;
 
-	private const float float_9 = 0.5f;
+	internal const float float_9 = 0.5f;
 
-	private const int int_5 = 150;
+	internal const int int_5 = 150;
 
-	private const float float_10 = MathF.PI;
+	internal const float float_10 = MathF.PI;
 
-	private const float float_11 = MathF.PI / 2f;
+	internal const float float_11 = MathF.PI / 2f;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly object object_0 = new object();
+	internal static readonly object object_0 = new object();
 
-	private static CancellationTokenSource? cancellationTokenSource;
+	internal static CancellationTokenSource? cancellationTokenSource;
 
 	public static bool smethod_3609(bool P_0)
 	{
@@ -125,19 +125,19 @@ internal static class Class753
 			}
 			else
 			{
-				Class103.smethod_681(false);
+				ClientCore.smethod_681(false);
 			}
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1894(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1894(), P_0);
 		return true;
 	}
 
 	internal static void smethod_3610()
 	{
-		smethod_3609(Class975.smethod_4609(StringDecryptor.Decode_1895()));
+		smethod_3609(NotificationState.smethod_4609(StringDecryptor.Decode_1895()));
 	}
 
-	private static void smethod_3611(CancellationToken P_0)
+	internal static void smethod_3611(CancellationToken P_0)
 	{
 		Dictionary<nint, Class754> dictionary = new Dictionary<nint, Class754>();
 		SortedSet<int> sortedSet = new SortedSet<int>();
@@ -150,8 +150,8 @@ internal static class Class753
 			int millisecondsTimeout = 500;
 			try
 			{
-				bool num4 = Class103.smethod_679();
-				_ = Class103.smethod_677() != text;
+				bool num4 = ClientCore.smethod_679();
+				_ = ClientCore.smethod_677() != default!;
 				if (num4)
 				{
 					lock (object_0)
@@ -160,21 +160,21 @@ internal static class Class753
 						{
 							break;
 						}
-						if (num2 != Class103.smethod_675() || num2 < 0)
+						if (num2 != ClientCore.smethod_675() || num2 < 0)
 						{
-							num2 = Class103.smethod_675();
+							num2 = ClientCore.smethod_675();
 							dictionary.Clear();
 							sortedSet.Clear();
 							num = 0;
 							for (int i = 0; i < 256; i++)
 							{
-								Class103.smethod_684(i, IntPtr.Zero, default(Class103.Struct34), true);
+								ClientCore.smethod_684(i, IntPtr.Zero, default(ClientCore.Struct34), true);
 							}
 							lock (@object)
 							{
 								if (!P_0.IsCancellationRequested)
 								{
-									Class103.smethod_681(true);
+									ClientCore.smethod_681(true);
 								}
 							}
 						}
@@ -185,16 +185,16 @@ internal static class Class753
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_1896(), 110, StringDecryptor.Decode_1277());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1896(), 110, StringDecryptor.Decode_1277());
 			}
 			P_0.WaitHandle.WaitOne(millisecondsTimeout);
 		}
 	}
 
-	private static void smethod_3612(Dictionary<nint, Class754> P_0, SortedSet<int> P_1, ref int P_2, ref uint P_3)
+	internal static void smethod_3612(Dictionary<nint, Class754> P_0, SortedSet<int> P_1, ref int P_2, ref uint P_3)
 	{
 		long tickCount = Environment.TickCount64;
-		Class103.Struct35[] array = Class103.smethod_683(P_2);
+		ClientCore.Struct35[] array = ClientCore.smethod_683(P_2);
 		if (array == null)
 		{
 			return;
@@ -202,12 +202,12 @@ internal static class Class753
 		float num = (float)(Class756.smethod_3615().property_343 * Math.PI / 180.0);
 		foreach (Class754 item in new List<Class754>(P_0.Values))
 		{
-			Class103.Struct35 @struct = array[item.@int];
+			ClientCore.Struct35 @struct = array[item.@int];
 			if (@struct.method_490() != item.nint || @struct.method_496() == item.int_0)
 			{
 				if (tickCount - item.@long > 1000)
 				{
-					Class103.smethod_684(item.@int, IntPtr.Zero, default(Class103.Struct34), true);
+					ClientCore.smethod_684(item.@int, IntPtr.Zero, default(ClientCore.Struct34), true);
 					P_0.Remove(item.nint);
 					P_1.Add(item.@int);
 				}
@@ -224,7 +224,7 @@ internal static class Class753
 			item.float_1 = @struct.method_492();
 			smethod_3614(item, num, tickCount);
 		}
-		foreach (nint item2 in Class103.smethod_682(ref P_3))
+		foreach (nint item2 in ClientCore.smethod_682(ref P_3))
 		{
 			if (P_0.ContainsKey(item2))
 			{
@@ -254,15 +254,15 @@ internal static class Class753
 				@float = Random.Shared.NextSingle() * 2f * MathF.PI,
 				float_0 = ((Random.Shared.Next(2) == 0) ? 1f : (-1f))
 			};
-			@class.struct34 = new Class103.Struct34(0f, 0f, 0f, 0f, 0.05f, 0f, 0.05f, 0.05f, @class.@float);
-			P_0[item2] = @class;
-			Class103.smethod_684(num2, item2, in @class.struct34, true);
+			@class.struct34 = new ClientCore.Struct34(0f, 0f, 0f, 0f, 0.05f, 0f, 0.05f, 0.05f, @class.@float);
+			P_0[item2] = default!;
+			ClientCore.smethod_684(num2, item2, in @class.struct34, true);
 		}
 	}
 
-	private static bool? smethod_3613(nint P_0)
+	internal static bool? smethod_3613(nint P_0)
 	{
-		(string, nint)? tuple = Class103.smethod_686(P_0);
+		(string, nint)? tuple = ClientCore.smethod_686(P_0);
 		if (tuple.HasValue)
 		{
 			(string, nint) valueOrDefault = tuple.GetValueOrDefault();
@@ -270,7 +270,7 @@ internal static class Class753
 			{
 				return true;
 			}
-			Class103.Class107 @class = Class103.smethod_325(valueOrDefault.Item2) ?? Class103.smethod_341(valueOrDefault.Item1);
+			ClientCore.Class107 @class = ClientCore.smethod_325(valueOrDefault.Item2) ?? ClientCore.smethod_341(valueOrDefault.Item1);
 			if (!(@class == null))
 			{
 				return !@class.method_379() && @class.method_389() == null;
@@ -280,9 +280,9 @@ internal static class Class753
 		return null;
 	}
 
-	private static void smethod_3614(Class754 P_0, float P_1, long P_2)
+	internal static void smethod_3614(Class754 P_0, float P_1, long P_2)
 	{
-		(float, float, float, float, float, float)? tuple = Class103.smethod_685(P_0.nint);
+		(float, float, float, float, float, float)? tuple = ClientCore.smethod_685(P_0.nint);
 		if (!tuple.HasValue)
 		{
 			return;
@@ -323,7 +323,7 @@ internal static class Class753
 		if (!flag2)
 		{
 			float num6 = P_1 * P_0.float_0;
-			P_0.struct34 = new Class103.Struct34(num4 - num6 * num3, num6, -1E+09f, 1E+09f, 0.05f, 0f, 0.05f, 0.05f, P_0.@float);
+			P_0.struct34 = new ClientCore.Struct34(num4 - num6 * num3, num6, -1E+09f, 1E+09f, 0.05f, 0f, 0.05f, 0.05f, P_0.@float);
 		}
 		else
 		{
@@ -332,16 +332,16 @@ internal static class Class753
 			float num9 = num8 + num7 * MathF.Round((num4 - num8) / num7);
 			if (flag)
 			{
-				P_0.struct34 = new Class103.Struct34(num9, 0f, num9, num9, num2, 0f, num2, num2, P_0.@float);
+				P_0.struct34 = new ClientCore.Struct34(num9, 0f, num9, num9, num2, 0f, num2, num2, P_0.@float);
 			}
 			else
 			{
 				float num10 = Math.Clamp(Math.Abs(num9 - num4) / Math.Max(P_1, 6f), 0.06f, 0.25f);
 				float num11 = (num9 - num4) / num10;
 				float num12 = (num2 - num5) / num10;
-				P_0.struct34 = new Class103.Struct34(num4 - num11 * num3, num11, Math.Min(num4, num9), Math.Max(num4, num9), num5 - num12 * num3, num12, Math.Min(num5, num2), Math.Max(num5, num2), P_0.@float);
+				P_0.struct34 = new ClientCore.Struct34(num4 - num11 * num3, num11, Math.Min(num4, num9), Math.Max(num4, num9), num5 - num12 * num3, num12, Math.Min(num5, num2), Math.Max(num5, num2), P_0.@float);
 			}
 		}
-		Class103.smethod_684(P_0.@int, P_0.nint, in P_0.struct34);
+		ClientCore.smethod_684(P_0.@int, P_0.nint, in P_0.struct34);
 	}
 }

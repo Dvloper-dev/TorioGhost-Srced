@@ -19,14 +19,14 @@ namespace TorioClient.GUI.Hud;
 
 internal static class HudEditor
 {
-	private sealed class ItemUi
+	internal sealed class ItemUi
 	{
-		public readonly StackPanel Extra = new StackPanel
+		public StackPanel Extra = new StackPanel
 		{
 			Visibility = Visibility.Collapsed
 		};
 
-		public readonly Dictionary<string, Border> Buttons = new Dictionary<string, Border>(StringComparer.OrdinalIgnoreCase);
+		public Dictionary<string, Border> Buttons = new Dictionary<string, Border>(StringComparer.OrdinalIgnoreCase);
 
 		public List<(string Name, bool Shown)> Items = new List<(string, bool)>();
 
@@ -35,57 +35,57 @@ internal static class HudEditor
 		public string Key = StringDecryptor.Decode_0();
 	}
 
-	private const double SnapDistance = 6.0;
+	internal const double SnapDistance = 6.0;
 
-	private static Window? _window;
+	internal static Window? _window;
 
-	private static Canvas? _canvas;
+	internal static Canvas? _canvas;
 
-	private static ScaleTransform _toolbarScale = new ScaleTransform(1.0, 1.0);
+	internal static ScaleTransform _toolbarScale = new ScaleTransform(1.0, 1.0);
 
-	private const double ToolbarRefHeight = 1080.0;
+	internal const double ToolbarRefHeight = 1080.0;
 
-	private static Line? _guideV;
+	internal static Line? _guideV;
 
-	private static Line? _guideH;
+	internal static Line? _guideH;
 
-	private static DispatcherTimer? _timer;
+	internal static DispatcherTimer? _timer;
 
-	private static Action? _onClosed;
+	internal static Action? _onClosed;
 
-	private static IDisposable? _keySub;
+	internal static IDisposable? _keySub;
 
-	private static readonly Dictionary<string, Border> _boxes = new Dictionary<string, Border>();
+	internal static readonly Dictionary<string, Border> _boxes = new Dictionary<string, Border>();
 
-	private static readonly Dictionary<string, Rect> _hudRects = new Dictionary<string, Rect>();
+	internal static readonly Dictionary<string, Rect> _hudRects = new Dictionary<string, Rect>();
 
-	private static readonly Dictionary<string, (double L, double R)> _pads = new Dictionary<string, (double, double)>();
+	internal static readonly Dictionary<string, (double L, double R)> _pads = new Dictionary<string, (double, double)>();
 
-	private static readonly Dictionary<string, ItemUi> _itemUis = new Dictionary<string, ItemUi>();
+	internal static readonly Dictionary<string, ItemUi> _itemUis = new Dictionary<string, ItemUi>();
 
-	private static int _itemPoll;
+	internal static int _itemPoll;
 
-	private static TextBlock? _emptyHint;
+	internal static TextBlock? _emptyHint;
 
-	private static string? _dragId;
+	internal static string? _dragId;
 
-	private static Point _dragStartMouse;
+	internal static Point _dragStartMouse;
 
-	private static Point _dragStartBox;
+	internal static Point _dragStartBox;
 
-	private static int _resizeCorner = -1;
+	internal static int _resizeCorner = -1;
 
-	private static Point _resizeFixed;
+	internal static Point _resizeFixed;
 
-	private static Size _resizeBase;
+	internal static Size _resizeBase;
 
-	private static bool _closing;
+	internal static bool _closing;
 
-	private static bool _hiddenForFocus;
+	internal static bool _hiddenForFocus;
 
-	private const double ItemButtonGap = 6.0;
+	internal const double ItemButtonGap = 6.0;
 
-	private const double BoxButtonPad = 4.0;
+	internal const double BoxButtonPad = 4.0;
 
 	public static bool IsOpen
 	{
@@ -201,8 +201,8 @@ internal static class HudEditor
 		_window.SourceInitialized += delegate
 		{
 			nint handle = new WindowInteropHelper(_window).Handle;
-			long num2 = Class937.smethod_4286(handle, -20);
-			Class937.smethod_4287(handle, -20, (nint)(num2 | 0x8000000 | 0x80));
+			long num2 = ProcessManager.smethod_4286(handle, -20);
+			ProcessManager.smethod_4287(handle, -20, (nint)(num2 | 0x8000000 | 0x80));
 			OverlayHelper.ApplyStreamProtection(handle, Class283.smethod_1536());
 		};
 		_window.Closed += delegate
@@ -220,12 +220,12 @@ internal static class HudEditor
 			Refresh();
 		};
 		_timer.Start();
-		Class103.smethod_469(true);
-		if (!Class103.smethod_458())
+		ClientCore.smethod_469(true);
+		if (!ClientCore.smethod_458())
 		{
-			Class103.smethod_1000(true);
+			ClientCore.smethod_1000(true);
 		}
-		Class937.smethod_4310(IntPtr.Zero);
+		ProcessManager.smethod_4310(IntPtr.Zero);
 		if (_keySub == null)
 		{
 			_keySub = Class868.smethod_4066(StringDecryptor.Decode_2558(), 450, KeyboardHook);
@@ -238,7 +238,7 @@ internal static class HudEditor
 	}
 
 	[Conditional("DEBUG")]
-	private static void LogFirstFrame(Stopwatch sw, double built, double huds, double shown)
+	internal static void LogFirstFrame(Stopwatch sw, double built, double huds, double shown)
 	{
 		EventHandler onFrame = null;
 		onFrame = delegate
@@ -248,9 +248,9 @@ internal static class HudEditor
 		CompositionTarget.Rendering += onFrame;
 	}
 
-	private static bool KeyboardHook(int nCode, nint wParam, nint lParam)
+	internal static bool KeyboardHook(int nCode, nint wParam, nint lParam)
 	{
-		if (nCode >= 0 && (wParam == 256 || wParam == 260) && Marshal.PtrToStructure<Class937.Struct394>(lParam).@uint == 27)
+		if (nCode >= 0 && (wParam == 256 || wParam == 260) && Marshal.PtrToStructure<ProcessManager.Struct394>(lParam).@uint == 27)
 		{
 			_window?.Dispatcher.BeginInvoke(new Action(Close));
 			return true;
@@ -284,11 +284,11 @@ internal static class HudEditor
 	}
 
 	[Conditional("DEBUG")]
-	private static void LogClose(double ended, double closed)
+	internal static void LogClose(double ended, double closed)
 	{
 	}
 
-	private static void OnWindowClosed()
+	internal static void OnWindowClosed()
 	{
 		if (!_closing)
 		{
@@ -300,14 +300,14 @@ internal static class HudEditor
 		_closing = false;
 	}
 
-	private static void EndSession()
+	internal static void EndSession()
 	{
 		_closing = true;
 		_timer?.Stop();
 		_timer = null;
 		_keySub?.Dispose();
 		_keySub = null;
-		Class103.smethod_1001(true);
+		ClientCore.smethod_1001(true);
 		if (_dragId != null)
 		{
 			HudLayout.Commit(_dragId);
@@ -324,24 +324,24 @@ internal static class HudEditor
 		HudEditor.OpenChanged?.Invoke(obj: false);
 		if (!GuiOverlayManager.Instance.OverlayShown)
 		{
-			Class103.smethod_469(false);
+			ClientCore.smethod_469(false);
 		}
 	}
 
-	private static Rect? GameBounds()
+	internal static Rect? GameBounds()
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue || tuple.Value.Item3 < 200 || tuple.Value.Item4 < 200)
 		{
 			return null;
 		}
-		(uint DpiX, uint DpiY) tuple2 = Class900.sproperty_12.method_2252();
+		(uint DpiX, uint DpiY) tuple2 = WindowManager.sproperty_12.method_2252();
 		double num = (double)tuple2.DpiX / 96.0;
 		double num2 = (double)tuple2.DpiY / 96.0;
 		return new Rect((double)tuple.Value.Item1 / num, (double)tuple.Value.Item2 / num2, (double)tuple.Value.Item3 / num, (double)tuple.Value.Item4 / num2);
 	}
 
-	private static Border MakeBox(HudElement element, Brush accent)
+	internal static Border MakeBox(HudElement element, Brush accent)
 	{
 		Border box = new Border
 		{
@@ -411,7 +411,7 @@ internal static class HudEditor
 		return box;
 	}
 
-	private static UIElement MakeToolbar()
+	internal static UIElement MakeToolbar()
 	{
 		Button obj = new Button
 		{
@@ -454,15 +454,15 @@ internal static class HudEditor
 		return obj;
 	}
 
-	private static bool GameInFront()
+	internal static bool GameInFront()
 	{
-		nint num = Class937.smethod_4298();
-		Class937.smethod_4300(num, out var num2);
-		nint num3 = Class900.sproperty_12.method_2250();
+		nint num = ProcessManager.smethod_4298();
+		ProcessManager.smethod_4300(num, out var num2);
+		nint num3 = WindowManager.sproperty_12.method_2250();
 		uint num4 = 0u;
 		if (num3 != IntPtr.Zero)
 		{
-			Class937.smethod_4300(num3, out num4);
+			ProcessManager.smethod_4300(num3, out num4);
 		}
 		if (num2 != (uint)Environment.ProcessId && num != num3)
 		{
@@ -475,7 +475,7 @@ internal static class HudEditor
 		return true;
 	}
 
-	private static void Refresh()
+	internal static void Refresh()
 	{
 		if (_window == null || _canvas == null || _closing)
 		{
@@ -503,7 +503,7 @@ internal static class HudEditor
 		}
 	}
 
-	private static void Layout(Rect b)
+	internal static void Layout(Rect b)
 	{
 		if (Math.Abs(_window.Left - b.X) > 0.5 || Math.Abs(_window.Top - b.Y) > 0.5 || Math.Abs(_window.Width - b.Width) > 0.5 || Math.Abs(_window.Height - b.Height) > 0.5)
 		{
@@ -572,7 +572,7 @@ internal static class HudEditor
 		}
 	}
 
-	private static void OnMouseMove(object sender, MouseEventArgs e)
+	internal static void OnMouseMove(object sender, MouseEventArgs e)
 	{
 		if (_dragId == null || _canvas == null || _window == null || !_boxes.TryGetValue(_dragId, out Border value))
 		{
@@ -647,7 +647,7 @@ internal static class HudEditor
 		}
 	}
 
-	private static void UpdateItems(HudElement element, bool reread, double w, double h)
+	internal static void UpdateItems(HudElement element, bool reread, double w, double h)
 	{
 		ItemUi itemUi = _itemUis[element.Id];
 		if (!_boxes.TryGetValue(element.Id, out Border value) || value.Visibility != Visibility.Visible || _canvas == null)
@@ -680,7 +680,7 @@ internal static class HudEditor
 		if (text != itemUi.Key)
 		{
 			RebuildItems(element, itemUi, rects, flag, num, num / scale);
-			itemUi.Key = text;
+			itemUi.Key = default!;
 		}
 		double num2 = left;
 		double num3 = value2.Right;
@@ -734,7 +734,7 @@ internal static class HudEditor
 		Canvas.SetTop(itemUi.Extra, Math.Clamp(value6, 0.0, Math.Max(0.0, h - height)));
 	}
 
-	private static void RebuildItems(HudElement element, ItemUi ui, IReadOnlyDictionary<string, Rect> rects, bool buttonsLeft, double rowButton, double extraButton)
+	internal static void RebuildItems(HudElement element, ItemUi ui, IReadOnlyDictionary<string, Rect> rects, bool buttonsLeft, double rowButton, double extraButton)
 	{
 		foreach (Border value in ui.Buttons.Values)
 		{
@@ -781,7 +781,7 @@ internal static class HudEditor
 		}
 	}
 
-	private static void PlaceBox(string id, Border box, Rect hud)
+	internal static void PlaceBox(string id, Border box, Rect hud)
 	{
 		_hudRects[id] = hud;
 		(double, double) value;
@@ -792,7 +792,7 @@ internal static class HudEditor
 		Canvas.SetTop(box, hud.Top);
 	}
 
-	private static Rect HudRect(string id, Border box)
+	internal static Rect HudRect(string id, Border box)
 	{
 		if (!_hudRects.TryGetValue(id, out var value))
 		{
@@ -801,7 +801,7 @@ internal static class HudEditor
 		return value;
 	}
 
-	private static Border MakeItemButton(HudElement element, ItemUi ui, string name, bool shown, double size)
+	internal static Border MakeItemButton(HudElement element, ItemUi ui, string name, bool shown, double size)
 	{
 		Color color = Class259.smethod_1404();
 		Color idle = (shown ? Color.FromArgb(200, 34, 34, 40) : Color.FromArgb(230, color.R, color.G, color.B));
@@ -868,7 +868,7 @@ internal static class HudEditor
 		return border;
 	}
 
-	private static string ElementName(string id)
+	internal static string ElementName(string id)
 	{
 		foreach (HudElement element in HudLayout.Elements)
 		{
@@ -880,15 +880,15 @@ internal static class HudEditor
 		return id;
 	}
 
-	private static void SetLabel(Border box, string text)
+	internal static void SetLabel(Border box, string text)
 	{
 		if (box.Child is Grid grid && grid.Children.Count > 0 && grid.Children[0] is TextBlock textBlock)
 		{
-			textBlock.Text = text;
+			textBlock.Text = default!;
 		}
 	}
 
-	private static double Snap(double v, double[] targets, Func<double, double> guideAt, ref double? guide)
+	internal static double Snap(double v, double[] targets, Func<double, double> guideAt, ref double? guide)
 	{
 		foreach (double num in targets)
 		{
@@ -901,7 +901,7 @@ internal static class HudEditor
 		return v;
 	}
 
-	private static void ShowGuide(Line line, double? at, bool vertical, double w, double h)
+	internal static void ShowGuide(Line line, double? at, bool vertical, double w, double h)
 	{
 		if (!at.HasValue)
 		{
@@ -925,7 +925,7 @@ internal static class HudEditor
 		line.Visibility = Visibility.Visible;
 	}
 
-	private static void OnMouseUp(object sender, MouseButtonEventArgs e)
+	internal static void OnMouseUp(object sender, MouseButtonEventArgs e)
 	{
 		if (_dragId != null)
 		{

@@ -5,22 +5,22 @@ using ns4;
 
 namespace ns9;
 
-[Class1036("wtap")]
-internal sealed class Class394 : Class1029
+[SettingCategoryAttribute("wtap")]
+internal sealed class Class394 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class394 class394 = new Class394();
+	internal static readonly Class394 class394 = new Class394();
 
 	[CompilerGenerated]
-	private Struct444 struct444 = new Struct444(55.0, 85.0);
+	internal Struct444 struct444 = new Struct444(55.0, 85.0);
 
 	[CompilerGenerated]
-	private double @double = 100.0;
+	internal double @double = 100.0;
 
 	[CompilerGenerated]
-	private bool @bool = true;
+	internal bool @bool = true;
 
-	[Class1045("hold_min", "hold_max", "Hold", 20.0, 200.0, 290, Unit = " ms")]
+	[SettingRange3("hold_min", "hold_max", "Hold", 20.0, 200.0, 290, Unit = " ms")]
 	public Struct444 property_120
 	{
 		[CompilerGenerated]
@@ -31,11 +31,11 @@ internal sealed class Class394 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			struct444 = @struct;
+			struct444 = value;
 		}
 	}
 
-	[Class1039("chance", "Chance", 1.0, 100.0, 293, Unit = "%")]
+	[SettingRange("chance", "Chance", 1.0, 100.0, 293, Unit = "%")]
 	public double property_121
 	{
 		[CompilerGenerated]
@@ -46,11 +46,11 @@ internal sealed class Class394 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 
-	[Class1038("only_target", "Only on Target", 296)]
+	[SettingEnum("only_target", "Only on Target", 296)]
 	public bool property_122
 	{
 		[CompilerGenerated]
@@ -61,7 +61,7 @@ internal sealed class Class394 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 

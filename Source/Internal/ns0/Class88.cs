@@ -5,79 +5,79 @@ namespace ns0;
 public class Class88
 {
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private int int_0;
+	internal int int_0;
 
 	[CompilerGenerated]
-	private int int_1;
+	internal int int_1;
 
 	[CompilerGenerated]
-	private int int_2 = 120;
+	internal int int_2 = 120;
 
 	[CompilerGenerated]
-	private int int_3 = 80;
+	internal int int_3 = 80;
 
 	[CompilerGenerated]
-	private bool bool_0;
+	internal bool bool_0;
 
 	[CompilerGenerated]
-	private bool bool_1;
+	internal bool bool_1;
 
 	[CompilerGenerated]
-	private bool bool_2;
+	internal bool bool_2;
 
 	[CompilerGenerated]
-	private bool bool_3;
+	internal bool bool_3;
 
 	[CompilerGenerated]
-	private int int_4 = 5000;
+	internal int int_4 = 5000;
 
 	[CompilerGenerated]
-	private int int_5;
+	internal int int_5;
 
 	[CompilerGenerated]
-	private int int_6;
+	internal int int_6;
 
 	[CompilerGenerated]
-	private double @double;
+	internal double @double;
 
 	[CompilerGenerated]
-	private bool bool_4;
+	internal bool bool_4;
 
 	[CompilerGenerated]
-	private bool bool_5;
+	internal bool bool_5;
 
 	[CompilerGenerated]
-	private bool bool_6;
+	internal bool bool_6;
 
 	[CompilerGenerated]
-	private bool bool_7;
+	internal bool bool_7;
 
 	[CompilerGenerated]
-	private int int_7 = 5000;
+	internal int int_7 = 5000;
 
 	[CompilerGenerated]
-	private bool bool_8;
+	internal bool bool_8;
 
 	[CompilerGenerated]
-	private int int_8 = 150;
+	internal int int_8 = 150;
 
 	[CompilerGenerated]
-	private int int_9 = 100;
+	internal int int_9 = 100;
 
 	[CompilerGenerated]
-	private int int_10 = 200;
+	internal int int_10 = 200;
 
 	[CompilerGenerated]
-	private bool bool_9;
+	internal bool bool_9;
 
 	[CompilerGenerated]
-	private int int_11 = 100;
+	internal int int_11 = 100;
 
 	[SpecialName]
 	[CompilerGenerated]

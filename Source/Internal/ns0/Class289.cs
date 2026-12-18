@@ -17,14 +17,14 @@ namespace ns0;
 internal static class Class289
 {
 	[CompilerGenerated]
-	private static class Class290
+	internal static class Class290
 	{
 		public static HwndSourceHook hwndSourceHook;
 	}
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class291
+	internal sealed class Class291
 	{
 		public static readonly Class291 class291 = new Class291();
 
@@ -57,7 +57,7 @@ internal static class Class289
 	}
 
 	[CompilerGenerated]
-	private sealed class Class292
+	internal sealed class Class292
 	{
 		public Application application;
 
@@ -78,49 +78,49 @@ internal static class Class289
 		}
 	}
 
-	private const int @int = 0;
+	internal const int @int = 0;
 
-	private const int int_0 = 1;
+	internal const int int_0 = 1;
 
-	private const int int_1 = 2;
+	internal const int int_1 = 2;
 
-	private const int int_2 = 1;
+	internal const int int_2 = 1;
 
-	private const int int_3 = 2;
+	internal const int int_3 = 2;
 
-	private const int int_4 = 4;
+	internal const int int_4 = 4;
 
-	private const int int_5 = 1024;
+	internal const int int_5 = 1024;
 
-	private const int int_6 = 1101;
+	internal const int int_6 = 1101;
 
-	private const int int_7 = 514;
+	internal const int int_7 = 514;
 
-	private const int int_8 = 515;
+	internal const int int_8 = 515;
 
-	private const int int_9 = 517;
+	internal const int int_9 = 517;
 
-	private const uint @uint = 0u;
+	internal const uint @uint = 0u;
 
-	private const uint uint_0 = 2048u;
+	internal const uint uint_0 = 2048u;
 
-	private const uint uint_1 = 2u;
+	internal const uint uint_1 = 2u;
 
-	private const uint uint_2 = 256u;
+	internal const uint uint_2 = 256u;
 
-	private const uint uint_3 = 0u;
+	internal const uint uint_3 = 0u;
 
-	private const int int_10 = 1001;
+	internal const int int_10 = 1001;
 
-	private const int int_11 = 1002;
+	internal const int int_11 = 1002;
 
-	private static Window? window;
+	internal static Window? window;
 
-	private static HwndSource? hwndSource;
+	internal static HwndSource? hwndSource;
 
-	private static nint nint;
+	internal static nint nint;
 
-	private static bool @bool;
+	internal static bool @bool;
 
 	public static void smethod_1538(Window P_0)
 	{
@@ -176,7 +176,7 @@ internal static class Class289
 		});
 	}
 
-	private static void smethod_1542()
+	internal static void smethod_1542()
 	{
 		if (hwndSource == null)
 		{
@@ -192,7 +192,7 @@ internal static class Class289
 		}
 	}
 
-	private static nint smethod_1543(nint P_0, int P_1, nint P_2, nint P_3, ref bool P_4)
+	internal static nint smethod_1543(nint P_0, int P_1, nint P_2, nint P_3, ref bool P_4)
 	{
 		if (P_1 == 1101)
 		{
@@ -211,7 +211,7 @@ internal static class Class289
 		return IntPtr.Zero;
 	}
 
-	private static void smethod_1544()
+	internal static void smethod_1544()
 	{
 		if (window == null)
 		{
@@ -245,26 +245,26 @@ internal static class Class289
 		window.Topmost = false;
 	}
 
-	private static void smethod_1545()
+	internal static void smethod_1545()
 	{
 		if (hwndSource == null)
 		{
 			return;
 		}
-		nint num = Class937.smethod_4345();
+		nint num = ProcessManager.smethod_4345();
 		if (num == IntPtr.Zero)
 		{
 			return;
 		}
 		try
 		{
-			Class937.smethod_4346(num, 0u, new IntPtr(1001), StringDecryptor.Decode_999());
-			Class937.smethod_4346(num, 2048u, IntPtr.Zero, null);
-			Class937.smethod_4346(num, 0u, new IntPtr(1002), StringDecryptor.Decode_1000());
-			if (Class937.smethod_4326(out var @struct))
+			ProcessManager.smethod_4346(num, 0u, new IntPtr(1001), StringDecryptor.Decode_999());
+			ProcessManager.smethod_4346(num, 2048u, IntPtr.Zero, null);
+			ProcessManager.smethod_4346(num, 0u, new IntPtr(1002), StringDecryptor.Decode_1000());
+			if (ProcessManager.smethod_4326(out var @struct))
 			{
-				Class937.smethod_4295(hwndSource.Handle);
-				switch (Class937.smethod_4348(num, 258u, @struct.@int, @struct.int_0, 0, hwndSource.Handle, IntPtr.Zero))
+				ProcessManager.smethod_4295(hwndSource.Handle);
+				switch (ProcessManager.smethod_4348(num, 258u, @struct.@int, @struct.int_0, 0, hwndSource.Handle, IntPtr.Zero))
 				{
 				case 1001:
 					smethod_1544();
@@ -277,11 +277,11 @@ internal static class Class289
 		}
 		finally
 		{
-			Class937.smethod_4347(num);
+			ProcessManager.smethod_4347(num);
 		}
 	}
 
-	private static void smethod_1546()
+	internal static void smethod_1546()
 	{
 		Application application = Application.Current;
 		if (application == null)
@@ -305,44 +305,44 @@ internal static class Class289
 		});
 	}
 
-	private static void smethod_1547()
+	internal static void smethod_1547()
 	{
 		if (hwndSource != null)
 		{
 			if (nint != IntPtr.Zero)
 			{
-				Class937.smethod_4344(nint);
+				ProcessManager.smethod_4344(nint);
 			}
 			nint = smethod_1550();
 			if (nint == IntPtr.Zero)
 			{
-				nint = Class937.smethod_4343(IntPtr.Zero, new IntPtr(32512));
+				nint = ProcessManager.smethod_4343(IntPtr.Zero, new IntPtr(32512));
 			}
-			Class937.Struct401 @struct = smethod_1549();
-			Class937.smethod_4380(0, ref @struct);
-			Class937.smethod_4380(1, ref @struct);
+			ProcessManager.Struct401 @struct = smethod_1549();
+			ProcessManager.smethod_4380(0, ref @struct);
+			ProcessManager.smethod_4380(1, ref @struct);
 		}
 	}
 
-	private static void smethod_1548()
+	internal static void smethod_1548()
 	{
 		if (hwndSource != null)
 		{
-			Class937.Struct401 @struct = smethod_1549();
-			Class937.smethod_4380(2, ref @struct);
+			ProcessManager.Struct401 @struct = smethod_1549();
+			ProcessManager.smethod_4380(2, ref @struct);
 			if (nint != IntPtr.Zero)
 			{
-				Class937.smethod_4344(nint);
+				ProcessManager.smethod_4344(nint);
 				nint = IntPtr.Zero;
 			}
 		}
 	}
 
-	private static Class937.Struct401 smethod_1549()
+	internal static ProcessManager.Struct401 smethod_1549()
 	{
-		return new Class937.Struct401
+		return new ProcessManager.Struct401
 		{
-			@int = Marshal.SizeOf<Class937.Struct401>(),
+			@int = Marshal.SizeOf<ProcessManager.Struct401>(),
 			nint = (hwndSource?.Handle ?? IntPtr.Zero),
 			int_0 = 1,
 			int_1 = 7,
@@ -352,7 +352,7 @@ internal static class Class289
 		};
 	}
 
-	private static nint smethod_1550()
+	internal static nint smethod_1550()
 	{
 		try
 		{
@@ -379,7 +379,7 @@ internal static class Class289
 		}
 	}
 
-	private static BitmapSource smethod_1551(BitmapSource P_0)
+	internal static BitmapSource smethod_1551(BitmapSource P_0)
 	{
 		DrawingVisual drawingVisual = new DrawingVisual();
 		using (DrawingContext drawingContext = drawingVisual.RenderOpen())
@@ -397,13 +397,13 @@ internal static class Class289
 		return formatConvertedBitmap;
 	}
 
-	private static nint smethod_1552(int P_0, int P_1, byte[] P_2)
+	internal static nint smethod_1552(int P_0, int P_1, byte[] P_2)
 	{
-		Class937.Struct405 @struct = new Class937.Struct405
+		ProcessManager.Struct405 @struct = new ProcessManager.Struct405
 		{
-			struct403 = new Class937.Struct403
+			struct403 = new ProcessManager.Struct403
 			{
-				@uint = (uint)Marshal.SizeOf<Class937.Struct403>(),
+				@uint = (uint)Marshal.SizeOf<ProcessManager.Struct403>(),
 				@int = P_0,
 				int_0 = -P_1,
 				@ushort = 1,
@@ -413,7 +413,7 @@ internal static class Class289
 			}
 		};
 		nint num2;
-		nint num = Class937.smethod_4381(IntPtr.Zero, ref @struct, 0u, out num2, IntPtr.Zero, 0u);
+		nint num = ProcessManager.smethod_4381(IntPtr.Zero, ref @struct, 0u, out num2, IntPtr.Zero, 0u);
 		if (num == IntPtr.Zero || num2 == IntPtr.Zero)
 		{
 			return IntPtr.Zero;
@@ -422,12 +422,12 @@ internal static class Class289
 		try
 		{
 			Marshal.Copy(P_2, 0, num2, P_2.Length);
-			num3 = Class937.smethod_4382(P_0, P_1, 1u, 1u, IntPtr.Zero);
+			num3 = ProcessManager.smethod_4382(P_0, P_1, 1u, 1u, IntPtr.Zero);
 			if (num3 == IntPtr.Zero)
 			{
 				return IntPtr.Zero;
 			}
-			Class937.Struct402 struct2 = new Class937.Struct402
+			ProcessManager.Struct402 struct2 = new ProcessManager.Struct402
 			{
 				@bool = true,
 				@int = 0,
@@ -435,17 +435,17 @@ internal static class Class289
 				nint = num3,
 				nint_0 = num
 			};
-			return Class937.smethod_4349(ref struct2);
+			return ProcessManager.smethod_4349(ref struct2);
 		}
 		finally
 		{
 			if (num != IntPtr.Zero)
 			{
-				Class937.smethod_4383(num);
+				ProcessManager.smethod_4383(num);
 			}
 			if (num3 != IntPtr.Zero)
 			{
-				Class937.smethod_4383(num3);
+				ProcessManager.smethod_4383(num3);
 			}
 		}
 	}

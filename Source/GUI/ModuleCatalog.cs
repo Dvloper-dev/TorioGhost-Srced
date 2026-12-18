@@ -494,7 +494,7 @@ internal static class ModuleCatalog
 			Aliases = new string[1] { StringDecryptor.Decode_2246() },
 			Apply = delegate
 			{
-				NotificationManager.NotificationsEnabled = Class975.smethod_4609(StringDecryptor.Decode_158());
+				NotificationManager.NotificationsEnabled = NotificationState.smethod_4609(StringDecryptor.Decode_158());
 			},
 			Settings = () => NotificationSettings.Instance,
 			OnSetting = delegate
@@ -804,7 +804,7 @@ internal static class ModuleCatalog
 			Mouse = true,
 			Apply = delegate
 			{
-				Class841.smethod_3928().method_2060(Class975.smethod_4609(StringDecryptor.Decode_222()));
+				Class841.smethod_3928().method_2060(NotificationState.smethod_4609(StringDecryptor.Decode_222()));
 				Class841.smethod_3928().method_2068();
 				Class968.smethod_4599();
 			},
@@ -1152,7 +1152,7 @@ internal static class ModuleCatalog
 			Key = ModuleKey.None,
 			Apply = delegate
 			{
-				Class946.smethod_4513(Class975.smethod_4609(StringDecryptor.Decode_2365()));
+				Class946.smethod_4513(NotificationState.smethod_4609(StringDecryptor.Decode_2365()));
 			},
 			Settings = () => Class950.smethod_4533(),
 			OnSetting = delegate(MainWindow _, string key)
@@ -1265,7 +1265,7 @@ internal static class ModuleCatalog
 			SelfToggling = true,
 			Press = delegate
 			{
-				if (!Class896.sproperty_11.method_2210() && Class900.sproperty_12.method_2244() && Class905.sproperty_14.method_2281() == 1)
+				if (!ThreadWorker.sproperty_11.method_2210() && WindowManager.sproperty_12.method_2244() && DisposableResource.sproperty_14.method_2281() == 1)
 				{
 					Class269.smethod_1473();
 				}
@@ -1312,9 +1312,9 @@ internal static class ModuleCatalog
 		}
 	};
 
-	private static readonly Dictionary<string, ModuleInfo> ById = BuildIndex();
+	internal static readonly Dictionary<string, ModuleInfo> ById = BuildIndex();
 
-	private static Dictionary<string, ModuleInfo> BuildIndex()
+	internal static Dictionary<string, ModuleInfo> BuildIndex()
 	{
 		Dictionary<string, ModuleInfo> dictionary = new Dictionary<string, ModuleInfo>(StringComparer.OrdinalIgnoreCase);
 		ModuleInfo[] all = All;

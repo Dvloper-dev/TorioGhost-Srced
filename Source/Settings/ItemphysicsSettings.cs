@@ -4,16 +4,16 @@ using ns4;
 
 namespace ns14;
 
-[Class1036("itemphysics")]
-internal sealed class Class756 : Class1029
+[SettingCategoryAttribute("itemphysics")]
+internal sealed class Class756 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class756 class756 = new Class756();
+	internal static readonly Class756 class756 = new Class756();
 
 	[CompilerGenerated]
-	private double @double = 360.0;
+	internal double @double = 360.0;
 
-	[Class1039("rotation_speed", "Rotation Speed", 0.0, 1080.0, 224, Step = 30.0, Unit = " °/s")]
+	[SettingRange("rotation_speed", "Rotation Speed", 0.0, 1080.0, 224, Step = 30.0, Unit = " °/s")]
 	public double property_343
 	{
 		[CompilerGenerated]
@@ -24,7 +24,7 @@ internal sealed class Class756 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 

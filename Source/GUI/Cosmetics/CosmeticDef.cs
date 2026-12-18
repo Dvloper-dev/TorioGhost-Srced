@@ -9,37 +9,37 @@ namespace TorioClient.GUI.Cosmetics;
 
 internal sealed class CosmeticDef
 {
-	public required string Id;
+	public string Id;
 
-	public required string Name;
+	public string Name;
 
-	public required string Category;
+	public string Category;
 
-	public required CosmeticSlot Slot;
+	public CosmeticSlot Slot;
 
-	public required Enum19 Framing;
+	public Enum19 Framing;
 
-	public required Action<List<Struct316>, double, Vector3> Build;
+	public Action<List<Struct316>, double, Vector3> Build;
 
-	public required Func<bool> IsEquipped;
+	public Func<bool> IsEquipped;
 
-	public required Action Equip;
+	public Action Equip;
 
-	public required Action Unequip;
+	public Action Unequip;
 
 	public bool Colorable;
 
-	public bool HasSide { get; init; }
+	public bool HasSide { get; set; }
 
-	public bool HasRainbow { get; init; }
+	public bool HasRainbow { get; set; }
 
-	public string[]? Variants { get; init; }
+	public string[]? Variants { get; set; }
 
-	public Func<int>? GetVariant { get; init; }
+	public Func<int>? GetVariant { get; set; }
 
-	public Action<int>? SetVariant { get; init; }
+	public Action<int>? SetVariant { get; set; }
 
-	public Class1029? Settings { get; init; }
+	public SettingBase? Settings { get; set; }
 
 	public bool IsHat => Slot == CosmeticSlot.Hat;
 

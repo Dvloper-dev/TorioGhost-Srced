@@ -19,42 +19,42 @@ namespace TorioClient.GUI.Settings;
 
 internal static class SettingsUi
 {
-	public static void BuildClickGui(CategoryPanelControl panel, Panel host, Class1029 s)
+	public static void BuildClickGui(CategoryPanelControl panel, Panel host, SettingBase s)
 	{
 		string sec = StringDecryptor.Decode_1069() + s.method_2561();
 		List<(Class1028 Def, UIElement Element)> rows = new List<(Class1028, UIElement)>();
 		Dictionary<string, Action> hues = new Dictionary<string, Action>(StringComparer.OrdinalIgnoreCase);
 		foreach (Class1028 item2 in s.method_2562())
 		{
-			Class1037 property_ = item2.property_447;
-			Class1038 @class = property_ as Class1038;
+			SettingAttributeBase property_ = item2.property_447;
+			SettingEnum @class = property_ as SettingEnum;
 			UIElement uIElement;
 			if (@class == null)
 			{
-				Class1039 class2 = property_ as Class1039;
+				SettingRange class2 = property_ as SettingRange;
 				if (class2 == null)
 				{
-					if (!(property_ is Class1040 h))
+					if (!(property_ is SettingColor h))
 					{
-						Class1041 class3 = property_ as Class1041;
+						SettingChoice class3 = property_ as SettingChoice;
 						if (class3 == null)
 						{
-							Class1044 class4 = property_ as Class1044;
+							SettingRange2 class4 = property_ as SettingRange2;
 							if (class4 == null)
 							{
-								Class1045 class5 = property_ as Class1045;
+								SettingRange3 class5 = property_ as SettingRange3;
 								if (class5 == null)
 								{
-									Class1046 class6 = property_ as Class1046;
+									SettingSimple class6 = property_ as SettingSimple;
 									if (class6 == null)
 									{
-										Class1047 class7 = property_ as Class1047;
+										SettingSlots class7 = property_ as SettingSlots;
 										if (class7 == null)
 										{
-											Class1049 class8 = property_ as Class1049;
+											SettingItems class8 = property_ as SettingItems;
 											if (class8 == null)
 											{
-												Class1048 class9 = property_ as Class1048;
+												SettingFilter class9 = property_ as SettingFilter;
 												uIElement = ((class9 == null) ? null : panel.CreateItemFilterSetting(class9.method_2586(), (bool)s.method_2567(class9.method_2585()), PresetChoices(class9.method_2633()), (string)s.method_2567(class9.method_2632()), delegate(bool on)
 												{
 													s.method_2569(class9.method_2585(), on);
@@ -141,7 +141,7 @@ internal static class SettingsUi
 			}
 		}
 		Follow(host, s, Refresh);
-		UIElement ClickGuiHue(Class1040 class10)
+		UIElement ClickGuiHue(SettingColor class10)
 		{
 			var (result, value) = HueRow(s, class10, 12.5, 14, new Thickness(0.0, 3.0, 0.0, 5.0), s.method_2569);
 			hues[class10.method_2585()] = value;
@@ -179,14 +179,14 @@ internal static class SettingsUi
 		}
 	}
 
-	public static void BuildModern(FrameworkElement resources, Panel host, Class1029 s, Action<ComboBox>? prepareCombo = null)
+	public static void BuildModern(FrameworkElement resources, Panel host, SettingBase s, Action<ComboBox>? prepareCombo = null)
 	{
 		List<(Class1028 Def, FrameworkElement Element, Action<string> Update)> rows = new List<(Class1028, FrameworkElement, Action<string>)>();
 		bool updating = true;
 		foreach (Class1028 item in s.method_2562())
 		{
-			Class1037 property_ = item.property_447;
-			(FrameworkElement, Action<string>)? tuple = ((property_ is Class1038 t) ? new(FrameworkElement, Action<string>)?(ModernToggle(resources, s, t, Write)) : ((property_ is Class1039 a) ? new(FrameworkElement, Action<string>)?(ModernSlider(resources, s, a, Write)) : ((property_ is Class1040 a2) ? new(FrameworkElement, Action<string>)?(ModernHue(s, a2, Write)) : ((property_ is Class1041 @class) ? new(FrameworkElement, Action<string>)?(ModernChoice(resources, s, @class.method_2585(), @class.method_2586(), @class.method_2607(), @class.method_2610, Write, prepareCombo)) : ((property_ is Class1044 class2) ? new(FrameworkElement, Action<string>)?(ModernChoice(resources, s, class2.method_2585(), class2.method_2586(), class2.method_2618(), class2.method_2619, Write, prepareCombo)) : ((property_ is Class1045 r) ? new(FrameworkElement, Action<string>)?(ModernRange(resources, s, r, Write)) : ((property_ is Class1046 t2) ? new(FrameworkElement, Action<string>)?(ModernText(resources, s, t2, Write)) : ((property_ is Class1047 a3) ? new(FrameworkElement, Action<string>)?(ModernSlots(resources, s, a3, Write)) : ((property_ is Class1048 a4) ? new(FrameworkElement, Action<string>)?(ModernItemFilter(s, a4, Write)) : ((!(property_ is Class1049 a5)) ? (((FrameworkElement, Action<string>)?)null) : new(FrameworkElement, Action<string>)?(ModernItems(s, a5, Write))))))))))));
+			SettingAttributeBase property_ = item.property_447;
+			(FrameworkElement, Action<string>)? tuple = ((property_ is SettingEnum t) ? new(FrameworkElement, Action<string>)?(ModernToggle(resources, s, t, Write)) : ((property_ is SettingRange a) ? new(FrameworkElement, Action<string>)?(ModernSlider(resources, s, a, Write)) : ((property_ is SettingColor a2) ? new(FrameworkElement, Action<string>)?(ModernHue(s, a2, Write)) : ((property_ is SettingChoice @class) ? new(FrameworkElement, Action<string>)?(ModernChoice(resources, s, @class.method_2585(), @class.method_2586(), @class.method_2607(), @class.method_2610, Write, prepareCombo)) : ((property_ is SettingRange2 class2) ? new(FrameworkElement, Action<string>)?(ModernChoice(resources, s, class2.method_2585(), class2.method_2586(), class2.method_2618(), class2.method_2619, Write, prepareCombo)) : ((property_ is SettingRange3 r) ? new(FrameworkElement, Action<string>)?(ModernRange(resources, s, r, Write)) : ((property_ is SettingSimple t2) ? new(FrameworkElement, Action<string>)?(ModernText(resources, s, t2, Write)) : ((property_ is SettingSlots a3) ? new(FrameworkElement, Action<string>)?(ModernSlots(resources, s, a3, Write)) : ((property_ is SettingFilter a4) ? new(FrameworkElement, Action<string>)?(ModernItemFilter(s, a4, Write)) : ((!(property_ is SettingItems a5)) ? (((FrameworkElement, Action<string>)?)null) : new(FrameworkElement, Action<string>)?(ModernItems(s, a5, Write))))))))))));
 			(FrameworkElement, Action<string>)? tuple2 = tuple;
 			if (tuple2.HasValue)
 			{
@@ -233,7 +233,7 @@ internal static class SettingsUi
 		}
 	}
 
-	private static void Follow(FrameworkElement host, Class1029 s, Action<string> refresh)
+	internal static void Follow(FrameworkElement host, SettingBase s, Action<string> refresh)
 	{
 		host.Loaded += delegate
 		{
@@ -266,17 +266,17 @@ internal static class SettingsUi
 		}
 	}
 
-	private static void OnLanguage(FrameworkElement owner, Action relabel)
+	internal static void OnLanguage(FrameworkElement owner, Action relabel)
 	{
 		owner.Loaded += delegate
 		{
-			Class885.smethod_4145(Changed);
-			Class885.smethod_4144(Changed);
+			VectorHelper.smethod_4145(Changed);
+			VectorHelper.smethod_4144(Changed);
 			relabel();
 		};
 		owner.Unloaded += delegate
 		{
-			Class885.smethod_4145(Changed);
+			VectorHelper.smethod_4145(Changed);
 		};
 		void Changed()
 		{
@@ -291,18 +291,18 @@ internal static class SettingsUi
 		}
 	}
 
-	private static (string Name, string Keyword)[] PresetChoices(ItemFilterPreset preset)
+	internal static (string Name, string Keyword)[] PresetChoices(ItemFilterPreset preset)
 	{
 		return (from i in ItemFilterDropdown.PresetItems(preset)
 			select (DisplayName: i.DisplayName, Keyword: i.Keyword)).ToArray();
 	}
 
-	private static object Shown(Class1028 d, object stored)
+	internal static object Shown(Class1028 d, object stored)
 	{
-		Class1037 property_ = d.property_447;
-		if (!(property_ is Class1039 @class))
+		SettingAttributeBase property_ = d.property_447;
+		if (!(property_ is SettingRange @class))
 		{
-			if (property_ is Class1045 class2)
+			if (property_ is SettingRange3 class2)
 			{
 				return Convert.ToDouble(stored) * class2.Scale;
 			}
@@ -311,7 +311,7 @@ internal static class SettingsUi
 		return Convert.ToDouble(stored) * @class.Scale;
 	}
 
-	private static string WithUnit(string label, string unit)
+	internal static string WithUnit(string label, string unit)
 	{
 		if (!string.IsNullOrWhiteSpace(unit))
 		{
@@ -320,22 +320,22 @@ internal static class SettingsUi
 		return label;
 	}
 
-	private static string Show(double v, string format, string unit)
+	internal static string Show(double v, string format, string unit)
 	{
 		return v.ToString(format) + unit;
 	}
 
-	private static TextBlock Caption(string text, string brush, double size = 12.0, Thickness? margin = null)
+	internal static TextBlock Caption(string text, string brush, double size = 12.0, Thickness? margin = null)
 	{
 		TextBlock textBlock = new TextBlock();
-		textBlock.Text = text;
+		textBlock.Text = default!;
 		textBlock.FontSize = size;
 		textBlock.Margin = margin ?? new Thickness(0.0, 8.0, 0.0, 4.0);
 		textBlock.SetResourceReference(TextBlock.ForegroundProperty, brush);
 		return textBlock;
 	}
 
-	private static Grid Limits(string min, string max)
+	internal static Grid Limits(string min, string max)
 	{
 		Grid obj = new Grid
 		{
@@ -349,7 +349,7 @@ internal static class SettingsUi
 		return obj;
 	}
 
-	private static (FrameworkElement, Action<string>) ModernToggle(FrameworkElement res, Class1029 s, Class1038 t, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernToggle(FrameworkElement res, SettingBase s, SettingEnum t, Action<string, object> write)
 	{
 		CheckBox check = new CheckBox
 		{
@@ -369,7 +369,7 @@ internal static class SettingsUi
 		}
 	}
 
-	private static (FrameworkElement, Action<string>) ModernSlider(FrameworkElement res, Class1029 s, Class1039 a, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernSlider(FrameworkElement res, SettingBase s, SettingRange a, Action<string, object> write)
 	{
 		StackPanel stackPanel = new StackPanel();
 		TextBlock text = Caption(StringDecryptor.Decode_0(), StringDecryptor.Decode_856());
@@ -399,7 +399,7 @@ internal static class SettingsUi
 		});
 		void Label()
 		{
-			text.Text = Class885.smethod_4148(a.method_2586()) + StringDecryptor.Decode_1054() + Value(slider.Value);
+			text.Text = VectorHelper.smethod_4148(a.method_2586()) + StringDecryptor.Decode_1054() + Value(slider.Value);
 		}
 		string Value(double v)
 		{
@@ -408,11 +408,11 @@ internal static class SettingsUi
 			{
 				return Show(v, a.Format, a.Unit);
 			}
-			return Class885.smethod_4148(text2);
+			return VectorHelper.smethod_4148(text2);
 		}
 	}
 
-	private static (FrameworkElement, Action<string>) ModernHue(Class1029 s, Class1040 a, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernHue(SettingBase s, SettingColor a, Action<string, object> write)
 	{
 		var (item, update) = HueRow(s, a, 12.0, 16, new Thickness(0.0, 8.0, 0.0, 4.0), write);
 		return (item, delegate
@@ -421,7 +421,7 @@ internal static class SettingsUi
 		});
 	}
 
-	private static (FrameworkElement Row, Action Update) HueRow(Class1029 s, Class1040 a, double fontSize, int thumb, Thickness margin, Action<string, object> write)
+	internal static (FrameworkElement Row, Action Update) HueRow(SettingBase s, SettingColor a, double fontSize, int thumb, Thickness margin, Action<string, object> write)
 	{
 		GradientStopCollection gradientStopCollection = new GradientStopCollection();
 		for (int i = 0; i <= 12; i++)
@@ -470,8 +470,8 @@ internal static class SettingsUi
 		return (Row: obj, Update: Update);
 		void Relabel()
 		{
-			label.Text = Class885.smethod_4148(a.method_2586());
-			reset.Text = Class885.smethod_4148(StringDecryptor.Decode_2653());
+			label.Text = VectorHelper.smethod_4148(a.method_2586());
+			reset.Text = VectorHelper.smethod_4148(StringDecryptor.Decode_2653());
 		}
 		void Update()
 		{
@@ -496,7 +496,7 @@ internal static class SettingsUi
 		}
 	}
 
-	private static (FrameworkElement, Action<string>) ModernChoice(FrameworkElement res, Class1029 s, string key, string label, string[] options, Func<object?, int> indexOf, Action<string, object> write, Action<ComboBox>? prepare)
+	internal static (FrameworkElement, Action<string>) ModernChoice(FrameworkElement res, SettingBase s, string key, string label, string[] options, Func<object?, int> indexOf, Action<string, object> write, Action<ComboBox>? prepare)
 	{
 		StackPanel stackPanel = new StackPanel();
 		ComboBox combo = new ComboBox
@@ -510,7 +510,7 @@ internal static class SettingsUi
 		{
 			combo.Items.Add(new ComboBoxItem
 			{
-				Content = Class885.smethod_4148(text)
+				Content = VectorHelper.smethod_4148(text)
 			});
 		}
 		bool relabeling = false;
@@ -520,7 +520,7 @@ internal static class SettingsUi
 			{
 				if (combo.Items[j] is ComboBoxItem comboBoxItem)
 				{
-					comboBoxItem.Content = Class885.smethod_4148(options[j]);
+					comboBoxItem.Content = VectorHelper.smethod_4148(options[j]);
 				}
 			}
 			int selectedIndex = combo.SelectedIndex;
@@ -554,7 +554,7 @@ internal static class SettingsUi
 		});
 	}
 
-	private static (FrameworkElement, Action<string>) ModernRange(FrameworkElement res, Class1029 s, Class1045 r, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernRange(FrameworkElement res, SettingBase s, SettingRange3 r, Action<string, object> write)
 	{
 		StackPanel obj = new StackPanel
 		{
@@ -565,11 +565,11 @@ internal static class SettingsUi
 		minRun.SetResourceReference(TextElement.ForegroundProperty, StringDecryptor.Decode_856());
 		maxRun.SetResourceReference(TextElement.ForegroundProperty, StringDecryptor.Decode_856());
 		TextBlock textBlock = Caption(StringDecryptor.Decode_0(), StringDecryptor.Decode_384(), 12.0, new Thickness(0.0, 0.0, 0.0, 4.0));
-		Run labelRun = new Run(Class885.smethod_4148(r.method_2586()) + StringDecryptor.Decode_1054());
+		Run labelRun = new Run(VectorHelper.smethod_4148(r.method_2586()) + StringDecryptor.Decode_1054());
 		textBlock.Inlines.Add(labelRun);
 		OnLanguage(obj, delegate
 		{
-			labelRun.Text = Class885.smethod_4148(r.method_2586()) + StringDecryptor.Decode_1054();
+			labelRun.Text = VectorHelper.smethod_4148(r.method_2586()) + StringDecryptor.Decode_1054();
 		});
 		textBlock.Inlines.Add(minRun);
 		textBlock.Inlines.Add(new Run(StringDecryptor.Decode_1188()));
@@ -613,11 +613,11 @@ internal static class SettingsUi
 			if (num > slider.UpperValue)
 			{
 				slider.UpperValue = upperValue;
-				slider.LowerValue = num;
+				slider.LowerValue = default!;
 			}
 			else
 			{
-				slider.LowerValue = num;
+				slider.LowerValue = default!;
 				slider.UpperValue = upperValue;
 			}
 			Label();
@@ -629,7 +629,7 @@ internal static class SettingsUi
 		}
 	}
 
-	private static (FrameworkElement, Action<string>) ModernSlots(FrameworkElement res, Class1029 s, Class1047 a, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernSlots(FrameworkElement res, SettingBase s, SettingSlots a, Action<string, object> write)
 	{
 		StackPanel stackPanel = new StackPanel
 		{
@@ -668,7 +668,7 @@ internal static class SettingsUi
 		{
 			bool flag = (bool)s.method_2567(a.method_2585());
 			List<bool> list = (List<bool>)s.method_2567(a.method_2631());
-			check.IsChecked = flag;
+			check.IsChecked = default!;
 			row.Visibility = ((!flag) ? Visibility.Collapsed : Visibility.Visible);
 			for (int j = 0; j < 9; j++)
 			{
@@ -686,7 +686,7 @@ internal static class SettingsUi
 		}
 	}
 
-	private static (FrameworkElement, Action<string>) ModernItemFilter(Class1029 s, Class1048 a, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernItemFilter(SettingBase s, SettingFilter a, Action<string, object> write)
 	{
 		ItemFilterDropdown dd = new ItemFilterDropdown
 		{
@@ -709,7 +709,7 @@ internal static class SettingsUi
 		});
 	}
 
-	private static (FrameworkElement, Action<string>) ModernItems(Class1029 s, Class1049 a, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernItems(SettingBase s, SettingItems a, Action<string, object> write)
 	{
 		ItemFilterDropdown dd = new ItemFilterDropdown
 		{
@@ -728,7 +728,7 @@ internal static class SettingsUi
 		});
 	}
 
-	private static (FrameworkElement, Action<string>) ModernText(FrameworkElement res, Class1029 s, Class1046 t, Action<string, object> write)
+	internal static (FrameworkElement, Action<string>) ModernText(FrameworkElement res, SettingBase s, SettingSimple t, Action<string, object> write)
 	{
 		StackPanel stackPanel = new StackPanel();
 		TextBox box = new TextBox

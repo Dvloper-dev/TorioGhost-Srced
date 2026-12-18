@@ -16,7 +16,7 @@ public static class Class884
 		{
 			return true;
 		}
-		string text = Class103.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
+		string text = ClientCore.smethod_656()?.ToLowerInvariant() ?? StringDecryptor.Decode_839();
 		foreach (string text2 in allowedItems)
 		{
 			if (string.IsNullOrWhiteSpace(text2))
@@ -88,7 +88,7 @@ public static class Class884
 		return false;
 	}
 
-	private static bool smethod_4136(string P_0)
+	internal static bool smethod_4136(string P_0)
 	{
 		if (P_0.Contains(StringDecryptor.Decode_574()))
 		{

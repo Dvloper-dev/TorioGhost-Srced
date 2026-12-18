@@ -4,19 +4,19 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("pearl_aimbot")]
-internal sealed class Class484 : Class1029
+[SettingCategoryAttribute("pearl_aimbot")]
+internal sealed class Class484 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class484 class484 = new Class484();
+	internal static readonly Class484 class484 = new Class484();
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private double @double = 5.0;
+	internal double @double = 5.0;
 
-	[Class1038("target_mobs", "Target Mobs", 435)]
+	[SettingEnum("target_mobs", "Target Mobs", 435)]
 	public bool property_228
 	{
 		[CompilerGenerated]
@@ -27,11 +27,11 @@ internal sealed class Class484 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@bool = flag;
+			@bool = value;
 		}
 	}
 
-	[Class1039("max_distance", "Max Distance", 1.0, 8.0, 438, Step = 0.1, Format = "F1", Unit = " m")]
+	[SettingRange("max_distance", "Max Distance", 1.0, 8.0, 438, Step = 0.1, Format = "F1", Unit = " m")]
 	public double property_229
 	{
 		[CompilerGenerated]
@@ -42,7 +42,7 @@ internal sealed class Class484 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 

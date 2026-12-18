@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class ViewModel : Class959
+internal sealed class ViewModel : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly ViewModel class202 = new ViewModel();
+	internal static readonly ViewModel class202 = new ViewModel();
 
 	[SpecialName]
 	[CompilerGenerated]

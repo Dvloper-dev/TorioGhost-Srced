@@ -20,7 +20,7 @@ namespace TorioClient;
 public class App : Application
 {
 	[CompilerGenerated]
-	private static class Class5
+	internal static class Class5
 	{
 		public static Action action;
 
@@ -45,7 +45,7 @@ public class App : Application
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class6
+	internal sealed class Class6
 	{
 		public static readonly Class6 class6 = new Class6();
 
@@ -83,20 +83,20 @@ public class App : Application
 
 		internal void method_7()
 		{
-			Class937.smethod_4310(IntPtr.Zero);
+			ProcessManager.smethod_4310(IntPtr.Zero);
 		}
 	}
 
 	[CompilerGenerated]
-	private static bool @bool = false;
+	internal static bool @bool = false;
 
-	private static readonly string @string = StringDecryptor.Decode_41();
+	internal static readonly string @string = StringDecryptor.Decode_41();
 
-	private static int @int;
+	internal static int @int;
 
-	private Mutex? mutex;
+	internal Mutex? mutex;
 
-	private bool bool_0;
+	internal bool bool_0;
 
 	public static bool IsDisguised
 	{
@@ -106,7 +106,7 @@ public class App : Application
 			return @bool;
 		}
 		[CompilerGenerated]
-		private set
+		internal set
 		{
 			@bool = value;
 		}
@@ -135,7 +135,7 @@ public class App : Application
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_9(), 47, StringDecryptor.Decode_10());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_9(), 47, StringDecryptor.Decode_10());
 				}
 				Shutdown();
 				return;
@@ -186,7 +186,7 @@ public class App : Application
 			}
 			catch (Exception ex5)
 			{
-				Class918.smethod_4230(ex5, StringDecryptor.Decode_9(), 104, StringDecryptor.Decode_10());
+				MemoryManager.smethod_4230(ex5, StringDecryptor.Decode_9(), 104, StringDecryptor.Decode_10());
 			}
 			Shutdown();
 			return;
@@ -197,11 +197,11 @@ public class App : Application
 		{
 			try
 			{
-				Class937.smethod_4378(StringDecryptor.Decode_14());
+				ProcessManager.smethod_4378(StringDecryptor.Decode_14());
 			}
 			catch (Exception ex6)
 			{
-				Class918.smethod_4230(ex6, StringDecryptor.Decode_9(), 118, StringDecryptor.Decode_10());
+				MemoryManager.smethod_4230(ex6, StringDecryptor.Decode_9(), 118, StringDecryptor.Decode_10());
 			}
 		}
 		InGameWindows.Hook();
@@ -232,7 +232,7 @@ public class App : Application
 		};
 	}
 
-	private static string GetFullExceptionDetails(Exception ex)
+	internal static string GetFullExceptionDetails(Exception ex)
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		Exception ex2 = ex;
@@ -303,12 +303,12 @@ public class App : Application
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_9(), 183, StringDecryptor.Decode_23());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_9(), 183, StringDecryptor.Decode_23());
 		}
 		base.OnExit(e);
 	}
 
-	private static bool IsInstanceAlreadyRunning()
+	internal static bool IsInstanceAlreadyRunning()
 	{
 		try
 		{
@@ -327,7 +327,7 @@ public class App : Application
 		}
 	}
 
-	private static void ActivateExistingInstance()
+	internal static void ActivateExistingInstance()
 	{
 		Process currentProcess = Process.GetCurrentProcess();
 		Process[] processesByName = Process.GetProcessesByName(currentProcess.ProcessName);
@@ -340,9 +340,9 @@ public class App : Application
 			nint mainWindowHandle = process.MainWindowHandle;
 			if (mainWindowHandle != IntPtr.Zero)
 			{
-				if (Class937.smethod_4291(mainWindowHandle))
+				if (ProcessManager.smethod_4291(mainWindowHandle))
 				{
-					Class937.smethod_4290(mainWindowHandle, 9);
+					ProcessManager.smethod_4290(mainWindowHandle, 9);
 				}
 				ForceForegroundWindow(mainWindowHandle);
 				break;
@@ -352,20 +352,20 @@ public class App : Application
 
 	internal static void ForceForegroundWindow(nint hWnd)
 	{
-		uint num = Class937.smethod_4301(Class937.smethod_4298(), IntPtr.Zero);
-		uint num2 = Class937.smethod_4301(hWnd, IntPtr.Zero);
-		uint num3 = Class937.smethod_4350();
-		bool flag = Class937.smethod_4302(num3, num, true);
-		bool num4 = Class937.smethod_4302(num3, num2, true);
-		Class937.smethod_4303(hWnd);
-		Class937.smethod_4295(hWnd);
+		uint num = ProcessManager.smethod_4301(ProcessManager.smethod_4298(), IntPtr.Zero);
+		uint num2 = ProcessManager.smethod_4301(hWnd, IntPtr.Zero);
+		uint num3 = ProcessManager.smethod_4350();
+		bool flag = ProcessManager.smethod_4302(num3, num, true);
+		bool num4 = ProcessManager.smethod_4302(num3, num2, true);
+		ProcessManager.smethod_4303(hWnd);
+		ProcessManager.smethod_4295(hWnd);
 		if (flag)
 		{
-			Class937.smethod_4302(num3, num, false);
+			ProcessManager.smethod_4302(num3, num, false);
 		}
 		if (num4)
 		{
-			Class937.smethod_4302(num3, num2, false);
+			ProcessManager.smethod_4302(num3, num2, false);
 		}
 	}
 
@@ -373,30 +373,30 @@ public class App : Application
 	{
 		if (Interlocked.Exchange(ref @int, 1) == 0)
 		{
-			Class103.smethod_185();
-			SafeCleanup(StringDecryptor.Decode_24(), Class848.smethod_3998);
+			ClientCore.smethod_185();
+			SafeCleanup(StringDecryptor.Decode_24(), UtilityHelper.smethod_3998);
 			SafeCleanup(StringDecryptor.Decode_25(), Class1024.smethod_4753().method_2544);
 			SafeCleanup(StringDecryptor.Decode_26(), Class378.smethod_1849);
-			SafeCleanup(StringDecryptor.Decode_27(), Class848.smethod_4004);
+			SafeCleanup(StringDecryptor.Decode_27(), UtilityHelper.smethod_4004);
 			SafeCleanup(StringDecryptor.Decode_28(), Class874.smethod_4087);
 			SafeCleanup(StringDecryptor.Decode_29(), delegate
 			{
-				Class937.smethod_4310(IntPtr.Zero);
+				ProcessManager.smethod_4310(IntPtr.Zero);
 			});
 			SafeCleanup(StringDecryptor.Decode_30(), GuiOverlayManager.Instance.Cleanup);
 			SafeCleanup(StringDecryptor.Decode_31(), Class294.smethod_1559);
 			SafeCleanup(StringDecryptor.Decode_32(), Class982.smethod_4622().method_2431);
-			SafeCleanup(StringDecryptor.Decode_33(), Class988.smethod_4625().method_2475);
+			SafeCleanup(StringDecryptor.Decode_33(), ConcurrentQueue.smethod_4625().method_2475);
 			SafeCleanup(StringDecryptor.Decode_34(), Class955.smethod_4550);
 			SafeCleanup(StringDecryptor.Decode_35(), Class283.smethod_1518);
 			SafeCleanup(StringDecryptor.Decode_36(), Class289.smethod_1541);
-			SafeCleanup(StringDecryptor.Decode_37(), Class103.smethod_155);
-			SafeCleanup(StringDecryptor.Decode_38(), Class848.smethod_4005);
+			SafeCleanup(StringDecryptor.Decode_37(), ClientCore.smethod_155);
+			SafeCleanup(StringDecryptor.Decode_38(), UtilityHelper.smethod_4005);
 			Class965.smethod_4592();
 		}
 	}
 
-	private static void SafeCleanup(string name, Action action)
+	internal static void SafeCleanup(string name, Action action)
 	{
 		try
 		{

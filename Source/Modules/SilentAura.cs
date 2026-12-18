@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class SilentAura : Class959
+internal sealed class SilentAura : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly SilentAura class499 = new SilentAura();
+	internal static readonly SilentAura class499 = new SilentAura();
 
 	[SpecialName]
 	[CompilerGenerated]

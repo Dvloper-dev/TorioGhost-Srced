@@ -13,7 +13,7 @@ public static class Class1020
 
 	public static readonly byte @byte;
 
-	private static object[]? array;
+	internal static object[]? array;
 
 	static Class1020()
 	{

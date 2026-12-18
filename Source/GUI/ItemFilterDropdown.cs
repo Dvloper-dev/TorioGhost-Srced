@@ -32,25 +32,25 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		public string Category { get; set; } = StringDecryptor.Decode_0();
 	}
 
-	private readonly List<FilterItem> _items = new List<FilterItem>();
+	internal List<FilterItem> _items = new List<FilterItem>();
 
-	private ItemFilterPreset _preset;
+	internal ItemFilterPreset _preset;
 
-	private bool _isInitializing;
+	internal bool _isInitializing;
 
-	private bool _isItemCheckEnabled = true;
+	internal bool _isItemCheckEnabled = true;
 
-	private bool _showEnableCheckBox = true;
+	internal bool _showEnableCheckBox = true;
 
-	private bool _singleSelection;
+	internal bool _singleSelection;
 
-	private Point? _lastAnchor;
+	internal Point? _lastAnchor;
 
-	private readonly Dictionary<FilterItem, CheckBox> _itemCheckBoxes = new Dictionary<FilterItem, CheckBox>();
+	internal Dictionary<FilterItem, CheckBox> _itemCheckBoxes = new Dictionary<FilterItem, CheckBox>();
 
-	private readonly Dictionary<string, CheckBox> _categoryCheckBoxes = new Dictionary<string, CheckBox>();
+	internal Dictionary<string, CheckBox> _categoryCheckBoxes = new Dictionary<string, CheckBox>();
 
-	private bool _isUpdatingCheckState;
+	internal bool _isUpdatingCheckState;
 
 	internal Grid HeaderGrid;
 
@@ -72,7 +72,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 
 	internal StackPanel ItemsListPanel;
 
-	private bool _contentLoaded;
+	internal bool _contentLoaded;
 
 	public bool ShowEnableCheckBox
 	{
@@ -95,7 +95,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private bool ShowCategoryHeaders
+	internal bool ShowCategoryHeaders
 	{
 		get
 		{
@@ -301,7 +301,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		SetPreset(ItemFilterPreset.Weapons);
 	}
 
-	private Point? AnchorOnScreen()
+	internal Point? AnchorOnScreen()
 	{
 		try
 		{
@@ -314,7 +314,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private void FollowAnchor(object? sender, EventArgs e)
+	internal void FollowAnchor(object? sender, EventArgs e)
 	{
 		if (!ItemsPopup.IsOpen)
 		{
@@ -342,7 +342,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		ItemsPopup.HorizontalOffset = horizontalOffset;
 	}
 
-	private CustomPopupPlacement[] PlacePopupBelow(Size popupSize, Size targetSize, Point offset)
+	internal CustomPopupPlacement[] PlacePopupBelow(Size popupSize, Size targetSize, Point offset)
 	{
 		return new CustomPopupPlacement[1]
 		{
@@ -350,7 +350,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		};
 	}
 
-	private void UpdatePopupMaxHeight()
+	internal void UpdatePopupMaxHeight()
 	{
 		try
 		{
@@ -371,7 +371,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private void DropdownContainer_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+	internal void DropdownContainer_PreviewMouseLeftButtonDown(object sender, MouseButtonEventArgs e)
 	{
 		if (IsClickInsidePopup(e.OriginalSource as DependencyObject))
 		{
@@ -390,7 +390,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
+	internal void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
 	{
 		if (ItemsPopup.IsOpen && (!(e.OriginalSource is DependencyObject node) || DropdownContainer == null || !IsInside(node, DropdownContainer)))
 		{
@@ -398,7 +398,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private static bool IsInside(DependencyObject node, DependencyObject parent)
+	internal static bool IsInside(DependencyObject node, DependencyObject parent)
 	{
 		for (DependencyObject dependencyObject = node; dependencyObject != null; dependencyObject = VisualTreeHelper.GetParent(dependencyObject) ?? LogicalTreeHelper.GetParent(dependencyObject))
 		{
@@ -410,7 +410,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		return false;
 	}
 
-	private bool IsClickInsidePopup(DependencyObject? source)
+	internal bool IsClickInsidePopup(DependencyObject? source)
 	{
 		if (source == null || ItemsPopup == null)
 		{
@@ -430,7 +430,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		return false;
 	}
 
-	private void DropDownBorder_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
+	internal void DropDownBorder_PreviewMouseWheel(object sender, MouseWheelEventArgs e)
 	{
 		if (ItemsScrollViewer != null && ItemsScrollViewer.ScrollableHeight > 0.0)
 		{
@@ -441,7 +441,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		e.Handled = true;
 	}
 
-	private void HookParentWindowEvents()
+	internal void HookParentWindowEvents()
 	{
 		Window window = Window.GetWindow(this);
 		if (window != null)
@@ -475,9 +475,9 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private void EnableCheckBox_Changed(object sender, RoutedEventArgs e)
+	internal void EnableCheckBox_Changed(object sender, RoutedEventArgs e)
 	{
-		_isItemCheckEnabled = (EnableCheckBox?.IsChecked == true) ?? false;
+		_isItemCheckEnabled = (EnableCheckBox?.IsChecked == true);
 		UpdateContainerState();
 		if (!_isInitializing)
 		{
@@ -485,7 +485,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private void UpdateContainerState()
+	internal void UpdateContainerState()
 	{
 		if (DropdownContainer != null)
 		{
@@ -972,7 +972,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		return list;
 	}
 
-	private void SetItemSelection(FilterItem item, bool isSelected)
+	internal void SetItemSelection(FilterItem item, bool isSelected)
 	{
 		if (item.IsSelected == isSelected)
 		{
@@ -1026,7 +1026,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private void UpdateCategoryCheckState(string category)
+	internal void UpdateCategoryCheckState(string category)
 	{
 		if (string.IsNullOrEmpty(category) || !_categoryCheckBoxes.TryGetValue(category, out CheckBox value))
 		{
@@ -1050,7 +1050,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		}
 	}
 
-	private void SyncAllCheckBoxes()
+	internal void SyncAllCheckBoxes()
 	{
 		_isUpdatingCheckState = true;
 		try
@@ -1080,7 +1080,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		UpdateSummary();
 	}
 
-	private static T? FindVisualParent<T>(DependencyObject? child) where T : DependencyObject
+	internal static T? FindVisualParent<T>(DependencyObject? child) where T : DependencyObject
 	{
 		for (DependencyObject dependencyObject = child; dependencyObject != null; dependencyObject = VisualTreeHelper.GetParent(dependencyObject))
 		{
@@ -1092,7 +1092,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		return null;
 	}
 
-	private void RebuildUi()
+	internal void RebuildUi()
 	{
 		if (ItemsListPanel == null)
 		{
@@ -1294,7 +1294,7 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		UpdateSummary();
 	}
 
-	private void UpdateSummary()
+	internal void UpdateSummary()
 	{
 		if (SummaryText == null)
 		{
@@ -1303,13 +1303,13 @@ public class ItemFilterDropdown : UserControl, IComponentConnector
 		List<FilterItem> list = _items.Where((FilterItem i) => i.IsSelected).ToList();
 		if (list.Count == 0)
 		{
-			Class885.smethod_4162(SummaryText, StringDecryptor.Decode_2119());
+			VectorHelper.smethod_4162(SummaryText, StringDecryptor.Decode_2119());
 			SummaryText.SetResourceReference(TextBlock.ForegroundProperty, StringDecryptor.Decode_384());
 			return;
 		}
 		if (list.Count == _items.Count)
 		{
-			Class885.smethod_4162(SummaryText, StringDecryptor.Decode_2120());
+			VectorHelper.smethod_4162(SummaryText, StringDecryptor.Decode_2120());
 			SummaryText.SetResourceReference(TextBlock.ForegroundProperty, StringDecryptor.Decode_859());
 			return;
 		}

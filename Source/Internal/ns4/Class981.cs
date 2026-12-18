@@ -7,31 +7,31 @@ namespace ns4;
 public sealed class Class981
 {
 	[CompilerGenerated]
-	private string @string = string.Empty;
+	internal string @string = string.Empty;
 
 	[CompilerGenerated]
-	private string string_0 = string.Empty;
+	internal string CardId = string.Empty;
 
 	[CompilerGenerated]
-	private string string_1 = string.Empty;
+	internal string string_1 = string.Empty;
 
 	[CompilerGenerated]
-	private string string_2 = string.Empty;
+	internal string string_2 = string.Empty;
 
 	[CompilerGenerated]
-	private string string_3 = string.Empty;
+	internal string string_3 = string.Empty;
 
 	[CompilerGenerated]
-	private BitmapSource? bitmapSource;
+	internal BitmapSource? bitmapSource;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private TimeSpan timeSpan;
+	internal TimeSpan timeSpan;
 
 	[CompilerGenerated]
-	private TimeSpan timeSpan_0;
+	internal TimeSpan timeSpan_0;
 
 	public BitmapSource? property_444
 	{
@@ -65,14 +65,14 @@ public sealed class Class981
 	[CompilerGenerated]
 	public string method_2406()
 	{
-		return string_0;
+		return CardId;
 	}
 
 	[SpecialName]
 	[CompilerGenerated]
 	public void method_2407(string P_0)
 	{
-		string_0 = P_0;
+		CardId = P_0;
 	}
 
 	[SpecialName]

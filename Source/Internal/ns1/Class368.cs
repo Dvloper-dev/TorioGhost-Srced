@@ -13,54 +13,54 @@ namespace ns1;
 internal static class Class368
 {
 	[CompilerGenerated]
-	private static class Class369
+	internal static class Class369
 	{
 		public static Class868.Delegate2 delegate2;
 
 		public static ThreadStart threadStart;
 	}
 
-	private const int @int = 50;
+	internal const int @int = 50;
 
-	private const int int_0 = 17;
+	internal const int int_0 = 17;
 
-	private const int int_1 = 67;
+	internal const int int_1 = 67;
 
-	private static readonly ManualResetEventSlim manualResetEventSlim = new ManualResetEventSlim(initialState: false);
+	internal static readonly ManualResetEventSlim manualResetEventSlim = new ManualResetEventSlim(initialState: false);
 
-	private const int int_2 = 256;
+	internal const int int_2 = 256;
 
-	private const int int_3 = 257;
+	internal const int int_3 = 257;
 
-	private const int int_4 = 260;
+	internal const int int_4 = 260;
 
-	private const int int_5 = 261;
+	internal const int int_5 = 261;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Thread? thread;
+	internal static Thread? thread;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static volatile bool bool_0;
+	internal static volatile bool bool_0;
 
-	private static volatile bool bool_1;
+	internal static volatile bool bool_1;
 
-	private static volatile short @short = 32;
+	internal static volatile short @short = 32;
 
-	private static string @string = StringDecryptor.Decode_1132();
+	internal static string @string = StringDecryptor.Decode_1132();
 
-	private const int int_6 = 2;
+	internal const int int_6 = 2;
 
-	private const int int_7 = 150;
+	internal const int int_7 = 150;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private const double @double = -0.05;
+	internal const double @double = -0.05;
 
-	private static bool bool_3;
+	internal static bool bool_3;
 
 	public static void smethod_1816()
 	{
@@ -71,12 +71,12 @@ internal static class Class368
 				@bool = true;
 				bool_0 = false;
 				@string = smethod_1826();
-				Class103.smethod_560();
-				short num = Class848.smethod_4012(@string);
+				ClientCore.smethod_560();
+				short num = UtilityHelper.smethod_4012(@string);
 				@short = (short)((num != 0) ? num : 32);
 				try
 				{
-					Class937.smethod_4392(1u);
+					ProcessManager.smethod_4392(1u);
 				}
 				catch
 				{
@@ -119,32 +119,32 @@ internal static class Class368
 		thread = null;
 		try
 		{
-			Class937.smethod_4393(1u);
+			ProcessManager.smethod_4393(1u);
 		}
 		catch
 		{
 		}
 	}
 
-	private static bool smethod_1818()
+	internal static bool smethod_1818()
 	{
-		if (!Class896.sproperty_11.method_2210())
+		if (!ThreadWorker.sproperty_11.method_2210())
 		{
-			return Class900.sproperty_12.method_2244();
+			return WindowManager.sproperty_12.method_2244();
 		}
 		return false;
 	}
 
-	private static bool smethod_1819()
+	internal static bool smethod_1819()
 	{
-		if (Class103.smethod_644())
+		if (ClientCore.smethod_644())
 		{
-			return Class103.smethod_649();
+			return ClientCore.smethod_649();
 		}
 		return false;
 	}
 
-	private static void smethod_1820()
+	internal static void smethod_1820()
 	{
 		Stopwatch stopwatch = Stopwatch.StartNew();
 		bool flag = false;
@@ -161,16 +161,16 @@ internal static class Class368
 			{
 				flag = true;
 				Thread.Sleep(50);
-				Class856.smethod_4017(@short, false);
+				MemoryPool.smethod_4017(@short, false);
 				Thread.Sleep(17);
 				smethod_1824();
 			}
 			else if (smethod_1823())
 			{
 				long elapsedMilliseconds = stopwatch.ElapsedMilliseconds;
-				Class856.smethod_4017(@short, true);
+				MemoryPool.smethod_4017(@short, true);
 				Thread.Sleep(50);
-				Class856.smethod_4017(@short, false);
+				MemoryPool.smethod_4017(@short, false);
 				int num = 67 - (int)(stopwatch.ElapsedMilliseconds - elapsedMilliseconds);
 				if (num > 0)
 				{
@@ -181,11 +181,11 @@ internal static class Class368
 		}
 	}
 
-	private static bool smethod_1821()
+	internal static bool smethod_1821()
 	{
 		if (!bool_2)
 		{
-			Class103.smethod_453();
+			ClientCore.smethod_453();
 			bool_2 = true;
 		}
 		Class978.Struct424? @struct = Class978.smethod_4615();
@@ -205,16 +205,16 @@ internal static class Class368
 		return true;
 	}
 
-	private static void smethod_1822(bool P_0)
+	internal static void smethod_1822(bool P_0)
 	{
 		if (P_0 != bool_3)
 		{
 			bool_3 = P_0;
-			Class856.smethod_4017(@short, P_0);
+			MemoryPool.smethod_4017(@short, P_0);
 		}
 	}
 
-	private static bool smethod_1823()
+	internal static bool smethod_1823()
 	{
 		try
 		{
@@ -257,7 +257,7 @@ internal static class Class368
 		}
 	}
 
-	private static void smethod_1824()
+	internal static void smethod_1824()
 	{
 		Stopwatch stopwatch = Stopwatch.StartNew();
 		while (@bool && bool_0 && smethod_1821() && stopwatch.ElapsedMilliseconds < 150)
@@ -266,13 +266,13 @@ internal static class Class368
 		}
 	}
 
-	private static bool smethod_1825(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_1825(int P_0, nint P_1, nint P_2)
 	{
 		bool flag;
 		int num2;
 		if (P_0 >= 0)
 		{
-			Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+			ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 			if (@struct.nint != 2882343476u && @struct.@uint == (uint)@short)
 			{
 				int num = (int)P_1;
@@ -313,18 +313,18 @@ internal static class Class368
 		goto IL_0097;
 	}
 
-	private static string smethod_1826()
+	internal static string smethod_1826()
 	{
 		try
 		{
-			if (Class887.smethod_4178().TryGetValue(StringDecryptor.Decode_77(), out string value) && !string.IsNullOrEmpty(value) && Class848.smethod_4012(value) != 0)
+			if (Class887.smethod_4178().TryGetValue(StringDecryptor.Decode_77(), out string value) && !string.IsNullOrEmpty(value) && UtilityHelper.smethod_4012(value) != 0)
 			{
 				return value;
 			}
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1140(), 264, StringDecryptor.Decode_1141());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1140(), 264, StringDecryptor.Decode_1141());
 		}
 		return StringDecryptor.Decode_1132();
 	}

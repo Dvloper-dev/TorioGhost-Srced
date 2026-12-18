@@ -20,22 +20,22 @@ namespace ns3;
 
 internal static class Class763
 {
-	private sealed class Class764(string, string, bool, bool) : IEquatable<Class764>
+	internal sealed class Class764(string P_0, string P_1, bool P_2, bool P_3) : IEquatable<Class764>
 	{
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string = P_0;
 
 		[CompilerGenerated]
-		private readonly string string_0;
+		internal string CardId = P_1;
 
 		[CompilerGenerated]
-		private readonly bool @bool;
+		internal bool @bool = P_2;
 
 		[CompilerGenerated]
-		private readonly bool bool_0;
+		internal bool bool_0 = P_3;
 
 		[CompilerGenerated]
-		private Type property_348
+		internal Type property_348
 		{
 			[CompilerGenerated]
 			get
@@ -44,14 +44,6 @@ internal static class Class763
 			}
 		}
 
-		public Class764(string P_0, string P_1, bool P_2, bool P_3)
-		{
-			@string = P_0;
-			string_0 = P_1;
-			@bool = P_2;
-			bool_0 = P_3;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -71,14 +63,14 @@ internal static class Class763
 		[CompilerGenerated]
 		public string method_1964()
 		{
-			return string_0;
+			return CardId;
 		}
 
 		[SpecialName]
 		[CompilerGenerated]
 		public void method_1965(string P_0)
 		{
-			string_0 = P_0;
+			CardId = P_0;
 		}
 
 		[SpecialName]
@@ -124,7 +116,7 @@ internal static class Class763
 		}
 
 		[CompilerGenerated]
-		private bool method_1970(StringBuilder P_0)
+		internal bool method_1970(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_1721());
@@ -157,7 +149,7 @@ internal static class Class763
 		[CompilerGenerated]
 		public override int GetHashCode()
 		{
-			return (((EqualityComparer<Type>.Default.GetHashCode(property_348) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(P_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(bool_0);
+			return (((EqualityComparer<Type>.Default.GetHashCode(property_348) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(P_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(@bool)) * -1521134295 + EqualityComparer<bool>.Default.GetHashCode(bool_0);
 		}
 
 		[CompilerGenerated]
@@ -171,7 +163,7 @@ internal static class Class763
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_348 == P_0.property_348 && EqualityComparer<string>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool))
+				if ((object)P_0 != null && property_348 == P_0.property_348 && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId) && EqualityComparer<bool>.Default.Equals(@bool, P_0.@bool))
 				{
 					return EqualityComparer<bool>.Default.Equals(bool_0, P_0.bool_0);
 				}
@@ -183,17 +175,9 @@ internal static class Class763
 		[CompilerGenerated]
 		public Class764 method_1971()
 		{
-			return new Class764(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class764(Class764 P_0)
-		{
-			@string = P_0.@string;
-			string_0 = P_0.string_0;
-			@bool = P_0.@bool;
-			bool_0 = P_0.bool_0;
-		}
 
 		[CompilerGenerated]
 		public void method_1972(out string P_0, out string P_1, out bool P_2, out bool P_3)
@@ -207,7 +191,7 @@ internal static class Class763
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class765
+	internal sealed class Class765
 	{
 		public static readonly Class765 class765 = new Class765();
 
@@ -226,8 +210,8 @@ internal static class Class763
 
 		internal System.Windows.Size method_1974()
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_1898());
 			return new System.Windows.Size(Math.Max(size.Width, 120.0) * num, Math.Max(size.Height, 40.0) * num);
 		}
@@ -251,19 +235,19 @@ internal static class Class763
 		}
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool = default!;
 
-	private static bool bool_0;
+	internal static bool bool_0 = default!;
 
-	private const string @string = "keybindlist";
+	internal const string @string = "keybindlist";
 
-	private const long @long = 250L;
+	internal const long @long = 250L;
 
-	private static List<Class764> list_1 = new List<Class764>();
+	internal static List<Class764> list_1 = new List<Class764>();
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static System.Windows.Size size = new System.Windows.Size(120.0, 40.0);
+	internal static System.Windows.Size size = new System.Windows.Size(120.0, 40.0);
 
 	[SpecialName]
 	public static bool smethod_3629()
@@ -280,8 +264,8 @@ internal static class Class763
 			IsEnabled = () => @bool,
 			GetSize = delegate
 			{
-				(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-				(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+				(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+				(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 				double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_1898());
 				return new System.Windows.Size(Math.Max(size.Width, 120.0) * num, Math.Max(size.Height, 40.0) * num);
 			},
@@ -302,24 +286,24 @@ internal static class Class763
 		{
 			@bool = true;
 			long_0 = 0L;
-			Class532.smethod_2389(StringDecryptor.Decode_1312(), true);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1312(), true);
 		}
 		else if (!P_0 && @bool)
 		{
 			@bool = false;
-			Class532.smethod_2389(StringDecryptor.Decode_1312(), false);
+			HashHelper.smethod_2389(StringDecryptor.Decode_1312(), false);
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1312(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1312(), P_0);
 		return true;
 	}
 
 	internal static void smethod_3633()
 	{
 		smethod_3630();
-		smethod_3631(Class975.smethod_4609(StringDecryptor.Decode_1898()), Class766.smethod_3637().property_349);
+		smethod_3631(NotificationState.smethod_4609(StringDecryptor.Decode_1898()), Class766.smethod_3637().property_349);
 	}
 
-	private static List<Class764> smethod_3634()
+	internal static List<Class764> smethod_3634()
 	{
 		long tickCount = Environment.TickCount64;
 		if (tickCount - long_0 < 250)
@@ -338,7 +322,7 @@ internal static class Class763
 			string key;
 			try
 			{
-				key = moduleInfo.ShownKey?.Invoke() ?? Class975.smethod_4610(moduleInfo.KeyName);
+				key = moduleInfo.ShownKey?.Invoke() ?? NotificationState.smethod_4610(moduleInfo.KeyName);
 			}
 			catch
 			{
@@ -349,7 +333,7 @@ internal static class Class763
 			{
 				continue;
 			}
-			bool flag = Class975.smethod_4609(moduleInfo.StateKey);
+			bool flag = NotificationState.smethod_4609(moduleInfo.StateKey);
 			if (!bool_0 || flag)
 			{
 				bool flag2;
@@ -376,7 +360,7 @@ internal static class Class763
 		return list;
 	}
 
-	private static Color4 smethod_3635(System.Windows.Media.Color P_0, float P_1)
+	internal static Color4 smethod_3635(System.Windows.Media.Color P_0, float P_1)
 	{
 		return new Color4((float)(int)P_0.R / 255f, (float)(int)P_0.G / 255f, (float)(int)P_0.B / 255f, P_1);
 	}
@@ -387,12 +371,12 @@ internal static class Class763
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		float num = (float)((double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0));
 		float num2 = (float)((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0));
 		float num3 = (float)(HudLayout.ResScale(num2) * HudLayout.GetScale(StringDecryptor.Decode_1898()));

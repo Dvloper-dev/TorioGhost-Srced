@@ -7,13 +7,13 @@ namespace ns0;
 public class Class176 : EventArgs
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -49,7 +49,6 @@ public class Class176 : EventArgs
 	public Class176(string P_0, int P_1, int P_2)
 	{
 		Class1057.smethod_4783(121256412L);
-		base._002Ector();
 		@string = P_0;
 		@int = P_1;
 		int_0 = P_2;

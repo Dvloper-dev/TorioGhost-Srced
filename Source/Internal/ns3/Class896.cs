@@ -8,9 +8,9 @@ using ns4;
 
 namespace ns3;
 
-public sealed class Class896
+public sealed class ThreadWorker
 {
-	private struct Struct385
+	internal struct Struct385
 	{
 		public int @int;
 
@@ -18,7 +18,7 @@ public sealed class Class896
 
 		public nint nint;
 
-		public Class937.Struct392 struct392;
+		public ProcessManager.Struct392 struct392;
 	}
 
 	public enum Enum46
@@ -30,40 +30,40 @@ public sealed class Class896
 		enum46_3
 	}
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Class896? class896;
+	internal static ThreadWorker? class896;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private bool bool_0;
+	internal bool bool_0;
 
-	private bool bool_1;
+	internal bool bool_1;
 
-	private Timer? timer;
+	internal Timer? timer;
 
-	private const int @int = 1;
+	internal const int @int = 1;
 
-	private const long @long = 150L;
+	internal const long @long = 150L;
 
-	private long long_0;
+	internal long long_0;
 
 	[CompilerGenerated]
-	private Action<bool>? action_1;
+	internal Action<bool>? action_1;
 
-	public static Class896 sproperty_11
+	public static ThreadWorker sproperty_11
 	{
 		get
 		{
 			lock (@object)
 			{
-				return class896 ?? (class896 = new Class896());
+				return class896 ?? (class896 = new ThreadWorker());
 			}
 		}
 	}
 
 	[DllImport("user32.dll", EntryPoint = "GetCursorInfo")]
-	private static extern bool smethod_4188(ref Struct385 P_0);
+	internal static extern bool smethod_4188(ref Struct385 P_0);
 
 	public static bool smethod_4189()
 	{
@@ -84,11 +84,11 @@ public sealed class Class896
 		return false;
 	}
 
-	internal static bool smethod_4190(out Class937.Struct392 P_0)
+	internal static bool smethod_4190(out ProcessManager.Struct392 P_0)
 	{
-		P_0 = default(Class937.Struct392);
-		nint num = Class900.sproperty_12.method_2250();
-		if (num == IntPtr.Zero || !Class937.smethod_4305(num))
+		P_0 = default(ProcessManager.Struct392);
+		nint num = WindowManager.sproperty_12.method_2250();
+		if (num == IntPtr.Zero || !ProcessManager.smethod_4305(num))
 		{
 			return false;
 		}
@@ -105,16 +105,16 @@ public sealed class Class896
 			return false;
 		}
 		P_0 = @struct.struct392;
-		if (!Class937.smethod_4306(num, out var struct2))
+		if (!ProcessManager.smethod_4306(num, out var struct2))
 		{
 			return false;
 		}
-		Class937.Struct392 struct3 = new Class937.Struct392
+		ProcessManager.Struct392 struct3 = new ProcessManager.Struct392
 		{
 			@int = 0,
 			int_0 = 0
 		};
-		if (!Class937.smethod_4307(num, ref struct3))
+		if (!ProcessManager.smethod_4307(num, ref struct3))
 		{
 			return false;
 		}
@@ -129,17 +129,17 @@ public sealed class Class896
 		return false;
 	}
 
-	private bool method_2207()
+	internal bool method_2207()
 	{
-		Class937.Struct392 @struct;
-		if (Class900.sproperty_12.method_2244())
+		ProcessManager.Struct392 @struct;
+		if (WindowManager.sproperty_12.method_2244())
 		{
 			return smethod_4190(out @struct);
 		}
 		return false;
 	}
 
-	private bool method_2208()
+	internal bool method_2208()
 	{
 		if (!method_2207())
 		{
@@ -162,11 +162,11 @@ public sealed class Class896
 		{
 			return Enum46.enum46_0;
 		}
-		if (Class905.sproperty_14.method_2281() == 0)
+		if (DisposableResource.sproperty_14.method_2281() == 0)
 		{
 			return Enum46.enum46_1;
 		}
-		if (@bool ? Class103.smethod_698() : bool_0)
+		if (@bool ? ClientCore.smethod_698() : bool_0)
 		{
 			return Enum46.enum46_2;
 		}
@@ -184,13 +184,13 @@ public sealed class Class896
 		{
 			return true;
 		}
-		if (Class905.sproperty_14.method_2281() == 0)
+		if (DisposableResource.sproperty_14.method_2281() == 0)
 		{
 			return true;
 		}
 		if (@bool)
 		{
-			if (!Class103.smethod_698())
+			if (!ClientCore.smethod_698())
 			{
 				return method_2208();
 			}
@@ -210,7 +210,7 @@ public sealed class Class896
 		{
 			return method_2210();
 		}
-		if (Class905.sproperty_14.method_2281() == 0)
+		if (DisposableResource.sproperty_14.method_2281() == 0)
 		{
 			return true;
 		}
@@ -218,19 +218,19 @@ public sealed class Class896
 		{
 			return bool_0;
 		}
-		return Class103.smethod_698();
+		return ClientCore.smethod_698();
 	}
 
 	[SpecialName]
 	public bool method_2212()
 	{
-		if (Class905.sproperty_14.method_2281() == 0)
+		if (DisposableResource.sproperty_14.method_2281() == 0)
 		{
 			return true;
 		}
 		if (@bool)
 		{
-			if (!Class103.smethod_698())
+			if (!ClientCore.smethod_698())
 			{
 				return method_2208();
 			}
@@ -279,9 +279,9 @@ public sealed class Class896
 		while ((object)action != action2);
 	}
 
-	private Class896()
+	internal ThreadWorker()
 	{
-		Class103.smethod_700(delegate
+		ClientCore.smethod_700(delegate
 		{
 			@bool = true;
 			method_2216();
@@ -292,12 +292,12 @@ public sealed class Class896
 		}, null, 50, 50);
 	}
 
-	private void method_2216()
+	internal void method_2216()
 	{
 		bool flag = method_2212();
 		if (flag != bool_1)
 		{
-			bool_1 = flag;
+			bool_1 = default!;
 			action_1?.Invoke(flag);
 		}
 	}
@@ -320,23 +320,23 @@ public sealed class Class896
 
 	public bool method_2219()
 	{
-		return Class103.smethod_704();
+		return ClientCore.smethod_704();
 	}
 
 	public void method_2220()
 	{
-		Class103.smethod_705();
+		ClientCore.smethod_705();
 	}
 
 	[CompilerGenerated]
-	private void method_2221(bool P_0)
+	internal void method_2221(bool P_0)
 	{
 		@bool = true;
 		method_2216();
 	}
 
 	[CompilerGenerated]
-	private void method_2222(object? P_0)
+	internal void method_2222(object? P_0)
 	{
 		method_2216();
 	}

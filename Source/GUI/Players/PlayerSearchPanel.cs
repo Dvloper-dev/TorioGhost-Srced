@@ -16,7 +16,7 @@ namespace TorioClient.GUI.Players;
 
 internal sealed class PlayerSearchPanel : StackPanel
 {
-	private sealed record Match(string Name, string Raw)
+	internal sealed record Match(string Name, string Raw)
 	{
 		[CompilerGenerated]
 		public override string ToString()
@@ -44,39 +44,39 @@ internal sealed class PlayerSearchPanel : StackPanel
 		}
 	}
 
-	private const int MaxShown = 12;
+	internal const int MaxShown = 12;
 
-	private const int RecentScan = 500;
+	internal const int RecentScan = 500;
 
-	private readonly TextBox _box;
+	internal TextBox _box;
 
-	private readonly Border _host;
+	internal Border _host;
 
-	private readonly StackPanel _rows = new StackPanel
+	internal StackPanel _rows = new StackPanel
 	{
 		Margin = new Thickness(0.0, 5.0, 0.0, 0.0)
 	};
 
-	private readonly ScrollViewer _results = new ScrollViewer
+	internal ScrollViewer _results = new ScrollViewer
 	{
 		MaxHeight = 300.0,
 		VerticalScrollBarVisibility = ScrollBarVisibility.Auto,
 		HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled
 	};
 
-	private readonly Border _dropdown;
+	internal Border _dropdown;
 
-	private bool _open = true;
+	internal bool _open = true;
 
-	private Window? _window;
+	internal Window? _window;
 
-	private readonly Dictionary<string, Action> _updaters = new Dictionary<string, Action>(StringComparer.OrdinalIgnoreCase);
+	internal Dictionary<string, Action> _updaters = new Dictionary<string, Action>(StringComparer.OrdinalIgnoreCase);
 
-	private string _shownKey = StringDecryptor.Decode_0();
+	internal string _shownKey = StringDecryptor.Decode_0();
 
-	private bool _live;
+	internal bool _live;
 
-	private static readonly Brush DropdownBg = Frozen(Color.FromRgb(22, 22, 30));
+	internal static readonly Brush DropdownBg = Frozen(Color.FromRgb(22, 22, 30));
 
 	internal void SetClearButtonScale(double s)
 	{
@@ -106,7 +106,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 
 	public PlayerSearchPanel()
 	{
-		(Border, TextBox) tuple = PlayerUi.Input(Class885.smethod_4148(StringDecryptor.Decode_2485()), 34.0, 12.0, searchIcon: true, clearButton: true, themed: true);
+		(Border, TextBox) tuple = PlayerUi.Input(VectorHelper.smethod_4148(StringDecryptor.Decode_2485()), 34.0, 12.0, searchIcon: true, clearButton: true, themed: true);
 		Border item = tuple.Item1;
 		TextBox box = tuple.Item2;
 		_box = box;
@@ -195,14 +195,14 @@ internal sealed class PlayerSearchPanel : StackPanel
 		Rebuild(force: true);
 	}
 
-	private static Brush Frozen(Color c)
+	internal static Brush Frozen(Color c)
 	{
 		SolidColorBrush solidColorBrush = new SolidColorBrush(c);
 		solidColorBrush.Freeze();
 		return solidColorBrush;
 	}
 
-	private void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
+	internal void OnWindowMouseDown(object sender, MouseButtonEventArgs e)
 	{
 		if (!Inside(e.OriginalSource as DependencyObject))
 		{
@@ -210,7 +210,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		}
 	}
 
-	private bool Inside(DependencyObject? d)
+	internal bool Inside(DependencyObject? d)
 	{
 		while (d != null)
 		{
@@ -223,18 +223,18 @@ internal sealed class PlayerSearchPanel : StackPanel
 		return false;
 	}
 
-	private void SetOpen(bool open)
+	internal void SetOpen(bool open)
 	{
 		_open = open;
 		UpdateShown();
 	}
 
-	private void UpdateShown()
+	internal void UpdateShown()
 	{
 		_dropdown.Visibility = ((!_open || _box.Text.Trim().Length <= 0) ? Visibility.Collapsed : Visibility.Visible);
 	}
 
-	private void Live(bool on)
+	internal void Live(bool on)
 	{
 		if (on != _live)
 		{
@@ -259,7 +259,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		}
 	}
 
-	private void OnNearbyChanged()
+	internal void OnNearbyChanged()
 	{
 		Ui(delegate
 		{
@@ -267,7 +267,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		});
 	}
 
-	private void OnListsChanged()
+	internal void OnListsChanged()
 	{
 		Ui(delegate
 		{
@@ -275,7 +275,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		});
 	}
 
-	private void OnFaceChanged(string name)
+	internal void OnFaceChanged(string name)
 	{
 		if (_updaters.ContainsKey(name))
 		{
@@ -286,7 +286,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		}
 	}
 
-	private void Ui(Action a)
+	internal void Ui(Action a)
 	{
 		if (base.Dispatcher.CheckAccess())
 		{
@@ -298,7 +298,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		}
 	}
 
-	private List<Match> Find(string typed)
+	internal List<Match> Find(string typed)
 	{
 		List<Match> list = new List<Match>();
 		HashSet<string> hashSet = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -320,8 +320,8 @@ internal sealed class PlayerSearchPanel : StackPanel
 				select (m: m, r: Rank(m)) into x
 				where x.r >= 0
 				orderby x.r
-				select x).ThenBy<(Match, int), string>(((Match m, int r) x) => x.m.Name, StringComparer.OrdinalIgnoreCase).Take(12)
-			select x.m).ToList();
+				select x).ThenBy<(Match, int), string>(((Match m, int r) x) => x.Item1.Name, StringComparer.OrdinalIgnoreCase).Take(12)
+			select x.Item1).ToList();
 		int Rank(Match m)
 		{
 			if (!m.Name.StartsWith(typed, StringComparison.OrdinalIgnoreCase))
@@ -336,7 +336,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		}
 	}
 
-	private void Rebuild(bool force)
+	internal void Rebuild(bool force)
 	{
 		string text = _box.Text.Trim();
 		List<Match> list = ((text.Length == 0) ? new List<Match>() : Find(text));
@@ -376,7 +376,7 @@ internal sealed class PlayerSearchPanel : StackPanel
 		}
 	}
 
-	private FrameworkElement RowFor(Match m)
+	internal FrameworkElement RowFor(Match m)
 	{
 		string name = m.Name;
 		bool friend = Class841.smethod_3928().method_2069(name);

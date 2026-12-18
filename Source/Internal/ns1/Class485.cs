@@ -12,9 +12,9 @@ internal static class Class485
 
 	public const float float_1 = 12f;
 
-	private static bool @bool;
+	internal static bool @bool;
 
-	private static float float_2 = 7f;
+	internal static float float_2 = 7f;
 
 	[SpecialName]
 	public static bool smethod_2240()
@@ -37,6 +37,6 @@ internal static class Class485
 	{
 		@bool = P_1;
 		float_2 = Math.Clamp(P_2, 5.7f, 12f);
-		return Class103.smethod_362(P_0 && @bool, float_2);
+		return ClientCore.smethod_362(P_0 && @bool, float_2);
 	}
 }

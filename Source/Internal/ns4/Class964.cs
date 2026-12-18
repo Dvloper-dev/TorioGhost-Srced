@@ -10,11 +10,11 @@ namespace ns4;
 
 internal static class Class964
 {
-	private const long @long = 500L;
+	internal const long @long = 500L;
 
-	private static readonly Dictionary<string, (bool On, long Ms)> dictionary_2 = new Dictionary<string, (bool, long)>();
+	internal static readonly Dictionary<string, (bool On, long Ms)> dictionary_2 = new Dictionary<string, (bool, long)>();
 
-	private static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.Ordinal)
+	internal static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.Ordinal)
 	{
 		StringDecryptor.Decode_1841(),
 		StringDecryptor.Decode_1842(),
@@ -67,7 +67,7 @@ internal static class Class964
 
 	public const double double_0 = 1.8;
 
-	private static readonly Dictionary<nint, (double W, double H, long Ms)> dictionary_2_0 = new Dictionary<nint, (double, double, long)>();
+	internal static readonly Dictionary<nint, (double W, double H, long Ms)> dictionary_2_0 = new Dictionary<nint, (double, double, long)>();
 
 	public static bool smethod_4586(nint P_0, string? P_1)
 	{
@@ -108,7 +108,7 @@ internal static class Class964
 		List<(float, float, float, nint, string)> list;
 		if (P_2)
 		{
-			(item, list) = Class103.smethod_838(P_0);
+			(item, list) = ClientCore.smethod_838(P_0);
 		}
 		else
 		{
@@ -123,9 +123,9 @@ internal static class Class964
 		List<(float, float, float, nint, string)> list3 = new List<(float, float, float, nint, string)>(list);
 		float num = 1.62f;
 		long tickCount = Environment.TickCount64;
-		foreach (Class103.Struct28 item4 in Class103.smethod_196())
+		foreach (ClientCore.Struct28 item4 in ClientCore.smethod_196())
 		{
-			Class103.Struct28 a = item4;
+			ClientCore.Struct28 a = item4;
 			Class718.Enum33 @enum = Class718.smethod_3451(a.method_340());
 			if (@enum == Class718.Enum33.enum33 || (P_3 && hashSet_1.Contains(a.method_340())))
 			{

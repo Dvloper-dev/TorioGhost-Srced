@@ -6,22 +6,22 @@ namespace ns3;
 public sealed class Class945
 {
 	[CompilerGenerated]
-	private string @string;
+	internal string @string;
 
 	[CompilerGenerated]
-	private string string_0;
+	internal string CardId;
 
 	[CompilerGenerated]
-	private string? string_1;
+	internal string? string_1;
 
 	[CompilerGenerated]
-	private string? string_2;
+	internal string? string_2;
 
 	[CompilerGenerated]
-	private Uri? uri;
+	internal Uri? uri;
 
 	[CompilerGenerated]
-	private Uri? uri_0;
+	internal Uri? uri_0;
 
 	public string property_439
 	{
@@ -33,7 +33,7 @@ public sealed class Class945
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public sealed class Class945
 		[CompilerGenerated]
 		get
 		{
-			return string_0;
+			return CardId;
 		}
 		[CompilerGenerated]
 		set
 		{
-			string_0 = text;
+			CardId = value;
 		}
 	}
 

@@ -5,22 +5,22 @@ using ns4;
 
 namespace ns10;
 
-[Class1036("ambience")]
-internal sealed class Class542 : Class1029
+[SettingCategoryAttribute("ambience")]
+internal sealed class Class542 : SettingBase
 {
 	[CompilerGenerated]
-	private static readonly Class542 class542 = new Class542();
+	internal static readonly Class542 class542 = new Class542();
 
 	[CompilerGenerated]
-	private string @string = StringDecryptor.Decode_2600();
+	internal string @string = StringDecryptor.Decode_2600();
 
 	[CompilerGenerated]
-	private int @int = 1000;
+	internal int @int = 1000;
 
 	[CompilerGenerated]
-	private double @double;
+	internal double @double;
 
-	[Class1041("preset", "Preset", new string[] { "Day", "Noon", "Sunset", "Night", "Midnight", "Sunrise" }, 136, Values = new string[] { "Day", "Noon", "Sunset", "Night", "Midnight", "Sunrise" })]
+	[SettingChoice("preset", "Preset", new string[] { "Day", "Noon", "Sunset", "Night", "Midnight", "Sunrise" }, 136, Values = new string[] { "Day", "Noon", "Sunset", "Night", "Midnight", "Sunrise" })]
 	public string property_261
 	{
 		[CompilerGenerated]
@@ -31,11 +31,11 @@ internal sealed class Class542 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
-	[Class1039("time", "Time", 0.0, 24000.0, 140, Unit = " ticks")]
+	[SettingRange("time", "Time", 0.0, 24000.0, 140, Unit = " ticks")]
 	public int property_262
 	{
 		[CompilerGenerated]
@@ -46,11 +46,11 @@ internal sealed class Class542 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@int = num;
+			@int = value;
 		}
 	}
 
-	[Class1039("weather_strength", "Rain Weather", 0.0, 1.0, 143, Step = 0.1, Format = "F1")]
+	[SettingRange("weather_strength", "Rain Weather", 0.0, 1.0, 143, Step = 0.1, Format = "F1")]
 	public double property_263
 	{
 		[CompilerGenerated]
@@ -61,7 +61,7 @@ internal sealed class Class542 : Class1029
 		[CompilerGenerated]
 		set
 		{
-			@double = num;
+			@double = value;
 		}
 	}
 

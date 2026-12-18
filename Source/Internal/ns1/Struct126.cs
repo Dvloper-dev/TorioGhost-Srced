@@ -6,31 +6,31 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns1;
 
-internal readonly struct Struct126 : IEquatable<Struct126>
+internal struct Struct126 : IEquatable<Struct126>
 {
 	[CompilerGenerated]
-	private readonly Struct125 struct125;
+	internal Struct125 struct125;
 
 	[CompilerGenerated]
-	private readonly Struct125 struct125_0;
+	internal Struct125 struct125_0;
 
 	[CompilerGenerated]
-	private readonly int @int;
+	internal int @int;
 
 	[CompilerGenerated]
-	private readonly int int_0;
+	internal int int_0;
 
 	[CompilerGenerated]
-	private readonly double @double;
+	internal double @double;
 
 	[CompilerGenerated]
-	private readonly double double_0;
+	internal double double_0;
 
 	[CompilerGenerated]
-	private readonly double double_1;
+	internal double double_1;
 
 	[CompilerGenerated]
-	private readonly double double_2;
+	internal double double_2;
 
 	public Struct126(Struct125 P_0, Struct125 P_1, int P_2, int P_3, double P_4, double P_5, double P_6, double P_7)
 	{
@@ -171,7 +171,7 @@ internal readonly struct Struct126 : IEquatable<Struct126>
 	}
 
 	[CompilerGenerated]
-	private bool method_1122(StringBuilder P_0)
+	internal bool method_1122(StringBuilder P_0)
 	{
 		P_0.Append(StringDecryptor.Decode_1114());
 		P_0.Append(method_1106().ToString());

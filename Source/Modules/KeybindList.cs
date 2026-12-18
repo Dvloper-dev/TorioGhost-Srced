@@ -5,10 +5,10 @@ using ns3;
 
 namespace ns20;
 
-internal sealed class KeybindList : Class959
+internal sealed class KeybindList : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly KeybindList class762 = new KeybindList();
+	internal static readonly KeybindList class762 = new KeybindList();
 
 	[SpecialName]
 	[CompilerGenerated]

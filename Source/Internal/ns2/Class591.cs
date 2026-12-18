@@ -9,7 +9,7 @@ internal static class Class591
 {
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct230
+	internal struct Struct230
 	{
 		public Vector3 vector3;
 

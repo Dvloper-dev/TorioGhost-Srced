@@ -10,7 +10,7 @@ internal static class Class624
 {
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct272
+	internal struct Struct272
 	{
 		public Vector3 vector3;
 	}
@@ -61,7 +61,7 @@ internal static class Class624
 		}, P_4);
 	}
 
-	private static void smethod_2906(List<Struct316> P_0, int P_1)
+	internal static void smethod_2906(List<Struct316> P_0, int P_1)
 	{
 		for (int i = P_1; i < P_0.Count; i++)
 		{

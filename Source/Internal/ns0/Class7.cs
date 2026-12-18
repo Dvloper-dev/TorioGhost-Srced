@@ -18,7 +18,7 @@ public class Class7
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class8
+	internal sealed class Class8
 	{
 		public static readonly Class8 class8 = new Class8();
 
@@ -52,7 +52,7 @@ public class Class7
 	}
 
 	[CompilerGenerated]
-	private sealed class Class9
+	internal sealed class Class9
 	{
 		public string @string;
 
@@ -63,7 +63,7 @@ public class Class7
 	}
 
 	[CompilerGenerated]
-	private sealed class Class10
+	internal sealed class Class10
 	{
 		public JsonObject jsonObject;
 
@@ -74,7 +74,7 @@ public class Class7
 	}
 
 	[CompilerGenerated]
-	private sealed class Class11
+	internal sealed class Class11
 	{
 		public string @string;
 
@@ -85,7 +85,7 @@ public class Class7
 	}
 
 	[CompilerGenerated]
-	private sealed class Class12
+	internal sealed class Class12
 	{
 		public Class7 class7;
 
@@ -97,11 +97,11 @@ public class Class7
 		}
 	}
 
-	private readonly string @string;
+	internal string @string;
 
-	private string string_0 = StringDecryptor.Decode_42();
+	internal string CardId = StringDecryptor.Decode_42();
 
-	private static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+	internal static readonly HashSet<string> hashSet_1 = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
 	{
 		StringDecryptor.Decode_75(),
 		StringDecryptor.Decode_76(),
@@ -131,23 +131,23 @@ public class Class7
 		StringDecryptor.Decode_100()
 	};
 
-	private readonly ConcurrentDictionary<string, string> concurrentDictionary_2 = new ConcurrentDictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+	internal ConcurrentDictionary<string, string> concurrentDictionary_2 = new ConcurrentDictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
-	private JsonObject jsonObject;
+	internal JsonObject jsonObject;
 
-	private JsonObject jsonObject_0;
+	internal JsonObject jsonObject_0;
 
-	private readonly object @object = new object();
+	internal object @object = new object();
 
-	private Timer? timer;
+	internal Timer? timer;
 
-	private volatile bool @bool;
+	internal volatile bool @bool;
 
-	private const int @int = 500;
+	internal const int @int = 500;
 
-	private static Class7? class7;
+	internal static Class7? class7;
 
-	private static readonly (string From, string To)[] array = new(string, string)[11]
+	internal static readonly (string From, string To)[] array = new(string, string)[11]
 	{
 		(StringDecryptor.Decode_101(), StringDecryptor.Decode_102()),
 		(StringDecryptor.Decode_103(), StringDecryptor.Decode_104()),
@@ -162,7 +162,7 @@ public class Class7
 		(StringDecryptor.Decode_116(), StringDecryptor.Decode_117())
 	};
 
-	private static readonly (string Section, string From, string? To)[] array_0 = new(string, string, string)[67]
+	internal static readonly (string Section, string From, string? To)[] array_0 = new(string, string, string)[67]
 	{
 		(StringDecryptor.Decode_118(), StringDecryptor.Decode_119(), StringDecryptor.Decode_120()),
 		(StringDecryptor.Decode_118(), StringDecryptor.Decode_121(), null),
@@ -233,7 +233,7 @@ public class Class7
 		(StringDecryptor.Decode_195(), StringDecryptor.Decode_196(), null)
 	};
 
-	private static readonly (string FromSection, string FromKey, string ToSection, string ToKey)[] array_1 = new(string, string, string, string)[12]
+	internal static readonly (string FromSection, string FromKey, string ToSection, string ToKey)[] array_1 = new(string, string, string, string)[12]
 	{
 		(StringDecryptor.Decode_101(), StringDecryptor.Decode_155(), StringDecryptor.Decode_102(), StringDecryptor.Decode_155()),
 		(StringDecryptor.Decode_53(), StringDecryptor.Decode_197(), StringDecryptor.Decode_54(), StringDecryptor.Decode_197()),
@@ -249,7 +249,7 @@ public class Class7
 		(StringDecryptor.Decode_103(), StringDecryptor.Decode_204(), StringDecryptor.Decode_104(), StringDecryptor.Decode_204())
 	};
 
-	private static readonly (string Section, string Key, string Old, string New)[] array_2 = new(string, string, string, string)[6]
+	internal static readonly (string Section, string Key, string Old, string New)[] array_2 = new(string, string, string, string)[6]
 	{
 		(StringDecryptor.Decode_177(), StringDecryptor.Decode_205(), StringDecryptor.Decode_206(), StringDecryptor.Decode_207()),
 		(StringDecryptor.Decode_179(), StringDecryptor.Decode_205(), StringDecryptor.Decode_206(), StringDecryptor.Decode_207()),
@@ -259,7 +259,7 @@ public class Class7
 		(StringDecryptor.Decode_177(), StringDecryptor.Decode_213(), StringDecryptor.Decode_216(), StringDecryptor.Decode_215())
 	};
 
-	private static readonly (string Section, string[] Keys)[] array_3 = new(string, string[])[3]
+	internal static readonly (string Section, string[] Keys)[] array_3 = new(string, string[])[3]
 	{
 		(StringDecryptor.Decode_217(), new string[3]
 		{
@@ -280,7 +280,7 @@ public class Class7
 		})
 	};
 
-	private static readonly (string Section, string[] Keys)[] array_4 = new(string, string[])[2]
+	internal static readonly (string Section, string[] Keys)[] array_4 = new(string, string[])[2]
 	{
 		(StringDecryptor.Decode_222(), new string[3]
 		{
@@ -291,27 +291,27 @@ public class Class7
 		(StringDecryptor.Decode_175(), new string[1] { StringDecryptor.Decode_223() })
 	};
 
-	private static readonly string string_1 = smethod_19();
+	internal static readonly string string_1 = smethod_19();
 
-	private static readonly JsonObject jsonObject_1 = JsonNode.Parse(string_1).AsObject();
+	internal static readonly JsonObject jsonObject_1 = JsonNode.Parse(string_1).AsObject();
 
-	private static readonly object object_0 = new object();
+	internal static readonly object object_0 = new object();
 
-	private static Dictionary<string, string> dictionary_2 = new Dictionary<string, string>();
+	internal static Dictionary<string, string> dictionary_2 = new Dictionary<string, string>();
 
-	private static long @long;
-
-	[CompilerGenerated]
-	private Action<string, string>? action_2;
+	internal static long @long;
 
 	[CompilerGenerated]
-	private Action<string, bool>? action_2_0;
+	internal Action<string, string>? action_2;
 
 	[CompilerGenerated]
-	private Action<string, string, object>? action_3;
+	internal Action<string, bool>? action_2_0;
 
 	[CompilerGenerated]
-	private Action<string>? action_1;
+	internal Action<string, string, object>? action_3;
+
+	[CompilerGenerated]
+	internal Action<string>? action_1;
 
 	internal static Class7? sproperty_0 => class7;
 
@@ -330,7 +330,7 @@ public class Class7
 	[SpecialName]
 	public string method_10()
 	{
-		return string_0;
+		return CardId;
 	}
 
 	[SpecialName]
@@ -359,7 +359,7 @@ public class Class7
 			string text2 = Path.Combine(AppContext.BaseDirectory, P_0);
 			if (File.Exists(text))
 			{
-				@string = text;
+				@string = default!;
 			}
 			else if (File.Exists(text2))
 			{
@@ -367,7 +367,7 @@ public class Class7
 			}
 			else
 			{
-				@string = text;
+				@string = default!;
 			}
 		}
 		jsonObject = new JsonObject();
@@ -419,8 +419,8 @@ public class Class7
 			{
 				jsonObject[text] = smethod_21(smethod_20(), new JsonObject());
 			}
-			string_0 = text;
-			this.jsonObject[StringDecryptor.Decode_44()] = text;
+			CardId = default!;
+			this.jsonObject[StringDecryptor.Decode_44()] = default!;
 			jsonObject_0 = JsonNode.Parse(jsonObject[text].ToJsonString()).AsObject();
 			method_27();
 		}
@@ -456,8 +456,8 @@ public class Class7
 			}
 			method_21();
 			JsonObject jsonObject2 = (JsonObject)(jsonObject[text] = (P_1 ? JsonNode.Parse(jsonObject_0.ToJsonString()).AsObject() : smethod_20()));
-			string_0 = text;
-			this.jsonObject[StringDecryptor.Decode_44()] = text;
+			CardId = default!;
+			this.jsonObject[StringDecryptor.Decode_44()] = default!;
 			jsonObject_0 = JsonNode.Parse(jsonObject2.ToJsonString()).AsObject();
 			method_27();
 		}
@@ -491,10 +491,10 @@ public class Class7
 				return false;
 			}
 			jsonObject.Remove(@string);
-			if (string.Equals(string_0, @string, StringComparison.OrdinalIgnoreCase))
+			if (string.Equals(CardId, @string, StringComparison.OrdinalIgnoreCase))
 			{
-				string text = (string_0 = list.FirstOrDefault((string text2) => !text2.Equals(@string, StringComparison.OrdinalIgnoreCase)) ?? StringDecryptor.Decode_42());
-				this.jsonObject[StringDecryptor.Decode_44()] = text;
+				string text = (CardId = list.FirstOrDefault((string text2) => !text2.Equals(@string, StringComparison.OrdinalIgnoreCase)) ?? StringDecryptor.Decode_42());
+				this.jsonObject[StringDecryptor.Decode_44()] = default!;
 				if (jsonObject.ContainsKey(text) && jsonObject[text] is JsonObject jsonObject2)
 				{
 					jsonObject_0 = JsonNode.Parse(jsonObject2.ToJsonString()).AsObject();
@@ -528,7 +528,7 @@ public class Class7
 			JsonObject jsonObject2 = smethod_20();
 			smethod_14(jsonObject2[StringDecryptor.Decode_45()] as JsonObject);
 			jsonObject[text] = jsonObject2;
-			if (string.Equals(string_0, text, StringComparison.OrdinalIgnoreCase))
+			if (string.Equals(CardId, text, StringComparison.OrdinalIgnoreCase))
 			{
 				concurrentDictionary_2.Clear();
 				jsonObject_0 = JsonNode.Parse(jsonObject2.ToJsonString()).AsObject();
@@ -540,7 +540,7 @@ public class Class7
 
 	public bool method_16()
 	{
-		return method_15(string_0);
+		return method_15(CardId);
 	}
 
 	public bool method_17(string P_0, string P_1)
@@ -554,7 +554,7 @@ public class Class7
 		{
 			method_21();
 			JsonObject jsonObject = null;
-			if (string.Equals(string_0, text, StringComparison.OrdinalIgnoreCase))
+			if (string.Equals(CardId, text, StringComparison.OrdinalIgnoreCase))
 			{
 				jsonObject = jsonObject_0;
 			}
@@ -647,7 +647,7 @@ public class Class7
 					jsonObject6 = new JsonObject();
 					this.jsonObject[StringDecryptor.Decode_43()] = jsonObject6;
 				}
-				string text2 = text;
+				string text2 = default!;
 				int num = 1;
 				while (jsonObject6.ContainsKey(text2))
 				{
@@ -661,7 +661,7 @@ public class Class7
 				}
 				jsonObject6[text2] = jsonObject3;
 				P_1 = text2;
-				string_0 = text2;
+				CardId = text2;
 				this.jsonObject[StringDecryptor.Decode_44()] = text2;
 				jsonObject_0 = JsonNode.Parse(jsonObject3.ToJsonString()).AsObject();
 				method_27();
@@ -674,7 +674,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_3(JsonObject? P_0)
+	internal static void smethod_3(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -691,7 +691,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_4(JsonObject? P_0)
+	internal static void smethod_4(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -708,7 +708,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_5(JsonObject? P_0)
+	internal static void smethod_5(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -725,7 +725,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_6(JsonObject? P_0)
+	internal static void smethod_6(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -742,7 +742,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_7(JsonObject? P_0)
+	internal static void smethod_7(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -759,7 +759,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_8(JsonObject? P_0)
+	internal static void smethod_8(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -776,7 +776,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_9(JsonObject? P_0)
+	internal static void smethod_9(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -793,7 +793,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_10(JsonObject? P_0)
+	internal static void smethod_10(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -810,7 +810,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_11(JsonObject? P_0)
+	internal static void smethod_11(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -827,7 +827,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_12(JsonObject? P_0)
+	internal static void smethod_12(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -844,7 +844,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_13(JsonObject? P_0)
+	internal static void smethod_13(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -864,7 +864,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_14(JsonObject? P_0)
+	internal static void smethod_14(JsonObject? P_0)
 	{
 		if (P_0 == null)
 		{
@@ -934,7 +934,7 @@ public class Class7
 			}
 			catch (Exception ex)
 			{
-				Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1060, StringDecryptor.Decode_58());
+				MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1060, StringDecryptor.Decode_58());
 			}
 			return P_2;
 		}
@@ -955,7 +955,7 @@ public class Class7
 		method_27();
 	}
 
-	private static void smethod_15(JsonObject? P_0)
+	internal static void smethod_15(JsonObject? P_0)
 	{
 		if (P_0 == null || !(P_0[StringDecryptor.Decode_43()] is JsonObject jsonObject))
 		{
@@ -996,7 +996,7 @@ public class Class7
 		}
 	}
 
-	private static void smethod_16(JsonObject? P_0)
+	internal static void smethod_16(JsonObject? P_0)
 	{
 		(string, string[])[] array = array_4;
 		for (int i = 0; i < array.Length; i++)
@@ -1013,7 +1013,7 @@ public class Class7
 		}
 	}
 
-	private void method_21()
+	internal void method_21()
 	{
 		JsonObject jsonObject = this.jsonObject[StringDecryptor.Decode_43()] as JsonObject;
 		if (jsonObject == null)
@@ -1023,11 +1023,11 @@ public class Class7
 		}
 		smethod_16(jsonObject_0);
 		smethod_14(jsonObject_0[StringDecryptor.Decode_45()] as JsonObject);
-		jsonObject[string_0] = JsonNode.Parse(jsonObject_0.ToJsonString()).AsObject();
-		this.jsonObject[StringDecryptor.Decode_44()] = string_0;
+		jsonObject[CardId] = JsonNode.Parse(jsonObject_0.ToJsonString()).AsObject();
+		this.jsonObject[StringDecryptor.Decode_44()] = CardId;
 	}
 
-	private void method_22()
+	internal void method_22()
 	{
 		lock (@object)
 		{
@@ -1042,13 +1042,13 @@ public class Class7
 					}
 					catch (IOException ex)
 					{
-						Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1199, StringDecryptor.Decode_60());
+						MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1199, StringDecryptor.Decode_60());
 						Thread.Sleep(150);
 						continue;
 					}
 					catch (Exception ex2)
 					{
-						Class918.smethod_4230(ex2, StringDecryptor.Decode_57(), 1204, StringDecryptor.Decode_60());
+						MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_57(), 1204, StringDecryptor.Decode_60());
 					}
 					break;
 				}
@@ -1077,12 +1077,12 @@ public class Class7
 					string text = jsonObject[StringDecryptor.Decode_44()]?.GetValue<string>() ?? StringDecryptor.Decode_0();
 					if (!string.IsNullOrEmpty(text) && jsonObject2.ContainsKey(text) && jsonObject2[text] is JsonObject jsonObject3)
 					{
-						string_0 = text;
+						CardId = default!;
 						jsonObject_0 = smethod_21(smethod_20(), jsonObject3);
 					}
 					else
 					{
-						string propertyName = (string_0 = jsonObject2.First().Key);
+						string propertyName = (CardId = jsonObject2.First().Key);
 						jsonObject_0 = smethod_21(smethod_20(), jsonObject2[propertyName].AsObject());
 					}
 					smethod_14(jsonObject_0[StringDecryptor.Decode_45()] as JsonObject);
@@ -1096,7 +1096,7 @@ public class Class7
 					jsonObject4[StringDecryptor.Decode_42()] = jsonObject5;
 					this.jsonObject[StringDecryptor.Decode_44()] = StringDecryptor.Decode_42();
 					this.jsonObject[StringDecryptor.Decode_43()] = jsonObject4;
-					string_0 = StringDecryptor.Decode_42();
+					CardId = StringDecryptor.Decode_42();
 					jsonObject_0 = jsonObject5;
 					method_24(jsonObject4);
 					smethod_15(this.jsonObject);
@@ -1111,7 +1111,7 @@ public class Class7
 				jsonObject6[StringDecryptor.Decode_42()] = value;
 				this.jsonObject[StringDecryptor.Decode_44()] = StringDecryptor.Decode_42();
 				this.jsonObject[StringDecryptor.Decode_43()] = jsonObject6;
-				string_0 = StringDecryptor.Decode_42();
+				CardId = StringDecryptor.Decode_42();
 				jsonObject_0 = value;
 				method_24(jsonObject6);
 				smethod_15(this.jsonObject);
@@ -1120,7 +1120,7 @@ public class Class7
 		}
 	}
 
-	private void method_23()
+	internal void method_23()
 	{
 		try
 		{
@@ -1133,11 +1133,11 @@ public class Class7
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1288, StringDecryptor.Decode_63());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1288, StringDecryptor.Decode_63());
 		}
 	}
 
-	private void method_24(JsonObject P_0)
+	internal void method_24(JsonObject P_0)
 	{
 		try
 		{
@@ -1164,13 +1164,13 @@ public class Class7
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1317, StringDecryptor.Decode_67());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1317, StringDecryptor.Decode_67());
 				}
 			}
 		}
 		catch (Exception ex2)
 		{
-			Class918.smethod_4230(ex2, StringDecryptor.Decode_57(), 1322, StringDecryptor.Decode_67());
+			MemoryManager.smethod_4230(ex2, StringDecryptor.Decode_57(), 1322, StringDecryptor.Decode_67());
 		}
 	}
 
@@ -1198,7 +1198,7 @@ public class Class7
 		}
 	}
 
-	private static JsonNode? smethod_18(string P_0, string P_1)
+	internal static JsonNode? smethod_18(string P_0, string P_1)
 	{
 		Class1034.smethod_4768();
 		lock (object_0)
@@ -1207,14 +1207,14 @@ public class Class7
 		}
 	}
 
-	private static string smethod_19()
+	internal static string smethod_19()
 	{
 		using Stream stream = Class1019.smethod_4722(StringDecryptor.Decode_68());
 		using StreamReader streamReader = new StreamReader(stream, Encoding.UTF8);
 		return streamReader.ReadToEnd();
 	}
 
-	private static JsonObject smethod_20()
+	internal static JsonObject smethod_20()
 	{
 		Class1034.smethod_4768();
 		lock (object_0)
@@ -1223,7 +1223,7 @@ public class Class7
 		}
 	}
 
-	private static JsonObject smethod_21(JsonObject P_0, JsonObject P_1)
+	internal static JsonObject smethod_21(JsonObject P_0, JsonObject P_1)
 	{
 		foreach (KeyValuePair<string, JsonNode> item in P_1)
 		{
@@ -1239,7 +1239,7 @@ public class Class7
 		return P_0;
 	}
 
-	private void method_25(JsonObject P_0)
+	internal void method_25(JsonObject P_0)
 	{
 		if (@bool)
 		{
@@ -1267,7 +1267,7 @@ public class Class7
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1405, StringDecryptor.Decode_69());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1405, StringDecryptor.Decode_69());
 		}
 	}
 
@@ -1281,7 +1281,7 @@ public class Class7
 		}
 	}
 
-	private void method_27()
+	internal void method_27()
 	{
 		lock (@object)
 		{
@@ -1322,7 +1322,7 @@ public class Class7
 		}
 	}
 
-	private static Dictionary<string, string> smethod_22()
+	internal static Dictionary<string, string> smethod_22()
 	{
 		long tickCount = Environment.TickCount64;
 		if (@long != 0L && tickCount - @long < 5000)
@@ -1391,7 +1391,7 @@ public class Class7
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1514, StringDecryptor.Decode_70());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1514, StringDecryptor.Decode_70());
 				}
 			}
 		}
@@ -1618,7 +1618,7 @@ public class Class7
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1631, StringDecryptor.Decode_71());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1631, StringDecryptor.Decode_71());
 		}
 		return list;
 	}
@@ -1648,7 +1648,7 @@ public class Class7
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 1646, StringDecryptor.Decode_72());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 1646, StringDecryptor.Decode_72());
 		}
 		return list;
 	}
@@ -2423,7 +2423,7 @@ public class Class7
 			string text2 = jsonObject3[StringDecryptor.Decode_318()]?.ToString() ?? StringDecryptor.Decode_55();
 			if (text.Length > 0 && text != StringDecryptor.Decode_55() && (text2.Length == 0 || text2 == StringDecryptor.Decode_55()))
 			{
-				jsonObject3[StringDecryptor.Decode_318()] = text;
+				jsonObject3[StringDecryptor.Decode_318()] = default!;
 			}
 			jsonObject3.Remove(StringDecryptor.Decode_317());
 		}
@@ -2493,7 +2493,7 @@ public class Class7
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_57(), 967, StringDecryptor.Decode_327());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_57(), 967, StringDecryptor.Decode_327());
 		}
 		jsonObject2[P_4 + StringDecryptor.Decode_326()] = Math.Round(Math.Clamp(num2 * num / P_3, 0.5, 3.0), 2);
 	}

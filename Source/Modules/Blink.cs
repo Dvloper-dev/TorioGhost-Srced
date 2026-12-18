@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class Blink : Class959
+internal sealed class Blink : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly Blink class227 = new Blink();
+	internal static readonly Blink class227 = new Blink();
 
 	[SpecialName]
 	[CompilerGenerated]

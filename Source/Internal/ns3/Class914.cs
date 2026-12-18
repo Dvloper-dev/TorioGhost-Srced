@@ -25,37 +25,37 @@ public static class Class914
 		float num6 = 0f;
 		if (P_0 < 60f)
 		{
-			num4 = num;
+			num4 = default!;
 			num5 = num2;
 			num6 = 0f;
 		}
 		else if (P_0 < 120f)
 		{
 			num4 = num2;
-			num5 = num;
+			num5 = default!;
 			num6 = 0f;
 		}
 		else if (P_0 < 180f)
 		{
 			num4 = 0f;
-			num5 = num;
+			num5 = default!;
 			num6 = num2;
 		}
 		else if (P_0 < 240f)
 		{
 			num4 = 0f;
 			num5 = num2;
-			num6 = num;
+			num6 = default!;
 		}
 		else if (P_0 < 300f)
 		{
 			num4 = num2;
 			num5 = 0f;
-			num6 = num;
+			num6 = default!;
 		}
 		else
 		{
-			num4 = num;
+			num4 = default!;
 			num5 = 0f;
 			num6 = num2;
 		}
@@ -110,7 +110,7 @@ public static class Class914
 		return (H: num6, S: item, L: num7);
 	}
 
-	private static double smethod_4224(double P_0, double P_1, double P_2)
+	internal static double smethod_4224(double P_0, double P_1, double P_2)
 	{
 		if (P_2 < 0.0)
 		{

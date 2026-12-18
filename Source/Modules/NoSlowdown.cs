@@ -6,10 +6,10 @@ using ns4;
 
 namespace ns19;
 
-internal sealed class NoSlowdown : Class959
+internal sealed class NoSlowdown : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly NoSlowdown class371 = new NoSlowdown();
+	internal static readonly NoSlowdown class371 = new NoSlowdown();
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -35,14 +35,14 @@ internal sealed class NoSlowdown : Class959
 
 	public bool method_1177(bool P_0)
 	{
-		return Class103.smethod_766(P_0);
+		return ClientCore.smethod_766(P_0);
 	}
 
 	internal static void smethod_1829()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
-			smethod_1828().method_2373(Class975.smethod_4609(StringDecryptor.Decode_2318()));
+			smethod_1828().method_2373(NotificationState.smethod_4609(StringDecryptor.Decode_2318()));
 		}
 	}
 }

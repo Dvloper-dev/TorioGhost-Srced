@@ -10,44 +10,44 @@ internal static class Class592
 {
 	[StructLayout(LayoutKind.Auto)]
 	[CompilerGenerated]
-	private struct Struct231
+	internal struct Struct231
 	{
 		public Random random;
 	}
 
-	private const int @int = 22;
+	internal const int @int = 22;
 
-	private const int int_0 = 10;
+	internal const int int_0 = 10;
 
-	private const float @float = 0.88f;
+	internal const float @float = 0.88f;
 
-	private const float float_0 = 0.04f;
+	internal const float float_0 = 0.04f;
 
-	private static readonly Vector3 vector3 = new Vector3(0f, -0.62f, -0.095f);
+	internal static readonly Vector3 vector3 = new Vector3(0f, -0.62f, -0.095f);
 
-	private const float float_1 = 0.78f;
+	internal const float float_1 = 0.78f;
 
-	private const float float_2 = 0.92f;
+	internal const float float_2 = 0.92f;
 
-	private const int int_1 = 1500;
+	internal const int int_1 = 1500;
 
-	private static double @double;
+	internal static double @double;
 
-	private static double double_0 = -1.0;
+	internal static double double_0 = -1.0;
 
-	private static double double_1;
+	internal static double double_1;
 
-	private static double double_2;
+	internal static double double_2;
 
-	private static double double_3;
+	internal static double double_3;
 
-	private static double double_4;
+	internal static double double_4;
 
-	private static double double_5 = 2.0;
+	internal static double double_5 = 2.0;
 
-	private static double double_6 = -10.0;
+	internal static double double_6 = -10.0;
 
-	private static readonly Random random = new Random();
+	internal static readonly Random random = new Random();
 
 	public static void smethod_2709(List<Struct316> P_0, double P_1, float P_2, float P_3, float P_4, Vector3 P_5, Matrix4x4 P_6, Vector3 P_7, bool P_8 = true)
 	{
@@ -98,9 +98,9 @@ internal static class Class592
 			float x = (float)j / 22f;
 			array3[j] = 0.04f * (0.8f + 0.36f * MathF.Sin(MathF.PI * MathF.Pow(x, 1.25f)));
 		}
-		Class627.smethod_2930(array3, 0.1f);
+		MathHelper.smethod_2930(array3, 0.1f);
 		int count = P_0.Count;
-		Class627.smethod_2966(P_0, array, array3, Class627.vector4, 10);
+		MathHelper.smethod_2966(P_0, array, array3, MathHelper.vector4, 10);
 		Span<Struct316> span = CollectionsMarshal.AsSpan(P_0);
 		int num18 = count;
 		Span<Struct316> span2 = span.Slice(num18, span.Length - num18);
@@ -108,11 +108,11 @@ internal static class Class592
 		{
 			span2[k].vector4 = smethod_2711(((float)(k / 20) + 0.5f) / 22f);
 		}
-		Class627.smethod_2924(P_7);
+		MathHelper.smethod_2924(P_7);
 		Struct231 @struct = default(Struct231);
 		@struct.random = new Random(4242);
 		Vector3 vector = Vector3.TransformNormal(Vector3.UnitX, P_6);
-		int num19 = (int)(1500f * MathF.Min(1f, Class627.smethod_2958() / 0.6f));
+		int num19 = (int)(1500f * MathF.Min(1f, MathHelper.smethod_2958() / 0.6f));
 		for (int l = 0; l < num19; l++)
 		{
 			float num20 = smethod_2712(ref @struct) * 0.985f * 22f;
@@ -134,12 +134,12 @@ internal static class Class592
 			float num29 = (0.03f + 0.026f * (float)smethod_2710(0.1, 0.7, num27)) * num21 * (1f + 0.35f * num7);
 			Vector3 vector6 = Vector3.Normalize(vector2 + vector4 * num25 + value2 * (num23 * 0.35f) + vector3 * (num24 * 0.35f));
 			Vector4 value3 = smethod_2711(num27);
-			value3 = Vector4.Lerp(value3, (num27 > 0.78f) ? Vector4.One : Class627.vector4_0, num22 * ((num27 > 0.78f) ? 0.35f : 1f));
-			Class627.smethod_2960(P_0, vector5, vector6, num29, vector4, Class627.smethod_2961(@struct.random, value3));
+			value3 = Vector4.Lerp(value3, (num27 > 0.78f) ? Vector4.One : MathHelper.vector4_0, num22 * ((num27 > 0.78f) ? 0.35f : 1f));
+			MathHelper.smethod_2960(P_0, vector5, vector6, num29, vector4, MathHelper.smethod_2961(@struct.random, value3));
 		}
 	}
 
-	private static double smethod_2710(double P_0, double P_1, double P_2)
+	internal static double smethod_2710(double P_0, double P_1, double P_2)
 	{
 		double num = Math.Clamp((P_2 - P_0) / (P_1 - P_0), 0.0, 1.0);
 		return num * num * (3.0 - 2.0 * num);
@@ -148,7 +148,7 @@ internal static class Class592
 	[CompilerGenerated]
 	internal static Vector4 smethod_2711(float P_0)
 	{
-		return Vector4.Lerp(Class627.vector4, Class627.vector4_1, (float)smethod_2710(0.7799999713897705, 0.9200000166893005, P_0));
+		return Vector4.Lerp(MathHelper.vector4, MathHelper.vector4_1, (float)smethod_2710(0.7799999713897705, 0.9200000166893005, P_0));
 	}
 
 	[CompilerGenerated]

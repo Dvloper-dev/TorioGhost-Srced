@@ -14,7 +14,7 @@ public static class Class876
 		}
 		P_0 = Math.Clamp(P_0, 0.1, 10.0);
 		double num = 1.0;
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (tuple.HasValue && tuple.Value.Item3 > 0)
 		{
 			num = Math.Clamp((double)tuple.Value.Item3 / 1920.0, 0.25, 2.0);
@@ -57,11 +57,11 @@ public static class Class876
 			{
 				if (P_2)
 				{
-					Class856.smethod_4013().method_2114(1, num12, num13, Enum41.enum41_1);
+					MemoryPool.smethod_4013().method_2114(1, num12, num13, Enum41.enum41_1);
 				}
 				else
 				{
-					Class856.smethod_4015(1, num12, num13);
+					MemoryPool.smethod_4015(1, num12, num13);
 				}
 				num5 += (double)num12;
 				num6 += (double)num13;
@@ -74,7 +74,7 @@ public static class Class876
 		smethod_4089(P_1, P_2, P_3);
 	}
 
-	private static double smethod_4091()
+	internal static double smethod_4091()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}

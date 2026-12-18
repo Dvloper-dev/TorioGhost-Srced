@@ -20,113 +20,113 @@ namespace TorioClient.GUI.Overlay.Direct2D;
 internal sealed class DirectOverlayHost
 {
 	[UnmanagedFunctionPointer(CallingConvention.Winapi)]
-	private delegate nint WndProcDelegate(nint hWnd, uint msg, nint wParam, nint lParam);
+	internal delegate nint WndProcDelegate(nint hWnd, uint msg, nint wParam, nint lParam);
 
-	private readonly string WindowClassName;
+	internal string WindowClassName;
 
-	private readonly string _threadName;
+	internal string _threadName;
 
-	private readonly string _windowTitle;
+	internal string _windowTitle;
 
-	private readonly Func<bool> _shouldRender;
+	internal Func<bool> _shouldRender;
 
-	private readonly bool _alwaysOnTop;
+	internal bool _alwaysOnTop;
 
-	private readonly Func<bool>? _keepAlive;
+	internal Func<bool>? _keepAlive;
 
-	private readonly long _stopWhenIdleMs;
+	internal long _stopWhenIdleMs;
 
-	private readonly int _inGameLayer;
+	internal int _inGameLayer;
 
-	private const int HTTRANSPARENT = -1;
+	internal const int HTTRANSPARENT = -1;
 
-	private const uint WM_CLOSE = 16u;
+	internal const uint WM_CLOSE = 16u;
 
-	private const uint WM_DESTROY = 2u;
+	internal const uint WM_DESTROY = 2u;
 
-	private const uint WM_QUIT = 18u;
+	internal const uint WM_QUIT = 18u;
 
-	private const uint WM_PAINT = 15u;
+	internal const uint WM_PAINT = 15u;
 
-	private const uint WM_ERASEBKGND = 20u;
+	internal const uint WM_ERASEBKGND = 20u;
 
-	private const uint WM_NCHITTEST = 132u;
+	internal const uint WM_NCHITTEST = 132u;
 
-	private const uint PM_REMOVE = 1u;
+	internal const uint PM_REMOVE = 1u;
 
-	private nint _hwnd;
+	internal nint _hwnd;
 
-	private WndProcDelegate? _wndProcDelegate;
+	internal WndProcDelegate? _wndProcDelegate;
 
-	private ID3D11Device? _d3dDevice;
+	internal ID3D11Device? _d3dDevice;
 
-	private ID3D11DeviceContext? _d3dContext;
+	internal ID3D11DeviceContext? _d3dContext;
 
-	private IDXGISwapChain1? _swapChain;
+	internal IDXGISwapChain1? _swapChain;
 
-	private IDCompositionDevice? _dcompDevice;
+	internal IDCompositionDevice? _dcompDevice;
 
-	private IDCompositionTarget? _dcompTarget;
+	internal IDCompositionTarget? _dcompTarget;
 
-	private IDCompositionVisual? _dcompVisual;
+	internal IDCompositionVisual? _dcompVisual;
 
-	private ID2D1Factory1? _d2dFactory;
+	internal ID2D1Factory1? _d2dFactory;
 
-	private ID2D1Device? _d2dDevice;
+	internal ID2D1Device? _d2dDevice;
 
-	private ID2D1DeviceContext? _d2dContext;
+	internal ID2D1DeviceContext? _d2dContext;
 
-	private ID2D1Bitmap1? _targetBitmap;
+	internal ID2D1Bitmap1? _targetBitmap;
 
-	private InGameFrames? _inGame;
+	internal InGameFrames? _inGame;
 
-	private readonly GameFrameWait _gameFrames = new GameFrameWait();
+	internal GameFrameWait _gameFrames = new GameFrameWait();
 
-	private readonly GpuTrimmer _trimmer = new GpuTrimmer();
+	internal GpuTrimmer _trimmer = new GpuTrimmer();
 
-	private bool _swapChainSmall;
+	internal bool _swapChainSmall;
 
-	private const int SmallSize = 16;
+	internal const int SmallSize = 16;
 
-	private IDWriteFactory? _dwriteFactory;
+	internal IDWriteFactory? _dwriteFactory;
 
-	private DirectRenderContext? _renderContext;
+	internal DirectRenderContext? _renderContext;
 
-	private Thread? _renderThread;
+	internal Thread? _renderThread;
 
-	private volatile bool _running;
+	internal volatile bool _running;
 
-	private bool _startPending;
+	internal bool _startPending;
 
-	private readonly object _initLock = new object();
+	internal object _initLock = new object();
 
-	private int _currentWidth = 800;
+	internal int _currentWidth = 800;
 
-	private int _currentHeight = 600;
+	internal int _currentHeight = 600;
 
-	private int _currentLeft;
+	internal int _currentLeft;
 
-	private int _currentTop;
+	internal int _currentTop;
 
-	private int _lastTopmostCheckTick;
+	internal int _lastTopmostCheckTick;
 
-	private int _lastDpiCheckTick;
+	internal int _lastDpiCheckTick;
 
-	private Matrix3x2 _dpiScale = Matrix3x2.Identity;
+	internal Matrix3x2 _dpiScale = Matrix3x2.Identity;
 
-	private bool _streamProtectEnabled;
+	internal bool _streamProtectEnabled;
 
-	private bool _isWindowVisible = true;
+	internal bool _isWindowVisible = true;
 
-	private const uint SWP_NOACTIVATE = 16u;
+	internal const uint SWP_NOACTIVATE = 16u;
 
-	private const uint SWP_NOMOVE = 2u;
+	internal const uint SWP_NOMOVE = 2u;
 
-	private const uint SWP_NOSIZE = 1u;
+	internal const uint SWP_NOSIZE = 1u;
 
 	public Action<DirectRenderContext>? RenderFrame;
 
-	private long _lastRecoveryTick;
+	internal long _lastRecoveryTick;
 
 	public nint WindowHandle => _hwnd;
 
@@ -162,7 +162,7 @@ internal sealed class DirectOverlayHost
 		}
 	}
 
-	private void SpawnRenderThread()
+	internal void SpawnRenderThread()
 	{
 		_running = true;
 		_isWindowVisible = true;
@@ -188,7 +188,7 @@ internal sealed class DirectOverlayHost
 			_running = false;
 			if (_hwnd != IntPtr.Zero)
 			{
-				Class937.smethod_4338(_hwnd, 16u, 0, 0);
+				ProcessManager.smethod_4338(_hwnd, 16u, 0, 0);
 			}
 			renderThread = _renderThread;
 		}
@@ -228,7 +228,7 @@ internal sealed class DirectOverlayHost
 		}
 	}
 
-	private void RenderLoop()
+	internal void RenderLoop()
 	{
 		try
 		{
@@ -240,16 +240,16 @@ internal sealed class DirectOverlayHost
 			long idleSince = 0L;
 			while (_running)
 			{
-				Class937.Struct396 @struct;
-				while (Class937.smethod_4337(out @struct, _hwnd, 0u, 0u, 1u))
+				ProcessManager.Struct396 @struct;
+				while (ProcessManager.smethod_4337(out @struct, _hwnd, 0u, 0u, 1u))
 				{
 					if (@struct.@uint == 18 || @struct.@uint == 16)
 					{
 						_running = false;
 						break;
 					}
-					Class937.smethod_4335(ref @struct);
-					Class937.smethod_4336(ref @struct);
+					ProcessManager.smethod_4335(ref @struct);
+					ProcessManager.smethod_4336(ref @struct);
 				}
 				if (!_running)
 				{
@@ -259,7 +259,7 @@ internal sealed class DirectOverlayHost
 				{
 					if (_isWindowVisible && _hwnd != IntPtr.Zero)
 					{
-						Class937.smethod_4290(_hwnd, 0);
+						ProcessManager.smethod_4290(_hwnd, 0);
 						_isWindowVisible = false;
 					}
 					_inGame?.Hide();
@@ -276,7 +276,7 @@ internal sealed class DirectOverlayHost
 				bool flag = _inGameLayer >= 0 && InGameOverlay.Use(_inGameLayer);
 				if (flag && _isWindowVisible && _hwnd != IntPtr.Zero)
 				{
-					Class937.smethod_4290(_hwnd, 0);
+					ProcessManager.smethod_4290(_hwnd, 0);
 					_isWindowVisible = false;
 				}
 				if (!flag && _inGame != null)
@@ -290,7 +290,7 @@ internal sealed class DirectOverlayHost
 				}
 				if (!flag && !_isWindowVisible && _hwnd != IntPtr.Zero)
 				{
-					Class937.smethod_4290(_hwnd, 4);
+					ProcessManager.smethod_4290(_hwnd, 4);
 					_isWindowVisible = true;
 				}
 				try
@@ -310,7 +310,7 @@ internal sealed class DirectOverlayHost
 						if (tickCount - _lastDpiCheckTick > 500 || _lastDpiCheckTick == 0)
 						{
 							_lastDpiCheckTick = tickCount;
-							(uint, uint) tuple = Class900.sproperty_12.method_2252();
+							(uint, uint) tuple = WindowManager.sproperty_12.method_2252();
 							_dpiScale = Matrix3x2.CreateScale((float)((double)tuple.Item1 / 96.0), (float)((double)tuple.Item2 / 96.0));
 						}
 						int slot = -1;
@@ -403,7 +403,7 @@ internal sealed class DirectOverlayHost
 		}
 	}
 
-	private int BeginInGame()
+	internal int BeginInGame()
 	{
 		if (_inGame != null && (_inGame.Width != _currentWidth || _inGame.Height != _currentHeight))
 		{
@@ -425,7 +425,7 @@ internal sealed class DirectOverlayHost
 		return _inGame.Begin();
 	}
 
-	private bool TryRecoverDirectX()
+	internal bool TryRecoverDirectX()
 	{
 		long timestamp = Stopwatch.GetTimestamp();
 		if (timestamp - _lastRecoveryTick < Stopwatch.Frequency)
@@ -436,7 +436,7 @@ internal sealed class DirectOverlayHost
 		try
 		{
 			CleanupDirectX();
-			if (_hwnd == IntPtr.Zero || !Class937.smethod_4305(_hwnd))
+			if (_hwnd == IntPtr.Zero || !ProcessManager.smethod_4305(_hwnd))
 			{
 				CreateOverlayWindow();
 			}
@@ -449,12 +449,12 @@ internal sealed class DirectOverlayHost
 		}
 	}
 
-	private bool ShouldRenderOverlay()
+	internal bool ShouldRenderOverlay()
 	{
 		return _shouldRender();
 	}
 
-	private bool StopIfIdle(ref long idleSince)
+	internal bool StopIfIdle(ref long idleSince)
 	{
 		if (_keepAlive())
 		{
@@ -483,23 +483,23 @@ internal sealed class DirectOverlayHost
 		return true;
 	}
 
-	private nint GetZOrderInsertAfter()
+	internal nint GetZOrderInsertAfter()
 	{
 		if (_alwaysOnTop)
 		{
-			return Class937.nint;
+			return ProcessManager.nint;
 		}
 		nint num = OverlayZOrder.FindLowestVisibleHud(_hwnd);
 		if (num == IntPtr.Zero)
 		{
-			return Class937.nint;
+			return ProcessManager.nint;
 		}
 		return num;
 	}
 
-	private void SyncWindowWithMinecraft()
+	internal void SyncWindowWithMinecraft()
 	{
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue)
 		{
 			return;
@@ -514,9 +514,9 @@ internal sealed class DirectOverlayHost
 		{
 			_currentLeft = item;
 			_currentTop = item2;
-			_currentWidth = num;
+			_currentWidth = default!;
 			_currentHeight = num2;
-			Class937.smethod_4289(_hwnd, GetZOrderInsertAfter(), item, item2, num, num2, 16u);
+			ProcessManager.smethod_4289(_hwnd, GetZOrderInsertAfter(), item, item2, num, num2, 16u);
 			if (flag && _swapChain != null && !_swapChainSmall)
 			{
 				ResizeBuffers(num, num2, small: false);
@@ -528,31 +528,31 @@ internal sealed class DirectOverlayHost
 			if (tickCount - _lastTopmostCheckTick > 500)
 			{
 				_lastTopmostCheckTick = tickCount;
-				Class937.smethod_4289(_hwnd, GetZOrderInsertAfter(), 0, 0, 0, 0, 19u);
+				ProcessManager.smethod_4289(_hwnd, GetZOrderInsertAfter(), 0, 0, 0, 0, 19u);
 			}
 		}
 	}
 
-	private void CreateOverlayWindow()
+	internal void CreateOverlayWindow()
 	{
 		_wndProcDelegate = OverlayWndProc;
-		Class937.Struct397 @struct = new Class937.Struct397
+		ProcessManager.Struct397 @struct = new ProcessManager.Struct397
 		{
 			@uint = 0u,
 			nint = Marshal.GetFunctionPointerForDelegate(_wndProcDelegate),
 			@int = 0,
 			int_0 = 0,
-			nint_0 = Class937.smethod_4351(null),
+			nint_0 = ProcessManager.smethod_4351(null),
 			nint_1 = IntPtr.Zero,
 			nint_2 = IntPtr.Zero,
 			nint_3 = IntPtr.Zero,
 			@string = null,
-			string_0 = WindowClassName
+			CardId = WindowClassName
 		};
-		Class937.smethod_4320(ref @struct);
+		ProcessManager.smethod_4320(ref @struct);
 		uint num = 136839336u;
 		uint num2 = 2147483648u;
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (tuple.HasValue)
 		{
 			_currentLeft = tuple.Value.Item1;
@@ -560,25 +560,25 @@ internal sealed class DirectOverlayHost
 			_currentWidth = Math.Max(100, tuple.Value.Item3);
 			_currentHeight = Math.Max(100, tuple.Value.Item4);
 		}
-		_hwnd = Class937.smethod_4321(num, WindowClassName, _windowTitle, num2, _currentLeft, _currentTop, _currentWidth, _currentHeight, IntPtr.Zero, IntPtr.Zero, Class937.smethod_4351(null), IntPtr.Zero);
-		Class937.smethod_4318(_hwnd, 0u, byte.MaxValue, 2u);
+		_hwnd = ProcessManager.smethod_4321(num, WindowClassName, _windowTitle, num2, _currentLeft, _currentTop, _currentWidth, _currentHeight, IntPtr.Zero, IntPtr.Zero, ProcessManager.smethod_4351(null), IntPtr.Zero);
+		ProcessManager.smethod_4318(_hwnd, 0u, byte.MaxValue, 2u);
 		if (_streamProtectEnabled)
 		{
-			Class937.smethod_4288(_hwnd, 17u);
+			ProcessManager.smethod_4288(_hwnd, 17u);
 		}
 	}
 
-	private void DestroyOverlayWindow()
+	internal void DestroyOverlayWindow()
 	{
 		if (_hwnd != IntPtr.Zero)
 		{
-			Class937.smethod_4315(_hwnd);
+			ProcessManager.smethod_4315(_hwnd);
 			_hwnd = IntPtr.Zero;
 		}
-		Class937.smethod_4340(WindowClassName, Class937.smethod_4351(null));
+		ProcessManager.smethod_4340(WindowClassName, ProcessManager.smethod_4351(null));
 	}
 
-	private nint OverlayWndProc(nint hWnd, uint msg, nint wParam, nint lParam)
+	internal nint OverlayWndProc(nint hWnd, uint msg, nint wParam, nint lParam)
 	{
 		switch (msg)
 		{
@@ -587,17 +587,17 @@ internal sealed class DirectOverlayHost
 		case 20u:
 			return 1;
 		case 15u:
-			Class937.smethod_4339(hWnd, IntPtr.Zero);
+			ProcessManager.smethod_4339(hWnd, IntPtr.Zero);
 			return 0;
 		case 2u:
 			_running = false;
 			return 0;
 		default:
-			return Class937.smethod_4322(hWnd, msg, wParam, lParam);
+			return ProcessManager.smethod_4322(hWnd, msg, wParam, lParam);
 		}
 	}
 
-	private void InitDirectX()
+	internal void InitDirectX()
 	{
 		_swapChainSmall = false;
 		DeviceCreationFlags flags = DeviceCreationFlags.BgraSupport;
@@ -639,10 +639,10 @@ internal sealed class DirectOverlayHost
 		{
 			D3DDevice = _d3dDevice
 		};
-		Class937.smethod_4290(_hwnd, 4);
+		ProcessManager.smethod_4290(_hwnd, 4);
 	}
 
-	private void CreateTargetBitmap()
+	internal void CreateTargetBitmap()
 	{
 		_targetBitmap?.Dispose();
 		_targetBitmap = null;
@@ -656,7 +656,7 @@ internal sealed class DirectOverlayHost
 		_d2dContext.Target = _targetBitmap;
 	}
 
-	private void ResizeBuffers(int width, int height, bool small)
+	internal void ResizeBuffers(int width, int height, bool small)
 	{
 		if (_swapChain == null || _d2dContext == null)
 		{
@@ -680,7 +680,7 @@ internal sealed class DirectOverlayHost
 		}
 	}
 
-	private void CleanupDirectX()
+	internal void CleanupDirectX()
 	{
 		_renderContext?.Dispose();
 		_renderContext = null;

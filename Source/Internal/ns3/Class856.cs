@@ -9,7 +9,7 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns3;
 
-public sealed class Class856 : IDisposable
+public sealed class MemoryPool : IDisposable
 {
 	public const int @int = 1;
 
@@ -23,53 +23,53 @@ public sealed class Class856 : IDisposable
 
 	public const ulong @ulong = 2882343476uL;
 
-	private const uint @uint = 0u;
+	internal const uint @uint = 0u;
 
-	private const uint uint_0 = 1u;
+	internal const uint uint_0 = 1u;
 
-	private const uint uint_1 = 2u;
+	internal const uint uint_1 = 2u;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static Class856? class856;
+	internal static MemoryPool? class856;
 
-	private readonly Class855 class855;
+	internal Class855 class855;
 
-	private readonly PriorityQueue<Class854, (int Priority, long Seq)> priorityQueue_2 = new PriorityQueue<Class854, (int, long)>();
+	internal PriorityQueue<Class854, (int Priority, long Seq)> priorityQueue_2 = new PriorityQueue<Class854, (int, long)>();
 
-	private readonly object object_0 = new object();
+	internal object object_0 = new object();
 
-	private readonly SemaphoreSlim semaphoreSlim = new SemaphoreSlim(0, 1);
+	internal SemaphoreSlim semaphoreSlim = new SemaphoreSlim(0, 1);
 
-	private readonly object object_1 = new object();
+	internal object object_1 = new object();
 
-	private CancellationTokenSource? cancellationTokenSource;
+	internal CancellationTokenSource? cancellationTokenSource;
 
-	private Task? task;
+	internal Task? task;
 
-	private long @long;
+	internal long @long;
 
-	private bool @bool;
+	internal bool @bool;
 
-	private long long_0;
+	internal long long_0;
 
-	private double @double;
+	internal double @double;
 
-	private const int int_4 = 16;
+	internal const int int_4 = 16;
 
-	public Class856(Class855? P_0 = null)
+	public MemoryPool(Class855? P_0 = null)
 	{
 		class855 = P_0 ?? new Class855();
 	}
 
 	[SpecialName]
-	public static Class856 smethod_4013()
+	public static MemoryPool smethod_4013()
 	{
 		lock (@object)
 		{
 			if (class856 == null)
 			{
-				class856 = new Class856();
+				class856 = new MemoryPool();
 				class856.method_2112();
 			}
 			return class856;
@@ -93,7 +93,7 @@ public sealed class Class856 : IDisposable
 			cancellationTokenSource = new CancellationTokenSource();
 			try
 			{
-				Class937.smethod_4392(1u);
+				ProcessManager.smethod_4392(1u);
 			}
 			catch
 			{
@@ -122,7 +122,7 @@ public sealed class Class856 : IDisposable
 		cancellationTokenSource = null;
 		try
 		{
-			Class937.smethod_4393(1u);
+			ProcessManager.smethod_4393(1u);
 		}
 		catch
 		{
@@ -206,12 +206,12 @@ public sealed class Class856 : IDisposable
 				return true;
 			}
 		}
-		Class937.Struct412 @struct = new Class937.Struct412
+		ProcessManager.Struct412 @struct = new ProcessManager.Struct412
 		{
 			@uint = 0u,
-			struct411 = new Class937.Struct411
+			struct411 = new ProcessManager.Struct411
 			{
-				struct408 = new Class937.Struct408
+				struct408 = new ProcessManager.Struct408
 				{
 					@int = P_1,
 					int_0 = P_2,
@@ -222,17 +222,17 @@ public sealed class Class856 : IDisposable
 				}
 			}
 		};
-		return Class937.smethod_4324(1u, new Class937.Struct412[1] { @struct }, Marshal.SizeOf<Class937.Struct412>()) == 1;
+		return ProcessManager.smethod_4324(1u, new ProcessManager.Struct412[1] { @struct }, Marshal.SizeOf<ProcessManager.Struct412>()) == 1;
 	}
 
 	public static bool smethod_4016(int P_0)
 	{
-		Class937.Struct412 @struct = new Class937.Struct412
+		ProcessManager.Struct412 @struct = new ProcessManager.Struct412
 		{
 			@uint = 0u,
-			struct411 = new Class937.Struct411
+			struct411 = new ProcessManager.Struct411
 			{
-				struct408 = new Class937.Struct408
+				struct408 = new ProcessManager.Struct408
 				{
 					@uint = (uint)P_0,
 					uint_0 = 2048u,
@@ -240,7 +240,7 @@ public sealed class Class856 : IDisposable
 				}
 			}
 		};
-		return Class937.smethod_4324(1u, new Class937.Struct412[1] { @struct }, Marshal.SizeOf<Class937.Struct412>()) == 1;
+		return ProcessManager.smethod_4324(1u, new ProcessManager.Struct412[1] { @struct }, Marshal.SizeOf<ProcessManager.Struct412>()) == 1;
 	}
 
 	public static bool smethod_4017(short P_0, bool P_1)
@@ -253,13 +253,13 @@ public sealed class Class856 : IDisposable
 		{
 			return true;
 		}
-		ushort ushort_ = (ushort)Class937.smethod_4333((uint)P_0, 0u);
-		Class937.Struct412 @struct = new Class937.Struct412
+		ushort ushort_ = (ushort)ProcessManager.smethod_4333((uint)P_0, 0u);
+		ProcessManager.Struct412 @struct = new ProcessManager.Struct412
 		{
 			@uint = 1u,
-			struct411 = new Class937.Struct411
+			struct411 = new ProcessManager.Struct411
 			{
-				struct409 = new Class937.Struct409
+				struct409 = new ProcessManager.Struct409
 				{
 					@ushort = (ushort)P_0,
 					ushort_0 = ushort_,
@@ -269,18 +269,18 @@ public sealed class Class856 : IDisposable
 				}
 			}
 		};
-		return Class937.smethod_4324(1u, new Class937.Struct412[1] { @struct }, Marshal.SizeOf<Class937.Struct412>()) == 1;
+		return ProcessManager.smethod_4324(1u, new ProcessManager.Struct412[1] { @struct }, Marshal.SizeOf<ProcessManager.Struct412>()) == 1;
 	}
 
 	public static async Task smethod_4018(string P_0, int P_1 = 10, CancellationToken P_2 = default(CancellationToken))
 	{
-		short num = Class848.smethod_4012(P_0);
+		short num = UtilityHelper.smethod_4012(P_0);
 		if (num == 0)
 		{
 			return;
 		}
-		bool flag = Class848.smethod_3984();
-		Class848.smethod_3985(true);
+		bool flag = UtilityHelper.smethod_3984();
+		UtilityHelper.smethod_3985(true);
 		try
 		{
 			smethod_4017(num, true);
@@ -296,11 +296,11 @@ public sealed class Class856 : IDisposable
 		finally
 		{
 			await Task.Delay(25).ConfigureAwait(continueOnCapturedContext: false);
-			Class848.smethod_3985(flag);
+			UtilityHelper.smethod_3985(flag);
 		}
 	}
 
-	private async Task method_2116(CancellationToken P_0)
+	internal async Task method_2116(CancellationToken P_0)
 	{
 		double num;
 		try
@@ -373,7 +373,7 @@ public sealed class Class856 : IDisposable
 				}
 				catch (Exception ex3)
 				{
-					Class918.smethod_4230(ex3, StringDecryptor.Decode_3821(), 357, StringDecryptor.Decode_3822());
+					MemoryManager.smethod_4230(ex3, StringDecryptor.Decode_3821(), 357, StringDecryptor.Decode_3822());
 				}
 			}
 			lock (object_1)
@@ -384,13 +384,13 @@ public sealed class Class856 : IDisposable
 		}
 	}
 
-	private static double smethod_4019()
+	internal static double smethod_4019()
 	{
 		return (double)Stopwatch.GetTimestamp() / (double)Stopwatch.Frequency;
 	}
 
 	[CompilerGenerated]
-	private Task? method_2117()
+	internal Task? method_2117()
 	{
 		return method_2116(cancellationTokenSource.Token);
 	}

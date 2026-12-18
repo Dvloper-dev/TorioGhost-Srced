@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns20;
 
-internal sealed class PearlAimbot : Class959
+internal sealed class PearlAimbot : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly PearlAimbot class478 = new PearlAimbot();
+	internal static readonly PearlAimbot class478 = new PearlAimbot();
 
 	[SpecialName]
 	[CompilerGenerated]

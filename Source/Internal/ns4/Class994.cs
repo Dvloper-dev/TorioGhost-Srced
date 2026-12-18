@@ -6,22 +6,22 @@ using _003CPrivateImplementationDetails_003E_007B175D55FC_002D8B95_002D4E87_002D
 
 namespace ns4;
 
-internal sealed class Class994(string, string, double, nint) : IEquatable<Class994>
+internal sealed class Class994(string P_0, string P_1, double P_2, nint P_3) : IEquatable<Class994>
 {
 	[CompilerGenerated]
-	private readonly string @string;
+	internal string @string = P_0;
 
 	[CompilerGenerated]
-	private readonly string string_0;
+	internal string CardId = P_1;
 
 	[CompilerGenerated]
-	private readonly double @double;
+	internal double @double = P_2;
 
 	[CompilerGenerated]
-	private readonly nint nint;
+	internal nint nint = P_3;
 
 	[CompilerGenerated]
-	private Type property_445
+	internal Type property_445
 	{
 		[CompilerGenerated]
 		get
@@ -30,14 +30,6 @@ internal sealed class Class994(string, string, double, nint) : IEquatable<Class9
 		}
 	}
 
-	public Class994(string P_0, string P_1, double P_2, nint P_3)
-	{
-		@string = P_0;
-		string_0 = P_1;
-		@double = P_2;
-		nint = P_3;
-		base._002Ector();
-	}
 
 	[SpecialName]
 	[CompilerGenerated]
@@ -57,14 +49,14 @@ internal sealed class Class994(string, string, double, nint) : IEquatable<Class9
 	[CompilerGenerated]
 	public string method_2485()
 	{
-		return string_0;
+		return CardId;
 	}
 
 	[SpecialName]
 	[CompilerGenerated]
 	public void method_2486(string P_0)
 	{
-		string_0 = P_0;
+		CardId = P_0;
 	}
 
 	[SpecialName]
@@ -110,7 +102,7 @@ internal sealed class Class994(string, string, double, nint) : IEquatable<Class9
 	}
 
 	[CompilerGenerated]
-	private bool method_2491(StringBuilder P_0)
+	internal bool method_2491(StringBuilder P_0)
 	{
 		RuntimeHelpers.EnsureSufficientExecutionStack();
 		P_0.Append(StringDecryptor.Decode_1721());
@@ -143,7 +135,7 @@ internal sealed class Class994(string, string, double, nint) : IEquatable<Class9
 	[CompilerGenerated]
 	public override int GetHashCode()
 	{
-		return (((EqualityComparer<Type>.Default.GetHashCode(property_445) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(P_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(string_0)) * -1521134295 + EqualityComparer<double>.Default.GetHashCode(@double)) * -1521134295 + EqualityComparer<nint>.Default.GetHashCode(nint);
+		return (((EqualityComparer<Type>.Default.GetHashCode(property_445) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(P_0)) * -1521134295 + EqualityComparer<string>.Default.GetHashCode(CardId)) * -1521134295 + EqualityComparer<double>.Default.GetHashCode(@double)) * -1521134295 + EqualityComparer<nint>.Default.GetHashCode(nint);
 	}
 
 	[CompilerGenerated]
@@ -157,7 +149,7 @@ internal sealed class Class994(string, string, double, nint) : IEquatable<Class9
 	{
 		if ((object)this != P_0)
 		{
-			if ((object)P_0 != null && property_445 == P_0.property_445 && EqualityComparer<string>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<string>.Default.Equals(string_0, P_0.string_0) && EqualityComparer<double>.Default.Equals(@double, P_0.@double))
+			if ((object)P_0 != null && property_445 == P_0.property_445 && EqualityComparer<string>.Default.Equals(CardId, P_0.CardId) && EqualityComparer<double>.Default.Equals(@double, P_0.@double))
 			{
 				return EqualityComparer<nint>.Default.Equals(nint, P_0.nint);
 			}
@@ -169,17 +161,9 @@ internal sealed class Class994(string, string, double, nint) : IEquatable<Class9
 	[CompilerGenerated]
 	public Class994 method_2492()
 	{
-		return new Class994(this);
+		return this;
 	}
 
-	[CompilerGenerated]
-	private Class994(Class994 P_0)
-	{
-		@string = P_0.@string;
-		string_0 = P_0.string_0;
-		@double = P_0.@double;
-		nint = P_0.nint;
-	}
 
 	[CompilerGenerated]
 	public void method_2493(out string P_0, out string P_1, out double P_2, out nint P_3)

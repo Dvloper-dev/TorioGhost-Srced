@@ -10,14 +10,14 @@ namespace ns3;
 
 internal static class Class879
 {
-	private enum Enum43 : byte
+	internal enum Enum43 : byte
 	{
 		enum43,
 		enum43_0,
 		enum43_1
 	}
 
-	private enum Enum44
+	internal enum Enum44
 	{
 		enum44,
 		enum44_0,
@@ -25,19 +25,19 @@ internal static class Class879
 		enum44_2
 	}
 
-	private readonly struct Struct379 : IEquatable<Struct379>
+	internal struct Struct379 : IEquatable<Struct379>
 	{
 		[CompilerGenerated]
-		private readonly uint @uint;
+		internal uint @uint;
 
 		[CompilerGenerated]
-		private readonly int @int;
+		internal int @int;
 
 		[CompilerGenerated]
-		private readonly int int_0;
+		internal int int_0;
 
 		[CompilerGenerated]
-		private readonly string @string;
+		internal string @string;
 
 		public Struct379(uint P_0, int P_1, int P_2, string P_3)
 		{
@@ -118,7 +118,7 @@ internal static class Class879
 		}
 
 		[CompilerGenerated]
-		private bool method_2154(StringBuilder P_0)
+		internal bool method_2154(StringBuilder P_0)
 		{
 			P_0.Append(StringDecryptor.Decode_3828());
 			P_0.Append(method_2146().ToString());
@@ -181,7 +181,7 @@ internal static class Class879
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class880
+	internal sealed class Class880
 	{
 		public static readonly Class880 class880 = new Class880();
 
@@ -229,13 +229,13 @@ internal static class Class879
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3831(), 234, StringDecryptor.Decode_3832());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3831(), 234, StringDecryptor.Decode_3832());
 				}
 			}
 		}
 	}
 
-	private static readonly (string Name, short Key, int Pad)[] array = new(string, short, int)[8]
+	internal static readonly (string Name, short Key, int Pad)[] array = new(string, short, int)[8]
 	{
 		(StringDecryptor.Decode_77(), 32, 1),
 		(StringDecryptor.Decode_1142(), 16, 2),
@@ -249,17 +249,17 @@ internal static class Class879
 
 	public const string @string = "attack";
 
-	public const string string_0 = "use";
+	public const string CardId = "use";
 
-	private const int @int = -99;
+	internal const int @int = -99;
 
-	private const int int_0 = -100;
+	internal const int int_0 = -100;
 
-	private const short @short = 1;
+	internal const short @short = 1;
 
-	private const short short_0 = 2;
+	internal const short short_0 = 2;
 
-	private static readonly (string Name, short Key)[] array_0 = new(string, short)[4]
+	internal static readonly (string Name, short Key)[] array_0 = new(string, short)[4]
 	{
 		(StringDecryptor.Decode_1107(), 87),
 		(StringDecryptor.Decode_1108(), 83),
@@ -267,42 +267,42 @@ internal static class Class879
 		(StringDecryptor.Decode_260(), 68)
 	};
 
-	private const float @float = 0.3f;
+	internal const float @float = 0.3f;
 
-	private const int int_1 = 0;
+	internal const int int_1 = 0;
 
-	private const int int_2 = 1;
+	internal const int int_2 = 1;
 
-	private const int int_3 = 2;
+	internal const int int_3 = 2;
 
-	private const int int_4 = 3;
+	internal const int int_4 = 3;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Dictionary<uint, Enum43> dictionary_2 = new Dictionary<uint, Enum43>();
+	internal static readonly Dictionary<uint, Enum43> dictionary_2 = new Dictionary<uint, Enum43>();
 
-	private static readonly Enum43[] array_1 = new Enum43[2];
+	internal static readonly Enum43[] array_1 = new Enum43[2];
 
-	private static readonly Enum43[] array_2 = new Enum43[4];
+	internal static readonly Enum43[] array_2 = new Enum43[4];
 
-	private static (float X, float Y)? nullable_1;
+	internal static (float X, float Y)? nullable_1;
 
-	private static int int_5;
+	internal static int int_5;
 
-	private static readonly HashSet<short> hashSet_1 = new HashSet<short>();
+	internal static readonly HashSet<short> hashSet_1 = new HashSet<short>();
 
-	private static readonly HashSet<short> hashSet_1_0 = new HashSet<short>();
+	internal static readonly HashSet<short> hashSet_1_0 = new HashSet<short>();
 
-	private static Thread? thread;
+	internal static Thread? thread;
 
-	private static readonly HashSet<short> hashSet_1_1 = new HashSet<short>();
+	internal static readonly HashSet<short> hashSet_1_1 = new HashSet<short>();
 
 	[SpecialName]
 	public static bool smethod_4101()
 	{
-		if (Class866.smethod_4061() && !Class846.bool_0 && Class900.sproperty_12.method_2244() && !Class896.sproperty_11.method_2210())
+		if (Class866.smethod_4061() && !Class846.bool_0 && WindowManager.sproperty_12.method_2244() && !ThreadWorker.sproperty_11.method_2210())
 		{
-			return Class103.smethod_535();
+			return ClientCore.smethod_535();
 		}
 		return false;
 	}
@@ -355,7 +355,7 @@ internal static class Class879
 		return smethod_4102((short)(P_0 ? 1 : 2), P_1);
 	}
 
-	private static short smethod_4104(short P_0)
+	internal static short smethod_4104(short P_0)
 	{
 		switch (P_0)
 		{
@@ -370,7 +370,7 @@ internal static class Class879
 		}
 	}
 
-	private static Struct379? smethod_4105(short P_0)
+	internal static Struct379? smethod_4105(short P_0)
 	{
 		switch (P_0)
 		{
@@ -401,7 +401,7 @@ internal static class Class879
 		}
 	}
 
-	private static Struct379? smethod_4106(string P_0, int P_1)
+	internal static Struct379? smethod_4106(string P_0, int P_1)
 	{
 		(string, uint)? tuple = Class845.smethod_3963(P_0, P_1);
 		if (tuple.HasValue)
@@ -424,7 +424,7 @@ internal static class Class879
 		return null;
 	}
 
-	private static void smethod_4107(short P_0, bool P_1)
+	internal static void smethod_4107(short P_0, bool P_1)
 	{
 		Struct379? @struct = smethod_4105(P_0);
 		if (@struct.HasValue)
@@ -492,7 +492,7 @@ internal static class Class879
 		}
 	}
 
-	private static void smethod_4111()
+	internal static void smethod_4111()
 	{
 		uint num = 0u;
 		uint num2 = 0u;
@@ -561,14 +561,14 @@ internal static class Class879
 			smethod_4112(array_2[3], 2, 1, array, array2, ref flag);
 			smethod_4112(array_2[2], 2, -1, array, array2, ref flag);
 		}
-		Class103.smethod_532(num, num2, array, array2);
+		ClientCore.smethod_532(num, num2, array, array2);
 		if (flag)
 		{
 			smethod_4113();
 		}
 	}
 
-	private static void smethod_4112(Enum43 P_0, int P_1, int P_2, float[] P_3, float[] P_4, ref bool P_5)
+	internal static void smethod_4112(Enum43 P_0, int P_1, int P_2, float[] P_3, float[] P_4, ref bool P_5)
 	{
 		switch (P_0)
 		{
@@ -596,7 +596,7 @@ internal static class Class879
 		}
 	}
 
-	private static void smethod_4113()
+	internal static void smethod_4113()
 	{
 		if (thread != null)
 		{
@@ -644,7 +644,7 @@ internal static class Class879
 				}
 				catch (Exception ex)
 				{
-					Class918.smethod_4230(ex, StringDecryptor.Decode_3831(), 234, StringDecryptor.Decode_3832());
+					MemoryManager.smethod_4230(ex, StringDecryptor.Decode_3831(), 234, StringDecryptor.Decode_3832());
 				}
 			}
 		})
@@ -655,7 +655,7 @@ internal static class Class879
 		thread.Start();
 	}
 
-	private static bool smethod_4114(Struct379 P_0)
+	internal static bool smethod_4114(Struct379 P_0)
 	{
 		if (P_0.method_2150() >= 0)
 		{
@@ -675,14 +675,14 @@ internal static class Class879
 		return false;
 	}
 
-	private static string smethod_4115(uint P_0)
+	internal static string smethod_4115(uint P_0)
 	{
 		return Class845.smethod_3962(P_0) ?? StringDecryptor.Decode_0();
 	}
 
 	public static bool smethod_4116(short P_0)
 	{
-		if ((Class937.smethod_4325(P_0) & 0x8000) != 0)
+		if ((ProcessManager.smethod_4325(P_0) & 0x8000) != 0)
 		{
 			return true;
 		}
@@ -701,11 +701,11 @@ internal static class Class879
 		{
 			return false;
 		}
-		if (Class848.smethod_4000(P_0))
+		if (UtilityHelper.smethod_4000(P_0))
 		{
 			return true;
 		}
-		short num = Class848.smethod_4012(P_0);
+		short num = UtilityHelper.smethod_4012(P_0);
 		if (num != 0)
 		{
 			Struct379? @struct = smethod_4105(smethod_4104(num));

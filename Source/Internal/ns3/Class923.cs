@@ -13,7 +13,7 @@ namespace ns3;
 internal sealed class Class923 : EventListener
 {
 	[CompilerGenerated]
-	private static class Class924
+	internal static class Class924
 	{
 		public static Func<string, string> func_2;
 
@@ -22,7 +22,7 @@ internal sealed class Class923 : EventListener
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class925
+	internal sealed class Class925
 	{
 		public static readonly Class925 class925 = new Class925();
 
@@ -56,7 +56,7 @@ internal sealed class Class923 : EventListener
 	}
 
 	[CompilerGenerated]
-	private sealed class Class926
+	internal sealed class Class926
 	{
 		public DateTime dateTime;
 
@@ -73,7 +73,7 @@ internal sealed class Class923 : EventListener
 	}
 
 	[CompilerGenerated]
-	private sealed class Class927
+	internal sealed class Class927
 	{
 		public DateTime dateTime;
 
@@ -101,27 +101,27 @@ internal sealed class Class923 : EventListener
 		}
 	}
 
-	private const string @string = "Microsoft-Windows-DotNETRuntime";
+	internal const string @string = "Microsoft-Windows-DotNETRuntime";
 
-	private const long @long = 16L;
+	internal const long @long = 16L;
 
-	private const int @int = 143;
+	internal const int @int = 143;
 
-	private const int int_0 = 16384;
+	internal const int int_0 = 16384;
 
-	private const int int_1 = 5;
+	internal const int int_1 = 5;
 
-	private const int int_2 = 60;
+	internal const int int_2 = 60;
 
-	private const int int_3 = 15;
+	internal const int int_3 = 15;
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private static readonly Queue<(DateTime Time, long Thread, string Name)> queue_1 = new Queue<(DateTime, long, string)>();
+	internal static readonly Queue<(DateTime Time, long Thread, string Name)> queue_1 = new Queue<(DateTime, long, string)>();
 
-	private static Class923? class923;
+	internal static Class923? class923;
 
-	private static int int_4;
+	internal static int int_4;
 
 	public static void smethod_4240()
 	{
@@ -170,7 +170,7 @@ internal sealed class Class923 : EventListener
 	}
 
 	[DllImport("kernel32.dll", EntryPoint = "GetCurrentThreadId")]
-	private static extern uint smethod_4241();
+	internal static extern uint smethod_4241();
 
 	public static long smethod_4242()
 	{
@@ -189,7 +189,7 @@ internal sealed class Class923 : EventListener
 		}
 	}
 
-	private static void smethod_4244(DateTime P_0, DateTime P_1, long P_2, string P_3)
+	internal static void smethod_4244(DateTime P_0, DateTime P_1, long P_2, string P_3)
 	{
 		List<(DateTime, long, string)> source;
 		lock (@object)
@@ -197,8 +197,8 @@ internal sealed class Class923 : EventListener
 			source = queue_1.Where<(DateTime, long, string)>(((DateTime Time, long Thread, string Name) ev) => ev.Time >= P_0 && ev.Time <= P_1).ToList();
 		}
 		List<string> list = (from h in source
-			where h.Thread == P_2
-			select h.Name).ToList();
+			where h.Item2 == P_2
+			select h.Item3).ToList();
 		List<(DateTime, long, string)> list2 = source.Where<(DateTime, long, string)>(((DateTime Time, long Thread, string Name) h) => h.Thread != P_2).ToList();
 		StringBuilder stringBuilder = new StringBuilder();
 		StringBuilder stringBuilder2 = stringBuilder;
@@ -233,7 +233,7 @@ internal sealed class Class923 : EventListener
 		if (list2.Count > 0)
 		{
 			foreach (IGrouping<string, (DateTime, long, string)> item2 in (from h in list2
-				group h by smethod_4245(h.Name) into g
+				group h by smethod_4245(h.Item3) into g
 				orderby g.Count() descending
 				select g).Take(15))
 			{
@@ -250,7 +250,7 @@ internal sealed class Class923 : EventListener
 		Console.Write(stringBuilder.ToString());
 	}
 
-	private static string smethod_4245(string P_0)
+	internal static string smethod_4245(string P_0)
 	{
 		int num = P_0.IndexOf(StringDecryptor.Decode_3098(), StringComparison.Ordinal);
 		if (num <= 0)
@@ -260,7 +260,7 @@ internal sealed class Class923 : EventListener
 		return P_0.Substring(0, num);
 	}
 
-	private static string smethod_4246(string P_0)
+	internal static string smethod_4246(string P_0)
 	{
 		int num = P_0.IndexOf(StringDecryptor.Decode_3098(), StringComparison.Ordinal);
 		if (num <= 0)

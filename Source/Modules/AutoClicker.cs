@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class AutoClicker : Class959
+internal sealed class AutoClicker : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly AutoClicker class418 = new AutoClicker();
+	internal static readonly AutoClicker class418 = new AutoClicker();
 
 	[SpecialName]
 	[CompilerGenerated]

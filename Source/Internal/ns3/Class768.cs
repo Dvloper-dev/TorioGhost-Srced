@@ -20,51 +20,51 @@ namespace ns3;
 
 internal static class Class768
 {
-	private enum Enum34
+	internal enum Enum34
 	{
 		enum34,
 		enum34_0
 	}
 
-	private enum Enum35
+	internal enum Enum35
 	{
 		enum35,
 		enum35_0,
 		enum35_1
 	}
 
-	private enum Enum36
+	internal enum Enum36
 	{
 		enum36,
 		enum36_0,
 		enum36_1
 	}
 
-	private sealed class Class769(uint[], uint[], uint[], uint[], uint[], uint[], uint[]) : IEquatable<Class769>
+	internal sealed class Class769(uint[] P_0, uint[] P_1, uint[] P_2, uint[] P_3, uint[] P_4, uint[] P_5, uint[] P_6) : IEquatable<Class769>
 	{
 		[CompilerGenerated]
-		private readonly uint[] array;
+		internal uint[] array = P_0;
 
 		[CompilerGenerated]
-		private readonly uint[] array_0;
+		internal uint[] array_0 = P_1;
 
 		[CompilerGenerated]
-		private readonly uint[] array_1;
+		internal uint[] array_1 = P_2;
 
 		[CompilerGenerated]
-		private readonly uint[] array_2;
+		internal uint[] array_2 = P_3;
 
 		[CompilerGenerated]
-		private readonly uint[] array_3;
+		internal uint[] array_3 = P_4;
 
 		[CompilerGenerated]
-		private readonly uint[] array_4;
+		internal uint[] array_4 = P_5;
 
 		[CompilerGenerated]
-		private readonly uint[] array_5;
+		internal uint[] array_5 = P_6;
 
 		[CompilerGenerated]
-		private Type property_351
+		internal Type property_351
 		{
 			[CompilerGenerated]
 			get
@@ -73,17 +73,6 @@ internal static class Class768
 			}
 		}
 
-		public Class769(uint[] P_0, uint[] P_1, uint[] P_2, uint[] P_3, uint[] P_4, uint[] P_5, uint[] P_6)
-		{
-			array = P_0;
-			array_0 = P_1;
-			array_1 = P_2;
-			array_2 = P_3;
-			array_3 = P_4;
-			array_4 = P_5;
-			array_5 = P_6;
-			base._002Ector();
-		}
 
 		[SpecialName]
 		[CompilerGenerated]
@@ -198,7 +187,7 @@ internal static class Class768
 		}
 
 		[CompilerGenerated]
-		private bool method_1991(StringBuilder P_0)
+		internal bool method_1991(StringBuilder P_0)
 		{
 			RuntimeHelpers.EnsureSufficientExecutionStack();
 			P_0.Append(StringDecryptor.Decode_3727());
@@ -251,7 +240,7 @@ internal static class Class768
 		{
 			if ((object)this != P_0)
 			{
-				if ((object)P_0 != null && property_351 == P_0.property_351 && EqualityComparer<uint[]>.Default.Equals(P_0, P_0.P_0) && EqualityComparer<uint[]>.Default.Equals(array_0, P_0.array_0) && EqualityComparer<uint[]>.Default.Equals(array_1, P_0.array_1) && EqualityComparer<uint[]>.Default.Equals(array_2, P_0.array_2) && EqualityComparer<uint[]>.Default.Equals(array_3, P_0.array_3) && EqualityComparer<uint[]>.Default.Equals(array_4, P_0.array_4))
+				if ((object)P_0 != null && property_351 == P_0.property_351 && EqualityComparer<uint[]>.Default.Equals(array_0, P_0.array_0) && EqualityComparer<uint[]>.Default.Equals(array_1, P_0.array_1) && EqualityComparer<uint[]>.Default.Equals(array_2, P_0.array_2) && EqualityComparer<uint[]>.Default.Equals(array_3, P_0.array_3) && EqualityComparer<uint[]>.Default.Equals(array_4, P_0.array_4))
 				{
 					return EqualityComparer<uint[]>.Default.Equals(array_5, P_0.array_5);
 				}
@@ -263,20 +252,9 @@ internal static class Class768
 		[CompilerGenerated]
 		public Class769 method_1992()
 		{
-			return new Class769(this);
+			return this;
 		}
 
-		[CompilerGenerated]
-		private Class769(Class769 P_0)
-		{
-			array = P_0.array;
-			array_0 = P_0.array_0;
-			array_1 = P_0.array_1;
-			array_2 = P_0.array_2;
-			array_3 = P_0.array_3;
-			array_4 = P_0.array_4;
-			array_5 = P_0.array_5;
-		}
 
 		[CompilerGenerated]
 		public void method_1993(out uint[] P_0, out uint[] P_1, out uint[] P_2, out uint[] P_3, out uint[] P_4, out uint[] P_5, out uint[] P_6)
@@ -292,7 +270,7 @@ internal static class Class768
 	}
 
 	[CompilerGenerated]
-	private static class Class770
+	internal static class Class770
 	{
 		public static Class868.Delegate2 delegate2;
 
@@ -301,7 +279,7 @@ internal static class Class768
 
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class771
+	internal sealed class Class771
 	{
 		public static readonly Class771 class771 = new Class771();
 
@@ -320,8 +298,8 @@ internal static class Class768
 
 		internal System.Windows.Size method_1995()
 		{
-			(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-			(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+			(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+			(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 			double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_177());
 			var (num2, num3) = smethod_3641();
 			return new System.Windows.Size((double)num2 * num, (double)num3 * num);
@@ -341,105 +319,105 @@ internal static class Class768
 		}
 	}
 
-	private static volatile bool @bool;
+	internal static volatile bool @bool;
 
-	private static bool bool_0 = true;
+	internal static bool bool_0 = true;
 
-	private static bool bool_1 = true;
+	internal static bool bool_1 = true;
 
-	private static bool bool_2;
+	internal static bool bool_2;
 
-	private static bool bool_3 = true;
+	internal static bool bool_3 = true;
 
-	private static Enum34 enum34 = Enum34.enum34;
+	internal static Enum34 enum34 = Enum34.enum34;
 
-	private static Class259.Enum11 enum11;
+	internal static Class259.Enum11 enum11;
 
-	private const Enum35 enum35 = Enum35.enum35;
+	internal const Enum35 enum35 = Enum35.enum35;
 
-	private static Enum36 enum36 = Enum36.enum36;
+	internal static Enum36 enum36 = Enum36.enum36;
 
-	private static float @float = 0.45f;
+	internal static float @float = 0.45f;
 
-	private static float float_0 = 3f;
+	internal static float float_0 = 3f;
 
-	private static float float_1 = 1f;
+	internal static float float_1 = 1f;
 
-	private static float float_2 = 12f;
+	internal static float float_2 = 12f;
 
-	private const float float_3 = 2f;
+	internal const float float_3 = 2f;
 
-	private static bool bool_4;
+	internal static bool bool_4;
 
-	private const string @string = "keystrokes";
+	internal const string @string = "keystrokes";
 
-	private const float float_4 = 26f;
+	internal const float float_4 = 26f;
 
-	private const float float_5 = 0.6f;
+	internal const float float_5 = 0.6f;
 
-	private const long @long = 1000L;
+	internal const long @long = 1000L;
 
-	private static readonly Class769 class769 = new Class769(new uint[1] { 87u }, new uint[1] { 65u }, new uint[1] { 83u }, new uint[1] { 68u }, new uint[1] { 32u }, new uint[3] { 16u, 160u, 161u }, new uint[3] { 17u, 162u, 163u });
+	internal static readonly Class769 class769 = new Class769(new uint[1] { 87u }, new uint[1] { 65u }, new uint[1] { 83u }, new uint[1] { 68u }, new uint[1] { 32u }, new uint[3] { 16u, 160u, 161u }, new uint[3] { 17u, 162u, 163u });
 
-	private static volatile Class769 class769_0 = class769;
+	internal static volatile Class769 class769_0 = class769;
 
-	private static bool bool_5;
+	internal static bool bool_5;
 
-	private static readonly bool[] array = new bool[256];
+	internal static readonly bool[] array = new bool[256];
 
-	private static volatile bool bool_6;
+	internal static volatile bool bool_6;
 
-	private static volatile bool bool_7;
+	internal static volatile bool bool_7;
 
-	private static readonly Queue<long> queue_1 = new Queue<long>();
+	internal static readonly Queue<long> queue_1 = new Queue<long>();
 
-	private static readonly Queue<long> queue_1_0 = new Queue<long>();
+	internal static readonly Queue<long> queue_1_0 = new Queue<long>();
 
-	private static readonly object @object = new object();
+	internal static readonly object @object = new object();
 
-	private const int @int = 0;
+	internal const int @int = 0;
 
-	private const int int_0 = 1;
+	internal const int int_0 = 1;
 
-	private const int int_1 = 2;
+	internal const int int_1 = 2;
 
-	private const int int_2 = 3;
+	internal const int int_2 = 3;
 
-	private const int int_3 = 4;
+	internal const int int_3 = 4;
 
-	private const int int_4 = 5;
+	internal const int int_4 = 5;
 
-	private const int int_5 = 6;
+	internal const int int_5 = 6;
 
-	private const int int_6 = 7;
+	internal const int int_6 = 7;
 
-	private const int int_7 = 8;
+	internal const int int_7 = 8;
 
-	private static readonly float[] array_0 = new float[9];
+	internal static readonly float[] array_0 = new float[9];
 
-	private static long long_0;
+	internal static long long_0;
 
-	private static IDisposable? iDisposable;
+	internal static IDisposable? iDisposable;
 
-	private static IDisposable? iDisposable_0;
+	internal static IDisposable? iDisposable_0;
 
-	private const ulong @ulong = 8uL;
+	internal const ulong @ulong = 8uL;
 
-	private static bool bool_8;
+	internal static bool bool_8;
 
-	private static long long_1;
+	internal static long long_1;
 
-	private const int int_8 = 513;
+	internal const int int_8 = 513;
 
-	private const int int_9 = 514;
+	internal const int int_9 = 514;
 
-	private const int int_10 = 516;
+	internal const int int_10 = 516;
 
-	private const int int_11 = 517;
+	internal const int int_11 = 517;
 
-	private const int int_12 = 523;
+	internal const int int_12 = 523;
 
-	private const int int_13 = 524;
+	internal const int int_13 = 524;
 
 	[SpecialName]
 	public static bool smethod_3639()
@@ -456,8 +434,8 @@ internal static class Class768
 			IsEnabled = () => @bool,
 			GetSize = delegate
 			{
-				(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
-				(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+				(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
+				(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 				double num = HudLayout.ResScale((!tuple.HasValue) ? 1080.0 : ((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0))) * HudLayout.GetScale(StringDecryptor.Decode_177());
 				var (num2, num3) = smethod_3641();
 				return new System.Windows.Size((double)num2 * num, (double)num3 * num);
@@ -466,7 +444,7 @@ internal static class Class768
 		});
 	}
 
-	private static (float W, float H) smethod_3641()
+	internal static (float W, float H) smethod_3641()
 	{
 		float num = 2f;
 		float num2 = 52f + num;
@@ -512,21 +490,21 @@ internal static class Class768
 			@bool = true;
 			smethod_3644();
 			smethod_3658();
-			Class532.smethod_2389(StringDecryptor.Decode_1311(), true);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1311(), true);
+			HashHelper.smethod_2391();
 		}
 		else if (!P_0 && @bool)
 		{
 			@bool = false;
 			smethod_3659();
-			Class532.smethod_2389(StringDecryptor.Decode_1311(), false);
-			Class532.smethod_2391();
+			HashHelper.smethod_2389(StringDecryptor.Decode_1311(), false);
+			HashHelper.smethod_2391();
 		}
-		Class988.smethod_4625().method_2471(StringDecryptor.Decode_1311(), P_0);
+		ConcurrentQueue.smethod_4625().method_2471(StringDecryptor.Decode_1311(), P_0);
 		return true;
 	}
 
-	private static void smethod_3644()
+	internal static void smethod_3644()
 	{
 		if (!bool_5)
 		{
@@ -546,12 +524,12 @@ internal static class Class768
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1905(), 155, StringDecryptor.Decode_1906());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1905(), 155, StringDecryptor.Decode_1906());
 			class769_0 = class769;
 		}
 	}
 
-	private static bool smethod_3645(uint[] P_0)
+	internal static bool smethod_3645(uint[] P_0)
 	{
 		foreach (uint num in P_0)
 		{
@@ -563,7 +541,7 @@ internal static class Class768
 		return false;
 	}
 
-	private static string smethod_3646(string P_0, uint[] P_1)
+	internal static string smethod_3646(string P_0, uint[] P_1)
 	{
 		if (P_1.Length == 0)
 		{
@@ -572,7 +550,7 @@ internal static class Class768
 		return smethod_3649(P_1[0]);
 	}
 
-	private static string smethod_3647(string P_0, uint[] P_1)
+	internal static string smethod_3647(string P_0, uint[] P_1)
 	{
 		if (enum34 != Enum34.enum34_0)
 		{
@@ -581,7 +559,7 @@ internal static class Class768
 		return P_0;
 	}
 
-	private static bool smethod_3648(long P_0)
+	internal static bool smethod_3648(long P_0)
 	{
 		if (P_0 - long_1 < 50)
 		{
@@ -590,7 +568,7 @@ internal static class Class768
 		long_1 = P_0;
 		try
 		{
-			ulong? num = Class665.smethod_3167();
+			ulong? num = StringHelper.smethod_3167();
 			int num2;
 			if (num.HasValue)
 			{
@@ -605,13 +583,13 @@ internal static class Class768
 		}
 		catch (Exception ex)
 		{
-			Class918.smethod_4230(ex, StringDecryptor.Decode_1905(), 180, StringDecryptor.Decode_1907());
+			MemoryManager.smethod_4230(ex, StringDecryptor.Decode_1905(), 180, StringDecryptor.Decode_1907());
 			bool_8 = false;
 		}
 		return bool_8;
 	}
 
-	private static string smethod_3649(uint P_0)
+	internal static string smethod_3649(uint P_0)
 	{
 		switch (P_0)
 		{
@@ -721,7 +699,7 @@ internal static class Class768
 		}
 	}
 
-	private static int smethod_3650(Queue<long> P_0, long P_1)
+	internal static int smethod_3650(Queue<long> P_0, long P_1)
 	{
 		lock (@object)
 		{
@@ -739,12 +717,12 @@ internal static class Class768
 		{
 			return;
 		}
-		(int, int, int, int)? tuple = Class900.sproperty_12.method_2245();
+		(int, int, int, int)? tuple = WindowManager.sproperty_12.method_2245();
 		if (!tuple.HasValue)
 		{
 			return;
 		}
-		(uint, uint) tuple2 = Class900.sproperty_12.method_2252();
+		(uint, uint) tuple2 = WindowManager.sproperty_12.method_2252();
 		float num = (float)((double)tuple.Value.Item3 / ((double)tuple2.Item1 / 96.0));
 		float num2 = (float)((double)tuple.Value.Item4 / ((double)tuple2.Item2 / 96.0));
 		float num3 = (float)(HudLayout.ResScale(num2) * HudLayout.GetScale(StringDecryptor.Decode_177()));
@@ -831,22 +809,22 @@ internal static class Class768
 		}
 	}
 
-	private static Color4 smethod_3652(System.Windows.Media.Color P_0, float P_1)
+	internal static Color4 smethod_3652(System.Windows.Media.Color P_0, float P_1)
 	{
 		return new Color4((float)(int)P_0.R / 255f, (float)(int)P_0.G / 255f, (float)(int)P_0.B / 255f, P_1);
 	}
 
-	private static Color4 smethod_3653(int P_0, float P_1)
+	internal static Color4 smethod_3653(int P_0, float P_1)
 	{
 		return smethod_3652(Class259.smethod_1406(enum11, (double)P_0 * 0.05, (double)P_0 * 0.07, Class772.smethod_3663().property_358), P_1);
 	}
 
-	private static Color4 smethod_3654(Color4 P_0, Color4 P_1, float P_2)
+	internal static Color4 smethod_3654(Color4 P_0, Color4 P_1, float P_2)
 	{
 		return new Color4(P_0.R + (P_1.R - P_0.R) * P_2, P_0.G + (P_1.G - P_0.G) * P_2, P_0.B + (P_1.B - P_0.B) * P_2, P_0.A + (P_1.A - P_0.A) * P_2);
 	}
 
-	private static Color4 smethod_3655(Color4 P_0)
+	internal static Color4 smethod_3655(Color4 P_0)
 	{
 		if (!(0.299f * P_0.R + 0.587f * P_0.G + 0.114f * P_0.B > 0.55f))
 		{
@@ -855,14 +833,14 @@ internal static class Class768
 		return new Color4(0f, 0f, 0f);
 	}
 
-	private static Color4 smethod_3656(int P_0, float P_1)
+	internal static Color4 smethod_3656(int P_0, float P_1)
 	{
 		Color4 color = smethod_3653(P_0, 1f);
 		float num = ((enum36 == Enum36.enum36_1) ? Math.Clamp((P_1 - 0.6f) / 0.4f, 0f, 1f) : P_1);
 		return smethod_3654(new Color4(1f, 1f, 1f), smethod_3655(color), num);
 	}
 
-	private static void smethod_3657(DirectRenderContext P_0, int P_1, bool P_2, string P_3, float P_4, float P_5, float P_6, float P_7, float P_8, float P_9, float P_10, float P_11)
+	internal static void smethod_3657(DirectRenderContext P_0, int P_1, bool P_2, string P_3, float P_4, float P_5, float P_6, float P_7, float P_8, float P_9, float P_10, float P_11)
 	{
 		array_0[P_1] = Math.Clamp(array_0[P_1] + (float)(P_2 ? 1 : (-1)) * float_2 * P_11, 0f, 1f);
 		float num = array_0[P_1];
@@ -922,7 +900,7 @@ internal static class Class768
 		}
 	}
 
-	private static void smethod_3658()
+	internal static void smethod_3658()
 	{
 		if (iDisposable == null)
 		{
@@ -938,7 +916,7 @@ internal static class Class768
 		}
 	}
 
-	private static void smethod_3659()
+	internal static void smethod_3659()
 	{
 		if (iDisposable != null)
 		{
@@ -948,11 +926,11 @@ internal static class Class768
 		}
 	}
 
-	private static bool smethod_3660(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_3660(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0)
 		{
-			Class937.Struct394 @struct = Marshal.PtrToStructure<Class937.Struct394>(P_2);
+			ProcessManager.Struct394 @struct = Marshal.PtrToStructure<ProcessManager.Struct394>(P_2);
 			if (@struct.nint != 2882343476u)
 			{
 				uint num = (uint)P_1;
@@ -969,7 +947,7 @@ internal static class Class768
 		return false;
 	}
 
-	private static bool smethod_3661(int P_0, nint P_1, nint P_2)
+	internal static bool smethod_3661(int P_0, nint P_1, nint P_2)
 	{
 		if (P_0 >= 0)
 		{
@@ -1003,6 +981,6 @@ internal static class Class768
 
 	internal static void smethod_3662()
 	{
-		smethod_3642(Class975.smethod_4609(StringDecryptor.Decode_177()), Class772.smethod_3663());
+		smethod_3642(NotificationState.smethod_4609(StringDecryptor.Decode_177()), Class772.smethod_3663());
 	}
 }

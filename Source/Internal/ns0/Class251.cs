@@ -13,7 +13,7 @@ internal static class Class251
 {
 	[Serializable]
 	[CompilerGenerated]
-	private sealed class Class252
+	internal sealed class Class252
 	{
 		public static readonly Class252 class252 = new Class252();
 
@@ -21,7 +21,7 @@ internal static class Class251
 
 		internal void method_994()
 		{
-			if (!Class896.sproperty_11.method_2210() && Class900.sproperty_12.method_2244() && @bool)
+			if (!ThreadWorker.sproperty_11.method_2210() && WindowManager.sproperty_12.method_2244() && @bool)
 			{
 				bool_0 = !bool_0;
 				Class946.smethod_4531(bool_0);
@@ -31,14 +31,14 @@ internal static class Class251
 		}
 	}
 
-	private static string @string = StringDecryptor.Decode_55();
+	internal static string @string = StringDecryptor.Decode_55();
 
-	private static bool @bool = false;
+	internal static bool @bool = false;
 
-	private static bool bool_0 = false;
+	internal static bool bool_0 = false;
 
 	[SpecialName]
-	private static bool smethod_1383()
+	internal static bool smethod_1383()
 	{
 		if (!string.IsNullOrWhiteSpace(@string))
 		{
@@ -58,16 +58,16 @@ internal static class Class251
 		}
 	}
 
-	private static void smethod_1385()
+	internal static void smethod_1385()
 	{
-		Class848.smethod_3993(StringDecryptor.Decode_837());
+		UtilityHelper.smethod_3993(StringDecryptor.Decode_837());
 		if (smethod_1383())
 		{
 			return;
 		}
-		Class848.smethod_3990(new Class847(StringDecryptor.Decode_837(), @string, delegate
+		UtilityHelper.smethod_3990(new Class847(StringDecryptor.Decode_837(), @string, delegate
 		{
-			if (!Class896.sproperty_11.method_2210() && Class900.sproperty_12.method_2244() && @bool)
+			if (!ThreadWorker.sproperty_11.method_2210() && WindowManager.sproperty_12.method_2244() && @bool)
 			{
 				bool_0 = !bool_0;
 				Class946.smethod_4531(bool_0);
@@ -122,7 +122,7 @@ internal static class Class251
 
 	internal static void smethod_1391()
 	{
-		if (Class975.smethod_4605() != null)
+		if (NotificationState.smethod_4605() != null)
 		{
 			Class253 @class = Class253.smethod_1392();
 			Class88 class2 = Class89.smethod_107().method_276();
@@ -132,8 +132,8 @@ internal static class Class251
 			class2.method_250((float)@class.property_55);
 			Class89.smethod_107().method_281(class2);
 			smethod_1390(@class.property_57);
-			smethod_1384(Class975.smethod_4610(StringDecryptor.Decode_838()));
-			if (Class975.smethod_4609(StringDecryptor.Decode_838()))
+			smethod_1384(NotificationState.smethod_4610(StringDecryptor.Decode_838()));
+			if (NotificationState.smethod_4609(StringDecryptor.Decode_838()))
 			{
 				smethod_1388(true);
 			}

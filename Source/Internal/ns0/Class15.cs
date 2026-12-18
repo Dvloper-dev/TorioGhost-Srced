@@ -5,13 +5,13 @@ namespace ns0;
 public class Class15
 {
 	[CompilerGenerated]
-	private string? @string;
+	internal string? @string;
 
 	[CompilerGenerated]
-	private bool @bool;
+	internal bool @bool;
 
 	[CompilerGenerated]
-	private string string_0 = string.Empty;
+	internal string CardId = string.Empty;
 
 	public string? property_4
 	{
@@ -23,7 +23,7 @@ public class Class15
 		[CompilerGenerated]
 		set
 		{
-			@string = text;
+			@string = value;
 		}
 	}
 
@@ -45,13 +45,13 @@ public class Class15
 	[CompilerGenerated]
 	public string method_60()
 	{
-		return string_0;
+		return CardId;
 	}
 
 	[SpecialName]
 	[CompilerGenerated]
 	public void method_61(string P_0)
 	{
-		string_0 = P_0;
+		CardId = P_0;
 	}
 }

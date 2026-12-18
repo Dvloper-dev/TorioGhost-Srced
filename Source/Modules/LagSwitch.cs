@@ -5,10 +5,10 @@ using ns17;
 
 namespace ns19;
 
-internal sealed class LagSwitch : Class959
+internal sealed class LagSwitch : BaseModule
 {
 	[CompilerGenerated]
-	private static readonly LagSwitch class363 = new LagSwitch();
+	internal static readonly LagSwitch class363 = new LagSwitch();
 
 	[SpecialName]
 	[CompilerGenerated]
